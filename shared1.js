@@ -369,8 +369,8 @@
         // loop thru entries
         es.forEach(e => 
         {
-          let v = f.get(field_name, e);
-          let t = Type.get(v);
+          let v = f.get(field_name, e),
+           t = Type.get(v);
     
           // handle arrays 
           if (t === "scriptablelist" && validate(v))
