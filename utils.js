@@ -12,8 +12,7 @@ if (!constants)
 }
 
 // self-executing function
-(
-  function (global) 
+(function (global) 
   {
     let util = {
       
