@@ -583,7 +583,7 @@ let Ent = {
           full.push(un)
         else if (type === "linked entries")
         {
-          un.forEach(u => )
+          un.forEach(u => full.push(u.name))
         }
       });
 
