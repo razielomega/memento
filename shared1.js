@@ -282,6 +282,13 @@ let Str = {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
   },
+  // ?−−−⊣ isEmptyString ⊢−−− // <#4695E4>
+  isEmpty(input)
+  {
+    return typeof input === "string" && validate(input)
+      ? !(/\S/.test(input))
+      : false;
+  }
   // ?−−−⊣ Str.stripHTML ⊢−−− // <#4695E4>
   stripHTML(content)
   {
