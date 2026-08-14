@@ -16,16 +16,6 @@
         }
     };
 
-    // --- CROSS-COMPATIBILITY LAYER ---
-    if (typeof module !== 'undefined' && module.exports) {
-        // Works in Acode/Node environments that use require()
-        module.exports = mathUtils;
-    } else {
-        // Works in Memento (attaches directly to Memento's global scope)
-        global.mathUtils = mathUtils;
-    }
-
-})(this);
 
 
 
@@ -709,3 +699,12 @@ function readFile(file_name)
   }
 }
 
+  // --- CROSS-COMPATIBILITY LAYER ---
+  if (typeof module !== 'undefined' && module.exports) {
+      // Works in Acode/Node environments that use require()
+      module.exports = mathUtils;
+  } else {
+      // Works in Memento (attaches directly to Memento's global scope)
+      global.mathUtils = mathUtils;
+  }
+})(this);
