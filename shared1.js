@@ -333,7 +333,7 @@ let Lib = {
 /**
  * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
  */
-  function mapLibraryField(field_name, ...args)
+  function mapField(field_name, ...args)
   {
     // get defaults
     let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
