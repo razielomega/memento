@@ -541,7 +541,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    // ?−−−⊣ NAME ⊢−−− // <#4695E4>
+    // ?−−−⊣ Ent.field.join ⊢−−− // <#4695E4>
     join( { delim = " | " }, ...args)
     {
       let params = pna(args, ["param"]);
