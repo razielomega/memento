@@ -582,9 +582,6 @@ let Ent = {
 };
 let {f: f} = Ent;
 
-
-let mapLibF = mapLibraryField;
-
 // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
 // include desired spacing in delims
 // called on a specific entry
