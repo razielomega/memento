@@ -126,7 +126,7 @@ let Params = {
       defined = pool.shift();
     
     return {
-      positional: pool,
+      unnamed: pool,
       // Merge defaults with user options (user options take priority)
       named: { ...defaults, ...defined }
     };
