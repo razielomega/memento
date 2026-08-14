@@ -154,12 +154,11 @@
       {
         return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
       }
-    }
+    },
     // *────￫ varname // <#69D204>
-    varname = getVariableName;
-    
+    varname: getVariableName,
     // ?−−−⊣ getLineNumber ⊢−−− // <#4695E4>
-    function getLineNumber()  
+    getLineNumber()  
     {
       obj = {},\1\2full = [];
       
@@ -194,12 +193,11 @@
       }
       else
         return nb.err(`Invalid stack.`, line());
-    }
+    },
     // *────￫ line // <#69D204>
-    line = getLineNumber; 
-    
+    line: getLineNumber,
     // ?−−−⊣ validate ⊢−−− // <#4695E4>
-    function validate(variable, ...args)
+    validate(variable, ...args)
     {
       // set default arguments
       params = parseArgs(args, ["req_len", "allow_udn"]),
