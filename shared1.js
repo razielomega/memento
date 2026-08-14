@@ -129,7 +129,7 @@ let Params = {
     return {
       positional: pool,
       // Merge defaults with user options (user options take priority)
-      named: { ...default_options, ...defined }
+      named: { ...defaults, ...defined }
     };
     }
 
