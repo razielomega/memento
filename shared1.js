@@ -622,7 +622,7 @@ let Ent = {
           {
             if (diff.length === 1)
               parseMain(main, diff[0].name, delims)
-           // else if (diff.length > 1)
+            else if (diff.length > 1)
           }    
         }
         else
