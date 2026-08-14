@@ -38,7 +38,7 @@ let nb = {
   // only prints when tracing set to true
   trace(msg, lineno, ...args)
   {
-    let params = parseArgs(args, ["return_val", "error", "toggle"]);
+    let params = pna(args, ["return_val", "error", "toggle"]);
     let return_val = da(params, "return_val", UD);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 0);
