@@ -577,7 +577,7 @@ let Ent = {
       {
         let type = TypeMD.value(un);
 
-        if 
+        if (Type.isPrimitive(type))
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
