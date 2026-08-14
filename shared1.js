@@ -520,7 +520,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    join( { delims = [" | "] }, ...args)
+    join( { delim = " | " }, ...args)
     {
       let params = parseArgs(args, ["param"]);
       let prm = da(params, "param", default);
