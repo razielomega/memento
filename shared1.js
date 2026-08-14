@@ -573,7 +573,7 @@ let Ent = {
 
       let full = [];
       
-      let type = TypeMD.value(un);
+      let type = TypeMD.value(fld);
 
       if (type === "string")
         full.push(un)
