@@ -646,7 +646,7 @@ let Ent = {
           parseMain(main, diff, delims);
         else if (diff_type === "linked entries")
           
-          parseMain(main, diff[0].name, delims)
+          parseMain(main, f.join(), delims)
 
         }
         else
