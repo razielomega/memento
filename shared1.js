@@ -621,7 +621,7 @@ let Ent = {
           else
           {
             if (diff.length === 1)
-              n = `${main}${delims[0]}${diff}${delims[1]}`;
+              parseMain(main, diff[0].name, delims)
            // else if (diff.length > 1)
           }    
         }
