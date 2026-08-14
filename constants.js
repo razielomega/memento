@@ -18,9 +18,7 @@
 
 
 
-  shared = {
-    // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
-    
+  let constants = {    
     UD: void 0,
     ARRAY_TYPES: new Set(["array", "string array", "scriptablelist"]),
     PRIMITIVE_TYPES: new Set(["boolean", "number", "string"]),
