@@ -12,6 +12,7 @@ if (!constants) {
         // Memento fails safely here and uses its built-in UI file inclusion instead
     }
 }
+let {}
 //let ud = constants.UD;
 // Your main logic will now work flawlessly in ALL three environments:
 function und()
