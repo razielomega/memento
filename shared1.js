@@ -329,11 +329,11 @@ let Lib = {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
   },
-  // ?−−−⊣ mapLibraryField ⊢−−− // <#4695E4>
+  // ?−−−⊣ mapField ⊢−−− // <#4695E4>
 /**
  * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
  */
-  function mapField(field_name, ...args)
+  mapField(field_name, ...args)
   {
     // get defaults
     let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
