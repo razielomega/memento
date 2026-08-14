@@ -1,7 +1,6 @@
 // --- CROSS-COMPATIBILITY LAYER ---
 // If 'constants' isn't already globally loaded by Memento, 
-// look for it using Node's require() (for Acode/local testing)
-// --- FIX: Safe Cross-Compatibility Layer ---
+// look for it using Node's require() (for Acode/local
 var constants = typeof constants !== 'undefined' ? constants : null;
 
 if (!constants) 
