@@ -119,7 +119,7 @@ let Params = {
     
     const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
-    // Extract the options object from the end or start
+    // get defaults obj from end or start
     if (pool.length > 0 && isObj(pool[pool.length - 1])) {
       defined = pool.pop();
     } else if (pool.length > 0 && isObj(pool[0])) {
