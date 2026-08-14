@@ -567,7 +567,7 @@ let Ent = {
       }
     },
     // ?−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#4695E4>
-    join(field, delim)
+    join(fld, delim)
     {
       // set defaults
       let defaults = { delim: " | " };
