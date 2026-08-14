@@ -573,17 +573,18 @@ let Ent = {
 
       let full = [];
 
-      if (validate(fld))
-      let type = TypeMD.value(fld);
-
-      if (type === "string")
-        full.push(fld)
-      else if (type === "linked entries")
-        fld.forEach(fd => full.push(fd.name))
-      else if (Type.isArray(type))
-        fld.forEach(fd => full.push(fd));
-
-      return validate(unnamed) && unnamed.join(defaults.delim);
+      if (validate(fld)
+          {}
+        let type = TypeMD.value(fld);
+  
+        if (type === "string")
+          full.push(fld)
+        else if (type === "linked entries")
+          fld.forEach(fd => full.push(fd.name))
+        else if (Type.isArray(type))
+          fld.forEach(fd => full.push(fd));
+  
+        return validate(unnamed) && unnamed.join(defaults.delim);
     },
     valIsUnique(value, field_name, entry, library)
     {
