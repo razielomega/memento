@@ -545,7 +545,7 @@ let TypeMD = {
 let Ent = {
   // ?−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#4695E4>
   field: {
-    // ?−−−⊣ Ent.field.get ⊢−−− // <#4695E4>
+    // ?−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#4695E4>
     get(field_name, entry, library)
     {
       entry = dp(entry, ent);
@@ -566,7 +566,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    // ?−−−⊣ Ent.field.join ⊢−−− // <#4695E4>
+    // ?−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#4695E4>
     join(...args)
     {
       // set defaults
