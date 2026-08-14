@@ -549,6 +549,7 @@ let Ent = {
       let { unnamed, named } = pua(args, defaults);
 
       if (validate(unnamed))
+        unnamed.forEach(un => )
     },
     valIsUnique(value, field_name, entry, library)
     {
