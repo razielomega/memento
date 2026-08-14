@@ -322,7 +322,7 @@ let Lib = {
   {
     try
     {
-      return library.entries();
+      return lib().entries();
     }
     catch(error)
     {
