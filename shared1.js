@@ -418,6 +418,8 @@ let Lib = {
   }
 }
 
+let ents = Lib.entries(libr);
+
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
   // ?−−−⊣ TypeMD.value ⊢−−− // <#4695E4>
