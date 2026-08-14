@@ -11,8 +11,3 @@ if (!constants)
   catch (error) {}
 }
 
-// Your main logic will now work flawlessly in ALL three environments:
-function und()
-{
-  return constants.UD;
-}
