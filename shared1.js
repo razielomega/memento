@@ -608,7 +608,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     let type = TypeMD.value(main);
     let parseMain = () =>
     {
-      if (isUnique(main)) return main;
+      if (f.valIsUnique(main)) return main;
       else
         return [main, delims[0], diff, delims[1]].filter();
     };
