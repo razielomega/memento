@@ -580,6 +580,7 @@ let Ent = {
       else if (type === "linked entries")
         fld.forEach(fd => full.push(fd.name))
       else if (Type.isArray(type))
+        fld.forEach(fd => full.push(fd));
 
       return validate(unnamed) && unnamed.join(defaults.delim);
     },
