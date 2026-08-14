@@ -622,7 +622,7 @@ let Ent = {
         }
         else if (diff_type === "linked entries")
         {
-          if ((f.valIsUnique(main)))
+          if ((this.field.valIsUnique(main)))
             n = main;
           else
           {
