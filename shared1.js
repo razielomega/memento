@@ -23,13 +23,13 @@
     
     let UD = void 0;
     
-    let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
-    let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
-    let MD_TYPES = new Set(["entry", "library"]);
+    let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]),
+     PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]),
+     MD_TYPES = new Set(["entry", "library"]);
     
-    let NO_LEN_TYPES = new Set(["boolean", "number"]);
-    let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
-    let SIZE_TYPES = new Set(["map", "set"]);
+    let NO_LEN_TYPES = new Set(["boolean", "number"]),
+     LEN_TYPES = new Set(["string", "array", "scriptablelist"]),
+     SIZE_TYPES = new Set(["map", "set"]);
     
     let UDN_TYPES = new Set(["null", "undefined"]);
     
@@ -345,8 +345,8 @@
       }
     }
     
-    let {ents: ents} = Lib;
-    let ent = entry();
+    let {ents: ents} = Lib,
+     ent = entry();
     
     // note ────￫ TypeMD <#C678FF>
     let TypeMD = {
@@ -494,8 +494,8 @@
           }
         }
       }
-    };
-    let {f: f} = Ent;
+    },
+     {f: f} = Ent;
     
     // ?−−−⊣ mapLibraryField ⊢−−− // <#4695E4>
     /**
