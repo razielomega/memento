@@ -581,8 +581,8 @@ let Ent = {
 
         if (type === "string")
           full.push(un)
-        else if (type = "entry")
-          full.push
+        else if (type === "entry")
+          full.push()
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
