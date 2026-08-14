@@ -117,12 +117,12 @@ let Params = {
     let pool = [...args];
     let user_named = {};
     
-    const isPlainObject = (val) => val && typeof val === 'object' && val.constructor === Object;
+    const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
     // Extract the options object from the end or start
-    if (pool.length > 0 && isPlainObject(pool[pool.length - 1])) {
+    if (pool.length > 0 && isObj(pool[pool.length - 1])) {
       user_named = pool.pop();
-    } else if (pool.length > 0 && isPlainObject(pool[0])) {
+    } else if (pool.length > 0 && isObj(pool[0])) {
       user_named = pool.shift();
     }
     
