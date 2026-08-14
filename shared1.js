@@ -352,9 +352,9 @@ let Lib = {
     }
   },
   // ?−−−⊣ mapField ⊢−−− // <#4695E4>
-/**
- * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
- */
+  /**
+   * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
+   */
   mapField(field_name, ...args)
   {
     // get defaults
