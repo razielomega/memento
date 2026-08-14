@@ -14,14 +14,14 @@ if (!constants)
 // self-executing function
 (function (global) 
   {
-    let util = {
+    let utils = {
       
     }    
   
     // CROSS-COMPATIBILITY
     if (typeof module !== 'undefined' && module.exports)
-      module.exports = util; // for acode
+      module.exports = utils; // for acode
     else
-      global.util = util; // for memento
+      global.utils = utils; // for memento
   }
 )(this);
