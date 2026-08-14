@@ -72,7 +72,8 @@ let nb = {
   // ?−−−⊣ nb.parse ⊢−−− // <#4695E4>
   parse(msg, lineno, return_val, error, toggle)
   {
-    toggle === 1 && this.printFull(msg, lineno, error);
+    if(toggle === 1) 
+      this.printFull(msg, lineno, error);
     return return_val;
   }
 }
