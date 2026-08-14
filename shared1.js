@@ -82,7 +82,7 @@ let Params = {
   // ?−−−⊣ parseArgs ⊢−−− // <#4695E4>
   /**
    * call:  function n(param, ...args) 
-            let params = parseArgs(args, ['b', 'c']);
+            let params = pna(args, ['b', 'c']);
             let b = params.b !== undefined ? params.b : 1;
             let c = params.c !== undefined ? params.c : 2;
    */
