@@ -629,7 +629,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         if ((f.valIsUnique(main))
           n = main;
         else
-        {
+        {!
           if (diff.length === 1)
             n = `${main}${delims[0]}${diff}${delims[1]}`;
          // else if (diff.length > 1)
