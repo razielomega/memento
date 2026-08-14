@@ -468,7 +468,7 @@ let ents = Lib.entries(libr);
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
-  // ?−−−⊣ TypeMD.value ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#4695E4>
   value(input)
   {
     let type = validate(input) && Type.get(input);
@@ -476,7 +476,7 @@ let TypeMD = {
     if (type === "scriptablelist") return this.sub(input);
     else return type;
   },
-  // ?−−−⊣ TypeMD.field ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#4695E4>
   field(field_name, library)
   {
     library = dp(library, libr);
@@ -510,7 +510,7 @@ let TypeMD = {
     else
       return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
   },
-  // ?−−−⊣ TypeMD.sub ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#4695E4>
   sub(main_field)
   {
     let sub_types = [];
