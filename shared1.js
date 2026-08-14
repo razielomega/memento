@@ -273,6 +273,11 @@ function json(input)
   }
 }
 
+// note ────￫ Str <#C678FF>
+let Str = {
+  
+}
+
 // note ────￫ Type <#C678FF>
 let Type = {
   // ?−−−⊣ Type.get ⊢−−− // <#4695E4>
