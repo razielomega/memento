@@ -12,9 +12,13 @@ if (!constants)
 }
 
 // self-executing function
-(function (global) {
+(function (global) 
+ {
     let util = {
-    }    // CROSS-COMPATIBILITY
+      
+    }    
+  
+    // CROSS-COMPATIBILITY
     if (typeof module !== 'undefined' && module.exports)
       module.exports = util; // for acode
     else
