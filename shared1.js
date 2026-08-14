@@ -285,7 +285,7 @@ let Str = {
   // ?−−−⊣ isEmptyString ⊢−−− // <#4695E4>
   isEmpty(input)
   {
-    if (typeof input === "string" && validate(input))
+    if (validate(input) && typeof input === "string")
       ? !(/\S/.test(input))
       : false;
   }
