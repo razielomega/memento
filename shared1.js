@@ -276,13 +276,13 @@ function json(input)
 // note ────￫ Str <#C678FF>
 let Str = {
   
-  // ?−−−⊣ Str.join ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#4695E4>
   join(delim)
   {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
   },
-  // ?−−−⊣ Str.isEmpty ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#4695E4>
   isEmpty(input)
   {
     if (validate(input) && typeof input === "string")
@@ -290,7 +290,7 @@ let Str = {
     else 
       return nb.err(`invalid input ${input}`, line(), false);
   },
-  // ?−−−⊣ Str.stripHTML ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#4695E4>
   stripHTML(content)
   {
     return content.replace(/<[^>]*>?/gm, '').trim();
