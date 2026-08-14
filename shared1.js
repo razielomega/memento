@@ -579,67 +579,67 @@ let Ent = {
     }
   },
   // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
-// include desired spacing in delims
-// called on a specific entry
-function differentiateNames(main_field, diff_field, name_field, ...args)
-{
-  let params = parseArgs(args, ["entry", "main_delim", "delims"]);
-  let entry = da(params, "entry", ent);
-  let delims = da(params, "delims", [" (", ")"]);
-
-  if (delims.length !== 2)
-    if (delims.length === 1)
-      delims.push("");
-    else
-      delims = nb.err("invalid delims", line(), ["", ""]);
-  
-  let main = f.get(main_field, entry);
-  let diff = f.get(diff_field, entry);
-  let old_name = f.get(name_field, entry);
-  let n;
-
-  // get new name based on main type
-  if (validate(main))
+  // include desired spacing in delims
+  // called on a specific entry
+  differentiateNames(main_field, diff_field, name_field, ...args)
   {
-    let type = TypeMD.value(main);
-    let parseMain = () =>
-    {
-      if (f.valIsUnique(main)) return main;
+    let params = parseArgs(args, ["entry", "main_delim", "delims"]);
+    let entry = da(params, "entry", ent);
+    let delims = da(params, "delims", [" (", ")"]);
+  
+    if (delims.length !== 2)
+      if (delims.length === 1)
+        delims.push("");
       else
-        return [main, delims[0], diff, delims[1]].filter();
-    };
+        delims = nb.err("invalid delims", line(), ["", ""]);
     
-    if (Type.isPrimitive(type))
+    let main = f.get(main_field, entry);
+    let diff = f.get(diff_field, entry);
+    let old_name = f.get(name_field, entry);
+    let n;
+  
+    // get new name based on main type
+    if (validate(main))
     {
-      let diff_type = TypeMD.value(diff);
-
-      if (Type.isPrimitive(diff_type))
+      let type = TypeMD.value(main);
+      let parseMain = () =>
       {
-        if ((f.valIsUnique(main))
-          n = main;
+        if (f.valIsUnique(main)) return main;
         else
-          n = `${main}${delims[0]}${diff}${delims[1]}`;
-      }
-      else if (diff_type === "linked entries")
+          return [main, delims[0], diff, delims[1]].filter();
+      };
+      
+      if (Type.isPrimitive(type))
       {
-        if ((f.valIsUnique(main))
-          n = main;
-        else
-        {!
-          if (diff.length === 1)
+        let diff_type = TypeMD.value(diff);
+  
+        if (Type.isPrimitive(diff_type))
+        {
+          if ((f.valIsUnique(main))
+            n = main;
+          else
             n = `${main}${delims[0]}${diff}${delims[1]}`;
-         // else if (diff.length > 1)
-        }    
+        }
+        else if (diff_type === "linked entries")
+        {
+          if ((f.valIsUnique(main))
+            n = main;
+          else
+          {!
+            if (diff.length === 1)
+              n = `${main}${delims[0]}${diff}${delims[1]}`;
+           // else if (diff.length > 1)
+          }    
+        }
+        else
+           nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
       }
       else
-         nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
+        nb.err(`update differentiateNames for type "${type}"`, line());
     }
     else
-      nb.err(`update differentiateNames for type "${type}"`, line());
+      nb.err(`invalid main field "${main}"`, line());
   }
-  else
-    nb.err(`invalid main field "${main}"`, line());
-}
 };
 let {f: f} = Ent;
 
