@@ -131,8 +131,6 @@ let Params = {
       // Merge defaults with user options (user options take priority)
       named: { ...defaults, ...defined }
     };
-    }
-
   },
   // ?−−−⊣ getDefaultArg ⊢−−− // <#4695E4>
   getDefaultArg(params, param, default_val) 
