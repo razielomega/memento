@@ -614,10 +614,7 @@ let Ent = {
   
         if (Type.isPrimitive(diff_type))
         {
-          if ((this.field.valIsUnique(main)))
-            n = main;
-          else
-            n = `${main}${delims[0]}${diff}${delims[1]}`;
+          parseMain()
         }
         else if (diff_type === "linked entries")
         {
