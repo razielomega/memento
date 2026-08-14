@@ -645,11 +645,8 @@ let Ent = {
         if (Type.isPrimitive(diff_type))
           parseMain(main, diff, delims);
         else if (diff_type === "linked entries")
-        {
-          if (diff.length === 1)
-            parseMain(main, diff[0].name, delims)
-          else if (diff.length > 1)
-            parseMain(main, )
+          parseMain(main, diff[0].name, delims)
+
         }
         else
            nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
