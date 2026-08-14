@@ -68,7 +68,7 @@ if (!constants)
       {
         message(input);
         log(input);
-      },    
+      }
     }    
   
     // CROSS-COMPATIBILITY
