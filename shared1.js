@@ -578,11 +578,7 @@ let Ent = {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
   },
-  
-};
-let {f: f} = Ent;
-
-// ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
+  // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
 // include desired spacing in delims
 // called on a specific entry
 function differentiateNames(main_field, diff_field, name_field, ...args)
@@ -644,6 +640,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   else
     nb.err(`invalid main field "${main}"`, line());
 }
+};
+let {f: f} = Ent;
 
 // ?−−−⊣ readFile ⊢−−− // <#4695E4>
 function readFile(file_name)
