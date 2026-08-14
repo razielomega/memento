@@ -112,10 +112,9 @@ let Params = {
     }
     return result;
   },
-  parseUnnamedArgs(...args)
+  parseUnnamedArgs(args, defaults = {})
   {
-    function parseFlexibleArgs(args_array, default_options = {}) {
-    let pool = [...args_array];
+    let pool = [...args];
     let user_named = {};
     
     const isPlainObject = (val) => val && typeof val === 'object' && val.constructor === Object;
