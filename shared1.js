@@ -27,7 +27,7 @@ let nb = {
   // ?−−−⊣ nb.err ⊢−−− // <#4695E4>
   err(msg, lineno, ...args)
   {
-    let params = parseArgs(args, ["return_val", "error", "toggle"]);
+    let params = pna(args, ["return_val", "error", "toggle"]);
     let return_val = da(params, "return_val", UD);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 1);
@@ -217,7 +217,7 @@ let line = getLineNumber;
 function validate(variable, ...args)
 {
   // set default arguments
-  let params = parseArgs(args, ["req_len", "allow_udn"]);
+  let params = pna(args, ["req_len", "allow_udn"]);
   let req_len = da(params, "req_len", 0);
   let allow_udn = da(params, "allow_udn", false);
   
@@ -309,7 +309,7 @@ let Lib = {
   // ?−−−⊣ Lib.get ⊢−−− // <#4695E4>
   get(...args)
   {
-    let params = parseArgs(args, ["library_name","library_id"]);
+    let params = pna(args, ["library_name","library_id"]);
     let library_name = da(params, "library_name", null);
     let library_id = da(params, "library_id", null);
 
@@ -356,7 +356,7 @@ let Lib = {
   mapField(field_name, ...args)
   {
     // get defaults
-    let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
+    let params = pna(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
     let library = da(params, "library", libr);
     let unique = da(params, "unique", false);
     let group = da(params, "group", false);
@@ -541,7 +541,7 @@ let Ent = {
     },
     join( { delim = " | " }, ...args)
     {
-      let params = parseArgs(args, ["param"]);
+      let params = pna(args, ["param"]);
       let prm = da(params, "param", default);
     },
     valIsUnique(value, field_name, entry, library)
@@ -607,7 +607,7 @@ let Ent = {
   // called on a specific entry
   differentiateNames(main_field, diff_field, name_field, ...args)
   {
-    let params = parseArgs(args, ["entry", "main_delim", "delims"]);
+    let params = pna(args, ["entry", "main_delim", "delims"]);
     let entry = da(params, "entry", ent);
     let delims = da(params, "delims", [" (", ")"]);
   
