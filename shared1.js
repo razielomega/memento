@@ -285,7 +285,6 @@ let Type = {
 let libr = lib();
 let ent = entry();
 
-
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // ?−−−⊣ Lib.get ⊢−−− // <#4695E4>
