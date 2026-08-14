@@ -479,7 +479,20 @@ let Ent = {
     }
   },
   // ?−−−⊣ Ent.set ⊢−−− // <#4695E4>
+  set: fu(field_name, value, entry)
+{
+  entry = dp(entry, ent);
   
+  try
+  {
+    entry.set(field_name, value);
+  }
+  catch (error)
+  {
+    nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+  }
+}
+
 };
 let {f: f} = Ent;
 
