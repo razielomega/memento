@@ -520,7 +520,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    join(field_val)
+    join(...args)
     {
       
     },
