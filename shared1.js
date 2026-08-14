@@ -572,13 +572,16 @@ let Ent = {
       // set defaults
       let defaults = { delim: " | " };
       let { unnamed, named } = pua(args, defaults);
+
+      let full = [];
       
       unnamed.forEach(un =>
       {
         let type = TypeMD.value(un);
 
         if (type === "string")
-          
+          full.push(un)
+        else if (type = "")
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
