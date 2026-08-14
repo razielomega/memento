@@ -573,8 +573,8 @@ let Ent = {
 
       let full = [];
 
-      if (validate(fld)
-          {}
+      if (validate(fld))
+      {
         let type = TypeMD.value(fld);
   
         if (type === "string")
@@ -583,7 +583,7 @@ let Ent = {
           fld.forEach(fd => full.push(fd.name))
         else if (Type.isArray(type))
           fld.forEach(fd => full.push(fd));
-  
+      }
         return validate(unnamed) && unnamed.join(defaults.delim);
     },
     valIsUnique(value, field_name, entry, library)
