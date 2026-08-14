@@ -656,20 +656,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     nb.err(`invalid main field "${main}"`, line());
 }
 
-// ?−−−⊣ upsertField ⊢−−− // <#4695E4>
-/**
- * @requires getDefaultParam
- * @requires setEntry
- */
-function upsertField(entry, field_name, value, overwrite)
-{
-  overwrite = dp(overwrite, false);
-    
-  entry.field(field_name) === "" || overwrite
-    ? setEntry(entry, field_name, value)
-    : overwrite; 
-}
-
 // ?−−−⊣ readFile ⊢−−− // <#4695E4>
 function readFile(file_name)
 {
