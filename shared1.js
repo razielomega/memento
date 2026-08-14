@@ -575,7 +575,7 @@ let Ent = {
       
       unnamed.forEach(un =>
       {
-        let type = TypeMD.value(un)
+        let type = TypeMD.value(un);
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
