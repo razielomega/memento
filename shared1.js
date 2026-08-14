@@ -34,7 +34,7 @@
     // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
     
     // note ────￫ nb <#C678FF>
-    nb = {
+    nb: {
       tracing: false,
       // always prints error message
       // ?−−−⊣ nb.err ⊢−−− // <#4695E4>
