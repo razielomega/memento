@@ -477,7 +477,9 @@ let Ent = {
         nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), {error:error});
       }
     }
-  }
+  },
+  // ?−−−⊣ Ent.set ⊢−−− // <#4695E4>
+  
 };
 let {f: f} = Ent;
 
