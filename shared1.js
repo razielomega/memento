@@ -616,10 +616,6 @@ let Ent = {
           parseMain(main, diff, delims);
         else if (diff_type === "linked entries")
         {
-          if ((this.field.valIsUnique(main)))
-            n = main;
-          else
-          {
             if (diff.length === 1)
               parseMain(main, diff[0].name, delims)
             else if (diff.length > 1)
