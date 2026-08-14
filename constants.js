@@ -20,7 +20,7 @@
   if (typeof module !== 'undefined' && module.exports) 
   {
     // Works in Acode/Node environments that use require()
-    module.exports = mathUtils;
+    module.exports = constants;
   } 
   else 
   {
