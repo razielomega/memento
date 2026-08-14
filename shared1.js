@@ -3,6 +3,31 @@
 
 // version 1
 
+// Wrap everything in a self-executing function
+(function (global) {
+    
+    // Write your functions safely inside an object
+    var mathUtils = {
+        add: function(a, b) {
+            return a + b;
+        },
+        multiply: function(a, b) {
+            return a * b;
+        }
+    };
+
+    // --- CROSS-COMPATIBILITY LAYER ---
+    if (typeof module !== 'undefined' && module.exports) {
+        // Works in Acode/Node environments that use require()
+        module.exports = mathUtils;
+    } else {
+        // Works in Memento (attaches directly to Memento's global scope)
+        global.mathUtils = mathUtils;
+    }
+
+})(this);
+
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
