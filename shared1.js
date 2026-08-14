@@ -619,14 +619,14 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
 
       if (Type.isPrimitive(diff_type))
       {
-        if (isUnique(main))
+        if ((f.valIsUnique(main))
           n = main;
         else
           n = `${main}${delims[0]}${diff}${delims[1]}`;
       }
       else if (diff_type === "linked entries")
       {
-        if (isUnique(main))
+        if ((f.valIsUnique(main))
           n = main;
         else
         {
