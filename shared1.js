@@ -23,13 +23,13 @@
     
     let UD = void 0;
     
-    let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
-    let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
-    let MD_TYPES = new Set(["entry", "library"]);
+    let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]),
+     PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]),
+     MD_TYPES = new Set(["entry", "library"]);
     
-    let NO_LEN_TYPES = new Set(["boolean", "number"]);
-    let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
-    let SIZE_TYPES = new Set(["map", "set"]);
+    let NO_LEN_TYPES = new Set(["boolean", "number"]),
+     LEN_TYPES = new Set(["string", "array", "scriptablelist"]),
+     SIZE_TYPES = new Set(["map", "set"]);
     
     let UDN_TYPES = new Set(["null", "undefined"]);
     
@@ -42,10 +42,10 @@
       // ?−−−⊣ nb.err ⊢−−− // <#4695E4>
       err(msg, lineno, ...args)
       {
-        let params = parseArgs(args, ["return_val", "error", "toggle"]);
-        let return_val = da(params, "return_val", UD);
-        let error = da(params, "error", "");
-        let toggle = da(params, "toggle", 1);
+        let params = parseArgs(args, ["return_val", "error", "toggle"]),
+         return_val = da(params, "return_val", UD),
+         error = da(params, "error", ""),
+         toggle = da(params, "toggle", 1);
         
         return this.parse(msg, lineno, return_val, error, toggle);
       },
@@ -53,10 +53,10 @@
       // only prints when tracing set to true
       trace(msg, lineno, ...args)
       {
-        let params = parseArgs(args, ["return_val", "error", "toggle"]);
-        let return_val = da(params, "return_val", UD);
-        let error = da(params, "error", "");
-        let toggle = da(params, "toggle", 0);
+        let params = parseArgs(args, ["return_val", "error", "toggle"]),
+         return_val = da(params, "return_val", UD),
+         error = da(params, "error", ""),
+         toggle = da(params, "toggle", 0);
         
         if (this.tracing && toggle === 1)
           return this.parse(msg, lineno, return_val, error);
@@ -103,8 +103,8 @@
        */
       parseArgs(args_array, param_names) 
       {
-        let result = {};
-        let last_arg = args_array[args_array.length - 1];
+        let result = {},
+         last_arg = args_array[args_array.length - 1];
         
         // check for a plain options object
         let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
@@ -212,9 +212,9 @@
     function validate(variable, ...args)
     {
       // set default arguments
-      let params = parseArgs(args, ["req_len", "allow_udn"]);
-      let req_len = da(params, "req_len", 0);
-      let allow_udn = da(params, "allow_udn", false);
+      let params = parseArgs(args, ["req_len", "allow_udn"]),
+       req_len = da(params, "req_len", 0),
+       allow_udn = da(params, "allow_udn", false);
       
       let type = Type.get(variable);
     
@@ -303,9 +303,9 @@
       // ?−−−⊣ Lib.get ⊢−−− // <#4695E4>
       get(...args)
       {
-        let params = parseArgs(args, ["library_name","library_id"]);
-        let library_name = da(params, "library_name", null);
-        let library_id = da(params, "library_id", null);
+        let params = parseArgs(args, ["library_name","library_id"]),
+         library_name = da(params, "library_name", null),
+         library_id = da(params, "library_id", null);
     
         if (validate(library_name)) 
         {
@@ -345,8 +345,8 @@
       }
     }
     
-    let {ents: ents} = Lib;
-    let ent = entry();
+    let {ents: ents} = Lib,
+     ent = entry();
     
     // note ────￫ TypeMD <#C678FF>
     let TypeMD = {
@@ -363,8 +363,8 @@
       {
         library = dp(library, libr);
       
-        let types = [];
-        let es = libr.ents(library);
+        let types = [],
+         es = libr.ents(library);
       
         // loop thru entries
         es.forEach(e => 
@@ -377,8 +377,8 @@
             types.push(this.sub(v));
         });
         
-        let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
-        let ut_len = unique_types.length;
+        let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))],
+         ut_len = unique_types.length;
         
         if (ut_len === 1)
           return unique_types[0];
@@ -494,8 +494,8 @@
           }
         }
       }
-    };
-    let {f: f} = Ent;
+    },
+     {f: f} = Ent;
     
     // ?−−−⊣ mapLibraryField ⊢−−− // <#4695E4>
     /**
@@ -504,17 +504,17 @@
     function mapLibraryField(field_name, ...args)
     {
       // get defaults
-      let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
-      let library = da(params, "library", libr);
-      let unique = da(params, "unique", false);
-      let group = da(params, "group", false);
-      let linked_field_name = da(params, "linked_field_name", "name");
-      let exclude = da(params, "exclude", "");
+      let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]),
+       library = da(params, "library", libr),
+       unique = da(params, "unique", false),
+       group = da(params, "group", false),
+       linked_field_name = da(params, "linked_field_name", "name"),
+       exclude = da(params, "exclude", "");
       
-      let es = Lib.ents(library);
-      let type = TypeMD.field(field_name, library);
-      let fes = [];
-      let full = [];
+      let es = Lib.ents(library),
+       type = TypeMD.field(field_name, library),
+       fes = [],
+       full = [];
     
       // exclude an entry from the entries array
       if (exclude !== "")
@@ -612,9 +612,9 @@
     // called on a specific entry
     function differentiateNames(main_field, diff_field, name_field, ...args)
     {
-      let params = parseArgs(args, ["entry", "main_delim", "delims"]);
-      let entry = da(params, "entry", ent);
-      let delims = da(params, "delims", [" (", ")"]);
+      let params = parseArgs(args, ["entry", "main_delim", "delims"]),
+       entry = da(params, "entry", ent),
+       delims = da(params, "delims", [" (", ")"]);
     
       if (delims.length !== 2)
         if (delims.length === 1)
@@ -622,16 +622,16 @@
         else
           delims = nb.err("invalid delims", line(), ["", ""]);
       
-      let main = f.get(main_field, entry);
-      let diff = f.get(diff_field, entry);
-      let old_name = f.get(name_field, entry);
-      let n;
+      let main = f.get(main_field, entry),
+       diff = f.get(diff_field, entry),
+       old_name = f.get(name_field, entry),
+       n;
     
       // get new name based on main type
       if (validate(main))
       {
-        let type = TypeMD.value(main);
-        let parseMain = () =>
+        let type = TypeMD.value(main),
+         parseMain = () =>
         {
           if (isUnique(main)) return main;
           else
