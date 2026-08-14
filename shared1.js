@@ -112,7 +112,7 @@ let Params = {
     }
     return result;
   },
-  // ?−−−⊣ NAME ⊢−−− // <#4695E4>
+  // ?−−−⊣ parseUnnamedArgs ⊢−−− // <#4695E4>
   parseUnnamedArgs(args, defaults = {})
   {
     let remains = [...args];
