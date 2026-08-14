@@ -602,7 +602,7 @@ let Ent = {
     if (validate(main))
     {
       let type = TypeMD.value(main);
-      let parseMain = () =>
+      let parseMain = (main, ) =>
       {
         if (this.field.valIsUnique(main)) return main;
         else return [main, delims[0], diff, delims[1]].filter(Boolean).join("");
