@@ -408,7 +408,7 @@ let Lib = {
       });
     }
     else
-      nb.err(`update mapLibF for type ${type}`, line());
+      nb.err(`update Lib.mapField for type ${type}`, line());
   
     if (unique)
       return [...new Set(full.filter(fl => !Type.isUDN(fl)))];
