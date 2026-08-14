@@ -120,11 +120,10 @@ let Params = {
     const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
     // get defaults obj from end or start
-    if (pool.length > 0 && isObj(pool[pool.length - 1])) {
+    if (pool.length > 0 && isObj(pool[pool.length - 1]))
       defined = pool.pop();
-    } else if (pool.length > 0 && isObj(pool[0])) {
+    else if (pool.length > 0 && isObj(pool[0]))
       defined = pool.shift();
-    }
     
     return {
       positional: pool,
