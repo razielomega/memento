@@ -581,7 +581,7 @@ let Ent = {
 
         if (type === "string")
           full.push(un)
-        else if (type = "linked entries")
+        else if (type = "entry")
           full.push
       });
 
