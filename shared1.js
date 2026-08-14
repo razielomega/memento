@@ -88,8 +88,7 @@
         toggle === 1 && this.printFull(msg, lineno, error);
         return return_val;
       }
-    }
-    
+    },   
     // note ────￫ Params <#C678FF>
     Params: {
       // ?−−−⊣ parseArgs ⊢−−− // <#4695E4>
