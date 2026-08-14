@@ -426,10 +426,8 @@ let Ent = {
         if (Type.get(fld) === "scriptablelist")
           if (TypeMD.field(field_name, library) === "linked entries")
             return fld;
-          else
-            return Array.from(fld);
-        else 
-          return fld;
+          else return Array.from(fld);
+        else return fld;
       }
       catch(error)
       {
