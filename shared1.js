@@ -479,7 +479,7 @@ let Ent = {
     }
   },
   // ?−−−⊣ Ent.set ⊢−−− // <#4695E4>
-  set: fu(field_name, value, entry)
+  set(field_name, value, entry)
 {
   entry = dp(entry, ent);
   
