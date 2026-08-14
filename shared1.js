@@ -571,7 +571,7 @@ let Ent = {
     names(lf)
     {
       return validate(lf) && lf.map(l => l.name);
-    }
+    },
     // ?−−−⊣ Ent.link.sub ⊢−−− // <#4695E4>
     // get a linked entry list's subfield
     sub(lf_name, sf_name, entry)
