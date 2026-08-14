@@ -543,7 +543,7 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  // ?−−−⊣ Ent.field ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#4695E4>
   field: {
     // ?−−−⊣ Ent.field.get ⊢−−− // <#4695E4>
     get(field_name, entry, library)
