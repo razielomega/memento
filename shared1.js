@@ -275,7 +275,7 @@ function json(input)
 
 // note ────￫ Str <#C678FF>
 let Str = {
-  stringJoin(delim)
+  join(delim)
   {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
