@@ -593,9 +593,9 @@ let Ent = {
       else
         delims = nb.err("invalid delims", line(), ["", ""]);
     
-    let main = f.get(main_field, entry);
-    let diff = f.get(diff_field, entry);
-    let old_name = f.get(name_field, entry);
+    let main = this.field.get(main_field, entry);
+    let diff = this.field.get(diff_field, entry);
+    let old_name = this.field.get(name_field, entry);
     let n;
   
     // get new name based on main type
