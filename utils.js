@@ -1,5 +1,5 @@
-// --- CROSS-COMPATIBILITY LAYER ---
-// If 'constants' isn't already globally loaded by Memento, look for it using Node's require() (for Acode/local
+// COMPATIBILITY
+// if file isn't already globally loaded by memento, look for it in acode
 var constants = typeof constants !== 'undefined' ? constants : null;
 
 if (!constants) 
