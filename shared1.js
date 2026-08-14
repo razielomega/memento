@@ -547,8 +547,11 @@ let Ent = {
       // set defaults
       let defaults = { delim: " | " };
       let { unnamed, named } = pua(args, defaults);
-
       
+      unnamed.forEach(un =>
+      {
+        
+      });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
     },
