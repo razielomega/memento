@@ -115,24 +115,24 @@ let Params = {
   parseUnnamedArgs(...args)
   {
     function parseFlexibleArgs(args_array, default_options = {}) {
-  let pool = [...args_array];
-  let user_named = {};
-
-  const isPlainObject = (val) => val && typeof val === 'object' && val.constructor === Object;
-
-  // Extract the options object from the end or start
-  if (pool.length > 0 && isPlainObject(pool[pool.length - 1])) {
-    user_named = pool.pop();
-  } else if (pool.length > 0 && isPlainObject(pool[0])) {
-    user_named = pool.shift();
-  }
-
-  return {
-    positional: pool,
-    // Merge defaults with user options (user options take priority)
-    named: { ...default_options, ...user_named }
-  };
-}
+    let pool = [...args_array];
+    let user_named = {};
+    
+    const isPlainObject = (val) => val && typeof val === 'object' && val.constructor === Object;
+    
+    // Extract the options object from the end or start
+    if (pool.length > 0 && isPlainObject(pool[pool.length - 1])) {
+      user_named = pool.pop();
+    } else if (pool.length > 0 && isPlainObject(pool[0])) {
+      user_named = pool.shift();
+    }
+    
+    return {
+      positional: pool,
+      // Merge defaults with user options (user options take priority)
+      named: { ...default_options, ...user_named }
+    };
+    }
 
   },
   // ?−−−⊣ getDefaultArg ⊢−−− // <#4695E4>
