@@ -584,7 +584,7 @@ let Ent = {
         else if (Type.isArray(type))
           fld.forEach(fd => full.push(fd));
       }
-      return validate(unnamed) && unnamed.join(defaults.delim);
+      return validate(full) && full.join(delim);
     },
     valIsUnique(value, field_name, entry, library)
     {
