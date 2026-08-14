@@ -286,8 +286,8 @@ let Str = {
   isEmpty(input)
   {
     if (validate(input) && typeof input === "string")
-      ? !(/\S/.test(input))
-      : false;
+      return !(/\S/.test(input))
+    else false;
   }
   // ?−−−⊣ Str.stripHTML ⊢−−− // <#4695E4>
   stripHTML(content)
