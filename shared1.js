@@ -94,7 +94,7 @@ let Params = {
     // check for a plain options object
     let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
   
-    // remove options object from the positional pool
+    // remove options object from the positional remains
     if (has_options_obj) 
       args_array.pop(); 
     
@@ -114,19 +114,19 @@ let Params = {
   },
   parseUnnamedArgs(args, defaults = {})
   {
-    let pool = [...args];
+    let remains = [...args];
     let defined = {};
     
     const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
-    // get defaults obj from end or start & remove from pool
-    if (pool.length > 0 && isObj(pool[pool.length - 1]))
-      defined = pool.pop();
-    else if (pool.length > 0 && isObj(pool[0]))
-      defined = pool.shift();
+    // get defaults obj from end or start & remove from remains
+    if (remains.length > 0 && isObj(remains[remains.length - 1]))
+      defined = remains.pop();
+    else if (remains.length > 0 && isObj(remains[0]))
+      defined = remains.shift();
     
     return {
-      unnamed: pool,
+      unnamed: remains,
       // Merge defaults with user options (user options take priority)
       named: { ...defaults, ...defined }
     };
