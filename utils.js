@@ -4,7 +4,8 @@
 // --- FIX: Safe Cross-Compatibility Layer ---
 var constants = typeof constants !== 'undefined' ? constants : null;
 
-if (!constants) {
+if (!constants) 
+{
     try 
     {
         constants = eval("typeof require !== 'undefined' ? require('./constants.js') : null");
