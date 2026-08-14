@@ -579,19 +579,6 @@ let mapLibF = mapLibraryField;
 /**
  * @requires log
  */
-function setEntry(field_name, value, entry)
-{
-  entry = dp(entry, ent);
-  
-  try
-  {
-    entry.set(field_name, value);
-  }
-  catch (error)
-  {
-    nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
-  }
-}
 
 // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
 // include desired spacing in delims
