@@ -550,7 +550,7 @@ let Ent = {
       
       unnamed.forEach(un =>
       {
-        
+        let type = 
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
