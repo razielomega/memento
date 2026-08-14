@@ -3,8 +3,9 @@
 // look for it using Node's require() (for Acode/local testing)
 var constants = typeof constants !== 'undefined' ? constants : require('./constants.js');
 
+let ud = constants.UD;
 // Your main logic will now work flawlessly in ALL three environments:
-if (UD)
+if (ud)
 {
   
 }
