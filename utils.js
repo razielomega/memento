@@ -13,7 +13,7 @@ if (!constants)
 
 // self-executing function
 (function (global) 
- {
+  {
     let util = {
       
     }    
@@ -23,4 +23,5 @@ if (!constants)
       module.exports = util; // for acode
     else
       global.util = util; // for memento
-})(this);
+  }
+)(this);
