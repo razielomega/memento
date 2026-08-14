@@ -520,6 +520,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
+    join()
     valIsUnique(value, field_name, entry, library)
     {
       field_name = dp(field_name, "name");
