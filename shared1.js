@@ -330,7 +330,6 @@ let Lib = {
   }
 }
 
-let ents = Lib.ents();
 let ent = entry();
 
 // note ────￫ TypeMD <#C678FF>
