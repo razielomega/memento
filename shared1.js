@@ -579,7 +579,7 @@ let Ent = {
         full.push(fld)
       else if (type === "linked entries")
       {
-        un.forEach(u => full.push(u.name))
+        fld.forEach(fd => full.push(u.name))
       }
 
       return validate(unnamed) && unnamed.join(defaults.delim);
