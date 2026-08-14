@@ -137,15 +137,14 @@
       } 
     },
     // ?−−−⊣ print ⊢−−− // <#4695E4>
-    function print(input) 
+    print(input) 
     {
       message(input);
       log(input);
-    }
-    
+    },    
     // ?−−−⊣ getVariableName ⊢−−− // <#4695E4>
     // must be called getVariableName({variable})
-    function getVariableName(variable)  
+    getVariableName(variable)  
     {
       try
       {
