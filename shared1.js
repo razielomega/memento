@@ -282,7 +282,7 @@ let Str = {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
   },
-  // ?−−−⊣ isEmptyString ⊢−−− // <#4695E4>
+  // ?−−−⊣ Str.isEmpty ⊢−−− // <#4695E4>
   isEmpty(input)
   {
     if (validate(input) && typeof input === "string")
