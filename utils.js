@@ -5,7 +5,7 @@ var constants = typeof constants !== 'undefined' ? constants : require('./consta
 
 let ud = constants.UD;
 // Your main logic will now work flawlessly in ALL three environments:
-if (ud)
+function und()
 {
-  
+  return ud;
 }
