@@ -283,6 +283,8 @@ let Type = {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 let libr = lib();
+let ent = entry();
+
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
@@ -418,7 +420,6 @@ let Lib = {
 }
 
 let {ents: ents} = Lib;
-let ent = entry();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
