@@ -171,8 +171,7 @@
     // ?−−−⊣ getLineNumber ⊢−−− // <#4695E4>
     function getLineNumber()  
     {
-      let obj = {};
-      let full = [];
+      let obj = {},\1\2let full = [];
       
       if (Error.captureStackTrace)
         Error.captureStackTrace(obj, getLineNumber);
