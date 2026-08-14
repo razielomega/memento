@@ -145,7 +145,7 @@ let Params = {
   } 
 }
 // *────￫ pna, da, dp <#69D204>
-let { parseArgs: parseArgs, 
+let { parseArgs: pna, 
       getDefaultArg: da, 
       getDefaultParameter: dp } = Params;
 
