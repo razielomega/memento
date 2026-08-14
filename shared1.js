@@ -1,3 +1,4 @@
+/* global message, log, entry, lib, libByName, libById, findByKey, findById */
 /*jslint maxerr: 50000, white: true, browser: true */
 
 // version 1
@@ -321,7 +322,7 @@ let Lib = {
   {
     try
     {
-      return library.entries();
+      return lib().entries();
     }
     catch(error)
     {
@@ -330,6 +331,7 @@ let Lib = {
   }
 }
 
+let ents = Lib.ents();
 let ent = entry();
 
 // note ────￫ TypeMD <#C678FF>
