@@ -18,13 +18,8 @@
   }
   // --- CROSS-COMPATIBILITY LAYER ---
   if (typeof module !== 'undefined' && module.exports) 
-  {
-    // Works in Acode/Node environments that use require()
-    module.exports = constants;
-  } 
+    module.exports = constants; // for acode
   else 
-  {
-    // Works in Memento (attaches directly to Memento's global scope)
-    global.constants = constants;
+    global.constants = constants; // for memento
   }
 })(this);
