@@ -328,7 +328,95 @@ let Lib = {
     {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
+  },
+  // ?−−−⊣ mapLibraryField ⊢−−− // <#4695E4>
+/**
+ * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
+ */
+function mapLibraryField(field_name, ...args)
+{
+  // get defaults
+  let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
+  let library = da(params, "library", libr);
+  let unique = da(params, "unique", false);
+  let group = da(params, "group", false);
+  let linked_field_name = da(params, "linked_field_name", "name");
+  let exclude = da(params, "exclude", "");
+  
+  let es = Lib.ents(library);
+  let type = TypeMD.field(field_name, library);
+  let fes = [];
+  let full = [];
+
+  // exclude an entry from the entries array
+  if (exclude !== "")
+    fes = es.filter(e => e.id !== exclude);
+  else
+    fes = es;
+
+  // map entries based on field type
+  // primitive
+  if (Type.isPrimitive(type))
+    full = fes.map(fe => f.get(field_name, fe));
+  // arrays
+  else if (Type.isArray(type))
+  {
+    if (group)
+      full = fes.map(fe => json(fe => f.get(field_name, fe)));
+    else
+    {
+      fes.forEach(fe =>
+      {
+        // get desired array field value
+        let array = f.get(field_name, fe);
+
+        // push each individual value to full
+        if (validate(array))
+          array.forEach(a => 
+            validate(a) && full.push(a));
+      });
+    } 
   }
+  else if (type === "linked entries")
+  {
+    fes.forEach(fe => 
+    {
+      let linked = f.get(field_name, fe);
+
+      linked.forEach(link =>
+      {
+        let linked_val = f.get(linked_field_name, link);
+        
+        if (validate(linked_val))
+        {
+          let linked_type = Type.get(linked_val);
+        
+          if (group)
+            full.push(json(linked_val));
+          else
+          {
+            if (Type.isPrimitive(linked_type))
+              full.push(linked_val);
+            else if (Type.isArray(linked_type))
+              linked_val.forEach(val => 
+                validate(val) && full.push(val));
+            else
+              nb.err(`Update linked entry field mapping for type ${linked_type}`, line());
+          }
+        }
+        else
+          nb.trace(`couldnt validate linked entry field ${linked_field_name} for entry ${link.title}`, line(), {toggle:0});
+      });
+    });
+  }
+  else
+    nb.err(`update mapLibF for type ${type}`, line());
+
+  if (unique)
+    return [...new Set(full.filter(fl => !Type.isUDN(fl)))];
+  else
+    return full;
+}
 }
 
 let ents = Lib.ents();
