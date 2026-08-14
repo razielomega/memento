@@ -4,11 +4,11 @@ var constants = typeof constants !== 'undefined' ? constants : null;
 
 if (!constants) 
 {
-    try 
-    {
-        constants = eval("typeof require !== 'undefined' ? require('./constants.js') : null");
-    } 
-    catch (error) {}
+  try 
+  {
+    constants = eval("typeof require !== 'undefined' ? require('./constants.js') : null");
+  } 
+  catch (error) {}
 }
 //let ud = constants.UD;
 // Your main logic will now work flawlessly in ALL three environments:
