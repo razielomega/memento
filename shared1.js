@@ -522,7 +522,8 @@ let Ent = {
     },
     join(...args)
     {
-      
+      let params = parseArgs(args, ["param"]);
+      let prm = da(params, "param", default);
     },
     valIsUnique(value, field_name, entry, library)
     {
