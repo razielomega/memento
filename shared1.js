@@ -546,10 +546,8 @@ let Ent = {
     {
       // set defaults
       let defaults = { delim: " | " };
-      let { unnamed, named } = pua(args, defaults)
-    
-    ;
-    }
+      let { unnamed, named } = pua(args, defaults);
+    },
     valIsUnique(value, field_name, entry, library)
     {
       field_name = dp(field_name, "name");
