@@ -650,8 +650,7 @@ let Ent = {
         if (Type.isPrimitive(diff_type))
           parseMain(main, diff, delims);
         else if (diff_type === "linked entries")
-          
-          parseMain(main, f.join(diff.map), delims)
+          parseMain(main, f.join(Ent.link.names()), delims)
 
         }
         else
