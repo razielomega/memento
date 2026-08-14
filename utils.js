@@ -13,10 +13,10 @@ if (!constants)
 
 // self-executing function
 (function (global) {
-    let file_name = {
+    let util = {
     }    // CROSS-COMPATIBILITY
     if (typeof module !== 'undefined' && module.exports)
-      module.exports = file_name; // for acode
+      module.exports = util; // for acode
     else
-      global.file_name = file_name; // for memento
+      global.util = util; // for memento
 })(this);
