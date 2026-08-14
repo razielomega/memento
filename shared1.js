@@ -136,11 +136,6 @@
         else return variable;
       } 
     },
-    // *────￫ parseArgs, da, dp <#69D204>
-    { parseArgs: parseArgs, 
-          getDefaultArg: da, 
-          getDefaultParameter: dp }: Params;
-    
     // ?−−−⊣ print ⊢−−− // <#4695E4>
     function print(input) 
     {
