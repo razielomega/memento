@@ -309,17 +309,17 @@ let Type = {
       .split("]")[0]//.slice(0, 1)
       .toLowerCase();
   },
-  // ?−−−⊣ isPrimitive ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#4695E4>
   isPrimitive(type)
   {
     return PRIMITIVE_TYPES.has(type);
   },
-  // ?−−−⊣ isUDN ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#4695E4>
   isUDN(type)
   {
     return UDN_TYPES.has(type);
   },  
-  // ?−−−⊣ isArray ⊢−−− // <#4695E4>
+  // ?−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#4695E4>
   isArray(type)
   {
   	return ARRAY_TYPES.has(type);
