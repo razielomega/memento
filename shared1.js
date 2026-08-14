@@ -91,7 +91,7 @@
     }
     
     // note ────￫ Params <#C678FF>
-    Params = {
+    Params: {
       // ?−−−⊣ parseArgs ⊢−−− // <#4695E4>
       /**
        * call:  function n(param, ...args) 
