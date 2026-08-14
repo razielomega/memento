@@ -195,7 +195,7 @@
         return nb.err(`Invalid stack.`, line());
     },
     // *────￫ line // <#69D204>
-    line: getLineNumber,
+    line: this.getLineNumber,
     // ?−−−⊣ validate ⊢−−− // <#4695E4>
     validate(variable, ...args)
     {
