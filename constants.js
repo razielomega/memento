@@ -5,7 +5,7 @@
 
 // Wrap everything in a self-executing function
 (function (global) 
-{
+  {
   let constants = {    
     UD: void 0,
     ARRAY_TYPES: new Set(["array", "string array", "scriptablelist"]),
