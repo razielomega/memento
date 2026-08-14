@@ -613,9 +613,7 @@ let Ent = {
         let diff_type = TypeMD.value(diff);
   
         if (Type.isPrimitive(diff_type))
-        {
           parseMain(main, diff, delims);
-        }
         else if (diff_type === "linked entries")
         {
           if ((this.field.valIsUnique(main)))
