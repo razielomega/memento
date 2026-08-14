@@ -112,19 +112,8 @@ let Params = {
     }
     return result;
   },
-  processData(...args) {
-  let option = "default";
-  let unnamedArgs = args;
-
-  // Check if the very first argument is a configuration object
-  if (args[0] && typeof args[0] === "object" && !Array.isArray(args[0])) {
-    // Extract 'option' and separate it from the rest of the arguments
-    option = args[0].option ?? "default";
-    unnamedArgs = args.slice(1);
-  }
-
-  console.log("Option:", option);
-  console.log("Unnamed:", unnamedArgs);
+  parseUnnamedArgs(...args) {
+  let option = "unnamedArgs);
 }
   // ?−−−⊣ getDefaultArg ⊢−−− // <#4695E4>
   getDefaultArg(params, param, default_val) 
