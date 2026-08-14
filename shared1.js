@@ -18,31 +18,31 @@
 
 
 
-  let shared = {
+  shared = {
     // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
     
-    let UD = void 0;
+    UD = void 0;
     
-    let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]),
+    ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]),
      PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]),
      MD_TYPES = new Set(["entry", "library"]);
     
-    let NO_LEN_TYPES = new Set(["boolean", "number"]),
+    NO_LEN_TYPES = new Set(["boolean", "number"]),
      LEN_TYPES = new Set(["string", "array", "scriptablelist"]),
      SIZE_TYPES = new Set(["map", "set"]);
     
-    let UDN_TYPES = new Set(["null", "undefined"]);
+    UDN_TYPES = new Set(["null", "undefined"]);
     
     // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
     
     // note ────￫ nb <#C678FF>
-    let nb = {
+    nb = {
       tracing: false,
       // always prints error message
       // ?−−−⊣ nb.err ⊢−−− // <#4695E4>
       err(msg, lineno, ...args)
       {
-        let params = parseArgs(args, ["return_val", "error", "toggle"]),
+        params = parseArgs(args, ["return_val", "error", "toggle"]),
          return_val = da(params, "return_val", UD),
          error = da(params, "error", ""),
          toggle = da(params, "toggle", 1);
@@ -53,7 +53,7 @@
       // only prints when tracing set to true
       trace(msg, lineno, ...args)
       {
-        let params = parseArgs(args, ["return_val", "error", "toggle"]),
+        params = parseArgs(args, ["return_val", "error", "toggle"]),
          return_val = da(params, "return_val", UD),
          error = da(params, "error", ""),
          toggle = da(params, "toggle", 0);
@@ -93,30 +93,30 @@
     }
     
     // note ────￫ Params <#C678FF>
-    let Params = {
+    Params = {
       // ?−−−⊣ parseArgs ⊢−−− // <#4695E4>
       /**
        * call:  function n(param, ...args) 
-                let params = parseArgs(args, ['b', 'c']);
-                let b = params.b !== undefined ? params.b : 1;
-                let c = params.c !== undefined ? params.c : 2;
+                params = parseArgs(args, ['b', 'c']);
+                b = params.b !== undefined ? params.b : 1;
+                c = params.c !== undefined ? params.c : 2;
        */
       parseArgs(args_array, param_names) 
       {
-        let result = {},
+        result = {},
          last_arg = args_array[args_array.length - 1];
         
         // check for a plain options object
-        let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
+        has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
       
         // remove options object from the positional pool
         if (has_options_obj) 
           args_array.pop(); 
         
         // map parameters based on position or object key fallback
-        for (let i = 0; i < param_names.length; i++) 
+        for (i = 0; i < param_names.length; i++) 
         {
-          let name = param_names[i];
+          name = param_names[i];
           
           if (i < args_array.length)
             result[name] = args_array[i];
@@ -141,7 +141,7 @@
       } 
     }
     // *────￫ parseArgs, da, dp <#69D204>
-    let { parseArgs: parseArgs, 
+    { parseArgs: parseArgs, 
           getDefaultArg: da, 
           getDefaultParameter: dp } = Params;
     
@@ -166,12 +166,12 @@
       }
     }
     // *────￫ varname // <#69D204>
-    let varname = getVariableName;
+    varname = getVariableName;
     
     // ?−−−⊣ getLineNumber ⊢−−− // <#4695E4>
     function getLineNumber()  
     {
-      let obj = {},\1\2let full = [];
+      obj = {},\1\2full = [];
       
       if (Error.captureStackTrace)
         Error.captureStackTrace(obj, getLineNumber);
@@ -180,11 +180,11 @@
       
       if (obj.stack)
       {
-        let stck = obj.stack.split("\n");
+        stck = obj.stack.split("\n");
     
         stck.forEach(s => 
         {
-          let line = s.replace("at ", "")
+          line = s.replace("at ", "")
                       .replace(".js", "")
                       .replace("(", "«")
                       .replace(")", "»")
@@ -206,21 +206,21 @@
         return nb.err(`Invalid stack.`, line());
     }
     // *────￫ line // <#69D204>
-    let line = getLineNumber; 
+    line = getLineNumber; 
     
     // ?−−−⊣ validate ⊢−−− // <#4695E4>
     function validate(variable, ...args)
     {
       // set default arguments
-      let params = parseArgs(args, ["req_len", "allow_udn"]),
+      params = parseArgs(args, ["req_len", "allow_udn"]),
        req_len = da(params, "req_len", 0),
        allow_udn = da(params, "allow_udn", false);
       
-      let type = Type.get(variable);
+      type = Type.get(variable);
     
       if (variable) 
       {
-        let compare = (test) => 
+        compare = (test) => 
         {
           if (test > req_len) return true 
           else return nb.trace(`variable "${variable}" exists but doesnt pass requir3d length`);
@@ -237,7 +237,7 @@
           case type === "object":
             return compare(variable.keys().length);
           case type === "regex":
-            let source = variable.source.length;
+            source = variable.source.length;
             return compare(source);
           default:
             return nb.err(`Unknown type "${type}."`, line(), false);
@@ -266,7 +266,7 @@
     }
     
     // note ────￫ Type <#C678FF>
-    let Type = {
+    Type = {
       // ?−−−⊣ Type.get ⊢−−− // <#4695E4>
       // Source : https://stackoverflow.com/a/28475765
       get(input)
@@ -296,14 +296,14 @@
     
     // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 //
     
-    let libr = lib();
+    libr = lib();
     
     // note ────￫ Lib <#C678FF>
-    let Lib = {
+    Lib = {
       // ?−−−⊣ Lib.get ⊢−−− // <#4695E4>
       get(...args)
       {
-        let params = parseArgs(args, ["library_name","library_id"]),
+        params = parseArgs(args, ["library_name","library_id"]),
          library_name = da(params, "library_name", null),
          library_id = da(params, "library_id", null);
     
@@ -345,15 +345,15 @@
       }
     }
     
-    let {ents: ents} = Lib,
+    {ents: ents} = Lib,
      ent = entry();
     
     // note ────￫ TypeMD <#C678FF>
-    let TypeMD = {
+    TypeMD = {
       // ?−−−⊣ TypeMD.value ⊢−−− // <#4695E4>
       value(input)
       {
-        let type = validate(input) && Type.get(input);
+        type = validate(input) && Type.get(input);
     
         if (type === "scriptablelist") return this.sub(input);
         else return type;
@@ -363,13 +363,13 @@
       {
         library = dp(library, libr);
       
-        let types = [],
+        types = [],
          es = libr.ents(library);
       
         // loop thru entries
         es.forEach(e => 
         {
-          let v = f.get(field_name, e),
+          v = f.get(field_name, e),
            t = Type.get(v);
     
           // handle arrays 
@@ -377,7 +377,7 @@
             types.push(this.sub(v));
         });
         
-        let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))],
+        unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))],
          ut_len = unique_types.length;
         
         if (ut_len === 1)
@@ -395,18 +395,18 @@
       // ?−−−⊣ TypeMD.sub ⊢−−− // <#4695E4>
       sub(main_field)
       {
-        let sub_types = [];
+        sub_types = [];
         
         // get type for each array value
         main_field.forEach(sub => 
           sub_types.push(Type.get(sub)));
         
         // get only unique values
-        let sts = [...new Set(sub_types.filter(st => validate(st)))];
+        sts = [...new Set(sub_types.filter(st => validate(st)))];
     
         if (sts.length === 1)
         {
-          let st = sts[0];
+          st = sts[0];
           
           if (st === "string") return "string array";
           else if (st === "entry") return "linked entries";
@@ -424,7 +424,7 @@
     };
     
     // note ────￫ Ent <#C678FF>
-    let Ent = {
+    Ent = {
       // ?−−−⊣ Ent.field ⊢−−− // <#4695E4>
       field: {
         // ?−−−⊣ Ent.field.get ⊢−−− // <#4695E4>
@@ -435,7 +435,7 @@
           
           try
           {
-            let fld = entry.field(field_name);
+            fld = entry.field(field_name);
         
             if (Type.get(fld) === "scriptablelist")
               if (TypeMD.field(field_name, library) === "linked entries")
@@ -459,7 +459,7 @@
           // search library for entries with matching term
           // filter out query entry by id
           // filter in only the entry where the desired field value is identical
-          let match = library.find(value).filter(m => 
+          match = library.find(value).filter(m => 
             m.id !== entry.id && this.field.get(field_name, m) === value);
         
           return validate(match) ? true : false;
@@ -473,7 +473,7 @@
         {
           entry = dp(entry, ent);
           
-          let lf = this.field.get(lf_name, entry);
+          lf = this.field.get(lf_name, entry);
         
           if (validate(lf))
             return lf.map(sub => this.field.get(sf_name, sub));
@@ -504,14 +504,14 @@
     function mapLibraryField(field_name, ...args)
     {
       // get defaults
-      let params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]),
+      params = parseArgs(args, ["library", "unique", "group", "linked_field_name", "exclude"]),
        library = da(params, "library", libr),
        unique = da(params, "unique", false),
        group = da(params, "group", false),
        linked_field_name = da(params, "linked_field_name", "name"),
        exclude = da(params, "exclude", "");
       
-      let es = Lib.ents(library),
+      es = Lib.ents(library),
        type = TypeMD.field(field_name, library),
        fes = [],
        full = [];
@@ -536,7 +536,7 @@
           fes.forEach(fe =>
           {
             // get desired array field value
-            let array = f.get(field_name, fe);
+            array = f.get(field_name, fe);
     
             // push each individual value to full
             if (validate(array))
@@ -549,15 +549,15 @@
       {
         fes.forEach(fe => 
         {
-          let linked = f.get(field_name, fe);
+          linked = f.get(field_name, fe);
     
           linked.forEach(link =>
           {
-            let linked_val = f.get(linked_field_name, link);
+            linked_val = f.get(linked_field_name, link);
             
             if (validate(linked_val))
             {
-              let linked_type = Type.get(linked_val);
+              linked_type = Type.get(linked_val);
             
               if (group)
                 full.push(json(linked_val));
@@ -586,7 +586,7 @@
         return full;
     }
     // *────￫ mapLibF <#69D204>
-    let mapLibF = mapLibraryField;
+    mapLibF = mapLibraryField;
     
     
     // ?−−−⊣ setEntry ⊢−−− // <#4695E4>
@@ -612,7 +612,7 @@
     // called on a specific entry
     function differentiateNames(main_field, diff_field, name_field, ...args)
     {
-      let params = parseArgs(args, ["entry", "main_delim", "delims"]),
+      params = parseArgs(args, ["entry", "main_delim", "delims"]),
        entry = da(params, "entry", ent),
        delims = da(params, "delims", [" (", ")"]);
     
@@ -622,7 +622,7 @@
         else
           delims = nb.err("invalid delims", line(), ["", ""]);
       
-      let main = f.get(main_field, entry),
+      main = f.get(main_field, entry),
        diff = f.get(diff_field, entry),
        old_name = f.get(name_field, entry),
        n;
@@ -630,7 +630,7 @@
       // get new name based on main type
       if (validate(main))
       {
-        let type = TypeMD.value(main),
+        type = TypeMD.value(main),
          parseMain = () =>
         {
           if (isUnique(main)) return main;
@@ -640,7 +640,7 @@
         
         if (Type.isPrimitive(type))
         {
-          let diff_type = TypeMD.value(diff);
+          diff_type = TypeMD.value(diff);
     
           if (Type.isPrimitive(diff_type))
           {
@@ -689,7 +689,7 @@
     {
       try 
       {
-        let f = file(file_name);
+        f = file(file_name);
         return f.readAll();
       } 
       catch (error) 
