@@ -5,8 +5,8 @@
 var constants = typeof constants !== 'undefined' ? constants : null;
 
 if (!constants) {
-    try {
-        // Safe execution string evaluation keeps Memento from breaking during parsing
+    try 
+    {
         constants = eval("typeof require !== 'undefined' ? require('./constants.js') : null");
     } catch (e) {
         // Memento fails safely here and uses its built-in UI file inclusion instead
