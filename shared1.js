@@ -542,9 +542,14 @@ let Ent = {
       }
     },
     // ?−−−⊣ Ent.field.join ⊢−−− // <#4695E4>
-    join( { delim = " | " }, ...args)
+    function join(...args)
     {
-    },
+      // set defaults
+      let defaults = { delim: " | " };
+      let { unnamed, named } = pua(args, defaults)
+    
+    ;
+    }
     valIsUnique(value, field_name, entry, library)
     {
       field_name = dp(field_name, "name");
