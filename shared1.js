@@ -372,8 +372,7 @@ let Lib = {
   
           // push each individual value to full
           if (validate(array))
-            array.forEach(a => 
-              validate(a) && full.push(a));
+            array.forEach(a => validate(a) && full.push(a));
         });
       } 
     }
