@@ -11,3 +11,12 @@ if (!constants)
   catch (error) {}
 }
 
+// self-executing function
+(function (global) {
+    let file_name = {
+    }    // CROSS-COMPATIBILITY
+    if (typeof module !== 'undefined' && module.exports)
+      module.exports = file_name; // for acode
+    else
+      global.file_name = file_name; // for memento
+})(this);
