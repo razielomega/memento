@@ -397,8 +397,7 @@ let Lib = {
               if (Type.isPrimitive(linked_type))
                 full.push(linked_val);
               else if (Type.isArray(linked_type))
-                linked_val.forEach(val => 
-                  validate(val) && full.push(val));
+                linked_val.forEach(val => validate(val) && full.push(val));
               else
                 nb.err(`Update linked entry field mapping for type ${linked_type}`, line());
             }
