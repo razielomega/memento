@@ -572,7 +572,8 @@ let Ent = {
       delim = dp(delim, " | ");
 
       let full = [];
-      
+
+      if (validate(fld))
       let type = TypeMD.value(fld);
 
       if (type === "string")
