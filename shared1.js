@@ -321,7 +321,7 @@ let Lib = {
   {
     try
     {
-      return libr.entries();
+      return library.entries();
     }
     catch(error)
     {
