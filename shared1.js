@@ -582,7 +582,9 @@ let Ent = {
         if (type === "string")
           full.push(un)
         else if (type === "linked entries")
-          full.push()
+        {
+          un.forEach(u => )
+        }
       });
 
       return validate(unnamed) && unnamed.join(defaults.delim);
