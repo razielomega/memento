@@ -605,8 +605,7 @@ let Ent = {
       let parseMain = () =>
       {
         if (this.field.valIsUnique(main)) return main;
-        else
-          return [main, delims[0], diff, delims[1]].filter(Boolean).join("");
+        else return [main, delims[0], diff, delims[1]].filter(Boolean).join("");
       };
       
       if (Type.isPrimitive(type))
