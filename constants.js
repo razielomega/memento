@@ -25,6 +25,6 @@
   else 
   {
     // Works in Memento (attaches directly to Memento's global scope)
-    global.mathUtils = mathUtils;
+    global.constants = constants;
   }
 })(this);
