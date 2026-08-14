@@ -587,12 +587,6 @@ function mapLibraryField(field_name, ...args)
 // *────￫ mapLibF <#69D204>
 let mapLibF = mapLibraryField;
 
-
-// ?−−−⊣ setEntry ⊢−−− // <#4695E4>
-/**
- * @requires log
- */
-
 // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
 // include desired spacing in delims
 // called on a specific entry
