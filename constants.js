@@ -22,5 +22,4 @@
       module.exports = constants; // for acode
     else 
       global.constants = constants; // for memento
-  }
 })(this);
