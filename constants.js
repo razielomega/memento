@@ -4,20 +4,8 @@
 // version 1
 
 // Wrap everything in a self-executing function
-(function (global) {
-    
-    // Write your functions safely inside an object
-    var mathUtils = {
-        add: function(a, b) {
-            return a + b;
-        },
-        multiply: function(a, b) {
-            return a * b;
-        }
-    };
-
-
-
+(function (global) 
+{
   let constants = {    
     UD: void 0,
     ARRAY_TYPES: new Set(["array", "string array", "scriptablelist"]),
