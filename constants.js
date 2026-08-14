@@ -3,7 +3,7 @@
 
 // version 1
 
-// Wrap everything in a self-executing function
+// self-executing function
 (function (global) 
   {
     let constants = {    
@@ -16,7 +16,8 @@
       SIZE_TYPES: new Set(["map", "set"]),
       UDN_TYPES: new Set(["null", "undefined"])
     }
-    // --- CROSS-COMPATIBILITY LAYER ---
+    
+    // CROSS-COMPATIBILITY
     if (typeof module !== 'undefined' && module.exports) 
       module.exports = constants; // for acode
     else 
