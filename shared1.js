@@ -276,14 +276,14 @@ function json(input)
 // note ────￫ Str <#C678FF>
 let Str = {
   
-  // ?−−−⊣ stringJoin ⊢−−− // <#4695E4>
+  // ?−−−⊣ Str.join ⊢−−− // <#4695E4>
   join(delim)
   {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
-  }
-  // ?−−−⊣ stripHTML ⊢−−− // <#4695E4>
-  function stripHTML(content)
+  },
+  // ?−−−⊣ Str.stripHTML ⊢−−− // <#4695E4>
+  stripHTML(content)
   {
     return content.replace(/<[^>]*>?/gm, '').trim();
   }
