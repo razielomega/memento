@@ -573,17 +573,14 @@ let Ent = {
 
       let full = [];
       
-      unnamed.forEach(un =>
-      {
-        let type = TypeMD.value(un);
+      let type = TypeMD.value(un);
 
-        if (type === "string")
-          full.push(un)
-        else if (type === "linked entries")
-        {
-          un.forEach(u => full.push(u.name))
-        }
-      });
+      if (type === "string")
+        full.push(un)
+      else if (type === "linked entries")
+      {
+        un.forEach(u => full.push(u.name))
+      }
 
       return validate(unnamed) && unnamed.join(defaults.delim);
     },
