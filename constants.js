@@ -26,9 +26,8 @@
     NO_LEN_TYPES: new Set(["boolean", "number"]),
     LEN_TYPES: new Set(["string", "array", "scriptablelist"]),
     SIZE_TYPES: new Set(["map", "set"]),
-    UDN_TYPES: new Set(["null", "undefined"]),
-    
-  
+    UDN_TYPES: new Set(["null", "undefined"])
+  }
   // --- CROSS-COMPATIBILITY LAYER ---
   if (typeof module !== 'undefined' && module.exports) 
   {
