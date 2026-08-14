@@ -567,6 +567,7 @@ let Ent = {
   },
   // ?−−−⊣ Ent.link ⊢−−− // <#4695E4>
   link: {
+    // ?−−−⊣ Ent.link.names ⊢−−− // <#4695E4>
     // ?−−−⊣ Ent.link.sub ⊢−−− // <#4695E4>
     // get a linked entry list's subfield
     sub(lf_name, sf_name, entry)
