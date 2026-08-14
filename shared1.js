@@ -569,9 +569,7 @@ let Ent = {
     // ?−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#4695E4>
     join(fld, delim)
     {
-      // set defaults
-      let defaults = { delim: " | " };
-      let { unnamed, named } = pua(args, defaults);
+      delim = dp(delim, " | ");
 
       let full = [];
       
