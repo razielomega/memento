@@ -548,8 +548,7 @@ let Ent = {
       let defaults = { delim: " | " };
       let { unnamed, named } = pua(args, defaults);
 
-      if (validate(unnamed))
-        unnamed.forEach(un => )
+      return validate(unnamed) && unnamed.join(delim));
     },
     valIsUnique(value, field_name, entry, library)
     {
