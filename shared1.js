@@ -86,7 +86,7 @@ let Params = {
             let b = params.b !== undefined ? params.b : 1;
             let c = params.c !== undefined ? params.c : 2;
    */
-  parseArgs(args_array, param_names) 
+  parseNamedArgs(args_array, param_names) 
   {
     let result = {};
     let last_arg = args_array[args_array.length - 1];
