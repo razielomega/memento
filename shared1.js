@@ -544,8 +544,6 @@ let Ent = {
     // ?−−−⊣ Ent.field.join ⊢−−− // <#4695E4>
     join( { delim = " | " }, ...args)
     {
-      let params = pna(args, ["param"]);
-      let prm = da(params, "param", default);
     },
     valIsUnique(value, field_name, entry, library)
     {
