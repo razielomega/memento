@@ -43,23 +43,23 @@ if (!constants)
             
             if (i < args_array.length)
               result[name] = args_array[i];
-            else if (has_options_obj && last_arg[name] !== UD) 
+            else if (has_options_obj && last_arg[name] !== undefined) 
               result[name] = last_arg[name];
             else
-              result[name] = UD;
+              result[name] = undefined;
           }
           return result;
         },
         // ?−−−⊣ getDefaultArg ⊢−−− // <#4695E4>
         getDefaultArg(params, param, default_val) 
         {
-        	if (params[param] !== UD) return params[param];
+        	if (params[param] !== undefined) return params[param];
           else return default_val;
         },
         // ?−−−⊣ getDefaultParameter ⊢−−− // <#4695E4>
         getDefaultParameter(variable, default_val) // <#69D204>
         {
-          if (variable === UD) return default_val; 
+          if (variable === undefined) return default_val; 
           else return variable;
         } 
       }
