@@ -284,6 +284,7 @@ let Type = {
 
 let libr = lib();
 let ent = entry();
+let ents = Lib.entries(libr);
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
