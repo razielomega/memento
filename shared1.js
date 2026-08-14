@@ -287,7 +287,8 @@ let Str = {
   {
     if (validate(input) && typeof input === "string")
       return !(/\S/.test(input))
-    else false;
+    else 
+      return nb.err(false);
   },
   // ?−−−⊣ Str.stripHTML ⊢−−− // <#4695E4>
   stripHTML(content)
