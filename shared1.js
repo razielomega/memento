@@ -79,7 +79,7 @@ let nb = {
 
 // note ────￫ Params <#C678FF>
 let Params = {
-  // ?−−−⊣ parseArgs ⊢−−− // <#4695E4>
+  // ?−−−⊣ parseNamedArgs ⊢−−− // <#4695E4>
   /**
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
