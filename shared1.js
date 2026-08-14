@@ -417,7 +417,7 @@ let Lib = {
       return full;
   }
 }
-
+// *────￫ ents <#69D204>
 let {ents: ents} = Lib;
 
 // note ────￫ TypeMD <#C678FF>
