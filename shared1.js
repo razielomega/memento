@@ -578,9 +578,8 @@ let Ent = {
       if (type === "string")
         full.push(fld)
       else if (type === "linked entries")
-      {
-        fld.forEach(fd => full.push(u.name))
-      }
+        fld.forEach(fd => full.push(fd.name))
+      else if (Type.isArray(type))
 
       return validate(unnamed) && unnamed.join(defaults.delim);
     },
