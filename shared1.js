@@ -462,7 +462,7 @@ let Ent = {
       if (validate(lf))
         return lf.map(sub => this.field.get(sf_name, sub));
       else
-        return nb.err(`invalid linked field ${lf_name}`, line(), );
+        return nb.err(`invalid linked field ${lf_name}`, line());
     },
     // ?−−−⊣ Ent.link.attr ⊢−−− // <#4695E4>
     // get attrs of a linked entry
