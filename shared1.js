@@ -115,21 +115,21 @@ let Params = {
   parseUnnamedArgs(args, defaults = {})
   {
     let pool = [...args];
-    let user_named = {};
+    let defined = {};
     
     const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
     // Extract the options object from the end or start
     if (pool.length > 0 && isObj(pool[pool.length - 1])) {
-      user_named = pool.pop();
+      defined = pool.pop();
     } else if (pool.length > 0 && isObj(pool[0])) {
-      user_named = pool.shift();
+      defined = pool.shift();
     }
     
     return {
       positional: pool,
       // Merge defaults with user options (user options take priority)
-      named: { ...default_options, ...user_named }
+      named: { ...default_options, ...defined }
     };
     }
 
