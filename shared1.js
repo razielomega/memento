@@ -545,8 +545,10 @@ let Ent = {
     join(...args)
     {
       // set defaults
-      let defaults = { delim: " | ",  };
+      let defaults = { delim: " | " };
       let { unnamed, named } = pua(args, defaults);
+
+      
 
       return validate(unnamed) && unnamed.join(defaults.delim);
     },
