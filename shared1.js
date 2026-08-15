@@ -676,7 +676,7 @@ let Ent = {
   
     // get new name based on main type
     if (validate(main))
-      main = f.join(Ent.link.names(main), main_delim);
+      main = f.join(main, main_delim);
       else if (Type.isArray(type))
         main = main.join(main_delim);
       else if (!Type.isPrimitive(type))
