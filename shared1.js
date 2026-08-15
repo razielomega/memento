@@ -680,7 +680,7 @@ let Ent = {
       let parseMain = (main, diff, delims) =>
       {
         if (this.field.valIsUnique(main)) return main;
-        else return [main, delims[0], diff, delims[1]].filter(Boolean).join("");
+        else return [main, diff_delim[0], diff, diff_delim[1]].filter(Boolean).join("");
       };
 
       // process main
@@ -693,9 +693,9 @@ let Ent = {
         let diff_type = TypeMD.value(diff);
   
         if (Type.isPrimitive(diff_type))
-          parseMain(main, diff, delims);
+          parseMain(main, diff, diff_delim);
         else if (diff_type === "linked entries")
-          parseMain(main, f.join(Ent.link.names(diff)), delims)
+          parseMain(main, f.join(Ent.link.names(diff)), diff_delim)
 
         }
         else
