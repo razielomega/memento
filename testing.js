@@ -630,9 +630,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   }
   else
   {
-    if (validate(diff))
-      if (validate(generic_name)) 
-        n = 
-    else nb.err(`Invalid main and diff`, line());
+    n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]]
   }
 }
