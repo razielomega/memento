@@ -677,7 +677,15 @@ let Ent = {
     // get new name based on main type
     if (validate(main))
     {
-      main_delim);
+      let parseMain = (main, diff, delims) =>
+      {
+        if (this.field.valIsUnique(main)) return main;
+        else return [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join("");
+      };
+
+      // process main
+      if (type === "linked entries")
+        main = f.join(Ent.link.names(main), main_delim);
       else if (Type.isArray(type))
         main = main.join(main_delim);
       else if (!Type.isPrimitive(type))
