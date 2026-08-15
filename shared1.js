@@ -677,18 +677,7 @@ let Ent = {
 
     main = f.join(main, main_delim);
     diff = f.join(diff, main_delim);
-
-    // parse main
-    if (validate(main))
-    else
-    {
-      nb.trace(`invalid main field "${main}"`, line(), {toggle: 0});
-      
-    // parse diff
-    if (validate(diff))
-    else
-      nb.err(`invalid diff field "${diff}"`, line());
-
+    
     // check if main already exists as a name
     if (this.field.valIsUnique(main))
       n = main;
