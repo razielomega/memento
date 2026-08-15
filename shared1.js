@@ -674,17 +674,18 @@ let Ent = {
     let old_name = this.field.get(name_field, entry);
     let n;
   
-    // parse maij
+    // parse main
     if (validate(main))
       main = f.join(main, main_delim);
     else
       nb.err(`invalid main field "${main}"`, line());
 
+    // check if main already exists as a name
     if (this.field.valIsUnique(main))
       n = main;
-    // if main isnt unique, parse diff and join them
     else
     {
+      // parse diff
       if (validate(diff))
         diff = f.join(diff, main_delim);
       else
