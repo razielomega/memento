@@ -692,12 +692,17 @@ let Ent = {
       else if (!Type.isPrimitive(type))
         nb.err(`update differentiateNames for type "${type}"`, line());
 
-      if (this.field.valIsUnique(main)) return main;
+      if (this.field.valIsUnique(main))
+        n = main;
+      else
+      {
+        let diff_type = TypeMD.value(diff);
+
+      }
 
 
         
       {
-        let diff_type = TypeMD.value(diff);
   
         if (Type.isPrimitive(diff_type))
           parseMain(main, diff, diff_delims);
