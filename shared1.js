@@ -685,7 +685,7 @@ let Ent = {
 
       // process main
       if (type === "linked entries")
-        main = f.join()
+        main = f.join(main, delim)
 
 
         
