@@ -367,6 +367,8 @@ let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
   entries(library) 
   {
+    library = dp(library, libr);
+    
     try
     {
       return library.entries();
