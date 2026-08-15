@@ -622,6 +622,55 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
       else
         nb.err(`Main name ${main} is not unique, but it has no valid diff value (${diff}`, line());
+
+       // if new name doesn't match old, find names with old parameters and reparse
+  if (n !== old_n)
+  {
+    let old_ps = old_n.split(" (")[0];
+    let old_matches = libr.find(old_ps)
+      .filter(match => match.id !== ent.id);
+    
+    if (old_matches.length === 1)
+      setEntry(old_matches[0], "name", old_ps);
+    else if (old_matches.length > 1)
+    {
+      let old_duplicates = old_matches
+        .filter(match => 
+          match.split(" (")[0] === old_ps);
+  
+      if (validate(old_duplicates) && old_duplicates.length === 1)
+        setEntry(old_duplicates[0], "name", old_ps);
+    }
+    else
+      nb.trace("No duplicate matches", line(), {toggle:0});
+  
+    // find current duplicates
+    let matches = libr.find(n)
+      .filter(match => match.id !== ent.id 
+        && match.name === n);
+  
+    // update duplicate names
+    if (matches.length === 1)
+    {
+      let dup_t = getField(matches[0], "type");
+      let dup_n = `${n} (${dup_t})`;
+  
+      setEntry(matches[0], "name", dup_n);
+  
+      n = `${n} (${t})`;
+    }
+    else if (matches.length > 1)
+      nb.err("Error: multiple duplicates found.", line());
+    else if (matches.length === 0)
+      nb.trace("No duplicates found.", line(), {toggle:0});
+    else
+      nb.error("Error finding duplicates.", line());
+  }
+  // set new name
+  validate(n) && setEntry(ent, "name", n);
+}*/
+
+    }
   }
   else
   {
