@@ -396,6 +396,7 @@ let Lib = {
 }
 
 let ents = Lib.entries();
+let last = Lib.lastEntry();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
