@@ -1,7 +1,7 @@
   // *−−−⊣ differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
-  differentiateNames(main_field, diff_field, name_field, ...args)
+  function differentiateNames(main_field, diff_field, name_field, ...args)
   {
     let params = pna(args, ["entry", "main_delim", "diff_delims", "generic_name"]);
     let entry = da(params, "entry", ent);
