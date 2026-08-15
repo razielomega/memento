@@ -606,9 +606,9 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   let ds = { 
     entry: ent,
     main_delim: " | ",
-    diff_delims:
-    diff_only_delims:
-    generic_name
+    diff_delims: [" (", ")"],
+    diff_only_delims: [" "],
+    generic_name: "generic"
 }
   let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);
   let das = () 
