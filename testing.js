@@ -597,3 +597,79 @@ function readFile(file_name)
     return nb.err(`error: failed to read file ${f}`, line(), "", error);
   }
 }
+
+/*
+// *−−−⊣ differentiateNames ⊢−−− // <#69D204>
+// include desired spacing in delims
+// called on a specific entry
+function differentiateNames(main_field, diff_field, name_field, ...args)
+{
+  let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
+  let entry = da(params, "entry", ent);
+  let main_delim = da(params, "main_delim", " | ");
+  let diff_delims = da(params, "diff_delims", [" (", ")"]);
+  let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
+  let generic_name = da(params, "generic_name", "generic");
+
+  let main = f.get(main_field, entry);
+  let diff = f.get(diff_field, entry);
+  let old_n = f.get(name_field, entry);
+  let n;
+
+  main = f.join(main, main_delim);
+  diff = f.join(diff, main_delim);
+
+  // if new name doesn't match old, find names with old parameters and reparse
+  if (main !== old_n)
+  {
+    let old_ps = old_n.split(" (")[0];
+    let old_matches = libr.find(old_ps)
+      .filter(match => match.id !== ent.id);
+    
+    if (old_matches.length === 1)
+      setEntry(old_matches[0], "name", old_ps);
+    else if (old_matches.length > 1)
+    {
+      let old_duplicates = old_matches
+        .filter(match => 
+          match.split(" (")[0] === old_ps);
+  
+      if (validate(old_duplicates) && old_duplicates.length === 1)
+        setEntry(old_duplicates[0], "name", old_ps);
+    }
+    else
+      nb.trace("No duplicate matches", line(), {toggle:0});
+  
+    // find current duplicates
+    let matches = libr.find(n)
+      .filter(match => match.id !== ent.id && match.name === n);
+  
+    // update duplicate names
+    if (matches.length === 1)
+    {
+      let dup_t = getField(matches[0], "type");
+      let dup_n = `${n} (${dup_t})`;
+  
+      setEntry(matches[0], "name", dup_n);
+  
+      n = `${n} (${t})`;
+    }
+    else if (matches.length > 1)
+      nb.err("Error: multiple duplicates found.", line());
+    else if (matches.length === 0)
+      nb.trace("No duplicates found.", line(), {toggle:0});
+    else
+      nb.error("Error finding duplicates.", line());
+  }
+  else
+  {
+    if (validate(diff))
+      n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
+    else
+      nb.err(`Both main and diff are invalid.`, line());
+  }
+
+  
+  // set new name
+  validate(n) && setEntry(ent, "name", n);
+}*/
