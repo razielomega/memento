@@ -663,11 +663,11 @@ let Ent = {
     let main_delim = da(params, "main_delim", " | ");
     let diff_delims = da(params, "diff_delims", [" (", ")"]);
   
-    if (diff_delim.length !== 2)
-      if (diff_delim.length === 1)
-        diff_delim.push("");
+    if (diff_delims.length !== 2)
+      if (diff_delims.length === 1)
+        diff_delims.push("");
       else
-        diff_delim = nb.err("invalid delims", line(), ["", ""]);
+        diff_delims = nb.err("invalid delims", line(), ["", ""]);
     
     let main = this.field.get(main_field, entry);
     let diff = this.field.get(diff_field, entry);
@@ -681,7 +681,7 @@ let Ent = {
       let parseMain = (main, diff, delims) =>
       {
         if (this.field.valIsUnique(main)) return main;
-        else return [main, diff_delim[0], diff, diff_delim[1]].filter(Boolean).join("");
+        else return [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join("");
       };
 
       // process main
@@ -700,9 +700,9 @@ let Ent = {
         let diff_type = TypeMD.value(diff);
   
         if (Type.isPrimitive(diff_type))
-          parseMain(main, diff, diff_delim);
+          parseMain(main, diff, diff_delims);
         else if (diff_type === "linked entries")
-          parseMain(main, f.join(Ent.link.names(diff)), diff_delim)
+          parseMain(main, f.join(Ent.link.names(diff)), diff_delims)
 
         }
         else
