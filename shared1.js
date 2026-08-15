@@ -682,9 +682,7 @@ let Ent = {
       n = main;
     else
     {
-        // parse diff
-        
-        }
+
         else
            nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
       }
