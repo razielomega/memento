@@ -588,8 +588,6 @@ let Ent = {
   },
   setDefaultName()
   {
-    entry = dp(entry, ent);
-    
     try
     {
       entry.set(field_name, value);
