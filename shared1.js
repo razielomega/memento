@@ -677,15 +677,11 @@ let Ent = {
     // get new name based on main type
     if (validate(main))
       main = f.join(main, main_delim);
-      else if (Type.isArray(type))
-        main = main.join(main_delim);
-      else if (!Type.isPrimitive(type))
-        nb.err(`update differentiateNames for type "${type}"`, line());
-
-      if (this.field.valIsUnique(main))
-        n = main;
-      else
-      {
+      
+    if (this.field.valIsUnique(main))
+      n = main;
+    else
+    {
         // parse diff
         let diff_type = TypeMD.value(diff);
   
