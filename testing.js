@@ -586,6 +586,19 @@ let Ent = {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
   },
+  setDefaultName(field_name, value, entry)
+  {
+    entry = dp(entry, ent);
+    
+    try
+    {
+      entry.set(field_name, value);
+    }
+    catch (error)
+    {
+      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+    }
+  }
 };
 //let {field: f} = Ent;
 let f = Ent.field;
