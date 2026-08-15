@@ -683,6 +683,7 @@ let Ent = {
     
     // check if main already exists as a name
     if (validate(main))
+    {
       if (this.field.valIsUnique(main))
         n = main;
       else
@@ -691,7 +692,7 @@ let Ent = {
           
         else nb.err(`Invalid variable ${diff}`, line());
       }
-  
+    }
   }
 };
 let {f: f} = Ent;
