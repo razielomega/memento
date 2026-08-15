@@ -679,7 +679,7 @@ let Ent = {
     if (validate(main))
       main = f.join(main, main_delim);
     else
-      nb.err(`invalid main field "${main}"`, line());
+      nb.trace(`invalid main field "${main}"`, line());
 
     // check if main already exists as a name
     if (this.field.valIsUnique(main))
