@@ -1,4 +1,4 @@
-/* global message, log, entry, lib, libByName, libById, findByKey, findById, file*/
+/* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
 // version 1
