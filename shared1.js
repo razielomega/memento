@@ -682,8 +682,6 @@ let Ent = {
       n = main;
     else
     {
-
-        
     }
     else
       nb.err(`invalid main field "${main}"`, line());
