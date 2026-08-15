@@ -681,8 +681,7 @@ let Ent = {
     if (this.field.valIsUnique(main))
       n = main;
     else
-    {
-    }
+      diff = f.join(diff, main_delim);
     else
       nb.err(`invalid main field "${main}"`, line());
   }
