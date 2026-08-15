@@ -330,7 +330,7 @@ let Str = {
 
 let libr = lib();
 let ent = entry();
-let defaults = 
+let defaults = entryDefault();
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
