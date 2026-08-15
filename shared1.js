@@ -584,7 +584,7 @@ let Ent = {
         else if (Type.isArray(type))
           fld.forEach(fd => full.push(fd));
         else
-          nb.err(`update Ent.field.join for type ${type}`, line())
+          nb.err(`update Ent.field.join for type ${type}`, line());
       }
       
       return validate(full) && full.join(delim);
