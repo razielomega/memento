@@ -460,7 +460,9 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  default
+  default: {
+    set()
+  }
   // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
   field: {
     // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
