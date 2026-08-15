@@ -693,6 +693,7 @@ let Ent = {
         else nb.err(`Invalid main and diff`, line());
       }
     }
+    else
   }
 };
 let {f: f} = Ent;
