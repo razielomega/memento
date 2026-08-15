@@ -680,7 +680,7 @@ let Ent = {
     else
       nb.err(`invalid main field "${main}"`, line());
 
-    // if main isnt unique, 
+    // if main isnt unique, parse diff and join them
     if (this.field.valIsUnique(main))
       n = main;
     else
