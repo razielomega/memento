@@ -687,7 +687,7 @@ let Ent = {
       // process main
       if (type === "linked entries")
         main = f.join(Ent.link.names(main), delim);
-      else if (TypeMD.value(main))
+      else if (Type.isArray(type))
 
 
         
