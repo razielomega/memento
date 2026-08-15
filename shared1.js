@@ -599,7 +599,7 @@ let Ent = {
       // search library for entries with matching term
       // filter out query entry by id
       // filter in only the entry where the desired field value is identical
-      let match = library.find(value).filter(m => 
+      let match = validate(value) && library.find(value).filter(m => 
         m.id !== entry.id && this.field.get(field_name, m) === value);
     
       return validate(match) ? true : false;
