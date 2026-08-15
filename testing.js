@@ -460,8 +460,8 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  // *────￫ Ent.default.set <#69D204>
-  default: {
+  // *────￫ Ent.def.set <#69D204>
+  def: {
     set(field_name, value)
     {
       this.set(field_name, value, defaults);
