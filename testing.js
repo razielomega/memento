@@ -381,3 +381,78 @@ let Lib = {
 }
 
 let ents = Lib.entries();
+
+// note ────￫ TypeMD <#C678FF>
+let TypeMD = {
+  // *−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#69D204>
+  value(input)
+  {
+    let type = validate(input) && Type.get(input);
+
+    if (type === "scriptablelist") return this.sub(input);
+    else return type;
+  },
+  // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
+  field(field_name, library)
+  {
+    library = dp(library, libr);
+  
+    let types = [];
+    let es = libr.ents(library);
+  
+    // loop thru entries
+    es.forEach(e => 
+    {
+      let v = f.get(field_name, e);
+      let t = Type.get(v);
+
+      // handle arrays 
+      if (t === "scriptablelist" && validate(v))
+        types.push(this.sub(v));
+    });
+    
+    let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
+    let ut_len = unique_types.length;
+    
+    if (ut_len === 1)
+      return unique_types[0];
+    else if (ut_len > 1)
+      if (unique_types.includes("scriptablelist"))
+        return unique_types.filter(ut => ut !== "scriptablelist")[0];
+      else
+        return nb.err(`uhoh TypeMD.field has multiple types ${json(unique_types)}`, line(), types.join());
+    else if (ut_len === 0)
+      return UD;
+    else
+      return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
+  },
+  // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
+  sub(main_field)
+  {
+    let sub_types = [];
+    
+    // get type for each array value
+    main_field.forEach(sub => 
+      sub_types.push(Type.get(sub)));
+    
+    // get only unique values
+    let sts = [...new Set(sub_types.filter(st => validate(st)))];
+
+    if (sts.length === 1)
+    {
+      let st = sts[0];
+      
+      if (st === "string") return "string array";
+      else if (st === "entry") return "linked entries";
+      else if (st === "object") return "embedded object";
+      else if (st === "jslistitem") return "list";
+      else return nb.err(`update getFtype for type ${st}`, line(), st);
+    }
+    else if (sts.length === 0)
+      return "emptyscriptablelist";
+    else if (sts.length > 1)
+      return nb.err(`Somehow you got multiple field subtypes ("${sts}" length "${sts.length}"`, line());
+    else
+      return nb.err(`Length error for subtypes ("${sts}" length "${sts.length}"`, line());
+  }
+};
