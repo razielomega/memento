@@ -686,9 +686,9 @@ let Ent = {
 
       // process main
       if (type === "linked entries")
-        main = f.join(Ent.link.names(main), delim);
+        main = f.join(Ent.link.names(main), main_delim);
       else if (Type.isArray(type))
-        main = main.join(delim);
+        main = main.join(main_delim);
       else if (!Type.isPrimitive(type))
         nb.err(`update differentiateNames for type "${type}"`, line());
 
