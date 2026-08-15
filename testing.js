@@ -612,7 +612,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   }
   let params = pna(args, Object.keys(defs));
   let m = new Map();
-  Object.entries(defs).forEach(([param, def_val]) => m.set(param, da(params, param, def_val))));
+  Object.entries(defs).forEach(([param, def_val]) => m.set(param, da(params, param, def_val)));
   
   let entry = da(params, "entry", ent);
   let main_delim = da(params, "main_delim", " | ");
