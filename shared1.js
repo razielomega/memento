@@ -662,11 +662,11 @@ let Ent = {
     let entry = da(params, "entry", ent);
     let diff_delims = da(params, "diff_delims", [" (", ")"]);
   
-    if (delims.length !== 2)
-      if (delims.length === 1)
-        delims.push("");
+    if (diff_delim.length !== 2)
+      if (diff_delim.length === 1)
+        diff_delim.push("");
       else
-        delims = nb.err("invalid delims", line(), ["", ""]);
+        diff_delim = nb.err("invalid delims", line(), ["", ""]);
     
     let main = this.field.get(main_field, entry);
     let diff = this.field.get(diff_field, entry);
