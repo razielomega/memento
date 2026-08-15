@@ -683,13 +683,7 @@ let Ent = {
     else
     {
         // parse diff
-        let diff_type = TypeMD.value(diff);
-  
-        if (Type.isPrimitive(diff_type))
-          parseMain(main, diff, diff_delims);
-        else if (diff_type === "linked entries")
-          parseMain(main, f.join(Ent.link.names(diff)), diff_delims)
-
+        
         }
         else
            nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
