@@ -678,18 +678,18 @@ let Ent = {
     // parse main
     if (validate(main))
       main = f.join(main, main_delim);
-    
-    // check if main already exists as a name
-    if (this.field.valIsUnique(main))
-      n = main;
-    else
-    {
-      // parse diff
-      if (validate(diff))
-        diff = f.join(diff, main_delim);
+      
+      // check if main already exists as a name
+      if (this.field.valIsUnique(main))
+        n = main;
       else
-        nb.err(`invalid diff field "${diff}"`, line());
-    }
+      {
+        // parse diff
+        if (validate(diff))
+          diff = f.join(diff, main_delim);
+        else
+          nb.err(`invalid diff field "${diff}"`, line());
+      }
   }
 };
 let {f: f} = Ent;
