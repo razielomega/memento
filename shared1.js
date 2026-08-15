@@ -662,7 +662,8 @@ let Ent = {
     let entry = da(params, "entry", ent);
     let main_delim = da(params, "main_delim", " | ");
     let diff_delims = da(params, "diff_delims", [" (", ")"]);
-  
+
+    // parse diff_delims
     if (diff_delims.length !== 2)
       if (diff_delims.length === 1)
         diff_delims.push("");
