@@ -688,7 +688,7 @@ let Ent = {
       if (type === "linked entries")
         main = f.join(Ent.link.names(main), delim);
       else if (Type.isArray(type))
-        main = 
+        main = Str.join()
 
 
         
