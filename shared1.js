@@ -596,6 +596,7 @@ let Ent = {
       field_name = dp(field_name, "name");
       entry = dp(entry, ent);
       library = dp(library, libr);
+      allow_udn = dp(allow_udn, false);
       
     
       // search library for entries with matching term
