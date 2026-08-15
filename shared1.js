@@ -697,7 +697,6 @@ let Ent = {
       else
       {
         let diff_type = TypeMD.value(diff);
-
   
         if (Type.isPrimitive(diff_type))
           parseMain(main, diff, diff_delims);
