@@ -665,10 +665,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       nb.trace("No duplicates found.", line(), {toggle:0});
     else
       nb.error("Error finding duplicates.", line());
-  }
-  // set new name
-  validate(n) && setEntry(ent, "name", n);
-}*/
+
 
     }
   }
