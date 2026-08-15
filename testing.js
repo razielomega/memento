@@ -611,6 +611,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     generic_name: "generic"
 }
   let defs = ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]
+  let m = new Map [];
+  
   let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);
   
   let entry = da(params, "entry", ent);
