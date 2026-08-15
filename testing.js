@@ -603,16 +603,16 @@ function readFile(file_name)
 // called on a specific entry
 function differentiateNames(main_field, diff_field, name_field, ...args)
 {
-  let ds = { 
+  let defs = { 
     entry: ent,
     main_delim: " | ",
     diff_delims: [" (", ")"],
     diff_only_delims: [" "],
     generic_name: "generic"
   }
-  let params = pna(args, Object.keys(ds));
+  let params = pna(args, Object.keys(defs));
   let m = new Map();
-  Object.entries(ds).forEach(([param, def_val]) => m.set(param, def_val));
+  Object.entries(defs).forEach(([param, def_val]) => m.set(param, def_val));
   
   let entry = da(params, "entry", ent);
   let main_delim = da(params, "main_delim", " | ");
