@@ -683,10 +683,7 @@ let Ent = {
     else
     {
 
-        else
-           nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
-      }
-      else
+        
     }
     else
       nb.err(`invalid main field "${main}"`, line());
