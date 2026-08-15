@@ -595,7 +595,7 @@ function readFile(file_name)
 // called on a specific entry
 function differentiateNames(main_field, diff_field, name_field, ...args)
 {
-  let params = pna(args, ["entry", "main_delim", "diff_delims", "generic_name"]);
+  let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);
   let entry = da(params, "entry", ent);
   let main_delim = da(params, "main_delim", " | ");
   let diff_delims = da(params, "diff_delims", [" (", ")"]);
