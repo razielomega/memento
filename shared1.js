@@ -677,7 +677,6 @@ let Ent = {
     // get new name based on main type
     if (validate(main))
     {
-      let type = TypeMD.value(main);
       let parseMain = (main, diff, delims) =>
       {
         if (this.field.valIsUnique(main)) return main;
