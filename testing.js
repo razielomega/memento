@@ -618,7 +618,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     else
     {
       if (validate(diff))
-        n = main + diff_delims[0] + diff + diff_delims[1];          
+        n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
     }
   }
   else
