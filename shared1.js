@@ -686,7 +686,9 @@ let Ent = {
       n = main;
     else
     {
-      if (validate(diff))  else nb.err(`Invalid variable diff`, line());
+      if (validate(diff))  
+        
+      else nb.err(`Invalid variable diff`, line());
     }
   }
 };
