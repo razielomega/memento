@@ -684,7 +684,7 @@ let Ent = {
       };
 
       // process main
-      if (Type.isPrimitive(type))
+      if (type))
       {
         let diff_type = TypeMD.value(diff);
   
