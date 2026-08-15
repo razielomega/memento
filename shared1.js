@@ -684,7 +684,8 @@ let Ent = {
     if (this.field.valIsUnique(main))
       n = main;
     else
-      diff = f.join(diff, main_delim);
+      if (validate(diff))
+        diff = f.join(diff, main_delim);
     
   }
 };
