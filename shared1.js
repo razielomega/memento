@@ -591,11 +591,12 @@ let Ent = {
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
-    valIsUnique(value, field_name, entry, library)
+    valIsUnique(value, field_name, entry, library, allow_udn)
     {
       field_name = dp(field_name, "name");
       entry = dp(entry, ent);
       library = dp(library, libr);
+      
     
       // search library for entries with matching term
       // filter out query entry by id
