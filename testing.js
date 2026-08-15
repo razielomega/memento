@@ -260,144 +260,68 @@ function validate(variable, ...args)
     let compare = (test) => 
     {
       if (test > req_len) return true 
-      else return nb.trace(`variable "${variable}" exists but doesnt pass required
-
-// !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
-let libr = lib();
-let ent = entry();
-
-// note ────￫ Lib <#C678FF>
-let Lib = {
-  // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
-  get(...args)
-  {
-    let params = pna(args, ["library_name","library_id"]);
-    let library_name = da(params, "library_name", null);
-    let library_id = da(params, "library_id", null);
-
-    if (validate(library_name)) 
-    {
-      try
-      {
-        return libByName(library_name);
-      }
-      catch (error)
-      {
-        return nb.err(`error accessing library ${library_name}`, line(), {error:error});
-      }
+      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
     }
-    else if (validate(library_id))
-    {
-      try
-      {
-        return libById(library_id);
-      }
-      catch (error)
-      {
-        return nb.err(`error accessing library ${library_id}`, line(), {error:error});
-      }
-    }
-    else return nb.err(`no valid input given for Lib.get`, line())
-  },
-  // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
-  entries(library) 
-  {
-    try
-    {
-      return library.entries();
-    }
-    catch(error)
-    {
-      return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
-    }
-  },
-  // *−−−⊣ ᚐ᚜ mapField ⊢−−− // <#69D204>
-  /**
-   * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
-   */
-  mapField(field_name, ...args)
-  {
-    // get defaults
-    let params = pna(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
-    let library = da(params, "library", libr);
-    let unique = da(params, "unique", false);
-    let group = da(params, "group", false);
-    let linked_field_name = da(params, "linked_field_name", "name");
-    let exclude = da(params, "exclude", "");
     
-    let es = Lib.ents(library);
-    let type = TypeMD.field(field_name, library);
-    let fes = [];
-    let full = [];
-  
-    // exclude an entry from the entries array
-    if (exclude !== "")
-      fes = es.filter(e => e.id !== exclude);
-    else
-      fes = es;
-  
-    // map entries based on field type
-    // primitive
-    if (Type.isPrimitive(type))
-      full = fes.map(fe => f.get(field_name, fe));
-    // arrays
-    else if (Type.isArray(type))
+    switch (true) 
     {
-      if (group)
-        full = fes.map(fe => json(fe => f.get(field_name, fe)));
-      else
-      {
-        fes.forEach(fe =>
-        {
-          // get desired array field value
-          let array = f.get(field_name, fe);
-  
-          // push each individual value to full
-          if (validate(array))
-            array.forEach(a => validate(a) && full.push(a));
-        });
-      } 
+      case NO_LEN_TYPES.has(type):
+        return true;
+      case LEN_TYPES.has(type):
+        return compare(variable.length);
+      case SIZE_TYPES.has(type):
+        return compare(variable.size);
+      case type === "object":
+        return compare(variable.keys().length);
+      case type === "regex":
+        let source = variable.source.length;
+        return compare(source);
+      default:
+        return nb.err(`Unknown type "${type}."`, line(), false);
     }
-    else if (type === "linked entries")
-    {
-      fes.forEach(fe => 
-      {
-        let linked = f.get(field_name, fe);
-  
-        linked.forEach(link =>
-        {
-          let linked_val = f.get(linked_field_name, link);
-          
-          if (validate(linked_val))
-          {
-            let linked_type = Type.get(linked_val);
-          
-            if (group)
-              full.push(json(linked_val));
-            else
-            {
-              if (Type.isPrimitive(linked_type))
-                full.push(linked_val);
-              else if (Type.isArray(linked_type))
-                linked_val.forEach(val => validate(val) && full.push(val));
-              else
-                nb.err(`Update linked entry field mapping for type ${linked_type}`, line());
-            }
-          }
-          else
-            nb.trace(`couldnt validate linked entry field ${linked_field_name} for entry ${link.title}`, line(), {toggle:0});
-        });
-      });
-    }
+  }
+  else if (allow_udn && (type === UD || type === null))
+    return true;
+  else 
+    return nb.trace(`Variable ${variable} does not exist`, line(), false);
+}
+
+// *−−−⊣ json ⊢−−− // <#69D204>
+function json(input)
+{
+  try
+  {
+    if (input instanceof Set) 
+      return JSON.stringify([...input]);
     else
-      nb.err(`update Lib.mapField for type ${type}`, line());
-  
-    if (unique)
-      return [...new Set(full.filter(fl => !Type.isUDN(fl)))];
-    else
-      return full;
+      return JSON.stringify(input);
+  }
+  catch (error)
+  {
+    return nb.err("JSON error", line(), "", error);
   }
 }
 
-let ents = Lib.entries(libr);
+// note ────￫ Str <#C678FF>
+let Str = {
+  
+  // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
+  join(delim)
+  {
+    let args = Array.prototype.slice.call(arguments, 1); 
+    return args.join(delim);
+  },
+  // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
+  isEmpty(input)
+  {
+    if (validate(input) && typeof input === "string")
+      return !(/\S/.test(input))
+    else 
+      return nb.err(`invalid input ${input}`, line(), false);
+  },
+  // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
+  stripHTML(content)
+  {
+    return content.replace(/<[^>]*>?/gm, '').trim();
+  }
+}
