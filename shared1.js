@@ -674,17 +674,18 @@ let Ent = {
     let diff = this.field.get(diff_field, entry);
     let old_name = this.field.get(name_field, entry);
     let n;
-  
+
+    main = f.join(main, main_delim);
+    diff = f.join(diff, main_delim);
+
     // parse main
     if (validate(main))
-      main = f.join(main, main_delim);
     else
     {
       nb.trace(`invalid main field "${main}"`, line(), {toggle: 0});
       
     // parse diff
     if (validate(diff))
-      diff = f.join(diff, main_delim);
     else
       nb.err(`invalid diff field "${diff}"`, line());
 
