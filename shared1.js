@@ -590,6 +590,7 @@ let Ent = {
       return validate(full) && full.join(delim);
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
+    // 
     valIsUnique(value, field_name, entry, library)
     {
       field_name = dp(field_name, "name");
