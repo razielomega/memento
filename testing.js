@@ -613,7 +613,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   // check if main already exists as a name
   if (validate(main))
   {
-    if (f.field.valIsUnique(main))
+    if (f.valIsUnique(main))
       n = main;
     else 
       if (validate(diff))
