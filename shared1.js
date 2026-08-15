@@ -688,7 +688,8 @@ let Ent = {
       if (type === "linked entries")
         main = f.join(Ent.link.names(main), delim);
       else if (Type.isArray(type))
-        main = main
+        main = main.join(delim);
+      else if (!Type.isPrimitive(type))
 
 
         
