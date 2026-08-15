@@ -682,7 +682,8 @@ let Ent = {
         if (this.field.valIsUnique(main)) return main;
         else return [main, delims[0], diff, delims[1]].filter(Boolean).join("");
       };
-      
+
+      // process main
       if (Type.isPrimitive(type))
       {
         let diff_type = TypeMD.value(diff);
