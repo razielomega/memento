@@ -464,14 +464,14 @@ let Ent = {
   default: {
     set(field_name, value)
     {
-          try
-    {
-      entry.set(field_name, value);
-    }
-    catch (error)
-    {
-      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
-    }
+      try
+      {
+        entry.set(field_name, value);
+      }
+      catch (error)
+      {
+        nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+      }
     }
   },
   // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
