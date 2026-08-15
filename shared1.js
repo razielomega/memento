@@ -690,6 +690,7 @@ let Ent = {
       else if (Type.isArray(type))
         main = main.join(delim);
       else if (!Type.isPrimitive(type))
+        nb.err(`update `)
 
 
         
