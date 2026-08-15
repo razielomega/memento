@@ -660,7 +660,7 @@ let Ent = {
   {
     let params = pna(args, ["entry", "main_delim", "diff_delims"]);
     let entry = da(params, "entry", ent);
-    let diff_diff_delims = da(params, "diff_delims", [" (", ")"]);
+    let diff_delims = da(params, "diff_delims", [" (", ")"]);
   
     if (delims.length !== 2)
       if (delims.length === 1)
