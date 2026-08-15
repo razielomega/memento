@@ -464,7 +464,7 @@ let Ent = {
   default: {
     set(field_name, value)
     {
-      this.set(field_name, value, )
+      this.set(field_name, value, defaults);
     }
   },
   // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
