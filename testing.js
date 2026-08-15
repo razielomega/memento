@@ -609,9 +609,9 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     else
       diff_delims = nb.err("invalid delims", line(), ["", ""]);
   
-  let main = this.field.get(main_field, entry);
-  let diff = this.field.get(diff_field, entry);
-  let old_name = this.field.get(name_field, entry);
+  let main = f.field.get(main_field, entry);
+  let diff = f.field.get(diff_field, entry);
+  let old_name = f.field.get(name_field, entry);
   let n;
 
   main = f.join(main, main_delim);
@@ -620,7 +620,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   // check if main already exists as a name
   if (validate(main))
   {
-    if (this.field.valIsUnique(main))
+    if (f.field.valIsUnique(main))
       n = main;
     else
     {
