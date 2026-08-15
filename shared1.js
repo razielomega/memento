@@ -679,6 +679,7 @@ let Ent = {
       main = f.join(main, main_delim);
     else
       nb.err(`invalid main field "${main}"`, line());
+    
     if (this.field.valIsUnique(main))
       n = main;
     else
