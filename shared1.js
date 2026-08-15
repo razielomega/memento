@@ -3,7 +3,11 @@
 
 // version 1
 
-
+// *−−−⊣  test ⊢−−− // <#69D204>
+function test ()
+{
+  
+}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
