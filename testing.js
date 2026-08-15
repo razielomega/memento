@@ -473,13 +473,6 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  // *────￫ Ent.def.set <#69D204>
-  def: {
-    set(field_name, value)
-    {
-      this.set(field_name, value, defaults);
-    }
-  },
   // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
   field: {
     // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
