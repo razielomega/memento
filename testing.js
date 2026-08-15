@@ -628,10 +628,10 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         n = main + diff_delims[0] + diff + diff_delims[1];          
     }
   }
- /* else
+  else
   {
     if (validate(diff))
       n = 
     else nb.err(`Invalid main and diff`, line());
-  }*/
+  }
 }
