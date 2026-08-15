@@ -690,7 +690,7 @@ let Ent = {
       else if (Type.isArray(type))
         main = main.join(delim);
       else if (!Type.isPrimitive(type))
-        nb.err(`update Ent.`)
+        nb.err(`update differentiateNames for type "${type}"`, line());
 
 
         
@@ -707,7 +707,6 @@ let Ent = {
            nb.err(`update differentiateNames for diff_type "${diff_type}"`, line());
       }
       else
-        nb.err(`update differentiateNames for type "${type}"`, line());
     }
     else
       nb.err(`invalid main field "${main}"`, line());
