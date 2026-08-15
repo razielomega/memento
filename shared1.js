@@ -583,7 +583,10 @@ let Ent = {
           fld.forEach(fd => full.push(fd.name))
         else if (Type.isArray(type))
           fld.forEach(fd => full.push(fd));
+        else
+          nb.err(`update Ent.field.join for type ${type}`)
       }
+      
       return validate(full) && full.join(delim);
     },
     valIsUnique(value, field_name, entry, library)
