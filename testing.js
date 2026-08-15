@@ -296,3 +296,32 @@ let Str = {
     return content.replace(/<[^>]*>?/gm, '').trim();
   }
 }
+
+// note ────￫ Type <#C678FF>
+let Type = {
+  // *−−−⊣ Type.get ⊢−−− // <#69D204>
+  // Source : https://stackoverflow.com/a/28475765
+  get(input)
+  {
+    return {}.toString
+      .call(input)
+      .split(' ')[1]
+      .split("]")[0]//.slice(0, 1)
+      .toLowerCase();
+  },
+  // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
+  isPrimitive(type)
+  {
+    return PRIMITIVE_TYPES.has(type);
+  },
+  // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
+  isUDN(type)
+  {
+    return UDN_TYPES.has(type);
+  },  
+  // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
+  isArray(type)
+  {
+  	return ARRAY_TYPES.has(type);
+  }
+};
