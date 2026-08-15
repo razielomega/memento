@@ -602,13 +602,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
   let generic_name = da(params, "generic_name", "generic");
 
-  // parse diff_delims
-  if (diff_delims.length !== 2)
-    if (diff_delims.length === 1)
-      diff_delims.push("");
-    else
-      diff_delims = nb.err("invalid delims", line(), ["", ""]);
-  
   let main = f.field.get(main_field, entry);
   let diff = f.field.get(diff_field, entry);
   let old_name = f.field.get(name_field, entry);
