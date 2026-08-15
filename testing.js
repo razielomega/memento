@@ -630,6 +630,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   }
   else
   {
-    n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]]
+    n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean)
   }
 }
