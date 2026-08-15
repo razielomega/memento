@@ -615,11 +615,10 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   {
     if (f.field.valIsUnique(main))
       n = main;
+    else if (validate(diff))
+      n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
     else
-    {
-      if (validate(diff))
-        n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
-    }
+      nb.err(``)
   }
   else
   {
