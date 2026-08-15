@@ -690,11 +690,11 @@ let Ent = {
       {
         if (validate(diff))
           n = main + diff_delims[0] + diff + diff_delims[1];          
-        else nb.err(`Invalid main and diff`, line());
       }
     }
     else
-      if 
+      if (validate(diff))
+        n = 
   }
 };
 let {f: f} = Ent;
