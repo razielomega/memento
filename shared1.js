@@ -658,9 +658,9 @@ let Ent = {
   // called on a specific entry
   differentiateNames(main_field, diff_field, name_field, ...args)
   {
-    let params = pna(args, ["entry", "main_delim", "delims"]);
+    let params = pna(args, ["entry", "main_delim", "diff_delims"]);
     let entry = da(params, "entry", ent);
-    let delims = da(params, "delims", [" (", ")"]);
+    let diff_diff_delims = da(params, "diff_delims", [" (", ")"]);
   
     if (delims.length !== 2)
       if (delims.length === 1)
