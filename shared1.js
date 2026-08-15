@@ -3,7 +3,6 @@
 
 // version 1
 
-ife
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
