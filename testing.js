@@ -592,7 +592,7 @@ let Ent = {
   setDefaultName(name_field)
   {
     name_field = dp(name_field, "name");
-    let n = `${last}`
+    let n = `${last.name}${}`
     try
     {
       entry.set(name_field, value);
