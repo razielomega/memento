@@ -604,26 +604,13 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
 
   let main = f.get(main_field, entry);
   let diff = f.get(diff_field, entry);
-  let old_name = f.get(name_field, entry);
+  let old_n = f.get(name_field, entry);
   let n;
 
   main = f.join(main, main_delim);
   diff = f.join(diff, main_delim);
-  
-  // check if main already exists as a name
-  if (validate(main))
-  {
-    if (f.valIsUnique(main))
-      n = main;
-    else
-    {
-      // find new name n
-      if (validate(diff))
-        n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
-      else
-        nb.err(`Main name ${main} is not unique, but it has no valid diff value (${diff}`, line());
 
-       // if new name doesn't match old, find names with old parameters and reparse
+  // if new name doesn't match old, find names with old parameters and reparse
   if (n !== old_n)
   {
     let old_ps = old_n.split(" (")[0];
