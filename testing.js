@@ -585,7 +585,7 @@ let Ent = {
     {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
-  }
+  },
 };
 //let {field: f} = Ent;
 let f = Ent.field;
