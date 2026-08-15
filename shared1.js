@@ -656,6 +656,7 @@ let Ent = {
   // ?−−−⊣ differentiateNames ⊢−−− // <#4695E4>
   // include desired spacing in delims
   // called on a specific entry
+  // use already joined 
   differentiateNames(main_field, diff_field, name_field, ...args)
   {
     let params = pna(args, ["entry", "main_delim", "delims"]);
