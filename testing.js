@@ -456,3 +456,180 @@ let TypeMD = {
       return nb.err(`Length error for subtypes ("${sts}" length "${sts.length}"`, line());
   }
 };
+
+// note ────￫ Ent <#C678FF>
+let Ent = {
+  // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
+  field: {
+    // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
+    get(field_name, entry, library)
+    {
+      entry = dp(entry, ent);
+      library = dp(library, libr);
+      
+      try
+      {
+        let fld = entry.field(field_name);
+    
+        if (Type.get(fld) === "scriptablelist")
+          if (TypeMD.field(field_name, library) === "linked entries")
+            return fld;
+          else return Array.from(fld);
+        else return fld;
+      }
+      catch(error)
+      {
+        return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
+      }
+    },
+    // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
+    join(fld, delim)
+    {
+      delim = dp(delim, " | ");
+
+      let full = [];
+
+      if (validate(fld))
+      {
+        let type = TypeMD.value(fld);
+  
+        if (type === "string")
+          full.push(fld)
+        else if (type === "linked entries")
+          fld.forEach(fd => full.push(fd.name))
+        else if (Type.isArray(type))
+          fld.forEach(fd => full.push(fd));
+        else
+          nb.err(`update Ent.field.join for type ${type}`, line());
+      }
+      
+      return validate(full) && full.join(delim);
+    },
+    // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
+    // 
+    valIsUnique(value, field_name, entry, library, allow_udn)
+    {
+      field_name = dp(field_name, "name");
+      entry = dp(entry, ent);
+      library = dp(library, libr);
+      allow_udn = dp(allow_udn, false);
+      
+    
+      // search library for entries with matching term
+      // filter out query entry by id
+      // filter in only the entry where the desired field value is identical
+      let match = validate(value) && library.find(value).filter(m => 
+        m.id !== entry.id && this.field.get(field_name, m) === value);
+    
+      return validate(match) ? true : false;
+    }
+  },
+  // *−−−⊣ Ent.link ⊢−−− // <#69D204>
+  link: {
+    // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
+    names(lf)
+    {
+      return validate(lf) && lf.map(l => l.name);
+    },
+    // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
+    // get a linked entry list's subfield
+    sub(lf_name, sf_name, entry)
+    {
+      entry = dp(entry, ent);
+      
+      let lf = this.field.get(lf_name, entry);
+    
+      if (validate(lf))
+        return lf.map(sub => this.field.get(sf_name, sub));
+      else
+        return nb.err(`invalid linked field ${lf_name}`, line());
+    },
+    // *−−−⊣ Ent.link.attr ⊢−−− // <#69D204>
+    // get attrs of a linked entry
+    attr(linked_ent, attr_name)
+    {
+      try
+      {
+        return linked_ent.attr(attr_name);
+      }
+      catch(error)
+      {
+        nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), {error:error});
+      }
+    }
+  },
+  // *−−−⊣ Ent.set ⊢−−− // <#69D204>
+  set(field_name, value, entry)
+  {
+    entry = dp(entry, ent);
+    
+    try
+    {
+      entry.set(field_name, value);
+    }
+    catch (error)
+    {
+      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+    }
+  },
+  // *−−−⊣ differentiateNames ⊢−−− // <#69D204>
+  // include desired spacing in delims
+  // called on a specific entry
+  differentiateNames(main_field, diff_field, name_field, ...args)
+  {
+    let params = pna(args, ["entry", "main_delim", "diff_delims", "generic_name"]);
+    let entry = da(params, "entry", ent);
+    let main_delim = da(params, "main_delim", " | ");
+    let diff_delims = da(params, "diff_delims", [" (", ")"]);
+    let diff_only_delims = da(params, "diff_only_delims", )
+    let generic_name = da(params, "generic_name", "generic");
+
+    // parse diff_delims
+    if (diff_delims.length !== 2)
+      if (diff_delims.length === 1)
+        diff_delims.push("");
+      else
+        diff_delims = nb.err("invalid delims", line(), ["", ""]);
+    
+    let main = this.field.get(main_field, entry);
+    let diff = this.field.get(diff_field, entry);
+    let old_name = this.field.get(name_field, entry);
+    let n;
+
+    main = f.join(main, main_delim);
+    diff = f.join(diff, main_delim);
+    
+    // check if main already exists as a name
+    if (validate(main))
+    {
+      if (this.field.valIsUnique(main))
+        n = main;
+      else
+      {
+        if (validate(diff))
+          n = main + diff_delims[0] + diff + diff_delims[1];          
+      }
+    }
+   /* else
+    {
+      if (validate(diff))
+        n = 
+      else nb.err(`Invalid main and diff`, line());
+    }*/
+  }
+};
+let {f: f} = Ent;
+
+// *−−−⊣ readFile ⊢−−− // <#69D204>
+function readFile(file_name)
+{
+  try 
+  {
+    let f = file(file_name);
+    return f.readAll();
+  } 
+  catch (error) 
+  {
+    return nb.err(`error: failed to read file ${f}`, line(), "", error);
+  }
+}
