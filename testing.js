@@ -389,9 +389,9 @@ let Lib = {
     }
     catch(error)
     {
-      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), [], error);
+      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), error);
     }
-  },)
+  }
 }
 
 let ents = Lib.entries();
