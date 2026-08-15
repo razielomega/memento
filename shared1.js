@@ -684,7 +684,13 @@ let Ent = {
       };
 
       // process main
-      if (type))
+      if (type === "linked entries")
+      {
+        
+      }
+
+
+        
       {
         let diff_type = TypeMD.value(diff);
   
