@@ -682,8 +682,9 @@ let Ent = {
     diff = f.join(diff, main_delim);
     
     // check if main already exists as a name
-    if (this.field.valIsUnique(main))
-      n = main;
+    if (validate(main))
+      if (this.field.valIsUnique(main))
+        n = main;
     else
     {
       if (validate(diff))  
