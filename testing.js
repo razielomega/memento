@@ -379,7 +379,19 @@ let Lib = {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
   },
-  lastEntry
+  lastEntry(library) 
+  {
+    library = dp(library, libr);
+    
+    try
+    {
+      return library.entries();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
+    }
+  },)
 }
 
 let ents = Lib.entries();
