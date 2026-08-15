@@ -632,6 +632,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   {
     if (validate(diff))
       if (validate(generic_name)) 
+        n = 
     else nb.err(`Invalid main and diff`, line());
   }
 }
