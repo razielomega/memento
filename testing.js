@@ -377,12 +377,7 @@ let Lib = {
     {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
-  },
-  // *−−−⊣ ᚐ᚜ mapField ⊢−−− // <#69D204>
-  /**
-   * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
-   */
-  
+  }
 }
 
 let ents = Lib.entries(libr);
