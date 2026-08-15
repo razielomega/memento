@@ -615,10 +615,12 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   {
     if (f.field.valIsUnique(main))
       n = main;
-    else if (validate(diff))
-      n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
     else
-      nb.err(`Main name ${main} is not unique, but it has no valid diff value (${diff}`, line());
+    {
+      if (validate(diff))
+        n = [main, diff_delims[0], diff, diff_delims[1]].filter(Boolean).join();        
+      else
+        nb.err(`Main name ${main} is not unique, but it has no valid diff value (${diff}`, line());
   }
   else
   {
