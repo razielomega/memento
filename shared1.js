@@ -684,10 +684,14 @@ let Ent = {
     if (this.field.valIsUnique(main))
       n = main;
     else
+    {
       if (validate(diff))
         diff = f.join(diff, main_delim);
       else
-        nb.err(`invalid diff field "${diff}"`, line())
+        nb.err(`invalid diff field "${diff}"`, line());
+
+      
+    }
   }
 };
 let {f: f} = Ent;
