@@ -216,6 +216,35 @@ function getLineNumber()
 // *────￫ line // <#69D204>
 let line = getLineNumber; 
 
+// note ────￫ Type <#C678FF>
+let Type = {
+  // *−−−⊣ Type.get ⊢−−− // <#69D204>
+  // Source : https://stackoverflow.com/a/28475765
+  get(input)
+  {
+    return {}.toString
+      .call(input)
+      .split(' ')[1]
+      .split("]")[0]//.slice(0, 1)
+      .toLowerCase();
+  },
+  // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
+  isPrimitive(type)
+  {
+    return PRIMITIVE_TYPES.has(type);
+  },
+  // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
+  isUDN(type)
+  {
+    return UDN_TYPES.has(type);
+  },  
+  // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
+  isArray(type)
+  {
+  	return ARRAY_TYPES.has(type);
+  }
+};
+
 // *−−−⊣ validate ⊢−−− // <#69D204>
 function validate(variable, ...args)
 {
@@ -231,7 +260,7 @@ function validate(variable, ...args)
     let compare = (test) => 
     {
       if (test > req_len) return true 
-      else return nb.trace(`variable "${variable}" exists but doesnt pass requir3d length`);
+      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
     }
     
     switch (true) 
@@ -297,35 +326,6 @@ let Str = {
   }
 }
 
-// note ────￫ Type <#C678FF>
-let Type = {
-  // *−−−⊣ Type.get ⊢−−− // <#69D204>
-  // Source : https://stackoverflow.com/a/28475765
-  get(input)
-  {
-    return {}.toString
-      .call(input)
-      .split(' ')[1]
-      .split("]")[0]//.slice(0, 1)
-      .toLowerCase();
-  },
-  // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
-  isPrimitive(type)
-  {
-    return PRIMITIVE_TYPES.has(type);
-  },
-  // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
-  isUDN(type)
-  {
-    return UDN_TYPES.has(type);
-  },  
-  // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
-  isArray(type)
-  {
-  	return ARRAY_TYPES.has(type);
-  }
-};
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
@@ -367,6 +367,8 @@ let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
   entries(library) 
   {
+    library = dp(library, libr);
+    
     try
     {
       return library.entries();
@@ -375,96 +377,10 @@ let Lib = {
     {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
-  },
-  // *−−−⊣ ᚐ᚜ mapField ⊢−−− // <#69D204>
-  /**
-   * @param {boolean} group - if the field is an array, this toggles whether to treat the array as one item when evaluating uniques
-   */
-  mapField(field_name, ...args)
-  {
-    // get defaults
-    let params = pna(args, ["library", "unique", "group", "linked_field_name", "exclude"]);
-    let library = da(params, "library", libr);
-    let unique = da(params, "unique", false);
-    let group = da(params, "group", false);
-    let linked_field_name = da(params, "linked_field_name", "name");
-    let exclude = da(params, "exclude", "");
-    
-    let es = Lib.ents(library);
-    let type = TypeMD.field(field_name, library);
-    let fes = [];
-    let full = [];
-  
-    // exclude an entry from the entries array
-    if (exclude !== "")
-      fes = es.filter(e => e.id !== exclude);
-    else
-      fes = es;
-  
-    // map entries based on field type
-    // primitive
-    if (Type.isPrimitive(type))
-      full = fes.map(fe => f.get(field_name, fe));
-    // arrays
-    else if (Type.isArray(type))
-    {
-      if (group)
-        full = fes.map(fe => json(fe => f.get(field_name, fe)));
-      else
-      {
-        fes.forEach(fe =>
-        {
-          // get desired array field value
-          let array = f.get(field_name, fe);
-  
-          // push each individual value to full
-          if (validate(array))
-            array.forEach(a => validate(a) && full.push(a));
-        });
-      } 
-    }
-    else if (type === "linked entries")
-    {
-      fes.forEach(fe => 
-      {
-        let linked = f.get(field_name, fe);
-  
-        linked.forEach(link =>
-        {
-          let linked_val = f.get(linked_field_name, link);
-          
-          if (validate(linked_val))
-          {
-            let linked_type = Type.get(linked_val);
-          
-            if (group)
-              full.push(json(linked_val));
-            else
-            {
-              if (Type.isPrimitive(linked_type))
-                full.push(linked_val);
-              else if (Type.isArray(linked_type))
-                linked_val.forEach(val => validate(val) && full.push(val));
-              else
-                nb.err(`Update linked entry field mapping for type ${linked_type}`, line());
-            }
-          }
-          else
-            nb.trace(`couldnt validate linked entry field ${linked_field_name} for entry ${link.title}`, line(), {toggle:0});
-        });
-      });
-    }
-    else
-      nb.err(`update Lib.mapField for type ${type}`, line());
-  
-    if (unique)
-      return [...new Set(full.filter(fl => !Type.isUDN(fl)))];
-    else
-      return full;
   }
 }
 
-let ents = Lib.entries(libr);
+let ents = Lib.entries();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
@@ -655,54 +571,10 @@ let Ent = {
     {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
-  },
-  // *−−−⊣ differentiateNames ⊢−−− // <#69D204>
-  // include desired spacing in delims
-  // called on a specific entry
-  differentiateNames(main_field, diff_field, name_field, ...args)
-  {
-    let params = pna(args, ["entry", "main_delim", "diff_delims", "generic_name"]);
-    let entry = da(params, "entry", ent);
-    let main_delim = da(params, "main_delim", " | ");
-    let diff_delims = da(params, "diff_delims", [" (", ")"]);
-    let diff_only_delims = da(params, "diff_only_delims", )
-    let generic_name = da(params, "generic_name", "generic");
-
-    // parse diff_delims
-    if (diff_delims.length !== 2)
-      if (diff_delims.length === 1)
-        diff_delims.push("");
-      else
-        diff_delims = nb.err("invalid delims", line(), ["", ""]);
-    
-    let main = this.field.get(main_field, entry);
-    let diff = this.field.get(diff_field, entry);
-    let old_name = this.field.get(name_field, entry);
-    let n;
-
-    main = f.join(main, main_delim);
-    diff = f.join(diff, main_delim);
-    
-    // check if main already exists as a name
-    if (validate(main))
-    {
-      if (this.field.valIsUnique(main))
-        n = main;
-      else
-      {
-        if (validate(diff))
-          n = main + diff_delims[0] + diff + diff_delims[1];          
-      }
-    }
-   /* else
-    {
-      if (validate(diff))
-        n = 
-      else nb.err(`Invalid main and diff`, line());
-    }*/
   }
 };
-let {f: f} = Ent;
+//let {field: f} = Ent;
+let f = Ent.field;
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
 function readFile(file_name)
