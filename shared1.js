@@ -685,12 +685,13 @@ let Ent = {
     if (validate(main))
       if (this.field.valIsUnique(main))
         n = main;
-    else
-    {
-      if (validate(diff))  
-        
-      else nb.err(`Invalid variable ${diff}`, line());
-    }
+      else
+      {
+        if (validate(diff))  
+          
+        else nb.err(`Invalid variable ${diff}`, line());
+      }
+  
   }
 };
 let {f: f} = Ent;
