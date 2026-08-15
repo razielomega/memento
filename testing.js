@@ -590,7 +590,7 @@ let Ent = {
   {
     try
     {
-      entry.set(field_name, value);
+      entry.set("name", value);
     }
     catch (error)
     {
