@@ -337,7 +337,7 @@ let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
-    let params = pna(args, ["library_name","library_id"]);
+    let params = pna(args, ["library_name", "library_id"]);
     let library_name = da(params, "library_name", null);
     let library_id = da(params, "library_id", null);
 
