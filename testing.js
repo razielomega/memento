@@ -587,20 +587,6 @@ let Ent = {
     {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
-  },
-  // *−−−⊣ Ent.setDefaultName ⊢−−− // <#69D204>
-  setDefaultName(name_field)
-  {
-    name_field = dp(name_field, "name");
-    let n = `${last.name}${ents.count.toString()}`;
-    try
-    {
-      entry.set(name_field, n);
-    }
-    catch (error)
-    {
-      nb.err(`Failed to set default entry name ${name_field} to ${n}`, line(), {error:error});
-    }
   }
 };
 let f = Ent.field;
