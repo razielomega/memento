@@ -599,7 +599,7 @@ let Ent = {
     }
     catch (error)
     {
-      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+      nb.err(`Failed to set default entry name ${field_name} to ${value}`, line(), {error:error});
     }
   }
 };
