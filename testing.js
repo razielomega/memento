@@ -698,7 +698,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
 
     // update current name
     if (validate(diff))
-      n = Arr.join([old_ps, dd0, diff, dd1]);
+      n = Arr.join([main, dd0, diff, dd1]);
     else
       nb.error(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
   }
