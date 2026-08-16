@@ -635,7 +635,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       .filter(match => match.id !== ent.id);
     
     if (old_matches.length === 1)
-      setEntry(old_matches[0], "name", old_ps);
+      Ent.set(old_matches[0], "name", old_ps);
     else if (old_matches.length > 1)
     {
       let old_duplicates = old_matches
