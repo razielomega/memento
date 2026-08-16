@@ -331,7 +331,8 @@ let  Arr = {
     // *−−−⊣  join ⊢−−− // <#69D204>
     join(array, clean)
     {
-      
+      clean = dp(clean, true);
+      if (clean)
     }
 }
 
