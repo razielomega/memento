@@ -404,7 +404,7 @@ let Lib = {
     {
       return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
     }
-  }
+  },
 }
 
 let ents = Lib.entries();
