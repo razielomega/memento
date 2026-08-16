@@ -603,7 +603,6 @@ let Ent = {
     }
   }
 };
-//let {field: f} = Ent;
 let f = Ent.field;
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
