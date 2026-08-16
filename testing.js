@@ -641,7 +641,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         match.split(" (")[0] === old_ps);
   
     if (validate(old_duplicates) && old_duplicates.length === 1)
-      Ent.set(old_duplicates[0], "name", old_ps);
+      Ent.set("name", old_ps, old_duplicates[0]);
     }
     else
       nb.trace("No duplicate matches", line(), {toggle:0});
