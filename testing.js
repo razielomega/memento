@@ -413,7 +413,8 @@ let Lib = {
     
     try
     {
-      return library.find(query);
+      if (exclude_id)
+        return library.find(query).filter;
     }
     catch(error)
     {
