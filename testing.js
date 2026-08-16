@@ -693,7 +693,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         nb.trace("No duplicates found.", line(), {toggle:0});
       else
         nb.error("Error finding duplicates.", line());
-  
+
+      // update current name
       if (validate(diff))
         n = Arr.join([old_ps, dd0, diff, dd1]);
       else
