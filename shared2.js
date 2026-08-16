@@ -1,7 +1,7 @@
-/* global message, log, entry, lib, libByName, libById, findByKey, findById, file*/
+/* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
-// version 1
+print("version 1.5")
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
@@ -147,10 +147,14 @@ let Params = {
   } 
 }
 // *────￫ pna, pua, da, dp <#69D204>
-let { parseNamedArgs: pna,
+let pna = Params.parseNamedArgs;
+let pua = Params.parseUnnamedArgs;
+let da = Params.getDefaultArg;
+let dp = Params.getDefaultParameter;
+/*let { parseNamedArgs: pna,
       parseUnnamedArgs: pua,
       getDefaultArg: da, 
-      getDefaultParameter: dp } = Params;
+      getDefaultParameter: dp } = Params;*/
 
 // *−−−⊣ print ⊢−−− // <#69D204>
 function print(input) 
@@ -267,6 +271,8 @@ function validate(variable, ...args)
     {
       case NO_LEN_TYPES.has(type):
         return true;
+      case type === "entry":
+        return true;
       case LEN_TYPES.has(type):
         return compare(variable.length);
       case SIZE_TYPES.has(type):
@@ -304,7 +310,6 @@ function json(input)
 
 // note ────￫ Str <#C678FF>
 let Str = {
-  
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
@@ -326,17 +331,30 @@ let Str = {
   }
 }
 
+// note ────￫ Arr <#C678FF>
+let  Arr = {
+  // *−−−⊣  join ⊢−−− // <#69D204>
+  join(array, delim, clean)
+  {
+    delim = dp(delim, "");
+    clean = dp(clean, true);
+    if (clean) return array.filter(Boolean).join(delim);
+    else return array.join(delim);
+  }
+}
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
 let ent = entry();
+let defaults = entryDefault();
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
-    let params = pna(args, ["library_name","library_id"]);
+    let params = pna(args, ["library_name", "library_id"]);
     let library_name = da(params, "library_name", null);
     let library_id = da(params, "library_id", null);
 
@@ -364,7 +382,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
-  // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
+  // *−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
   entries(library) 
   {
     library = dp(library, libr);
@@ -377,10 +395,44 @@ let Lib = {
     {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
+  },
+  // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
+  lastEntry(library) 
+  {
+    library = dp(library, libr);
+    
+    try
+    {
+      return library.lastEntry();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+    }
+  },
+  // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  find(query, ...args) 
+  {
+    let params = pna(args, ["exclude_id", "library"]);
+    let exclude_id = da(params, "exclude_id", null);
+    let library = da(params, "library", libr);
+    
+    try
+    {
+      let q = library.find(query).filter(Boolean);
+      if (exclude_id)
+        return q.filter(match => match.id !== exclude_id);
+      else return q;
+    }
+    catch(error)
+    {
+      return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
+    }
   }
 }
 
 let ents = Lib.entries();
+let last = Lib.lastEntry();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
@@ -398,12 +450,11 @@ let TypeMD = {
     library = dp(library, libr);
   
     let types = [];
-    let es = libr.ents(library);
   
     // loop thru entries
-    es.forEach(e => 
+    ents.forEach(e => 
     {
-      let v = f.get(field_name, e);
+      let v = e.field(field_name);
       let t = Type.get(v);
 
       // handle arrays 
@@ -571,9 +622,87 @@ let Ent = {
     {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
+  },
+    // *−−−⊣  differentiateNames ⊢−−− // <#69D204>
+    //differentiateNames ⊢−−− // <#69D204>
+    // include desired spacing in delims
+    // called on a specific entry
+     differentiateNames(main_field, diff_field, name_field, ...args)
+    {
+      let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
+      let entry = da(params, "entry", ent);
+      let library = da(params, "library", libr);
+      let main_delim = da(params, "main_delim", " | ");
+      let diff_delims = da(params, "diff_delims", [" (", ")"]);
+      let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
+      let generic_name = da(params, "generic_name", "generic");
+    
+      let main = f.get(main_field, entry);
+      let diff = f.get(diff_field, entry);
+      let old_n = f.get(name_field, entry);
+      let n = main;
+    
+      main = f.join(main, main_delim);
+      diff = f.join(diff, main_delim);
+    
+      let dd0 = diff_delims[0];
+      let dd1 = diff_delims[1];
+      
+      if (validate(main))
+      {
+        // if new name doesn't match old, 
+        if (main !== old_n)
+        {
+          // find names with old parameters 
+          let old_ps = old_n.split(dd0)[0];
+          let old_matches = Lib.find(old_ps, {exclude_id: entry.id});
+          
+          // if exactly one match, rename it
+          let old_duplicates = old_matches
+            .filter(match => match.split(dd0)[0] === old_ps);
+        
+          if (validate(old_duplicates) && old_duplicates.length === 1)
+            Ent.set(main_field, old_ps, old_duplicates[0]);
+        }
+        else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
+    
+        // find current duplicates
+        let matches = Lib.find(n, {exclude_id: entry.id})
+          .filter(match => match.name === n);
+      
+        // update current duplicate name
+        if (matches.length === 1)
+        {
+          let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
+          let dup_n = Arr.join([main, dd0, dup_diff, dd1]);
+      
+          Ent.set(main_field, dup_n, matches[0]);
+        }
+        else if (matches.length > 1)
+          nb.err("Error: multiple duplicates found.", line());
+        else if (matches.length === 0)
+          nb.trace("No duplicates found.", line(), {toggle:0});
+        else
+          nb.error("Error finding duplicates.", line());
+    
+        // update current name
+        if (validate(diff))
+          n = Arr.join([main, dd0, diff, dd1]);
+        else
+          nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
+      }
+      else
+      {
+        if (validate(diff))
+        n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
+      else
+        nb.err(`Both main and diff are invalid.`, line());
+    }
+    // set new name
+    if (validate(n)) Ent.set("name", n);
+  
   }
 };
-//let {field: f} = Ent;
 let f = Ent.field;
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
