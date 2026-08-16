@@ -406,13 +406,13 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  lastEntry(library) 
+  lastEntry(query, library) 
   {
     library = dp(library, libr);
     
     try
     {
-      return library.lastEntry();
+      return library.find();
     }
     catch(error)
     {
