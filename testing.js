@@ -708,8 +708,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
     else
       nb.err(`Both main and diff are invalid.`, line());
-  
   }
   // set new name
-  validate(n) && setEntry(ent, "name", n);
+  validate(n) && Ent.set("name", n);
 }
