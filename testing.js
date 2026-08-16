@@ -678,8 +678,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     
       // find current duplicates
       let matches = Lib.find(n, {exclude_id: entry.id})
-        .filter(match => 
-          match.id !== ent.id && match.name === n);
+        .filter(match => match.name === n);
     
       // update current duplicate name
       if (matches.length === 1)
