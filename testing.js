@@ -645,14 +645,14 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     let dd0 = diff_delims[0];
     let dd1 = diff_delims[1];
     // find names with old parameters 
-    let old_ps = old_n.split(diff_delims[0])[0];
+    let old_ps = old_n.split(dd0)[0];
     let old_matches = libr.find(old_ps)
       .filter(match => match.id !== ent.id);
 
     // if exactly one match, rename it
     let old_duplicates = old_matches
       .filter(match => 
-        match.split(diff_delims[0])[0] === old_ps);
+        match.split(dd0)[0] === old_ps);
   
     if (validate(old_duplicates) && old_duplicates.length === 1)
       Ent.set("name", old_ps, old_duplicates[0]);
@@ -667,7 +667,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     if (matches.length === 1)
     {
       let dup_diff = getField(matches[0], "type");
-      let dup_n = Arr.join([old_ps, diff_delims[0], dup_diff, diff_delims[1]]);
+      let dup_n = Arr.join([old_ps, dd0, dup_diff, diff_delims[1]]);
   
       setEntry(matches[0], "name", dup_n);
   
