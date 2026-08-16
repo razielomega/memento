@@ -679,4 +679,4 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   
   // set new name
   validate(n) && setEntry(ent, "name", n);
-}*/
+}
