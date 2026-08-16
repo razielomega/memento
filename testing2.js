@@ -338,3 +338,93 @@ let  Arr = {
       else return array.join(delim);
     }
 }
+
+// !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+
+let libr = lib();
+let ent = entry();
+let defaults = entryDefault();
+
+// note ────￫ Lib <#C678FF>
+let Lib = {
+  // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
+  get(...args)
+  {
+    let params = pna(args, ["library_name", "library_id"]);
+    let library_name = da(params, "library_name", null);
+    let library_id = da(params, "library_id", null);
+
+    if (validate(library_name)) 
+    {
+      try
+      {
+        return libByName(library_name);
+      }
+      catch (error)
+      {
+        return nb.err(`error accessing library ${library_name}`, line(), {error:error});
+      }
+    }
+    else if (validate(library_id))
+    {
+      try
+      {
+        return libById(library_id);
+      }
+      catch (error)
+      {
+        return nb.err(`error accessing library ${library_id}`, line(), {error:error});
+      }
+    }
+    else return nb.err(`no valid input given for Lib.get`, line())
+  },
+  // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
+  entries(library) 
+  {
+    library = dp(library, libr);
+    
+    try
+    {
+      return library.entries();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
+    }
+  },
+  // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
+  lastEntry(library) 
+  {
+    library = dp(library, libr);
+    
+    try
+    {
+      return library.lastEntry();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+    }
+  },
+  // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  find(query, ...args) 
+  {
+    let params = pna(args, ["exclude_id", "library"]);
+    let exclude_id = da(params, "exclude_id", null);
+    let library = da(params, "library", libr);
+    
+    try
+    {
+      if (exclude_id)
+        return library.find(query).filter(match => match.id !== exclude_id);
+      else return library.find(query);
+    }
+    catch(error)
+    {
+      return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
+    }
+  }
+}
+
+let ents = Lib.entries();
+let last = Lib.lastEntry();
