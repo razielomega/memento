@@ -670,9 +670,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
   
       Ent.set("name", dup_n, matches[0]);
-
-      // update current n
-      n = `${n} (${t})`;
     }
     else if (matches.length > 1)
       nb.err("Error: multiple duplicates found.", line());
