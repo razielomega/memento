@@ -675,30 +675,30 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       if (validate(old_duplicates) && old_duplicates.length === 1)
         Ent.set(main_field, old_ps, old_duplicates[0]);
     }
-      // find current duplicates
-      let matches = Lib.find(n, {exclude_id: entry.id})
-        .filter(match => match.name === n);
-    
-      // update current duplicate name
-      if (matches.length === 1)
-      {
-        let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
-        let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
-    
-        Ent.set(main_field, dup_n, matches[0]);
-      }
-      else if (matches.length > 1)
-        nb.err("Error: multiple duplicates found.", line());
-      else if (matches.length === 0)
-        nb.trace("No duplicates found.", line(), {toggle:0});
-      else
-        nb.error("Error finding duplicates.", line());
+    // find current duplicates
+    let matches = Lib.find(n, {exclude_id: entry.id})
+      .filter(match => match.name === n);
+  
+    // update current duplicate name
+    if (matches.length === 1)
+    {
+      let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
+      let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
+  
+      Ent.set(main_field, dup_n, matches[0]);
+    }
+    else if (matches.length > 1)
+      nb.err("Error: multiple duplicates found.", line());
+    else if (matches.length === 0)
+      nb.trace("No duplicates found.", line(), {toggle:0});
+    else
+      nb.error("Error finding duplicates.", line());
 
-      // update current name
-      if (validate(diff))
-        n = Arr.join([old_ps, dd0, diff, dd1]);
-      else
-        nb.error(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
+    // update current name
+    if (validate(diff))
+      n = Arr.join([old_ps, dd0, diff, dd1]);
+    else
+      nb.error(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
     }
     else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
   }
