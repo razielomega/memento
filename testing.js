@@ -592,7 +592,7 @@ let Ent = {
   setDefaultName(name_field)
   {
     name_field = dp(name_field, "name");
-    let n = `${last.name}${ents.count}`;
+    let n = `${last.name}${ents.count.toString()}`;
     try
     {
       entry.set(name_field, n);
