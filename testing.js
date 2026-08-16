@@ -704,7 +704,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   }
   else
   {
-    if (validate(diff))
+    if (validate(generic) && validate(diff))
       n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
     else
       nb.err(`Both main and diff are invalid.`, line());
