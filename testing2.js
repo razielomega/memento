@@ -245,7 +245,6 @@ let Type = {
   }
 };
 
-
 // *−−−⊣ validate ⊢−−− // <#69D204>
 function validate(variable, ...args)
 {
