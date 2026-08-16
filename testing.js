@@ -643,8 +643,6 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     if (validate(old_duplicates) && old_duplicates.length === 1)
       Ent.set("name", old_ps, old_duplicates[0]);
     }
-  else
-    nb.trace("No old duplicate matches", line(), {toggle:0});
   
     // find current duplicates
     let matches = libr.find(n)
