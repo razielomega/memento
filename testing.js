@@ -664,7 +664,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     // update current duplicate name
     if (matches.length === 1)
     {
-      let dup_t = getField(matches[0], "type");
+      let dup_diff = getField(matches[0], "type");
       let dup_n = `${n} (${dup_t})`;
   
       setEntry(matches[0], "name", dup_n);
