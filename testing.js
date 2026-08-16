@@ -653,6 +653,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   main = f.join(main, main_delim);
   diff = f.join(diff, main_delim);
 
+  if (validate(main))
+  {
     // if new name doesn't match old, 
     if (main !== old_n)
     {
@@ -693,15 +695,15 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   
       n = Arr.join([old_ps, dd0, diff, dd1]);
     }
+  }
   else
   {
     if (validate(diff))
       n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
     else
       nb.err(`Both main and diff are invalid.`, line());
-  }
-
   
+  }
   // set new name
   validate(n) && setEntry(ent, "name", n);
 }
