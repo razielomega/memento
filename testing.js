@@ -329,10 +329,10 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let  Arr = {
     // *−−−⊣  join ⊢−−− // <#69D204>
-    join(array, clean)
+    join(array, delim, clean)
     {
       clean = dp(clean, true);
-      if (clean)
+      if (clean) return array.filter(Boolean).join(delim)
     }
 }
 
