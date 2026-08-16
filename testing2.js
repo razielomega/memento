@@ -415,10 +415,10 @@ let Lib = {
     
     try
     {
-      let q = 
+      let q = library.find(query);
       if (exclude_id)
-        return library.find(query).filter(match => match.id !== exclude_id);
-      else return library.find(query);
+        return q.filter(match => match.id !== exclude_id);
+      else return q;
     }
     catch(error)
     {
