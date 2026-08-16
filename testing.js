@@ -414,7 +414,7 @@ let Lib = {
     try
     {
       if (exclude_id)
-        return library.find(query).filter(match => match.id !== );
+        return library.find(query).filter(match => match.id !== exclude_id);
     }
     catch(error)
     {
