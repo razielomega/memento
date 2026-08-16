@@ -662,7 +662,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       let dd1 = diff_delims[1];
       // find names with old parameters 
       let old_ps = old_n.split(dd0)[0];
-      let old_matches = libr.find(old_ps)
+      let old_matches = Lib.find(old_ps)
         .filter(match => match.id !== ent.id);
   
       // if exactly one match, rename it
