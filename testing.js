@@ -679,9 +679,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     // update current duplicate name
     if (matches.length === 1)
     {
-      let dup_diff = f.get("type", matches[0]);
-      dup_diff = f.join(dup_diff, " | ");
-      
+      let dup_diff = f.join(f.get("type", matches[0]), " | ");      
       let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
   
       Ent.set("name", dup_n, matches[0]);
