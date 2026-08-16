@@ -454,7 +454,7 @@ let TypeMD = {
     // loop thru entries
     ents.forEach(e => 
     {
-      let v = ;
+      let v = e.field(field_name);
       let t = Type.get(v);
 
       // handle arrays 
