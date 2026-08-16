@@ -265,7 +265,7 @@ function validate(variable, ...args)
     
     switch (true) 
     {
-      case NO_LEN_TYPES.has(type):
+      case (NO_LEN_TYPES.has(type) || type === "entry"):
         return true;
       case LEN_TYPES.has(type):
         return compare(variable.length);
