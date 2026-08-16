@@ -642,6 +642,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   // if new name doesn't match old, 
   if (main !== old_n)
   {
+    let dd0 = diff_delims[0];
+    let dd1 = diff_delims[1];
     // find names with old parameters 
     let old_ps = old_n.split(diff_delims[0])[0];
     let old_matches = libr.find(old_ps)
