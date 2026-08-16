@@ -306,7 +306,6 @@ function json(input)
 
 // note ────￫ Str <#C678FF>
 let Str = {
-  
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
