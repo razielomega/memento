@@ -517,7 +517,7 @@ let Ent = {
       try
       {
         let fld = entry.field(field_name);
-    
+    print()
         if (Type.get(fld) === "scriptablelist")
           if (TypeMD.field(field_name, library) === "linked entries")
             return fld;
