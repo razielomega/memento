@@ -262,7 +262,7 @@ function validate(variable, ...args)
       if (test > req_len) return true 
       else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
     }
-    print(type);
+    
     switch (true) 
     {
       case NO_LEN_TYPES.has(type):
