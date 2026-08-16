@@ -391,7 +391,7 @@ let Lib = {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
   },
-  // *−−−⊣ lastEntry ⊢−−− // <#69D204>
+  // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   lastEntry(library) 
   {
     library = dp(library, libr);
