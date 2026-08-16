@@ -333,7 +333,8 @@ let  Arr = {
     {
       delim = dp(delim, "");
       clean = dp(clean, true);
-      if (clean) return array.filter(Boolean).join(delim)
+      if (clean) return array.filter(Boolean).join(delim);
+      else return array.join(delim)
     }
 }
 
