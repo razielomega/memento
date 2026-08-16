@@ -244,3 +244,97 @@ let Type = {
   	return ARRAY_TYPES.has(type);
   }
 };
+
+
+// *−−−⊣ validate ⊢−−− // <#69D204>
+function validate(variable, ...args)
+{
+  // set default arguments
+  let params = pna(args, ["req_len", "allow_udn"]);
+  let req_len = da(params, "req_len", 0);
+  let allow_udn = da(params, "allow_udn", false);
+  
+  let type = Type.get(variable);
+
+  if (variable) 
+  {
+    let compare = (test) => 
+    {
+      if (test > req_len) return true 
+      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
+    }
+    
+    switch (true) 
+    {
+      case NO_LEN_TYPES.has(type):
+        return true;
+      case LEN_TYPES.has(type):
+        return compare(variable.length);
+      case SIZE_TYPES.has(type):
+        return compare(variable.size);
+      case type === "object":
+        return compare(variable.keys().length);
+      case type === "regex":
+        let source = variable.source.length;
+        return compare(source);
+      default:
+        return nb.err(`Unknown type "${type}."`, line(), false);
+    }
+  }
+  else if (allow_udn && (type === UD || type === null))
+    return true;
+  else 
+    return nb.trace(`Variable ${variable} does not exist`, line(), false);
+}
+
+// *−−−⊣ json ⊢−−− // <#69D204>
+function json(input)
+{
+  try
+  {
+    if (input instanceof Set) 
+      return JSON.stringify([...input]);
+    else
+      return JSON.stringify(input);
+  }
+  catch (error)
+  {
+    return nb.err("JSON error", line(), "", error);
+  }
+}
+
+// note ────￫ Str <#C678FF>
+let Str = {
+  
+  // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
+  join(delim)
+  {
+    let args = Array.prototype.slice.call(arguments, 1); 
+    return args.join(delim);
+  },
+  // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
+  isEmpty(input)
+  {
+    if (validate(input) && typeof input === "string")
+      return !(/\S/.test(input))
+    else 
+      return nb.err(`invalid input ${input}`, line(), false);
+  },
+  // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
+  stripHTML(content)
+  {
+    return content.replace(/<[^>]*>?/gm, '').trim();
+  }
+}
+
+// note ────￫ Arr <#C678FF>
+let  Arr = {
+    // *−−−⊣  join ⊢−−− // <#69D204>
+    join(array, delim, clean)
+    {
+      delim = dp(delim, "");
+      clean = dp(clean, true);
+      if (clean) return array.filter(Boolean).join(delim);
+      else return array.join(delim);
+    }
+}
