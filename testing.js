@@ -326,8 +326,8 @@ let Str = {
   }
 }
 
-// note ────￫ obj_name <#C678FF>
-let  obj_name = {
+// note ────￫ Arr <#C678FF>
+let  Arr = {
   
 }
 
