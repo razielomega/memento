@@ -328,7 +328,11 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-  
+    // *−−−⊣  function_name ⊢−−− // <#69D204>
+    function_name()
+  . {
+      
+    }
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
