@@ -695,7 +695,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     else if (matches.length === 0)
       nb.trace("No duplicates found.", line(), {toggle:0});
     else
-      nb.error("Error finding duplicates.", line());
+      nb.err("Error finding duplicates.", line());
 
     // update current name
     if (validate(diff))
