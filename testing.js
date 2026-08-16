@@ -377,7 +377,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
-  // *−−−⊣ ᚐ᚜ Lib.ents ⊢−−− // <#69D204>
+  // *−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
   entries(library) 
   {
     library = dp(library, libr);
