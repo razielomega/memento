@@ -412,7 +412,7 @@ let Lib = {
     
     try
     {
-      return library.find();
+      return library.find(query);
     }
     catch(error)
     {
