@@ -693,8 +693,10 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       else
         nb.error("Error finding duplicates.", line());
   
-      if (validate(diff)
+      if (validate(diff))
         n = Arr.join([old_ps, dd0, diff, dd1]);
+      else
+        nb.error(``)
     }
   }
   else
