@@ -1,7 +1,7 @@
 /* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
-print("version 1.2")
+print("version 1.3")
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
@@ -523,9 +523,9 @@ let Ent = {
         let fld = entry.field(field_name);
     
         if (Type.get(fld) === "scriptablelist")
-          if (TypeMD.field(field_name, library) === "linked entries")
+        //  if (TypeMD.field(field_name, library) === "linked entries")
             return fld;
-          else return Array.from(fld);
+        //  else return Array.from(fld);
         else return fld;
       }
       catch(error)
