@@ -635,14 +635,10 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     let old_matches = libr.find(old_ps)
       .filter(match => match.id !== ent.id);
 
-    // if exactly
-    if (old_matches.length === 1)
-      Ent.set("name", old_ps, old_matches[0]);
-    else if (old_matches.length > 1)
-    {
-      let old_duplicates = old_matches
-        .filter(match => 
-          match.split(" (")[0] === old_ps);
+    // if exactly one match, rename it
+    let old_duplicates = old_matches
+      .filter(match => 
+        match.split(" (")[0] === old_ps);
   
       if (validate(old_duplicates) && old_duplicates.length === 1)
         setEntry(old_duplicates[0], "name", old_ps);
