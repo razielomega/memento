@@ -416,7 +416,7 @@ let Lib = {
     }
     catch(error)
     {
-      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+      return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
   },
 }
