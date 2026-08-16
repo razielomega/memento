@@ -653,46 +653,46 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   main = f.join(main, main_delim);
   diff = f.join(diff, main_delim);
 
-  // if new name doesn't match old, 
-  if (main !== old_n)
-  {
-    let dd0 = diff_delims[0];
-    let dd1 = diff_delims[1];
-    // find names with old parameters 
-    let old_ps = old_n.split(dd0)[0];
-    let old_matches = libr.find(old_ps)
-      .filter(match => match.id !== ent.id);
-
-    // if exactly one match, rename it
-    let old_duplicates = old_matches
-      .filter(match => 
-        match.split(dd0)[0] === old_ps);
-  
-    if (validate(old_duplicates) && old_duplicates.length === 1)
-      Ent.set("name", old_ps, old_duplicates[0]);
-  
-    // find current duplicates
-    let matches = libr.find(n)
-      .filter(match => 
-        match.id !== ent.id && match.name === n);
-  
-    // update current duplicate name
-    if (matches.length === 1)
+    // if new name doesn't match old, 
+    if (main !== old_n)
     {
-      let dup_diff = f.join(f.get("type", matches[0]), " | ");      
-      let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
+      let dd0 = diff_delims[0];
+      let dd1 = diff_delims[1];
+      // find names with old parameters 
+      let old_ps = old_n.split(dd0)[0];
+      let old_matches = libr.find(old_ps)
+        .filter(match => match.id !== ent.id);
   
-      Ent.set("name", dup_n, matches[0]);
+      // if exactly one match, rename it
+      let old_duplicates = old_matches
+        .filter(match => 
+          match.split(dd0)[0] === old_ps);
+    
+      if (validate(old_duplicates) && old_duplicates.length === 1)
+        Ent.set("name", old_ps, old_duplicates[0]);
+    
+      // find current duplicates
+      let matches = libr.find(n)
+        .filter(match => 
+          match.id !== ent.id && match.name === n);
+    
+      // update current duplicate name
+      if (matches.length === 1)
+      {
+        let dup_diff = f.join(f.get("type", matches[0]), " | ");      
+        let dup_n = Arr.join([old_ps, dd0, dup_diff, dd1]);
+    
+        Ent.set("name", dup_n, matches[0]);
+      }
+      else if (matches.length > 1)
+        nb.err("Error: multiple duplicates found.", line());
+      else if (matches.length === 0)
+        nb.trace("No duplicates found.", line(), {toggle:0});
+      else
+        nb.error("Error finding duplicates.", line());
+  
+      n = Arr.join([old_ps, dd0, diff, dd1]);
     }
-    else if (matches.length > 1)
-      nb.err("Error: multiple duplicates found.", line());
-    else if (matches.length === 0)
-      nb.trace("No duplicates found.", line(), {toggle:0});
-    else
-      nb.error("Error finding duplicates.", line());
-
-    n = Arr.join([old_ps, dd0, diff, dd1]);
-  }
   else
   {
     if (validate(diff))
