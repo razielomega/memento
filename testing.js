@@ -329,8 +329,8 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let  Arr = {
     // *−−−⊣  join ⊢−−− // <#69D204>
-    join()
-  . {
+    join(array, clean)
+    {
       
     }
 }
