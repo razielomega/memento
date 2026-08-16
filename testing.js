@@ -406,7 +406,7 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  lastEntry(query, library) 
+  find(query, library) 
   {
     library = dp(library, libr);
     
