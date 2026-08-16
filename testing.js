@@ -326,6 +326,8 @@ let Str = {
   }
 }
 
+
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
