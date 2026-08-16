@@ -650,7 +650,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     // if exactly one match, rename it
     let old_duplicates = old_matches
       .filter(match => 
-        match.split(" (")[0] === old_ps);
+        match.split(diff_delims[0])[0] === old_ps);
   
     if (validate(old_duplicates) && old_duplicates.length === 1)
       Ent.set("name", old_ps, old_duplicates[0]);
