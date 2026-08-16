@@ -406,8 +406,9 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  find(query, exclude_id, library) 
+  find(query, ...args) 
   {
+    
     exclude_id = dp(exclude_id, null);
     library = dp(library, libr);
     
