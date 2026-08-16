@@ -613,7 +613,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
 {
   let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
   let entry = da(params, "entry", ent);
-  let library = da(params, "libra")
+  let library = da(params, "library")
   let main_delim = da(params, "main_delim", " | ");
   let diff_delims = da(params, "diff_delims", [" (", ")"]);
   let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
