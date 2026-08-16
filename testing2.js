@@ -1,7 +1,7 @@
 /* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
-print("version 1.1")
+print("version 1.2")
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
@@ -147,10 +147,14 @@ let Params = {
   } 
 }
 // *────￫ pna, pua, da, dp <#69D204>
-let { parseNamedArgs: pna,
+let pna = Params.parseNamedArgs;
+let pua = Params.parseUnnamedArgs;
+let da = Params.getDefaultArg;
+let dp = Params.getDefaultParameter;
+/*let { parseNamedArgs: pna,
       parseUnnamedArgs: pua,
       getDefaultArg: da, 
-      getDefaultParameter: dp } = Params;
+      getDefaultParameter: dp } = Params;*/
 
 // *−−−⊣ print ⊢−−− // <#69D204>
 function print(input) 
