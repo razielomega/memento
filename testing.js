@@ -700,6 +700,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       else
         nb.error(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
     }
+    else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
   }
   else
   {
