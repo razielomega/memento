@@ -418,7 +418,7 @@ let Lib = {
     {
       return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
-  },
+  }
 }
 
 let ents = Lib.entries();
