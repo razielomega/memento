@@ -674,7 +674,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
         Ent.set("name", old_ps, old_duplicates[0]);
     
       // find current duplicates
-      let matches = libr.find(n)
+      let matches = Lib.find(n)
         .filter(match => 
           match.id !== ent.id && match.name === n);
     
