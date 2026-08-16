@@ -657,13 +657,14 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
   main = f.join(main, main_delim);
   diff = f.join(diff, main_delim);
 
+  let dd0 = diff_delims[0];
+  let dd1 = diff_delims[1];
+  
   if (validate(main))
   {
     // if new name doesn't match old, 
     if (main !== old_n)
     {
-      let dd0 = diff_delims[0];
-      let dd1 = diff_delims[1];
       // find names with old parameters 
       let old_ps = old_n.split(dd0)[0];
       let old_matches = Lib.find(old_ps, {exclude_id: entry.id});
