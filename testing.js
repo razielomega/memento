@@ -661,7 +661,7 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       .filter(match => 
         match.id !== ent.id && match.name === n);
   
-    // update current duplicate names
+    // update current duplicate name
     if (matches.length === 1)
     {
       let dup_t = getField(matches[0], "type");
