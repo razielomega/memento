@@ -711,5 +711,5 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
       nb.err(`Both main and diff are invalid.`, line());
   }
   // set new name
-  validate(n) && Ent.set("name", n);
+  if (validate(n)) Ent.set("name", n);
 }
