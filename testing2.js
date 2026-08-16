@@ -333,14 +333,14 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-    // *−−−⊣  join ⊢−−− // <#69D204>
-    join(array, delim, clean)
-    {
-      delim = dp(delim, "");
-      clean = dp(clean, true);
-      if (clean) return array.filter(Boolean).join(delim);
-      else return array.join(delim);
-    }
+  // *−−−⊣  join ⊢−−− // <#69D204>
+  join(array, delim, clean)
+  {
+    delim = dp(delim, "");
+    clean = dp(clean, true);
+    if (clean) return array.filter(Boolean).join(delim);
+    else return array.join(delim);
+  }
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
