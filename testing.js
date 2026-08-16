@@ -405,6 +405,20 @@ let Lib = {
       return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
     }
   },
+  // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  lastEntry(library) 
+  {
+    library = dp(library, libr);
+    
+    try
+    {
+      return library.lastEntry();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+    }
+  },
 }
 
 let ents = Lib.entries();
