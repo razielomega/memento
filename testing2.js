@@ -446,10 +446,9 @@ let TypeMD = {
     library = dp(library, libr);
   
     let types = [];
-    let es = libr.ents(library);
   
     // loop thru entries
-    es.forEach(e => 
+    ents.forEach(e => 
     {
       let v = f.get(field_name, e);
       let t = Type.get(v);
