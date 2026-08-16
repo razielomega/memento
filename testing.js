@@ -410,7 +410,7 @@ let Lib = {
   {
     let params = pna(args, ["exclude_id", "library"]);
     let exclude_id = da(params, "exclude_id", null);
-    let library = da(parans, "library", libr);
+    let library = da(params, "library", libr);
     
     try
     {
