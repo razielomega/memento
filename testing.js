@@ -634,7 +634,8 @@ function differentiateNames(main_field, diff_field, name_field, ...args)
     let old_ps = old_n.split(" (")[0];
     let old_matches = libr.find(old_ps)
       .filter(match => match.id !== ent.id);
-    
+
+    // if exactly
     if (old_matches.length === 1)
       Ent.set("name", old_ps, old_matches[0]);
     else if (old_matches.length > 1)
