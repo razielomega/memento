@@ -231,6 +231,7 @@ let Type = {
   // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive(type)
   {
+    if ()
     return PRIMITIVE_TYPES.has(type);
   },
   // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
