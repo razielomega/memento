@@ -326,7 +326,10 @@ let Str = {
   }
 }
 
-
+// note ────￫ obj_name <#C678FF>
+let  obj_name = {
+  
+}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
