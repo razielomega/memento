@@ -3,13 +3,6 @@
 
 if (show_version) print("version 1.5");
 
-
-// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
-
-let UD = void 0;
-
-
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 // note ────￫ nb <#C678FF>
