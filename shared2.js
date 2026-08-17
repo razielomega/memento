@@ -1,7 +1,6 @@
 /* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
-let show_version = false;
 if (show_version) print("version 1.5");
 
 
