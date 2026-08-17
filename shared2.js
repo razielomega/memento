@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 
 let show_version = false;
-show_version && print("version 1.5");
+if (show_version) print("version 1.5");
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
