@@ -1,4 +1,4 @@
-/* global show_version, UD, ARRAY_TYPES, PRIMITIVE_TYPES, MD_TYPES, NO_LEN_TYPES, LEN_TYPES, SIZE_TYPES, UDN_TYPES, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global show_version, undefined, ARRAY_TYPES, PRIMITIVE_TYPES, MD_TYPES, NO_LEN_TYPES, LEN_TYPES, SIZE_TYPES, UDN_TYPES, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
 //if (show_version) print("version 1.5");
@@ -13,7 +13,7 @@ let nb = {
   err(msg, lineno, ...args)
   {
     let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", UD);
+    let return_val = da(params, "return_val", undefined);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 1);
     
@@ -24,7 +24,7 @@ let nb = {
   trace(msg, lineno, ...args)
   {
     let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", UD);
+    let return_val = da(params, "return_val", undefined);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 0);
     
@@ -91,10 +91,10 @@ let Params = {
       
       if (i < args_array.length)
         result[name] = args_array[i];
-      else if (has_options_obj && last_arg[name] !== UD) 
+      else if (has_options_obj && last_arg[name] !== undefined) 
         result[name] = last_arg[name];
       else
-        result[name] = UD;
+        result[name] = undefined;
     }
     return result;
   },
@@ -121,13 +121,13 @@ let Params = {
   // *−−−⊣ getDefaultArg ⊢−−− // <#69D204>
   getDefaultArg(params, param, default_val) 
   {
-  	if (params[param] !== UD) return params[param];
+  	if (params[param] !== undefined) return params[param];
     else return default_val;
   },
   // *−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
   getDefaultParameter(variable, default_val) // <#69D204>
   {
-    if (variable === UD) return default_val; 
+    if (variable === undefined) return default_val; 
     else return variable;
   } 
 }
@@ -271,7 +271,7 @@ function validate(variable, ...args)
         return nb.err(`Unknown type "${type}."`, line(), false);
     }
   }
-  else if (allow_udn && (type === UD || type === null))
+  else if (allow_udn && (type === undefined || type === null))
     return true;
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
@@ -458,7 +458,7 @@ let TypeMD = {
       else
         return nb.err(`uhoh TypeMD.field has multiple types ${json(unique_types)}`, line(), types.join());
     else if (ut_len === 0)
-      return UD;
+      return undefined;
     else
       return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
   },
