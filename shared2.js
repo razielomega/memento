@@ -5,7 +5,7 @@ let show_version = false;
 if (show_version) print("version 1.5");
 
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 let UD = void 0;
 
