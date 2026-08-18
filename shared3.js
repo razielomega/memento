@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 
 //if (show_version) 
-print("version 1.6");
+print("version 1.7");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
