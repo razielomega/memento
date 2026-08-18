@@ -320,9 +320,9 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let  Arr = {
   // *−−−⊣  getUnique ⊢−−− // <#69D204>
-  getUnique()
+  getUnique(input)
   {
-    
+    return [...new Set(sub_types.filter(st => validate(st)))];
   },
   // *−−−⊣  join ⊢−−− // <#69D204>
   join(array, delim, clean)
