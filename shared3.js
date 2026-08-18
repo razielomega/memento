@@ -279,8 +279,9 @@ function validate(variable, ...args)
 }
 
 // *−−−⊣ json ⊢−−− // <#69D204>
-function json(input)
+function json(input, indent)
 {
+  indent = dp(indent, 2);
   try
   {
     if (input instanceof Set) 
