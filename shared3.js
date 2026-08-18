@@ -333,7 +333,7 @@ let  Arr = {
 
 let libr = lib();
 let ent = entry();
-let defaults = entryDefault();
+// let defaults = entryDefault();
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
