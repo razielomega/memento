@@ -285,9 +285,9 @@ function json(input, indent)
   try
   {
     if (input instanceof Set) 
-      return JSON.stringify([...input]);
+      return JSON.stringify([...input], indent);
     else
-      return JSON.stringify(input);
+      return JSON.stringify(input, indent);
   }
   catch (error)
   {
