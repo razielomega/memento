@@ -322,7 +322,7 @@ let  Arr = {
   // *−−−⊣  getUnique ⊢−−− // <#69D204>
   getUnique(input)
   {
-    return [...new Set(sub_types.filter(st => validate(st)))];
+    return [...new Set(input)];
   },
   // *−−−⊣  join ⊢−−− // <#69D204>
   join(array, delim, clean)
