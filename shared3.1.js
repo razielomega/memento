@@ -686,13 +686,12 @@ let Ent = {
     else
     {
       if (validate(diff))
-      n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
-    else
-      nb.err(`Both main and diff are invalid.`, line());
-  }
-  // set new name
-  if (validate(n)) Ent.set("name", n);
-  
+        n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
+      else
+        nb.err(`Both main and diff are invalid.`, line());
+    }
+    // set new name
+    if (validate(n)) Ent.set("name", n);
   }
 };
 let f = Ent.field;
