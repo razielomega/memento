@@ -680,7 +680,7 @@ let Ent = {
       // update current name
       if (validate(diff))
         n = Arr.join([main, dd0, diff, dd1]);
-      else
+      else if (matches > 0)
         nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
     }
     else
