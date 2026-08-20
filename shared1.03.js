@@ -657,7 +657,7 @@ let Ent = {
           .filter(match => match.split(dd0)[0] === old_ps);
       
         if (validate(old_duplicates) && old_duplicates.length === 1)
-          Ent.set(main_field, old_ps, old_duplicates[0]);
+          Ent.set(name_field, old_ps, old_duplicates[0]);
       }
       else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
   
@@ -671,7 +671,7 @@ let Ent = {
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
         let dup_n = Arr.join([main, dd0, dup_diff, dd1]);
     
-        Ent.set(main_field, dup_n, matches[0]);
+        Ent.set(name_field, dup_n, matches[0]);
       }
       else if (matches.length > 1)
         nb.err("Error: multiple duplicates found.", line());
