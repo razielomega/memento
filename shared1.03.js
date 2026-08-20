@@ -562,9 +562,9 @@ let Ent = {
       return validate(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
-    subJoin(main, sub, ...args)
+    subJoin(main, sub)
     {
-      let params = pa(args, ["delim"]);
+      
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
