@@ -549,7 +549,7 @@ let Ent = {
         let type = TypeMD.value(fld);
   
         if (type === "string")
-          full.push(fld)
+          full = [fld];
         else if (type === "linked entries")
           fld.forEach(fd => full.push(fd.name))
         else if (Type.isArray(type))
