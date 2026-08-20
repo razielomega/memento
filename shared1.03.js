@@ -682,6 +682,8 @@ let Ent = {
         let dup_n = Arr.join([main, dd0, dup_diff, dd1]);
     
         Ent.set(main_field, dup_n, matches[0]);
+
+        if (validate(diff)) n = Arr.join([main, dd0, diff, dd1]);
       }
       else if (matches.length === 0)
         nb.trace("No duplicates found.", line(), {toggle:0});
