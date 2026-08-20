@@ -564,7 +564,7 @@ let Ent = {
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub, ...args)
     {
-      let params = pa(args, ["param"]);
+      let params = pa(args, ["delim"]);
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
