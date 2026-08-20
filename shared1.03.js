@@ -630,8 +630,7 @@ let Ent = {
     let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
     let generic_name = da(params, "generic_name", "generic");
     
-    if (alt_main) main = main;
-    else main = f.get(main_field, entry);
+    if (!alt_main) main = f.get(main, entry);
     
     let diff = f.get(diff_field, entry);
     let old_n = f.get(name_field, entry);
