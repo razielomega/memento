@@ -579,7 +579,7 @@ let Ent = {
             sub = f.join(sub);
             
             if (val(sub)) n = `${main} (${sub})`;
-            else n = nb.err("Error joining sub.", line(), )
+            else n = nb.err("Error joining sub.", line(), "");
           }
         }
       }
