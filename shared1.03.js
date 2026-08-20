@@ -583,6 +583,8 @@ let Ent = {
           }
           else n = nb.err("Invalid sub.", line(), "");
         }
+        else n = nb.err("Error joining main.", line(), "");
+
       }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
