@@ -687,7 +687,7 @@ let Ent = {
     
         Ent.set(main_field, dup_n, matches[0]);
 
-        // update main
+        // update main name
         if (validate(diff)) 
           n = Arr.join([main, dd0, diff, dd1]);
         else if (matches.length > 0)
