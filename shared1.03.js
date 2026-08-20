@@ -694,7 +694,7 @@ let Ent = {
           nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
       }
       else if (matches.length === 0)
-        n = nb.trace("No duplicates found.", line(), main, {toggle:0});
+        n = nb.trace("No duplicates found.", line(), {return_val:main, toggle:0});
       else if (matches.length > 1)
         nb.err("Error: multiple duplicates found.", line());
       else
