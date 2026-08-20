@@ -197,6 +197,7 @@ function getLineNumber()
                   .replace(".js", "")
                   .replace("(", "«")
                   .replace(")", "»")
+                  .replace("https://raw.githubusercontent.com/razielomega/memento/main/")
                   .trim();
       if (s !== "")
         full.push(`[${line}]`);
