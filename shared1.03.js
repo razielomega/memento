@@ -290,6 +290,8 @@ function validate(variable, ...args)
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
+// *────￫ val <#69D204>
+let val = validate;
 
 // *−−−⊣ json ⊢−−− // <#69D204>
 function json(input, indent)
