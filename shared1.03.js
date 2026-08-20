@@ -703,7 +703,7 @@ let Ent = {
     else
     {
       if (validate(diff))
-        n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
+        n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join("");
       else
         nb.err(`Both main and diff are invalid.`, line());
     }
