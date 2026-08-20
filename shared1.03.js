@@ -1,14 +1,12 @@
 /* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
-//if (show_version) 
 print("version 1.03");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
-let show_version = false;
-
 let UD = void 0;
+let UDN_TYPES = 
 
 let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
