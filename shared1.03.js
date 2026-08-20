@@ -682,7 +682,7 @@ let Ent = {
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
         let dup_n = (validate(dup_diff))
           ? Arr.join([main, dd0, dup_diff, dd1])
-          : 
+          : nb.err("Invalid duplicate diff name", line(), l)
     
         Ent.set(main_field, dup_n, matches[0]);
 
