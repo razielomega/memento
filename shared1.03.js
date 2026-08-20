@@ -622,7 +622,7 @@ let Ent = {
   differentiateNames(main_field, diff_field, name_field, ...args)
   {
     let params = pna(args, ["alt_main", "entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
-    let alt_main = da(params, "alt_main", null);
+    let alt_main = da(params, "alt_main", false);
     let entry = da(params, "entry", ent);
     let library = da(params, "library", libr);
     let main_delim = da(params, "main_delim", " | ");
