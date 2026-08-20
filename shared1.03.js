@@ -559,7 +559,7 @@ let Ent = {
           nb.err(`update Ent.field.join for type ${type}`, line());
       }
       
-      return validate(full) && full.join(delim);
+      return validate(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
