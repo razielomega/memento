@@ -561,6 +561,11 @@ let Ent = {
       
       return validate(full) && full.filter(Boolean).join(delim);
     },
+      // *−−−⊣  function_name ⊢−−− // <#69D204>
+      function_name()
+    . {
+        
+      }
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
     valIsUnique(value, field_name, entry, library, allow_udn)
