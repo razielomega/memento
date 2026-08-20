@@ -23,6 +23,6 @@
   let n = (s && s.length > 0)
     ? (s && s.length > 0)
       ? `${s} (${m})`
-      : m
+      : "Error: missing main"
     : "";
 }
