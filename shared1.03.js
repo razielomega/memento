@@ -1,4 +1,4 @@
-/* global show_version, undefined, ARRAY_TYPES, PRIMITIVE_TYPES, MD_TYPES, NO_LEN_TYPES, LEN_TYPES, SIZE_TYPES, UDN_TYPES, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 
 //if (show_version) 
