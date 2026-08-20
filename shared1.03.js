@@ -675,7 +675,7 @@ let Ent = {
         .find(n, {exclude_id: entry.id})
         .filter(match => match.name === n);
     
-      // update current duplicate name
+      // update current duplicate name && main name
       if (matches.length === 1)
       {
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
