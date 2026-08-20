@@ -24,5 +24,5 @@
     ? (m && m.length > 0)
       ? `${s} (${m})`
       : "Error: missing main"
-    : "";
+    : m;
 }
