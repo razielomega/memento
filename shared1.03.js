@@ -683,10 +683,10 @@ let Ent = {
     
         Ent.set(main_field, dup_n, matches[0]);
       }
-      else if (matches.length > 1)
-        nb.err("Error: multiple duplicates found.", line());
       else if (matches.length === 0)
         nb.trace("No duplicates found.", line(), {toggle:0});
+      else if (matches.length > 1)
+        nb.err("Error: multiple duplicates found.", line());
       else
         nb.error("Error finding duplicates.", line());
   
