@@ -572,11 +572,12 @@ let Ent = {
       {
         main = f.join(main);
       
-        if (val(sub)) 
+        if (val(main))
+        {
+          if (val(sub)) 
         {
           sub = f.join(sub);
 
-          if (val(main)) n = 
         }
       }
     },
