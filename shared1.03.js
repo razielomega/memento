@@ -564,7 +564,7 @@ let Ent = {
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub)
     {
-      
+      main = f.join(main);
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
