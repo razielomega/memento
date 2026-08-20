@@ -619,7 +619,7 @@ let Ent = {
   //differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
-  differentiateNames(main_field, diff_field, name_field, ...args)
+  differentiateNames(main, diff_field, name_field, ...args)
   {
     let params = pna(args, ["alt_main", "entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
     let alt_main = da(params, "alt_main", false);
@@ -629,10 +629,8 @@ let Ent = {
     let diff_delims = da(params, "diff_delims", [" (", ")"]);
     let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
     let generic_name = da(params, "generic_name", "generic");
-
-    let main;
     
-    if (alt_main) main = alt_main;
+    if (alt_main) main = main;
     else main = f.get(main_field, entry);
     
     let diff = f.get(diff_field, entry);
