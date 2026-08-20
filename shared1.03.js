@@ -699,9 +699,6 @@ let Ent = {
         nb.err("Error: multiple duplicates found.", line());
       else
         nb.error("Error finding duplicates.", line());
-  
-      // update current name
-      
     }
     else
     {
