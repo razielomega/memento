@@ -1,8 +1,8 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 SUB_NAME JOIN 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let n = field("name");
-let nc = field("sub");
+let m = field("main");
+let s = field("sub");
 
-let n = (validate(c))
-  ? validate(sc)
+let n = (m && m.length > 0)
+  ? (s && s.length > 0)
     ? `${c} (${sc})`;
