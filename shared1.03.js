@@ -633,7 +633,8 @@ let Ent = {
     let main;
     
     if (alt_main) main = alt_main;
-    let main = f.get(main_field, entry);
+    else main = f.get(main_field, entry);
+    
     let diff = f.get(diff_field, entry);
     let old_n = f.get(name_field, entry);
     let n = main;
