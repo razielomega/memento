@@ -566,11 +566,11 @@ let Ent = {
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub)
     {
-      if (validate(main))
+      if (val(main))
       {
         main = f.join(main);
       
-        if (validate(sub)) 
+        if (val(sub)) 
         {
           sub = f.join(sub);
           
