@@ -564,8 +564,8 @@ let Ent = {
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub, ...args)
     {
-      
-    }
+      let params = pa(args, ["param"]);
+    },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
     valIsUnique(value, field_name, entry, library, allow_udn)
