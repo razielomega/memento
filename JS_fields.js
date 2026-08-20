@@ -7,4 +7,5 @@ let s = field("sub");
 
 let n = (m && m.length > 0)
   ? (s && s.length > 0)
-    ? `${c} (${sc})`;
+    ? `${m} (${s})`
+    : 
