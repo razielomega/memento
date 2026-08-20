@@ -6,7 +6,7 @@ print("version 1.03");
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 let UD = void 0;
-let UDN_TYPES = 
+let UDN_TYPES = new Set(["undefined", "null"]);
 
 let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
