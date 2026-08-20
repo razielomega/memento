@@ -1,3 +1,4 @@
+/*jshint laxbreak:true */
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 SUB_NAME JOIN 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
