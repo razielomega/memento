@@ -683,7 +683,11 @@ let Ent = {
     
         Ent.set(main_field, dup_n, matches[0]);
 
-        if (validate(diff)) n = Arr.join([main, dd0, diff, dd1]);
+        if (validate(diff)) 
+          n = Arr.join([main, dd0, diff, dd1]);
+        else if (matches.length > 0)
+          nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
+
       }
       else if (matches.length === 0)
         nb.trace("No duplicates found.", line(), {toggle:0});
@@ -694,8 +698,6 @@ let Ent = {
   
       // update current name
       
-      else if (matches.length > 0)
-        nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
     }
     else
     {
