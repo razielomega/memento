@@ -588,6 +588,7 @@ let Ent = {
       else n = nb.err("Invalid main.", line(), "");
      
       if (validate(n)) return n
+      else return "";
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
