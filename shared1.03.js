@@ -567,11 +567,10 @@ let Ent = {
       if (validate(main))
       {
         main = f.join(main);
-        
-      }
-      if (validate(sub)) sub = f.join(sub);
-
       
+        if (validate(sub)) sub = f.join(sub);
+
+      }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
