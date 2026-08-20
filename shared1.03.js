@@ -562,7 +562,7 @@ let Ent = {
       return validate(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
-    subJoin(main, sub)
+    subJoin(main, sub, ...args)
     {
       
     }
