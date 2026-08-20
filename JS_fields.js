@@ -3,7 +3,7 @@
 
 
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 SUB_NAME JOIN 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+// !𝄛𝄛𝄛𝄛𝄛𝄛 NAME JOIN : MAIN (SUB)𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 {
   let m = field("main");
   let s = field("sub");
