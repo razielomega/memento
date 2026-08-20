@@ -575,10 +575,11 @@ let Ent = {
         if (val(main))
         {
           if (val(sub)) 
-        {
-          sub = f.join(sub);
-
-        }
+          {
+            sub = f.join(sub);
+            
+            if (val(sub))
+          }
       }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
