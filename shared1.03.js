@@ -692,7 +692,6 @@ let Ent = {
           n = Arr.join([main, dd0, diff, dd1]);
         else
           nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
-
       }
       else if (matches.length === 0)
         nb.trace("No duplicates found.", line(), {toggle:0});
