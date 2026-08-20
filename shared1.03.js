@@ -639,7 +639,7 @@ let Ent = {
     let library = da(params, "library", libr);
     let main_delim = da(params, "main_delim", " | ");
     let diff_delims = da(params, "diff_delims", [" (", ")"]);
-    let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
+    let diff_only_delims = da(params, "diff_only_delims", ["", ""])
     let generic_name = da(params, "generic_name", "generic");
   
     let main = f.get(main_field, entry);
