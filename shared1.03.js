@@ -671,7 +671,8 @@ let Ent = {
       else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
   
       // find current duplicates
-      let matches = Lib.find(n, {exclude_id: entry.id})
+      let matches = Lib
+        .find(n, {exclude_id: entry.id})
         .filter(match => match.name === n);
     
       // update current duplicate name
