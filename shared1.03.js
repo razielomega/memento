@@ -678,11 +678,13 @@ let Ent = {
       // update current duplicate name && main name
       if (matches.length === 1)
       {
+        // update duplicate
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
         let dup_n = Arr.join([main, dd0, dup_diff, dd1]);
     
         Ent.set(main_field, dup_n, matches[0]);
 
+        // update main
         if (validate(diff)) 
           n = Arr.join([main, dd0, diff, dd1]);
         else if (matches.length > 0)
