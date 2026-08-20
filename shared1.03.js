@@ -581,7 +581,7 @@ let Ent = {
             if (val(sub)) n = `${main} (${sub})`;
             else n = nb.err("Error joining sub.", line(), "");
           }
-          else n = nb.trace("Invalid sub.", line(), "");
+          else n = nb.trace("Invalid sub.", line(), main);
         }
         else n = nb.err("Error joining main.", line(), "");
 
