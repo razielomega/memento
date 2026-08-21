@@ -456,7 +456,7 @@ let Lib = {
         // variable to hold index where the value is not already a key in trees
         let new_index = items.length;
         
-        let getNextLevel = (index) => 
+        let getNextLevel = (current, index) => 
         {
           if (tree.hasOwnProperty(t[index]))
             if (index < items.length-1)
