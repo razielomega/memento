@@ -39,12 +39,4 @@ p = p
     ? p[0].field("name")
     : ""
   : "";
-
-let n = (v && v.length > 0)
-  ? (t && t.length > 0)
-    ? [v,u," ",t].filter(Boolean).join("")
-    : [v,u," ",p].filter(Boolean).join("")
-  : ["generic ",t,p].filter(Boolean).join("");
-
-n;
 }
