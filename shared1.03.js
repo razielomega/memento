@@ -467,6 +467,8 @@ let Lib = {
         };
         
         new_index = getNextLevel(0);
+
+        let key = t[0];
         
         if (new_index === 0)
           if (t.length === 1)
