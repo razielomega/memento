@@ -486,7 +486,7 @@ let Lib = {
             if (items.length === 1)
               tree = {items[0]: true};
             else if (items.length > 1)
-              tree = {key: {}};
+              tree = {items[0]: {}};
             else nb.err("uhoh", line());
           }
           else
