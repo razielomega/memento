@@ -468,7 +468,7 @@ let Lib = {
         
         new_index = getNextLevel(0);
 
-        let existing;
+        if (new_index === 0)let existing;
 
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
