@@ -482,7 +482,9 @@ let Lib = {
           }
         };
 
-        let existing = (new_index > 0)tree[items[0]];
+        let existing = (new_index > 0)
+          ? tree[items[0]]
+          : {};
         
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
