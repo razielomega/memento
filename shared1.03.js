@@ -485,7 +485,7 @@ let Lib = {
             }
             if (up_index === items.length-1)
             {
-              updated[items[up_index]] = true;
+              updated[items[up_index]] = "true";
             }
             return updated;
           };
