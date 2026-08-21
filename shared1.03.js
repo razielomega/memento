@@ -465,7 +465,6 @@ let Lib = {
           {
             new_index = i;
           }
-            
         }
       });
     });
