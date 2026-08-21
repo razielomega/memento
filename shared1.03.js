@@ -468,12 +468,12 @@ let Lib = {
         
         new_index = getNextLevel(0);
 
-        let item1 = items[0];
+        let key = items[0];
         
         if (new_index === 0)
         {
           if (t.length === 1)
-            tree = {item1: true};
+            tree = {key: true};
           else
             tree = {key: {}};
     }
