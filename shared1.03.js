@@ -765,15 +765,3 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
-const myDialog = dialog()
-  .title("")
-  .view(ui().layout([]))
-  .positiveButton("Yes", () => {
-      log("User confirmed action");
-      return true;
-  })
-  .negativeButton("No", () => {
-      log("User cancelled action");
-      return true;
-  })
-  .show();
