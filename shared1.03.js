@@ -477,6 +477,8 @@ let Lib = {
           else
             tree = {key: {}};
         }
+
+        let navigate = (index) => {};
         
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
