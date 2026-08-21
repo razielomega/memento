@@ -462,7 +462,7 @@ let Lib = {
             return index;
         };
         
-        new_index = getNextLevel(i);
+        new_index = getNextLevel(0);
 
         for (let i = 0; i < t.length; i++)
           
