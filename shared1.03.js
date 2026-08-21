@@ -464,7 +464,7 @@ let Lib = {
               current = current[items[index]];
               return getNextLevel(current, index+1);
             }
-            else return items.length;
+            else return 
           else
             return index;
         };
