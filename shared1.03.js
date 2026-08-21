@@ -476,7 +476,6 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
-
           let addItem = (updated, up_index) =>
           {
             if (up_index < items.length-1)
@@ -490,6 +489,10 @@ let Lib = {
             }
             return updated;
           };
+
+          if (new_index > 0)
+          {
+            existing = existing[items[index]];
 
           if (index < new_index-1)
           {
