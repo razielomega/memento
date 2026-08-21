@@ -485,7 +485,7 @@ let Lib = {
         let existing = {};
 
         // initialize existing
-        existing = new_index > 0 &п  tree[items[0]]
+        existing = new_index > 0 && tree[items[0]]
 
           
         if (new_index > 0)
