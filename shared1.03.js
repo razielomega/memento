@@ -769,4 +769,5 @@ let dlg = dialog()
   .title("add taxonomy folder")
   .view(ui().layout([]))
   .positiveButton("Yes", () => { return true; })
-  .negativeButton("No", () => { return true; })  .show();
+  .negativeButton("No", () => { return true; })  
+  .show();
