@@ -448,7 +448,8 @@ let Lib = {
     es.forEach(e =>
     {
       let ts = f.get(tree_field_name, e, library);
-      
+
+      // loop thru trees
       ts.forEach(t => 
       {
         let splt = t.split("/");
