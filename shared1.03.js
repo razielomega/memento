@@ -767,7 +767,7 @@ let uie = ui();
 
 
 
-let myDialog = dialog()
+let dlg = dialog()
     .title("add taxonomy folder")
     .view(ui().layout([]))
     .positiveButton("Yes", () => {
