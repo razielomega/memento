@@ -485,10 +485,11 @@ let Lib = {
         {
           if (new_index === 0)
           {
-            if (t.length === 1)
+            if (items.length === 1)
               tree = {key: true};
-            else if (t.length > 1)
+            else if (items.length > 1)
               tree = {key: {}};
+            else
           }
         }
         for (let i = new_index; i < items.length; i++)
