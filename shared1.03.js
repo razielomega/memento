@@ -482,13 +482,7 @@ let Lib = {
         for (let i = 0; i < new_index; i++)
         {
           if (new_index === 0)
-          {
-            if (items.length === 1)
-              tree[items[0]] = true;
-            else if (items.length > 1)
-              tree = {key: {}};
-            else nb.err("uhoh", line());
-          }
+            break;
           else
             tree[items[i]] = 
         }
