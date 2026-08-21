@@ -478,10 +478,7 @@ let Lib = {
             tree = {key: {}};
         }
 
-        let navigate = (index) => {};
-        
-        // navigate thru existing keys
-        for (let i = 0; i < new_index; i++)
+        let navigate = (index) => 
         {
           if (new_index === 0)
             break;
@@ -493,6 +490,12 @@ let Lib = {
             if (i < new_index-1)
               navigate(existing, i+1)
           }
+        };
+        
+        // navigate thru existing keys
+        for (let i = 0; i < new_index; i++)
+        {
+          
         }
         for (let i = new_index; i < items.length; i++)
         {
