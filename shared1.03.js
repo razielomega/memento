@@ -452,20 +452,23 @@ let Lib = {
       {
         let splt = t.split("/");
         let new_index = -1;
-        let getNextLevel = (index) => {}
-
-        for (let i = 0; i < t.length; i++)
+        let getNextLevel = (index) => 
         {
-          if (tree.hasOwnProperty(t[i]))
+          if (tree.hasOwnProperty(t[index]))
           {
-            if (i < t.length-1)
-              getNextLevel(i+1);
+            if (index < t.length-1)
+              getNextLevel(index+1);
           }
           else
           {
             new_index = i;
             break;
           }
+        }
+
+        for (let i = 0; i < t.length; i++)
+        {
+
         }
       });
     });
