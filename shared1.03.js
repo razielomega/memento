@@ -499,12 +499,12 @@ let Lib = {
               let updated = navigate(existing, index+1); 
               existing[items[index]] = updated;
             }
-          else if (index === new_index-1)
-          {
-            // add all new items
-            let additions = addItem(existing, index);
-            existing[items[index]] = additions;
-          }
+            else if (index === new_index-1)
+            {
+              // add all new items
+              let additions = addItem(existing, index);
+              existing[items[index]] = additions;
+            }
 
           return existing;
         };
