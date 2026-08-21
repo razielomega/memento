@@ -469,7 +469,7 @@ let Lib = {
             return index;
         };
         
-        new_index = getNextLevel(0);
+        new_index = getNextLevel(tree, 0);
 
         let navigate = (existing, index) => 
         {
