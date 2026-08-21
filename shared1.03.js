@@ -472,6 +472,7 @@ let Lib = {
           if (t.length === 1)
             tree = {items[0]: true};
           else
+            tree = {items[0]: {}};
             
             
 
