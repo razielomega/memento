@@ -467,9 +467,7 @@ let Lib = {
         }
 
         for (let i = 0; i < t.length; i++)
-        {
-
-        }
+          getNextLevel(i);
       });
     });
   }
