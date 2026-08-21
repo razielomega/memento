@@ -444,10 +444,9 @@ let Lib = {
     let es = this.entries(library);
 
     es.forEach(e =>
-      {
+    {
         
-      });
-    
+    });
   }
 }
 
