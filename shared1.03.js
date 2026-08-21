@@ -489,7 +489,7 @@ let Lib = {
               tree = {key: true};
             else if (items.length > 1)
               tree = {key: {}};
-            else
+            else nb.err("uhoh", line());
           }
         }
         for (let i = new_index; i < items.length; i++)
