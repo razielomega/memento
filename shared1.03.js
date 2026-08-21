@@ -450,7 +450,7 @@ let Lib = {
 
       ts.forEach(t => 
       {
-        
+        let splt = t.split("/");
       });
     });
   }
