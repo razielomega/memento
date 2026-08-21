@@ -507,7 +507,7 @@ let Lib = {
           return existing;
         };
 
-        tree = navigate()
+        tree = navigate(tree, 0);
       });
     });
   }
