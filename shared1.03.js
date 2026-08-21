@@ -769,7 +769,7 @@ function dlg(...args)
 {
   let params = pna(args, ["title", "text", ""]);
   let title = da(params, "title", "");
-  
+  let ui = 
   return dialog()
     .title(title)
     .view(ui().layout([]))
