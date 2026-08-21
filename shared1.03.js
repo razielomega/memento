@@ -437,9 +437,8 @@ let Lib = {
     }
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
-  getFullTree(tree_field_name, entry, library)
+  getFullTree(tree_field_name, library)
   {
-    entry = dp(entry, ent);
     library = dp(library, libr);
     
     let tree = f.get(tree_field_name, entry, library);
