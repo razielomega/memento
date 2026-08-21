@@ -477,13 +477,8 @@ let Lib = {
             let existing = {};
             
             if (index === 0)
-            {
-              // get existing
               existing = tree[items[index]];
-
-            }
             else if (index > 0)
-            {
               existing = existing[items[index]];
             
           }
