@@ -451,12 +451,12 @@ let Lib = {
       ts.forEach(t => 
       {
         let splt = t.split("/");
-        let getLevel = (index) => 
+        let getNextLevel = (index) => 
 
         for (let i = 0; i < t.length; i++)
         {
           if (i < t.length-1 && tree.hasOwnProperty(t[i]))
-            
+            getNextLevel()
         }
       });
     });
