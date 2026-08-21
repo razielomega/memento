@@ -452,7 +452,7 @@ let Lib = {
       {
         let splt = t.split("/");
         let new_index = -1;
-        let getNextLevel = (index) => 
+        let getNextLevel = (index) => {}
 
         for (let i = 0; i < t.length; i++)
         {
@@ -464,6 +464,7 @@ let Lib = {
           else
           {
             new_index = i;
+            break;
           }
         }
       });
