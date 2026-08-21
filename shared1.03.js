@@ -476,6 +476,7 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
+          if (new index )
           existing = existing[items[index]];
 
           let addItem = (updated, up_index) =>
