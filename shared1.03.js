@@ -459,6 +459,8 @@ let Lib = {
               getNextLevel(index+1);
           else
             return index;
+
+          return -1;
         };
 
         for (let i = 0; i < t.length; i++)
