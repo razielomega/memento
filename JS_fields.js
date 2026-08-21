@@ -18,14 +18,15 @@ n;
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 NAME JOIN : SUB (MAIN)𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 {
-  let m = field("main");
-  let s = field("sub");
-  
-  let n = (s && s.length > 0)
-    ? (m && m.length > 0)
-      ? `${s} (${m})`
-      : "Error: missing main"
-    : m;
-  
-  n;
+let m = field("main");
+let s = field("sub");
+
+let n = (s && s.length > 0)
+  ? (m && m.length > 0)
+    ? `${s} (${m})`
+    : "Error: missing main"
+  : m;
+
+n;
 }
+
