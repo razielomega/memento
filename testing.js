@@ -767,7 +767,7 @@ let uie = ui();
 
 
 
-let edit = uie.edit("folder/item")
+let edit = uie.edit("folder/item");
 
 let layout = uie.layout([]);
 
