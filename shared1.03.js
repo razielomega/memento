@@ -485,7 +485,7 @@ let Lib = {
             break;
           else
             // get existing
-            let existing = 
+            let existing = tree[items[i]];
         }
         for (let i = new_index; i < items.length; i++)
         {
