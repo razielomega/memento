@@ -452,7 +452,7 @@ let Lib = {
       // loop thru trees
       ts.forEach(t => 
       {
-        let splt = t.split("/");
+        let items = t.split("/");
         // variable to hold index where the value is not already a key in trees
         let new_index = -1;
         
@@ -470,7 +470,7 @@ let Lib = {
         
         if (new_index === 0)
           if (t.length === 1)
-            tree = {splt[0]: true};
+            tree = {items[0]: true};
           else
             
             
