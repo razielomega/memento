@@ -488,7 +488,7 @@ let Lib = {
           else if (index === new_index-1)
           {
             // add all new items
-            return addItem(existing, index)
+             addItem(existing, index)
           }
         };
 
