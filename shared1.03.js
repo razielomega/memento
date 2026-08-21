@@ -483,7 +483,7 @@ let Lib = {
         {
           if (new_index === 0)
             break;
-          else
+          else if (i === 0)
             // get existing
             let existing = tree[items[i]];
         }
