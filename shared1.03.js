@@ -489,6 +489,8 @@ let Lib = {
           {
             // get existing
             let existing = tree[items[i]];
+
+            if (i < new)
             navigate(existing, i+1)
           }
         }
