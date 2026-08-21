@@ -770,7 +770,7 @@ function dlg(...args)
   let params = pna(args, ["title", "text", ""]);
   let title = da(params, "title", "");
   return dialog()
-    .title("add taxonomy folder")
+    .title(title)
     .view(ui().layout([]))
     .positiveButton("Yes", () => {
         log("User confirmed action");
