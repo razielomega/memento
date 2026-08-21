@@ -456,13 +456,13 @@ let Lib = {
         // variable to hold index where the value is not already a key in trees
         let new_index = items.length;
         
-        let getNextLevel = (current, index) => 
+        let getNewIndex = (current, index) => 
         {
           if (current.hasOwnProperty(items[index]))
             if (index < items.length-1)
             {
               current = current[items[index]];
-              return getNextLevel(current, index+1);
+              return getNewIndex(current, index+1);
             }
             else 
             {
@@ -473,7 +473,7 @@ let Lib = {
             return index;
         };
         
-        new_index = getNextLevel(tree, 0);
+        new_index = getNewIndex(tree, 0);
 
         let navigate = (existing, index) => 
         {
