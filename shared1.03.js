@@ -494,11 +494,11 @@ let Lib = {
           {
             existing = existing[items[index]];
 
-          if (index < new_index-1)
-          {
-            let updated = navigate(existing, index+1); 
-            existing[items[index]] = updated;
-          }
+            if (index < new_index-1)
+            {
+              let updated = navigate(existing, index+1); 
+              existing[items[index]] = updated;
+            }
           else if (index === new_index-1)
           {
             // add all new items
