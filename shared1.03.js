@@ -478,7 +478,7 @@ let Lib = {
             tree = {key: {}};
         }
 
-        let navigate = (index) => 
+        let navigate = (existing, index) => 
         {
           if (new_index === 0)
             return {};
