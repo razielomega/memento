@@ -482,7 +482,7 @@ let Lib = {
             return navigate(existing, index+1);          
           else if (index === new_index-1)
           {
-            
+            existing[]
           }
         };
 
