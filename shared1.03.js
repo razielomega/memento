@@ -483,7 +483,7 @@ let Lib = {
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
         {
-          existing
+          
         }
         for (let i = new_index; i < t.length; i++)
         {
