@@ -489,7 +489,7 @@ let Lib = {
           {
             // add all new items
             let additions = addItem(existing, index);
-            
+            existing
           }
         };
 
