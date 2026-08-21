@@ -506,6 +506,7 @@ let Lib = {
               existing[items[index]] = additions;
             }
           }
+          else
           return existing;
         };
 
