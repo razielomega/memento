@@ -459,9 +459,9 @@ let Lib = {
         let getNextLevel = (index) => 
         {
           if (tree.hasOwnProperty(t[index]))
-            if (index < t.length-1)
+            if (index < items.length-1)
               return getNextLevel(index+1);
-            else return -1;
+            else return ;
           else
             return index;
         };
