@@ -480,7 +480,7 @@ let Lib = {
 
           let addItem = (updated, up_index) =>
           {
-            
+            updated = 
           };
 
           if (index < new_index-1)
