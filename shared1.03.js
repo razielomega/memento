@@ -483,7 +483,6 @@ let Lib = {
           }
           else if (index > 0)
             existing = existing[items[index]];
-        
         };
         
         // navigate thru existing keys
