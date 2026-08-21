@@ -461,7 +461,7 @@ let Lib = {
           if (tree.hasOwnProperty(t[index]))
             if (index < items.length-1)
               return getNextLevel(index+1);
-            else return ;
+            else return items.length;
           else
             return index;
         };
