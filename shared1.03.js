@@ -481,7 +481,7 @@ let Lib = {
         let navigate = (index) => 
         {
           if (new_index === 0)
-            break;
+            return {};
           else if (i === 0)
           {
             // get existing
