@@ -492,7 +492,7 @@ let Lib = {
             else nb.err("uhoh", line());
           }
           else
-            tree[]
+            tree[i] = 
         }
         for (let i = new_index; i < items.length; i++)
         {
