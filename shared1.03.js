@@ -766,7 +766,7 @@ let uie = ui();
 //let ci = control.name;
 
 const myDialog = dialog()
-  .title("Confirm Action")
+  .title("")
   .view(ui().layout([]))
   .positiveButton("Yes", () => {
       log("User confirmed action");
