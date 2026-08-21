@@ -464,7 +464,6 @@ let Lib = {
           else
           {
             new_index = i;
-            break;
           }
             
         }
