@@ -436,8 +436,8 @@ let Lib = {
       return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
   },
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-  function_name()
+  // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
+  getFullTree(tree)
   {
       
   }
