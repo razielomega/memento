@@ -474,7 +474,7 @@ let Lib = {
             return {};
           else
           {
-              if (index === 0)
+            if (index === 0)
             {
               // get existing
               let existing = tree[items[index]];
