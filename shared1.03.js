@@ -489,7 +489,7 @@ let Lib = {
           // initialize existing
           existing = tree[items[0]];
           existing = navigate(existing, 1);
-        
+        }
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
         {
