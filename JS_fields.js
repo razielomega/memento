@@ -33,8 +33,6 @@ n;
 // !𝄛𝄛𝄛𝄛𝄛𝄛 BLANK MISSING LINKED ENTRY NAMES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 {
 let p = field("parameter");
-let v = field("value");
-let u = field("units");
 
 p = p
   ? p.length > 0 
