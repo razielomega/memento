@@ -464,7 +464,7 @@ let Lib = {
         
         new_index = getNextLevel(0);
 
-        for (let new = new_index; i < t.length; i++)
+        for (let new_index = new_index; i < t.length; i++)
         {
           
         }
