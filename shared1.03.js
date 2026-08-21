@@ -441,7 +441,9 @@ let Lib = {
   {
     library = dp(library, libr);
     
-    
+    let es = this.entries(library);
+
+    es.forEach(e =>)
     
   }
 }
