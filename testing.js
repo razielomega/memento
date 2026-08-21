@@ -1,12 +1,13 @@
-/* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
+/*jshint laxbreak:true */
 
-// version 1
+print("version 1.074");
 
-
-// !𝄛𝄛𝄛𝄛𝄛𝄛 CONSTANTS 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 let UD = void 0;
+let UDN_TYPES = new Set(["undefined", "null"]);
 
 let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
@@ -15,8 +16,6 @@ let MD_TYPES = new Set(["entry", "library"]);
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
-
-let UDN_TYPES = new Set(["null", "undefined"]);
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
@@ -28,7 +27,7 @@ let nb = {
   err(msg, lineno, ...args)
   {
     let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", UD);
+    let return_val = da(params, "return_val", undefined);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 1);
     
@@ -39,7 +38,7 @@ let nb = {
   trace(msg, lineno, ...args)
   {
     let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", UD);
+    let return_val = da(params, "return_val", undefined);
     let error = da(params, "error", "");
     let toggle = da(params, "toggle", 0);
     
@@ -60,10 +59,8 @@ let nb = {
     lineno = dp(lineno, "");
     error = dp(error, "");
 
-    if (msg !== "")
-      msg = `𖭰˻${msg}˺𖭱`;
-    if (error !== "")
-      error = `𖭰⟦${error}⟧𖭱`;
+    if (msg !== "") msg = `𖭰${msg}𖭱`;
+    if (error !== "") error = `𖭰⟦${error}⟧𖭱`;
     
     print([msg, lineno, error]
       .filter(Boolean)
@@ -106,10 +103,10 @@ let Params = {
       
       if (i < args_array.length)
         result[name] = args_array[i];
-      else if (has_options_obj && last_arg[name] !== UD) 
+      else if (has_options_obj && last_arg[name] !== undefined) 
         result[name] = last_arg[name];
       else
-        result[name] = UD;
+        result[name] = undefined;
     }
     return result;
   },
@@ -136,21 +133,25 @@ let Params = {
   // *−−−⊣ getDefaultArg ⊢−−− // <#69D204>
   getDefaultArg(params, param, default_val) 
   {
-  	if (params[param] !== UD) return params[param];
+  	if (params[param] !== undefined) return params[param];
     else return default_val;
   },
   // *−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
   getDefaultParameter(variable, default_val) // <#69D204>
   {
-    if (variable === UD) return default_val; 
+    if (variable === undefined) return default_val; 
     else return variable;
   } 
 }
 // *────￫ pna, pua, da, dp <#69D204>
-let { parseNamedArgs: pna,
+let pna = Params.parseNamedArgs;
+let pua = Params.parseUnnamedArgs;
+let da = Params.getDefaultArg;
+let dp = Params.getDefaultParameter;
+/*let { parseNamedArgs: pna,
       parseUnnamedArgs: pua,
       getDefaultArg: da, 
-      getDefaultParameter: dp } = Params;
+      getDefaultParameter: dp } = Params;*/
 
 // *−−−⊣ print ⊢−−− // <#69D204>
 function print(input) 
@@ -190,12 +191,14 @@ function getLineNumber()
   {
     let stck = obj.stack.split("\n");
 
+    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN_TYPES" is not defined.⟧𖭱
     stck.forEach(s => 
     {
       let line = s.replace("at ", "")
                   .replace(".js", "")
                   .replace("(", "«")
                   .replace(")", "»")
+                  .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GITHUB - ")
                   .trim();
       if (s !== "")
         full.push(`[${line}]`);
@@ -267,6 +270,8 @@ function validate(variable, ...args)
     {
       case NO_LEN_TYPES.has(type):
         return true;
+      case type === "entry":
+        return true;
       case LEN_TYPES.has(type):
         return compare(variable.length);
       case SIZE_TYPES.has(type):
@@ -280,21 +285,24 @@ function validate(variable, ...args)
         return nb.err(`Unknown type "${type}."`, line(), false);
     }
   }
-  else if (allow_udn && (type === UD || type === null))
+  else if (allow_udn && (type === undefined || type === null))
     return true;
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
+// *────￫ val <#69D204>
+let val = validate;
 
 // *−−−⊣ json ⊢−−− // <#69D204>
-function json(input)
+function json(input, indent)
 {
+  indent = dp(indent, 2);
   try
   {
     if (input instanceof Set) 
-      return JSON.stringify([...input]);
+      return JSON.stringify([...input], null, indent);
     else
-      return JSON.stringify(input);
+      return JSON.stringify(input, null, indent);
   }
   catch (error)
   {
@@ -304,7 +312,6 @@ function json(input)
 
 // note ────￫ Str <#C678FF>
 let Str = {
-  
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
@@ -328,21 +335,26 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-    // *−−−⊣  join ⊢−−− // <#69D204>
-    join(array, delim, clean)
-    {
-      delim = dp(delim, "");
-      clean = dp(clean, true);
-      if (clean) return array.filter(Boolean).join(delim);
-      else return array.join(delim);
-    }
+  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  getUnique(input)
+  {
+    return [...new Set(input)];
+  },
+  // *−−−⊣  join ⊢−−− // <#69D204>
+  join(array, delim, clean)
+  {
+    delim = dp(delim, "");
+    clean = dp(clean, true);
+    if (clean) return array.filter(Boolean).join(delim);
+    else return array.join(delim);
+  }
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
 let ent = entry();
-let defaults = entryDefault();
+// let defaults = entryDefault();
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
@@ -414,9 +426,10 @@ let Lib = {
     
     try
     {
+      let q = library.find(query).filter(Boolean);
       if (exclude_id)
-        return library.find(query).filter(match => match.id !== exclude_id);
-      else return library.find(query);
+        return q.filter(match => match.id !== exclude_id);
+      else return q;
     }
     catch(error)
     {
@@ -443,11 +456,12 @@ let TypeMD = {
   {
     library = dp(library, libr);
   
-    let types = [];  
+    let types = [];
+  
     // loop thru entries
     ents.forEach(e => 
     {
-      let v = f.get(field_name, e);
+      let v = e.field(field_name);
       let t = Type.get(v);
 
       // handle arrays 
@@ -466,7 +480,7 @@ let TypeMD = {
       else
         return nb.err(`uhoh TypeMD.field has multiple types ${json(unique_types)}`, line(), types.join());
     else if (ut_len === 0)
-      return UD;
+      return undefined;
     else
       return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
   },
@@ -538,7 +552,7 @@ let Ent = {
         let type = TypeMD.value(fld);
   
         if (type === "string")
-          full.push(fld)
+          full = [fld];
         else if (type === "linked entries")
           fld.forEach(fd => full.push(fd.name))
         else if (Type.isArray(type))
@@ -547,7 +561,34 @@ let Ent = {
           nb.err(`update Ent.field.join for type ${type}`, line());
       }
       
-      return validate(full) && full.join(delim);
+      return validate(full) && full.filter(Boolean).join(delim);
+    },
+    // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
+    subJoin(main, sub)
+    {
+      let n;
+      
+      if (val(main))
+      {
+        main = f.join(main);
+      
+        if (val(main))
+        {
+          if (val(sub)) 
+          {
+            sub = f.join(sub);
+            
+            if (val(sub)) n = `${main} (${sub})`;
+            else n = nb.err("Error joining sub.", line(), "");
+          }
+          else n = nb.trace("Invalid sub.", line(), main);
+        }
+        else n = nb.err("Error joining main.", line(), "");
+      }
+      else n = nb.err("Invalid main.", line(), "");
+     
+      if (validate(n)) return n
+      else return "";
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
@@ -615,6 +656,88 @@ let Ent = {
     {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
+  },
+  // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
+  //differentiateNames ⊢−−− // <#69D204>
+  // include desired spacing in delims
+  // called on a specific entry
+  differentiateNames(main_field, diff_field, name_field, ...args)
+  {
+    let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
+    let entry = da(params, "entry", ent);
+    let library = da(params, "library", libr);
+    let main_delim = da(params, "main_delim", " | ");
+    let diff_delims = da(params, "diff_delims", [" (", ")"]);
+    let diff_only_delims = da(params, "diff_only_delims", ["", ""])
+    let generic_name = da(params, "generic_name", "generic");
+  
+    let main = f.get(main_field, entry);
+    let diff = f.get(diff_field, entry);
+    let old_n = f.get(name_field, entry);
+    let n = main;
+  
+    main = f.join(main, main_delim);
+    diff = f.join(diff, main_delim);
+  
+    let dd0 = diff_delims[0];
+    let dd1 = diff_delims[1];
+    
+    if (validate(main))
+    {
+      // if new name doesn't match old, 
+      if (main !== old_n)
+      {
+        // find names with old parameters 
+        let old_ps = old_n.split(dd0)[0];
+        let old_matches = Lib.find(old_ps, {exclude_id: entry.id});
+        
+        // if exactly one match, rename it
+        let old_duplicates = old_matches
+          .filter(match => match.name.split(dd0)[0] === old_ps);
+      
+        if (validate(old_duplicates) && old_duplicates.length === 1)
+          Ent.set(name_field, old_ps, old_duplicates[0]);
+      }
+      else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
+  
+      // find current duplicates
+      let matches = Lib
+        .find(n, {exclude_id: entry.id})
+        .filter(match => match.name === n);
+    
+      // update current duplicate name && main name
+      if (matches.length === 1)
+      {
+        // update duplicate
+        let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
+        let dup_n = (validate(dup_diff))
+          ? Arr.join([main, dd0, dup_diff, dd1])
+          : nb.err("Invalid duplicate diff name", line(), "");
+    
+        Ent.set(name_field, dup_n, matches[0]);
+
+        // update main name
+        if (validate(diff)) 
+          n = Arr.join([main, dd0, diff, dd1]);
+        else
+          nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
+      }
+      else if (matches.length === 0)
+        n = nb.trace("No duplicates found.", line(), {return_val:main, toggle:0});
+      else if (matches.length > 1)
+        nb.err("Error: multiple duplicates found.", line());
+      else
+        nb.error("Error finding duplicates.", line());
+    }
+    else
+    {
+      if (validate(diff))
+        n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join("");
+      else
+        nb.err(`Both main and diff are invalid.`, line());
+    }
+    // set new name
+    if (validate(n)) Ent.set("name", n);
   }
 };
 let f = Ent.field;
@@ -633,81 +756,22 @@ function readFile(file_name)
   }
 }
 
+// !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-// *−−−⊣ differentiateNames ⊢−−− // <#69D204>
-// include desired spacing in delims
-// called on a specific entry
-function differentiateNames(main_field, diff_field, name_field, ...args)
-{
-  let params = pna(args, ["entry", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
-  let entry = da(params, "entry", ent);
-  let library = da(params, "library", libr);
-  let main_delim = da(params, "main_delim", " | ");
-  let diff_delims = da(params, "diff_delims", [" (", ")"]);
-  let diff_only_delims = da(params, "diff_only_delims", [" ", ""])
-  let generic_name = da(params, "generic_name", "generic");
 
-  let main = f.get(main_field, entry);
-  let diff = f.get(diff_field, entry);
-  let old_n = f.get(name_field, entry);
-  let n;
+// version 1.1
 
-  main = f.join(main, main_delim);
-  diff = f.join(diff, main_delim);
+let uie = ui();
+//let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
+//let ci = control.name;
 
-  let dd0 = diff_delims[0];
-  let dd1 = diff_delims[1];
-  
-  if (validate(main))
-  {
-    // if new name doesn't match old, 
-    if (main !== old_n)
-    {
-      // find names with old parameters 
-      let old_ps = old_n.split(dd0)[0];
-      let old_matches = Lib.find(old_ps, {exclude_id: entry.id});
-      
-      // if exactly one match, rename it
-      let old_duplicates = old_matches
-        .filter(match => match.split(dd0)[0] === old_ps);
-    
-      if (validate(old_duplicates) && old_duplicates.length === 1)
-        Ent.set(main_field, old_ps, old_duplicates[0]);
-    }
-    else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
 
-    // find current duplicates
-    let matches = Lib.find(n, {exclude_id: entry.id})
-      .filter(match => match.name === n);
-  
-    // update current duplicate name
-    if (matches.length === 1)
-    {
-      let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
-      let dup_n = Arr.join([main, dd0, dup_diff, dd1]);
-  
-      Ent.set(main_field, dup_n, matches[0]);
-    }
-    else if (matches.length > 1)
-      nb.err("Error: multiple duplicates found.", line());
-    else if (matches.length === 0)
-      nb.trace("No duplicates found.", line(), {toggle:0});
-    else
-      nb.err("Error finding duplicates.", line());
 
-    // update current name
-    if (validate(diff))
-      n = Arr.join([main, dd0, diff, dd1]);
-    else
-      nb.error(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
-  }
-  else
-  {
-    if (validate(diff))
-      n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join();
-    else
-      nb.err(`Both main and diff are invalid.`, line());
-  }
-  // set new name
-  if (validate(n)) Ent.set("name", n);
-}
+let layout = uie.layout([]);
+
+let dlg = dialog()
+  .title("add taxonomy folder")
+  .view(layout)
+  .positiveButton("Yes", () => { return true; })
+  .negativeButton("No", () => { return true; })  
+  .show();
