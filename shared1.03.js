@@ -512,8 +512,8 @@ let Lib = {
         tree = navigate(tree, 0);
       });
     });
+    return tree;
   }
-  return tree;
 }
 
 let ents = Lib.entries();
