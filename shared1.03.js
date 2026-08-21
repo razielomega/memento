@@ -458,7 +458,8 @@ let Lib = {
         {
           if (i < t.length-1 && tree.hasOwnProperty(t[i]))
             getNextLevel(i+1);
-          
+          else
+            
         }
       });
     });
