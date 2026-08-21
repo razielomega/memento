@@ -30,5 +30,23 @@ let n = (s && s.length > 0)
 n;
 }
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 BLANK  𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+// !𝄛𝄛𝄛𝄛𝄛𝄛 BLANK MISSING LINKED ENTRY NAMES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+{
+let p = field("parameter");
+let v = field("value");
+let u = field("units");
+
+p = p
+  ? p.length > 0 
+    ? p[0].field("name")
+    : ""
+  : "";
+
+let n = (v && v.length > 0)
+  ? (t && t.length > 0)
+    ? [v,u," ",t].filter(Boolean).join("")
+    : [v,u," ",p].filter(Boolean).join("")
+  : ["generic ",t,p].filter(Boolean).join("");
+
+n;
 }
