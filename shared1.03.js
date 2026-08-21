@@ -491,7 +491,7 @@ let Lib = {
               tree = {key: {}};
           }
         }
-        for (let i = new_index; i < t.length; i++)
+        for (let i = new_index; i < items.length; i++)
         {
           
         }
