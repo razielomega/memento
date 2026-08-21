@@ -481,7 +481,7 @@ let Lib = {
           let addItem = (updated, up_index) =>
           {
             if (up_index < items.length -1)
-              updated[items[up_index]] 
+              updated[items[up_index]] = addItem()
           };
 
           if (index < new_index-1)
