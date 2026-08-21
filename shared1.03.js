@@ -1,4 +1,4 @@
-/* global message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
@@ -764,57 +764,3 @@ function readFile(file_name)
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
-
-let ui_line_light = uie.text("──────────────")
-  .font
-  ({
-    size: 18
-    //color: gc("mdblue")
-  });
-let ui_line_heavy = uie.text("━━━━━━━━━━━━━━")
-  .font
-  ({
-    size: 18
-    //color: gc("mdblue")
-  });
-
-function uiGetHeadName(name) 
-{
-  return uie.layout
-  ([
-    uie.text("")
-      .font
-      ({
-        size:4
-      }),
-    uie.text(`${name.toUpperCase()}`)
-      .font
-      ({
-        size:22,
-        color:"#ffffff"
-      }).height(180)
-  ]);
-}
-let ui_head = uiGetHeadName;
-
-function uiGetTextBox(text_, size_, color_, style_)
-{
-  let t = uie.text(text_);
-  
-  return size_ !== UD
-    ? color_ !== UD
-      ? style_ !== UD
-        ? t.font({ size: size_, color: color_, style: style_ })
-        : t.font({ size: size_, color: color_ })
-      : style_ !== UD
-        ? t.font({ size: size_, style: style_ })
-        : t.font({ size: size_ })
-    : color_ !== UD
-      ? style_ !== UD
-        ? t.font({ color: color_, style: style_ })
-        : t.font({ color: color_ })
-      : style_ !== UD
-        ? t.font({ style: style_ })
-        : t;
-}
-let ui_text = uiGetTextBox;
