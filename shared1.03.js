@@ -462,9 +462,11 @@ let Lib = {
 
           return -1;
         };
+        
+        new_index = getNextLevel(i);
 
         for (let i = 0; i < t.length; i++)
-          new_index = getNextLevel(i);
+          
       });
     });
   }
