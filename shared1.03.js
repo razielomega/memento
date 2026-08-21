@@ -480,11 +480,12 @@ let Lib = {
 
           let addItem = (updated, up_index) =>
           {
-            if (up_index < items.length -1)
+            if (up_index < items.length-1)
             {
-              let next_new = addItem(updated, up_index)
+              let next_new = addItem(updated, up_index);
               updated[items[up_index]] = addItem()
             }
+            if (up_index === )
           };
 
           if (index < new_index-1)
