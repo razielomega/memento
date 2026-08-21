@@ -454,7 +454,7 @@ let Lib = {
       {
         let items = t.split("/");
         // variable to hold index where the value is not already a key in trees
-        let new_index = -1;
+        let new_index = 
         
         let getNextLevel = (index) => 
         {
