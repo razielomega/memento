@@ -485,10 +485,10 @@ let Lib = {
           else if (index === 0)
           {
             // get existing
-            let existing = tree[items[i]];
+            let existing = tree[items[index]];
 
-            if (i < new_index-1)
-              navigate(existing, i+1)
+            if (index < new_index-1)
+              navigate(existing, index+1)
           }
         };
         
