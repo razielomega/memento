@@ -489,6 +489,7 @@ let Lib = {
             {
               updated[items[up_index]] = true;
             }
+            return updated;
           };
 
           if (index < new_index-1)
