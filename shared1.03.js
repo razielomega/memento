@@ -765,6 +765,8 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
+
+
 let myDialog = dialog()
     .title("add taxonomy folder")
     .view(ui().layout([]))
