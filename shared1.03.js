@@ -476,11 +476,10 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
+          existing = existing[items[index]];
+
           if (index < new_index-1)
-          {
-            existing = existing[items[index]];
             return navigate(existing, index+1);          
-          }
           else if (index === new_index-1)
           {
             
