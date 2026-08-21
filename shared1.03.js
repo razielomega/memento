@@ -763,7 +763,7 @@ function readFile(file_name)
 
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
-let ci = control.name;
+//let ci = control.name;
 
 let ui_line_light = uie.text("──────────────")
   .font
