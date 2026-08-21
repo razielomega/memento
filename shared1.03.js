@@ -455,14 +455,10 @@ let Lib = {
         let getNextLevel = (index) => 
         {
           if (tree.hasOwnProperty(t[index]))
-          {
             if (index < t.length-1)
               getNextLevel(index+1);
-          }
           else
-          {
             return index;
-          }
         }
 
         for (let i = 0; i < t.length; i++)
