@@ -473,7 +473,7 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
-          if (index < items.length-1)
+          if (index < new_index-1)
             {
               current = current[items[index]];
               return getNextLevel(current, index+1);
