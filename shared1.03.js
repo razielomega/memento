@@ -513,7 +513,7 @@ let Lib = {
       });
     });
   }
-  return
+  return tree;
 }
 
 let ents = Lib.entries();
