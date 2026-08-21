@@ -481,7 +481,7 @@ let Lib = {
               return navigate(existing, index+1);
             else return existing;
           }
-          else 
+          else if (index )
         };
         
         // navigate thru existing keys
