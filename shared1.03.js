@@ -476,7 +476,7 @@ let Lib = {
             tree = {key: true};
           else
             tree = {key: {}};
-    }
+        }
             
 
         // navigate thru existing keys
