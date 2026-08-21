@@ -447,11 +447,11 @@ let Lib = {
     es.forEach(e =>
     {
       let ts = f.get(tree_field_name, e, library);
-
+      
       ts.forEach(t => 
       {
         let splt = t.split("/");
-        let new_index = -1;
+        let new_index = -1; 
         let getNextLevel = (index) => 
         {
           if (tree.hasOwnProperty(t[index]))
