@@ -478,9 +478,9 @@ let Lib = {
         {
           existing = existing[items[index]];
 
-          let addItem = (updated, up) =>
+          let addItem = (updated, up_index) =>
           {
-              
+            
           };
 
           if (index < new_index-1)
