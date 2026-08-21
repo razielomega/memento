@@ -482,9 +482,9 @@ let Lib = {
           }
         };
 
-        let existing = 
+        let existing = {};
           
-        if(new_index > 0)
+        if (new_index > 0)
           ? tree[items[0]]
           : {};
         
