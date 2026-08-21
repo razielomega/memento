@@ -485,10 +485,9 @@ let Lib = {
         let existing = {};
           
         if (new_index > 0)
-          ? tree[items[0]]
-          : {};
-        
-        existing = navigate(existing, 1);
+        {
+          tree[items[0]]
+          existing = navigate(existing, 1);
         
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
