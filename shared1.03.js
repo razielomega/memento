@@ -439,7 +439,7 @@ let Lib = {
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   getFullTree(tree_field_name)
   {
-    let 
+    let tree = f.get(tree_field_name)
   }
 }
 
