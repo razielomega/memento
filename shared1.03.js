@@ -765,15 +765,8 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
-function dlg(...args)
-{
-  let params = pna(args, ["title_", "text_", "view_"]);
-  let title_ = da(params, "title", "");
-  let text_ = da(params, "text_", "");
-  let view_ = da(params, "view_", "");
-  
-  return dialog()
-    .title(title)
+const myDialog = dialog()
+    .title("Confirm Action")
     .view(ui().layout([]))
     .positiveButton("Yes", () => {
         log("User confirmed action");
@@ -784,4 +777,3 @@ function dlg(...args)
         return true;
     })
     .show();
-}
