@@ -468,8 +468,6 @@ let Lib = {
         
         new_index = getNextLevel(0);
 
-        let key = items[0];
-
         let navigate = (existing, index) => 
         {
           if (new_index === 0)
