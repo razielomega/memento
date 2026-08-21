@@ -451,6 +451,7 @@ let Lib = {
       ts.forEach(t => 
       {
         let splt = t.split("/");
+        let new_index = -1;
         let getNextLevel = (index) => 
 
         for (let i = 0; i < t.length; i++)
