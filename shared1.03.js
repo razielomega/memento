@@ -483,13 +483,13 @@ let Lib = {
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
         {
-                  if (new_index === 0)
-        {
-          if (t.length === 1)
-            tree = {key: true};
-          else
-            tree = {key: {}};
-        }
+          if (new_index === 0)
+          {
+            if (t.length === 1)
+              tree = {key: true};
+            else
+              tree = {key: {}};
+          }
         }
         for (let i = new_index; i < t.length; i++)
         {
