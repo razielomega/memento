@@ -491,7 +491,7 @@ let Lib = {
             let existing = tree[items[i]];
 
             if (i < new_index-1)
-            navigate(existing, i+1)
+              navigate(existing, i+1)
           }
         }
         for (let i = new_index; i < items.length; i++)
