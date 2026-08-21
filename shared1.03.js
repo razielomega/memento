@@ -474,10 +474,12 @@ let Lib = {
             return {};
           else
           {
+            let existing = {};
+            
             if (index === 0)
             {
               // get existing
-              let existing = tree[items[index]];
+              existing = tree[items[index]];
   
               if (index < new_index-1)
                 return navigate(existing, index+1);
