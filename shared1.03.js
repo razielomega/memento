@@ -467,12 +467,12 @@ let Lib = {
         };
         
         new_index = getNextLevel(0);
-
-        let existing;
         
         if (new_index === 0)
           if (t.length === 1)
-            existing = {}
+            tree = {t[0]: true};
+          else
+            
 
         // navigate thru existing keys
         for (let i = 0; i < new_index; i++)
