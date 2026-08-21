@@ -460,7 +460,10 @@ let Lib = {
         {
           if (current.hasOwnProperty(items[index]))
             if (index < items.length-1)
+            {
+              current = current[items[index]];
               return getNextLevel(index+1);
+            }
             else return items.length;
           else
             return index;
