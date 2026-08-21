@@ -468,6 +468,7 @@ let Lib = {
             {
               current = current
               return current;
+            }
           else
             return index;
         };
