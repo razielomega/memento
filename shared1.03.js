@@ -767,7 +767,7 @@ let uie = ui();
 
 function dlg(...args)
 {
-  let params = pa(args, ["title_", "text_"]);
+  let params = pna(args, ["title_", "text_"]);
   return dialog()
     .title("add taxonomy folder")
     .view(ui().layout([]))
