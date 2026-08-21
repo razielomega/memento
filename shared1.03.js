@@ -444,6 +444,7 @@ let Lib = {
     let es = this.entries(library);
     let tree = {};
 
+    // loop thru entries
     es.forEach(e =>
     {
       let ts = f.get(tree_field_name, e, library);
