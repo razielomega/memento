@@ -470,8 +470,9 @@ let Lib = {
         
         if (new_index === 0)
           if (t.length === 1)
-            tree = {t[0]: true};
+            tree = {(t[0]): true};
           else
+            
             
 
         // navigate thru existing keys
