@@ -714,7 +714,7 @@ let Ent = {
           ? Arr.join([main, dd0, dup_diff, dd1])
           : nb.err("Invalid duplicate diff name", line(), "");
     
-        Ent.set(main_field, dup_n, matches[0]);
+        Ent.set(name_field, dup_n, matches[0]);
 
         // update main name
         if (validate(diff)) 
