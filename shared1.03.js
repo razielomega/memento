@@ -767,9 +767,11 @@ let uie = ui();
 
 function dlg(...args)
 {
-  let params = pna(args, ["title_", "text_", "view"]);
+  let params = pna(args, ["title_", "text_", "view_"]);
   let title_ = da(params, "title", "");
   let text_ = da(params, "text_", "");
+  let view_ = da(params, "view_", "");
+  
   return dialog()
     .title(title)
     .view(ui().layout([]))
