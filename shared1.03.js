@@ -473,12 +473,7 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
-          if (new_index === 0)
-            return {};
-          else
-          {
-            if (index === 0)
-              existing = tree[items[index]];
+          existing = tree[items[index]];
             else if (index > 0)
               existing = existing[items[index]];
             
