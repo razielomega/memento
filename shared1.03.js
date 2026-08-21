@@ -458,7 +458,7 @@ let Lib = {
         
         let getNextLevel = (current, index) => 
         {
-          if (current.hasOwnProperty(t[index]))
+          if (current.hasOwnProperty(items[index]))
             if (index < items.length-1)
               return getNextLevel(index+1);
             else return items.length;
