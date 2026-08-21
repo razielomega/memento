@@ -469,14 +469,6 @@ let Lib = {
         new_index = getNextLevel(0);
 
         let key = items[0];
-        
-        if (new_index === 0)
-        {
-          if (t.length === 1)
-            tree = {key: true};
-          else
-            tree = {key: {}};
-        }
 
         let navigate = (existing, index) => 
         {
