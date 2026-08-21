@@ -466,9 +466,7 @@ let Lib = {
               return getNewIndex(current, index+1);
             }
             else 
-            {
               return index+1;
-            }
           }
           else
             return index;
