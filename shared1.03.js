@@ -484,7 +484,7 @@ let Lib = {
           };
 
           if (index < new_index-1)
-            let  navigate(existing, index+1);          
+            let updated = navigate(existing, index+1);          
           else if (index === new_index-1)
           {
             // add all new items
