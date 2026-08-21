@@ -461,8 +461,7 @@ let Lib = {
           }
           else
           {
-            new_index = index;
-            break;
+            return index;
           }
         }
 
