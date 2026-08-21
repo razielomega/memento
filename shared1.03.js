@@ -456,7 +456,8 @@ let Lib = {
         for (let i = 0; i < t.length; i++)
         {
           if (i < t.length-1 && tree.hasOwnProperty(t[i]))
-            getNextLevel(i+1)
+            getNextLevel(i+1);
+          
         }
       });
     });
