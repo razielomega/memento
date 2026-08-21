@@ -442,7 +442,8 @@ let Lib = {
     entry = dp(entry, ent);
     library = dp(library, libr);
     
-    let tree = f.get(tree_field_name, entry, library)
+    let tree = f.get(tree_field_name, entry, library);
+    
   }
 }
 
