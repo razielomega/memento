@@ -696,7 +696,7 @@ let Ent = {
           .filter(match => match.name.split(dd0)[0] === old_ps);
       
         if (validate(old_duplicates) && old_duplicates.length === 1)
-          Ent.set(main_field, old_ps, old_duplicates[0]);
+          Ent.set(name_field, old_ps, old_duplicates[0]);
       }
       else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
   
