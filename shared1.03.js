@@ -487,7 +487,7 @@ let Lib = {
           {
             if (t.length === 1)
               tree = {key: true};
-            else
+            else if (t.length > 1)
               tree = {key: {}};
           }
         }
