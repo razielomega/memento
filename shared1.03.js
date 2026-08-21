@@ -476,9 +476,7 @@ let Lib = {
           if (index < new_index-1)
           {
             existing = existing[items[index]];
-            return navigate(current, index+1);
-          }
-          
+            return navigate(existing, index+1);          
           }
         };
 
