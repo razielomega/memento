@@ -483,10 +483,12 @@ let Lib = {
         };
 
         let existing = {};
+
+        // initialize existing
+        existing = (new_index > 0 && )
           
         if (new_index > 0)
         {
-          tree[items[0]]
           existing = navigate(existing, 1);
         
         // navigate thru existing keys
