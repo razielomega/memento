@@ -506,7 +506,10 @@ let Lib = {
               existing[items[index]] = additions;
             }
           }
-          else
+          else if (new_index === 0)
+          {
+            
+          }
           return existing;
         };
 
