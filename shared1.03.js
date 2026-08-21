@@ -473,6 +473,11 @@ let Lib = {
 
         let navigate = (existing, index) => 
         {
+          if (index < items.length-1)
+            {
+              current = current[items[index]];
+              return getNextLevel(current, index+1);
+            }
           existing = tree[items[index]];
             else if (index > 0)
               existing = existing[items[index]];
