@@ -485,7 +485,7 @@ let Lib = {
             break;
           else
             // get existing
-            
+            let existing = 
         }
         for (let i = new_index; i < items.length; i++)
         {
