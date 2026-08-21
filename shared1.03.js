@@ -766,14 +766,14 @@ let uie = ui();
 //let ci = control.name;
 
 const myDialog = dialog()
-    .title("Confirm Action")
-    .view(ui().layout([]))
-    .positiveButton("Yes", () => {
-        log("User confirmed action");
-        return true;
-    })
-    .negativeButton("No", () => {
-        log("User cancelled action");
-        return true;
-    })
-    .show();
+  .title("Confirm Action")
+  .view(ui().layout([]))
+  .positiveButton("Yes", () => {
+      log("User confirmed action");
+      return true;
+  })
+  .negativeButton("No", () => {
+      log("User cancelled action");
+      return true;
+  })
+  .show();
