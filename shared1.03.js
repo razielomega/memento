@@ -489,6 +489,7 @@ let Lib = {
           
         if (new_index > 0)
         {
+          
           existing = navigate(existing, 1);
         
         // navigate thru existing keys
