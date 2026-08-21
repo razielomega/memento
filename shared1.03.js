@@ -459,6 +459,7 @@ let Lib = {
         let getNewIndex = (current, index) => 
         {
           if (current.hasOwnProperty(items[index]))
+          {
             if (index < items.length-1)
             {
               current = current[items[index]];
@@ -469,6 +470,7 @@ let Lib = {
               current = current
               return current;
             }
+          }
           else
             return index;
         };
