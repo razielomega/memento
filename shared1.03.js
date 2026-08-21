@@ -766,7 +766,7 @@ let uie = ui();
 //let ci = control.name;
 
 let dlg = dialog()
-  .title("title")
+  .title("add taxonomy folder")
   .view(ui().layout([]))
   .positiveButton("Yes", () => { return true; })
   .negativeButton("No", () => { return true; })  .show();
