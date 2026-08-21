@@ -764,3 +764,16 @@ function readFile(file_name)
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
+
+let myDialog = dialog()
+    .title("Confirm Action")
+    .view(ui().layout([]))
+    .positiveButton("Yes", () => {
+        log("User confirmed action");
+        return true;
+    })
+    .negativeButton("No", () => {
+        log("User cancelled action");
+        return true;
+    })
+    .show();
