@@ -766,7 +766,7 @@ let uie = ui();
 //let ci = control.name;
 
 let myDialog = dialog()
-    .title("Confirm Action")
+    .title("add taxonomy folder")
     .view(ui().layout([]))
     .positiveButton("Yes", () => {
         log("User confirmed action");
