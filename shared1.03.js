@@ -505,17 +505,7 @@ let Lib = {
           }
 
           return existing;
-        };
-
-        // navigate thru existing keys
-        for (let i = 0; i < new_index; i++)
-        {
-          
-        }
-        for (let i = new_index; i < items.length; i++)
-        {
-          
-        }
+        };        
       });
     });
   }
