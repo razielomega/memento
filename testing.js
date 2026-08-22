@@ -899,6 +899,8 @@ function generateTreeString(obj)
 
     keys.forEach((key, index) => 
     {
+      let value = current_obj[key];
+      
       // check if current key is an item
       let is_item = (current_obj[key].is_item === undefined) ? false : true;
       let has_child = 
