@@ -826,16 +826,7 @@ let dlg = dialog()
 
 memento js scripting (use let instead of const)
 
-
-
-object
-├ one
-│  ├ two
-│  │ └ [three]
-│  └ [two]
-├ two
-│  └ [four]
-└ [one]
+i want to print an object formatted as below
 
 object = {
   one: {
@@ -847,3 +838,12 @@ object = {
   },
   two: { four: { is_item: true } }
 }
+
+object
+├ one
+│  ├ two
+│  │ └ [three]
+│  └ [two]
+├ two
+│  └ [four]
+└ [one]
