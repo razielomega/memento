@@ -383,11 +383,11 @@ let Obj = {
   // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
   filterOutNestedKey(obj, key_to_filter)
   {
-    // Handle arrays: map over each item recursively
+    // handle arrays: map over each item recursively
     if (Array.isArray(obj))
       return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
     
-    // Handle objects: filter keys and recurse into values
+    // handle objects: filter keys and recurse into values
     if (obj !== null && typeof obj === 'object') 
     {
       return Object.fromEntries(
