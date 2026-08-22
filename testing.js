@@ -890,7 +890,7 @@ function generateTreeString(obj)
 
   function traverse(current_obj, prefix) 
   {
-    prefix = dp(prefix, "");
+    prefix = dp(prefix, "  ├");
     
     let filtered_obj = Obj.filterOutNestedKey(current_obj, "is_item");
     
