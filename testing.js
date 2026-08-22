@@ -837,7 +837,9 @@ object = {
     }
   },
   four: { 
-    five: { is_item: true } 
+    five: { 
+      six: { is_item: true } 
+    }
   }
 }
 
