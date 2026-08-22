@@ -840,7 +840,7 @@ object = {
       is_item: true
     }
   },
-  two: {
+  two: { four: { is_item: true } }
   
   }
 }
