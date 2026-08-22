@@ -911,7 +911,7 @@ function generateTreeString(obj)
       if (is_item) 
         if (has_child)
           if (is_last)
-            lines.push(`${prefix}[${key}]`);
+            lines.push(`${prefix}├[${key}]`);
       
       
       
