@@ -918,7 +918,12 @@ function generateTreeString(obj)
             child_prefix = (`${prefix}  `);
             traverse(value, child_prefix);
           }
-      
+          else
+          {
+            
+          }
+
+
       
         
 
