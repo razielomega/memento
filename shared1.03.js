@@ -388,7 +388,8 @@ let Obj = {
       return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
     
     // Handle objects: filter keys and recurse into values
-    if (obj !== null && typeof obj === 'object') {
+    if (obj !== null && typeof obj === 'object') 
+    {
       return Object.fromEntries(
         Object.entries(obj)
           .filter(([key]) => key !== key_to_filter) // Remove the target key
