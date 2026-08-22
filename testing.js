@@ -857,78 +857,50 @@ object
 │    └ [six]
 └ [one]
 
-// Function to generate the tree structure line by line
-function printTree(obj, prefix, isLast, root_keys) 
-{
-  let result = "";
-  let keys = Object.keys(obj);
-
-  // Filter out metadata properties to only count actual child objects
-  let child_keys = [];
-    for (let i = 0; i < keys.length; i++) 
-    {
-      if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null)
-            child_keys.push(keys[i]);
-    }
-
-    // Process each child key
-    for (let i = 0; i < child_keys.length; i++) 
-    {
-      let key = child_keys[i];
-      let child = obj[key];
-      let isLastChild = (i === child_keys.length - 1);
-        
-      // Determine the correct branch symbol
-      // Format the display name based on 'is_item' property
-      let connector;
-      let displayName;
-      
-      if (isLastChild) // "└ " : "├ ";)
-      {
-        if (child.is_item)
-        {
-           result += prefix + "├ " + displayName + "\n";
-
-           connector = 
-             "[" + key + "]" : key;
-        }
-      }
-        // Append current line to result
-
-        // Calculate next indentation prefix
-        let nextPrefix = prefix + (isLastChild ? "   " : "│  ");
-
-        // Recursively add children lines
-        result += printTree(child, nextPrefix, isLastChild, root_keys);
-    }
-
-    // Add the trailing root summary bracket at the very end of the top-level execution
-    if (prefix === "") {
-        for (let i = 0; i < root_keys.length; i++) {
-            result += "└ [" + root_keys[i] + "]\n";
-        }
-    }
-
-    return result;
-}
-
-// Define your target structure
 let object = {
-    one: {
-        is_item: true,
-        two: { 
-            three: { is_item: true },
-            is_item: true
-        }
-    },
+  one: {
+    is_item: true,
     two: { 
-        four: { is_item: true } 
+      three: { 
+        is_item: true 
+      },
+      is_item: true
     }
+  },
+  four: { 
+    five: { 
+      six: { 
+        is_item: true 
+      } 
+    }
+  }
 };
 
-// Target output requires top-level keys to also be referenced at the root base
-let topLevelKeys = Object.keys(object);
+function printTree(obj, prefix = "") {
+  let keys = Object.keys(obj);
+  
+  keys.forEach((key, index) => {
+    let isLast = index === keys.length - 1;
+    let pointer = isLast ? "└ " : "├ ";
+    let childPrefix = prefix + (isLast ? "   " : "│  ");
+    
+    let value = obj[key];
+    let isNestedObject = value && typeof value === 'object' && !value.is_item;
 
-// Build and print the complete tree
-let output = "object\n" + printTree(object, "", true, topLevelKeys);
-message(output); 
+    if (isNestedObject) {
+      let childKeys = Object.keys(value).filter(k => k !== 'is_item');
+      let hasOnlyIsItem = childKeys.length === 0;
+
+      if (hasOnlyIsItem) {
+        println(prefix + pointer + "[" + key + "]");
+      } else {
+        println(prefix + pointer + key);
+        printTree(value, childPrefix);
+        println(childPrefix + "└ [" + key + "]");
+      }
+    }
+  });
+}
+
+println("object");
+printTree(object);
