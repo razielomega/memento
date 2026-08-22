@@ -480,7 +480,7 @@ let Lib = {
       // loop thru trees and get tree array
       ts.forEach(t => tree_arrays.push(t.split("/")));
     });
-    return Arr.getTrie(tree_arrays);
+    return Arr.getTrie(tree_arrays.filter(Boolean));
   }
 }
 
