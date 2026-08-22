@@ -876,7 +876,7 @@ function printTree(obj, prefix, isLast, root_keys)
       let displayName;
       
       if (child.is_item) 
-        "[" + key + "]" : key;
+        result "[" + key + "]" : key;
 
         // Append current line to result
         result += prefix + connector + displayName + "\n";
