@@ -875,7 +875,7 @@ function generateTreeString(obj)
       
       let connector = is_last 
         ? is_item
-          ?
+          ? "├ "
           : "└ " 
         : "├ ";
       let child_prefix = prefix + (is_last ? "   " : "│  ");
