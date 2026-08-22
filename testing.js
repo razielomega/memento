@@ -870,9 +870,9 @@ function generateTreeString(obj)
     
     keys.forEach((key, index) => 
     {
-      let isLast = index === keys.length - 1;
-      let pointer = isLast ? "└ " : "├ ";
-      let childPrefix = prefix + (isLast ? "   " : "│  ");
+      let is_last = index === keys.length - 1;
+      let pointer = is_last ? "└ " : "├ ";
+      let childPrefix = prefix + (is_last ? "   " : "│  ");
       
       let value = current_obj[key];
       let isNestedObject = value && typeof value === 'object' && !value.is_item;
