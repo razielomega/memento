@@ -883,6 +883,8 @@ function generateTreeString(obj)
 
       if (value && typeof value === 'object') 
       {
+        
+        
         let child_keys = Object.keys(value).filter(k => k !== 'is_item');
 
         
