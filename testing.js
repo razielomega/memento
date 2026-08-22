@@ -911,6 +911,7 @@ function generateTreeString(obj)
       // if key is an item, push it o lines with current prefix
       if (is_item) 
         if (has_child)
+        {
           if (is_last)
           {
             lines.push(`${prefix}├ [${key}]`);
@@ -925,7 +926,9 @@ function generateTreeString(obj)
             child_prefix = (`${prefix}| `);
             traverse(value, child_prefix);
           }
-
+        }
+      else
+          
 
       
         
