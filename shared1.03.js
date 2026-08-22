@@ -381,18 +381,18 @@ let  Arr = {
 // note ────￫ Obj <#C678FF>
 let Obj = {
   // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
-  filterOutNestedKey(obj, targetKey)
+  filterOutNestedKey(obj, key_to_filter)
   {
     // Handle arrays: map over each item recursively
     if (Array.isArray(obj))
-      return obj.map(item => removeKeyNested(item, targetKey));
+      return obj.map(item => removeKeyNested(item, key_to_filter));
     
     // Handle objects: filter keys and recurse into values
     if (obj !== null && typeof obj === 'object') {
       return Object.fromEntries(
         Object.entries(obj)
-          .filter(([key]) => key !== targetKey) // Remove the target key
-          .map(([key, value]) => [key, removeKeyNested(value, targetKey)]) // Recurse
+          .filter(([key]) => key !== key_to_filter) // Remove the target key
+          .map(([key, value]) => [key, removeKeyNested(value, key_to_filter)]) // Recurse
       );
     }
     
