@@ -909,26 +909,7 @@ function generateTreeString(obj)
       if (is_item) lines.push(`[${key}]`);
       
       
-      let current = current_obj[key];
-      //let current_filtered = filtered_obj[key];
-
-      let is_last;
       
-      if (index === keys.length - 1)
-        is_last = true;
-      else if 
-
-      if (!is_last && is_item)
-        lines.push(prefix + "[" + key + "]");
-      
-      let connector = is_last ? "└ " : "├ ";
-      let child_prefix = prefix + (is_last ? "   " : "│  ");
-      
-      let value = current_obj[key];
-
-      if (value && typeof value === 'object') 
-      {
-        
         
 
         
