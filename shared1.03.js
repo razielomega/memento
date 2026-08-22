@@ -352,7 +352,8 @@ let  Arr = {
     {
       let current = root;
   
-      for (let i = 0; i < arr.length; i++) {
+      for (let i = 0; i < arr.length; i++) 
+      {
         let element = arr[i];
         let isLast = i === arr.length - 1;
   
