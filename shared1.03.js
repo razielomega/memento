@@ -343,8 +343,8 @@ let  Arr = {
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
   },
-  // *−−−⊣  getTrie ⊢−−− // <#69D204>
-  getTrie()
+  // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  getTrie(arrays)
   {
     let root = {};
   
