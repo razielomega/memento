@@ -863,10 +863,11 @@ function printTree(obj, prefix, isLast, root_keys)
     }
 
     // Process each child key
-    for (let i = 0; i < child_keys.length; i++) {
-        let key = child_keys[i];
-        let child = obj[key];
-        let isLastChild = (i === child_keys.length - 1);
+    for (let i = 0; i < child_keys.length; i++) 
+    {
+      let key = child_keys[i];
+      let child = obj[key];
+      let isLastChild = (i === child_keys.length - 1);
         
         // Determine the correct branch symbol
         let connector = isLastChild ? "└ " : "├ ";
