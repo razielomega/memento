@@ -335,11 +335,6 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-  // *−−−⊣  getUnique ⊢−−− // <#69D204>
-  getUnique(input)
-  {
-    return [...new Set(input)];
-  },
   // *−−−⊣  join ⊢−−− // <#69D204>
   join(array, delim, clean)
   {
@@ -347,7 +342,13 @@ let  Arr = {
     clean = dp(clean, true);
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
-  }
+  },
+  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  getUnique(input)
+  {
+    return [...new Set(input)];
+  },
+  
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
