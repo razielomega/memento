@@ -882,7 +882,8 @@ function generateTreeString(obj)
       let value = current_obj[key];
       let is_nested_obj = value && typeof value === 'object';
 
-      if (is_nested_obj) {
+      if (is_nested_obj) 
+      {
         let childKeys = Object.keys(value).filter(k => k !== 'is_item');
         let hasOnlyIsItem = childKeys.length === 0;
 
