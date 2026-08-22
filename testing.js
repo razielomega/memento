@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("version 1.074");
+print("version 1.083");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
@@ -335,11 +335,6 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-  // *−−−⊣  getUnique ⊢−−− // <#69D204>
-  getUnique(input)
-  {
-    return [...new Set(input)];
-  },
   // *−−−⊣  join ⊢−−− // <#69D204>
   join(array, delim, clean)
   {
@@ -347,6 +342,39 @@ let  Arr = {
     clean = dp(clean, true);
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
+  },
+  // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  getTrie(arrays)
+  {
+    let root = {};
+  
+    for (let arr of arrays) 
+    {
+      let current = root;
+  
+      for (let i = 0; i < arr.length; i++) 
+      {
+        let element = arr[i];
+        let is_last = i === arr.length - 1;
+  
+        // initialize nested object if it doesnt exist
+        if (!current[element])
+          current[element] = {};
+  
+        // move to next level
+        current = current[element];
+  
+        // if last element, mark it as item
+        if (is_last)
+          current.is_item = true;
+      }
+    }
+    return root;
+  },
+  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  getUnique(input)
+  {
+    return [...new Set(input)];
   }
 }
 
@@ -435,6 +463,24 @@ let Lib = {
     {
       return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
+  },
+  // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
+  getFullTree(tree_field_name, library)
+  {
+    library = dp(library, libr);
+    
+    let es = this.entries(library);
+    let tree_arrays = [];
+
+    // loop thru entries
+    es.forEach(e =>
+    {
+      let ts = f.get(tree_field_name, e, library);
+
+      // loop thru trees and get tree array
+      ts.forEach(t => tree_arrays.push(t.split("/")));
+    });
+    return Arr.getTrie(tree_arrays.filter(Boolean));
   }
 }
 
