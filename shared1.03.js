@@ -385,7 +385,7 @@ let Obj = {
   {
     // Handle arrays: map over each item recursively
     if (Array.isArray(obj))
-      return obj.map(item => filterOutNestedKey(item, key_to_filter));
+      return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
     
     // Handle objects: filter keys and recurse into values
     if (obj !== null && typeof obj === 'object') {
