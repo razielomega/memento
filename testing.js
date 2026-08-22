@@ -919,14 +919,12 @@ function generateTreeString(obj)
             connector = 
             lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}└ ${key}`);
-            child_prefix = (`${prefix}  `);
             traverse(value, child_prefix);
           }
           else
           {
             lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}├ ${key}`);
-            child_prefix = (`${prefix}| `);
             traverse(value, child_prefix);
           }
         }
