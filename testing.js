@@ -844,7 +844,7 @@ object
 │  │ └ [three]
 │  └ [two]
 ├ four
-│   five
+│  ├ five
 │  │ └ [six]
 └ [one]
 
