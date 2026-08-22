@@ -880,9 +880,8 @@ function generateTreeString(obj)
       let child_prefix = prefix + (is_last ? "   " : "│  ");
       
       let value = current_obj[key];
-      let is_nested_obj = value && typeof value === 'object';
 
-      if (is_nested_obj) 
+      if (value && typeof value === 'object') 
       {
         let child_keys = Object.keys(value).filter(k => k !== 'is_item');
 
