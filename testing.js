@@ -847,3 +847,69 @@ object
 ├ two
 │  └ [four]
 └ [one]
+
+// Function to generate the tree structure line by line
+function printTree(obj, prefix = "", isLast = true, rootKeys = []) {
+    let result = "";
+    let keys = Object.keys(obj);
+
+    // Filter out metadata properties to only count actual child objects
+    let childKeys = [];
+    for (let i = 0; i < keys.length; i++) {
+        if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null) {
+            childKeys.push(keys[i]);
+        }
+    }
+
+    // Process each child key
+    for (let i = 0; i < childKeys.length; i++) {
+        let key = childKeys[i];
+        let child = obj[key];
+        let isLastChild = (i === childKeys.length - 1);
+        
+        // Determine the correct branch symbol
+        let connector = isLastChild ? "└ " : "├ ";
+        
+        // Format the display name based on 'is_item' property
+        let displayName = child.is_item ? "[" + key + "]" : key;
+
+        // Append current line to result
+        result += prefix + connector + displayName + "\n";
+
+        // Calculate next indentation prefix
+        let nextPrefix = prefix + (isLastChild ? "   " : "│  ");
+
+        // Recursively add children lines
+        result += printTree(child, nextPrefix, isLastChild, rootKeys);
+    }
+
+    // Add the trailing root summary bracket at the very end of the top-level execution
+    if (prefix === "") {
+        for (let i = 0; i < rootKeys.length; i++) {
+            result += "└ [" + rootKeys[i] + "]\n";
+        }
+    }
+
+    return result;
+}
+
+// Define your target structure
+let object = {
+    one: {
+        is_item: true,
+        two: { 
+            three: { is_item: true },
+            is_item: true
+        }
+    },
+    two: { 
+        four: { is_item: true } 
+    }
+};
+
+// Target output requires top-level keys to also be referenced at the root base
+let topLevelKeys = Object.keys(object);
+
+// Build and print the complete tree
+let output = "object\n" + printTree(object, "", true, topLevelKeys);
+message(output); 
