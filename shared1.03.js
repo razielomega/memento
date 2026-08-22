@@ -392,8 +392,8 @@ let Obj = {
     {
       return Object.fromEntries(
         Object.entries(obj)
-          .filter(([key]) => key !== key_to_filter) // Remove the target key
-          .map(([key, value]) => [key, this.filterOutNestedKey(value, key_to_filter)]) // Recurse
+          .filter(([key]) => key !== key_to_filter) // remove target key
+          .map(([key, value]) => [key, this.filterOutNestedKey(value, key_to_filter)]) // recurse
       );
     }
     
