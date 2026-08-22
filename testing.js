@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("version 1.083");
+print("version 1.084");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
@@ -377,6 +377,30 @@ let  Arr = {
     return [...new Set(input)];
   }
 }
+
+// note ────￫ Obj <#C678FF>
+let Obj = {
+  // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
+  filterOutNestedKey(obj, key_to_filter)
+  {
+    // handle arrays: map over each item recursively
+    if (Array.isArray(obj))
+      return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
+    
+    // handle objects: filter keys and recurse into values
+    if (obj !== null && typeof obj === 'object') 
+    {
+      return Object.fromEntries(
+        Object.entries(obj)
+          .filter(([key]) => key !== key_to_filter) // remove target key
+          .map(([key, value]) => [key, this.filterOutNestedKey(value, key_to_filter)]) // recurse
+      );
+    }
+    
+    // return primitive values as is
+    return obj;
+  }
+};
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
@@ -810,6 +834,8 @@ function readFile(file_name)
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
+
+
 
 let current_tax = Lib.getFullTree("taxonomy");
 
