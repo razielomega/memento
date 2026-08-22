@@ -397,12 +397,10 @@ let Obj = {
       );
     }
     
-    // return primitive values (strings, numbers, booleans, etc.) as-is
+    // return primitive values as is
     return obj;
   }
-
-  }
-}
+};
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
