@@ -849,7 +849,8 @@ object
 └ [one]
 
 // Function to generate the tree structure line by line
-function printTree(obj, prefix = "", isLast = true, root_keys = []) {
+function printTree(obj, prefix, isLast, root_keys) 
+{
   let result = "";
   let keys = Object.keys(obj);
 
