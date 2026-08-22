@@ -397,7 +397,7 @@ let Obj = {
       );
     }
     
-    // Return primitive values (strings, numbers, booleans, etc.) as-is
+    // return primitive values (strings, numbers, booleans, etc.) as-is
     return obj;
   }
 
