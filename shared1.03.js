@@ -346,32 +346,31 @@ let  Arr = {
   // *−−−⊣  getTrie ⊢−−− // <#69D204>
   getTrie()
   {
-    function buildTrie(arrays) {
-  let root = {};
-
-  for (let arr of arrays) {
-    let current = root;
-
-    for (let i = 0; i < arr.length; i++) {
-      let element = arr[i];
-      let isLast = i === arr.length - 1;
-
-      // Initialize the nested object if it does not exist
-      if (!current[element]) {
-        current[element] = {};
-      }
-
-      // Move deep into the tree
-      current = current[element];
-
-      // If it is the last element, mark it as an item
-      if (isLast) {
-        current.is_item = true;
+    let root = {};
+  
+    for (let arr of arrays) {
+      let current = root;
+  
+      for (let i = 0; i < arr.length; i++) {
+        let element = arr[i];
+        let isLast = i === arr.length - 1;
+  
+        // Initialize the nested object if it does not exist
+        if (!current[element]) {
+          current[element] = {};
+        }
+  
+        // Move deep into the tree
+        current = current[element];
+  
+        // If it is the last element, mark it as an item
+        if (isLast) {
+          current.is_item = true;
+        }
       }
     }
-  }
-
-  return root;
+  
+    return root;
 
   },
   // *−−−⊣  getUnique ⊢−−− // <#69D204>
