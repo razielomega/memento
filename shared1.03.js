@@ -477,7 +477,7 @@ let Lib = {
     {
       let ts = f.get(tree_field_name, e, library);
 
-      // loop thru trees
+      // loop thru trees and get tree array
       ts.forEach(t => tree_arrays.push(t.split("/")));
         
     return tree;
