@@ -845,7 +845,7 @@ object
 │  └ [two]
 ├ four
 │  ├ five
-│  │ └ [six]
+│    └ [six]
 └ [one]
 
 // Function to generate the tree structure line by line
