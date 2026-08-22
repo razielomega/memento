@@ -878,7 +878,7 @@ function printTree(obj, prefix, isLast, root_keys)
       {
         if (child.is_item)
         {
-          result "[" + key + "]" : key;
+           "[" + key + "]" : key;
         }
       }
         // Append current line to result
