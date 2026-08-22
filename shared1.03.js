@@ -481,44 +481,7 @@ let Lib = {
       ts.forEach(t => 
       {
         let items = t.split("/");
-        // variable to hold index where the value is not already a key in trees
-        ]] = next_new;
-            }
-            if (up_index === items.length)
-            {
-              updated.is_item = true;
-            }
-            return updated;
-          };
-
-          if (new_index > 0)
-          {
-            existing = existing[items[index]];
-
-            if (index < new_index-1)
-            {
-              let updated = navigate(existing, index+1); 
-              existing[items[index]] = updated;
-            }
-            else if (index === new_index-1)
-            {
-              // add all new items
-              let additions = addItem(existing, index);
-              existing[items[index]] = additions;
-            }
-          }
-          else if (new_index === 0)
-          {
-            // add all new items
-            let additions = addItem(existing, index);
-            existing[items[index]] = additions;
-          }
-          return existing;
-        };
-
-        tree = navigate(tree, 0);
-      });
-    });
+        
     return tree;
   }
 }
