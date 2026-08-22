@@ -913,7 +913,7 @@ function generateTreeString(obj)
           if (is_last)
           {
             lines.push(`${prefix}├[${key}]`);
-            lines.push(`${prefix}${}`)
+            lines.push(`${prefix}└ ${}`)
           }
       
       
