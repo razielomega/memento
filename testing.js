@@ -909,7 +909,8 @@ function generateTreeString(obj)
 
       let child_prefix = prefix;
       // if key is an item, push it o lines with current prefix
-      if (is_item) 
+      if (is_item)
+      {
         if (has_child)
         {
           if (is_last)
@@ -927,8 +928,15 @@ function generateTreeString(obj)
             traverse(value, child_prefix);
           }
         }
-      else
+        else
+        {
           
+        }
+      }
+      else
+      {
+        
+      }
 
       
         
