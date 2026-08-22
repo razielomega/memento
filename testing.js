@@ -849,7 +849,7 @@ object
 └ [one]
 
 // Function to generate the tree structure line by line
-function printTree(obj, prefix = "", isLast = true, rootKeys = []) {
+function printTree(obj, prefix = "", isLast = true,  = []) {
   let result = "";
   let keys = Object.keys(obj);
 
@@ -880,13 +880,13 @@ function printTree(obj, prefix = "", isLast = true, rootKeys = []) {
         let nextPrefix = prefix + (isLastChild ? "   " : "│  ");
 
         // Recursively add children lines
-        result += printTree(child, nextPrefix, isLastChild, rootKeys);
+        result += printTree(child, nextPrefix, isLastChild, root_keys);
     }
 
     // Add the trailing root summary bracket at the very end of the top-level execution
     if (prefix === "") {
-        for (let i = 0; i < rootKeys.length; i++) {
-            result += "└ [" + rootKeys[i] + "]\n";
+        for (let i = 0; i < root_keys.length; i++) {
+            result += "└ [" + root_keys[i] + "]\n";
         }
     }
 
