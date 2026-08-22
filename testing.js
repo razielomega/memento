@@ -878,12 +878,13 @@ function printTree(obj, prefix, isLast, root_keys)
       {
         if (child.is_item)
         {
+           result += prefix + connector + displayName + "\n";
+
            connector = 
              "[" + key + "]" : key;
         }
       }
         // Append current line to result
-        result += prefix + connector + displayName + "\n";
 
         // Calculate next indentation prefix
         let nextPrefix = prefix + (isLastChild ? "   " : "│  ");
