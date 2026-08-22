@@ -878,7 +878,7 @@ function printTree(obj, prefix, isLast, root_keys)
       {
         if (child.is_item)
         {
-           result += prefix + connector + displayName + "\n";
+           result += prefix + "├ " + displayName + "\n";
 
            connector = 
              "[" + key + "]" : key;
