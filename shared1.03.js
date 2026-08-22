@@ -380,8 +380,8 @@ let  Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-  function_name()
+  // *−−−⊣  filterNestedKey ⊢−−− // <#69D204>
+  filterNestedKey()
   {
     
   }
