@@ -899,10 +899,12 @@ function generateTreeString(obj)
 
     keys.forEach((key, index) => 
     {
+      // check if current key is an item
+      let is_item = (current_obj[key].is_item === undefined) ? false : true;
+
       let current = current_obj[key];
       //let current_filtered = filtered_obj[key];
 
-      let is_item = (current_obj[key].is_item === undefined) ? false : true;
       let is_last;
       
       if (index === keys.length - 1)
