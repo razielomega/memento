@@ -902,12 +902,13 @@ function generateTreeString(obj)
       let current = current_obj[key];
       //let current_filtered = filtered_obj[key];
 
+      let is_item = (current_obj[key].is_item === undefined) ? false : true;
+
       let is_last;
       
       if (index === keys_filtered.length - 1)
         is_last = true;
       else if 
-      let is_item = (current_obj[key].is_item === undefined) ? false : true;
 
       if (!is_last && is_item)
         lines.push(prefix + "[" + key + "]");
