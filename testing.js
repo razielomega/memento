@@ -858,9 +858,8 @@ function printTree(obj, prefix, isLast, root_keys)
   let child_keys = [];
     for (let i = 0; i < keys.length; i++) 
     {
-      if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null) {
+      if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null)
             child_keys.push(keys[i]);
-        }
     }
 
     // Process each child key
