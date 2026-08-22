@@ -375,8 +375,16 @@ let  Arr = {
   getUnique(input)
   {
     return [...new Set(input)];
-  },
-  
+  }
+}
+
+// note ────￫ Obj <#C678FF>
+let Obj = {
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+  function_name()
+  {
+    
+  }
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
