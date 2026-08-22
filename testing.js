@@ -827,11 +827,11 @@ let dlg = dialog()
 object
 ├ one
 │  ├ two
-│  │ └ three
-│  └ two
+│  │ └ [three]
+│  └ [two]
 ├ two
-│  └ four
-└ one
+│  └ [four]
+└ [one]
 
 object = {
   one: {
