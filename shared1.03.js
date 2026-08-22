@@ -364,10 +364,9 @@ let  Arr = {
         // move to next level
         current = current[element];
   
-        // If it is the last element, mark it as an item
-        if (isLast) {
+        // if last element, mark it as item
+        if (is_last)
           current.is_item = true;
-        }
       }
     }
   
