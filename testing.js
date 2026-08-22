@@ -872,7 +872,7 @@ function generateTreeString(obj)
     {
       let is_last = index === keys.length - 1;
       let connector = is_last ? "└ " : "├ ";
-      let childPrefix = prefix + (is_last ? "   " : "│  ");
+      let child_prefix = prefix + (is_last ? "   " : "│  ");
       
       let value = current_obj[key];
       let isNestedObject = value && typeof value === 'object' && !value.is_item;
@@ -885,8 +885,8 @@ function generateTreeString(obj)
           lines.push(prefix + connector + "[" + key + "]");
         } else {
           lines.push(prefix + connector + key);
-          traverse(value, childPrefix);
-          lines.push(childPrefix + "└ [" + key + "]");
+          traverse(value, child_prefix);
+          lines.push(child_prefix + "└ [" + key + "]");
         }
       }
     });
