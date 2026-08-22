@@ -858,8 +858,8 @@ let object = {
   }
 };
 
-function generateTreeString(obj) {
-  
+function generateTreeString(obj) 
+{
   let lines = ["object"];
 
   function traverse(currentObj, prefix = "") {
