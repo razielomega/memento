@@ -929,7 +929,6 @@ function generateTreeString(obj)
       {
         
         
-        let child_keys = Object.keys(value).filter(k => k !== 'is_item');
 
         
         if (child_keys.length === 0) 
