@@ -871,7 +871,7 @@ function generateTreeString(obj)
     keys.forEach((key, index) => 
     {
       let is_last = index === keys.length - 1;
-      let pointer = is_last ? "└ " : "├ ";
+      let connector = is_last ? "└ " : "├ ";
       let childPrefix = prefix + (is_last ? "   " : "│  ");
       
       let value = current_obj[key];
@@ -882,9 +882,9 @@ function generateTreeString(obj)
         let hasOnlyIsItem = childKeys.length === 0;
 
         if (hasOnlyIsItem) {
-          lines.push(prefix + pointer + "[" + key + "]");
+          lines.push(prefix + connector + "[" + key + "]");
         } else {
-          lines.push(prefix + pointer + key);
+          lines.push(prefix + connector + key);
           traverse(value, childPrefix);
           lines.push(childPrefix + "└ [" + key + "]");
         }
