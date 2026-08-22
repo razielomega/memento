@@ -903,7 +903,6 @@ function generateTreeString(obj)
       //let current_filtered = filtered_obj[key];
 
       let is_item = (current_obj[key].is_item === undefined) ? false : true;
-
       let is_last;
       
       if (index === keys_filtered.length - 1)
