@@ -348,7 +348,8 @@ let  Arr = {
   {
     let root = {};
   
-    for (let arr of arrays) {
+    for (let arr of arrays) 
+    {
       let current = root;
   
       for (let i = 0; i < arr.length; i++) {
