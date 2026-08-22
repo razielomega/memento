@@ -867,6 +867,8 @@ function generateTreeString(obj)
     prefix = dp(prefix, "");
     
     let keys = Object.keys(current_obj);
+
+    let cos = 
     
     keys.forEach((key, index) => 
     {
