@@ -392,7 +392,7 @@ let Obj = {
       return Object.fromEntries(
         Object.entries(obj)
           .filter(([key]) => key !== key_to_filter) // Remove the target key
-          .map(([key, value]) => [key, filterOutNestedKey(value, key_to_filter)]) // Recurse
+          .map(([key, value]) => [key, this.filterOutNestedKey(value, key_to_filter)]) // Recurse
       );
     }
     
