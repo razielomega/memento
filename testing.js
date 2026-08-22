@@ -915,7 +915,7 @@ function generateTreeString(obj)
           {
             lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}└ ${key}`);
-            child_prefix = prefix
+            child_prefix = (`${prefix}  `);
             traverse(value, child_prefix);
           }
       
