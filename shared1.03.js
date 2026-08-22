@@ -355,7 +355,7 @@ let  Arr = {
       for (let i = 0; i < arr.length; i++) 
       {
         let element = arr[i];
-        let isLast = i === arr.length - 1;
+        let is_last = i === arr.length - 1;
   
         // Initialize the nested object if it does not exist
         if (!current[element]) {
