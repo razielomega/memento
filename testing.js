@@ -906,7 +906,8 @@ function generateTreeString(obj)
       let is_item = (value.is_item === undefined) ? false : true;
       let has_child = (child_keys.length > 0) ? true: false;
       let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
-      
+
+      let child_prefix = prefix;
       // if key is an item, push it o lines with current prefix
       if (is_item) 
         if (has_child)
