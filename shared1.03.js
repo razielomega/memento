@@ -343,8 +343,8 @@ let  Arr = {
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
   },
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-  function_name()
+  // *−−−⊣  getTrie ⊢−−− // <#69D204>
+  getTrie()
   {
     
   }
