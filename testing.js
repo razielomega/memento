@@ -876,25 +876,6 @@ let object = {
   }
 };
 
-let object = {
-  one: {
-    is_item: true,
-    two: { 
-      three: { 
-        is_item: true 
-      },
-      is_item: true
-    }
-  },
-  four: { 
-    five: { 
-      six: { 
-        is_item: true 
-      } 
-    }
-  }
-};
-
 function generateTreeString(obj) {
   let lines = ["object"];
 
