@@ -903,6 +903,9 @@ function generateTreeString(obj)
       let is_item = (current_obj[key].is_item === undefined) ? false : true;
 
       // if key is an item, push it to lines with current prefix
+      
+      
+      
       let current = current_obj[key];
       //let current_filtered = filtered_obj[key];
 
