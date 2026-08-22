@@ -381,9 +381,8 @@ let  Arr = {
 // note ────￫ Obj <#C678FF>
 let Obj = {
   // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
-  filterOutNestedKey()
+  filterOutNestedKey(obj, targetKey)
   {
-      function removeKeyNested(obj, targetKey) {
     // Handle arrays: map over each item recursively
     if (Array.isArray(obj)) {
       return obj.map(item => removeKeyNested(item, targetKey));
