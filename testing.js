@@ -823,3 +823,20 @@ let dlg = dialog()
   .positiveButton("Yes", () => { return true; })
   .negativeButton("No", () => { return true; })  
   .show();
+
+object
+├ one
+│  ├ two
+│  │ └ three
+│  └ two
+├ two
+│  └ four
+└ one
+
+object = {
+  one: {
+    
+  }
+  two:
+  one: {}
+}
