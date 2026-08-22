@@ -470,7 +470,7 @@ let Lib = {
     library = dp(library, libr);
     
     let es = this.entries(library);
-    let tree = {};
+    let tree_arrays = [];
 
     // loop thru entries
     es.forEach(e =>
