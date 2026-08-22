@@ -380,10 +380,30 @@ let  Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  // *−−−⊣  filterNestedKey ⊢−−− // <#69D204>
-  filterNestedKey()
+  // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
+  filterOutNestedKey()
   {
-    
+    const userData = {
+  id: 101,
+  secretToken: "root_auth_xyz", // 1st level
+  profile: {
+    username: "dev_core",
+    secretToken: "user_auth_abc", // 2nd level
+    preferences: {
+      theme: "dark",
+      secretToken: "pref_auth_123" // 3rd level
+    }
+  },
+  sessions: [
+    { device: "Phone", secretToken: "token_999" }, // Inside array
+    { device: "Laptop", secretToken: "token_888" }
+  ]
+};
+
+const cleanData = removeKeyNested(userData, 'secretToken');
+
+console.log(cleanData);
+
   }
 }
 
