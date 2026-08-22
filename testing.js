@@ -836,7 +836,8 @@ object
 object = {
   one: {
     
+  },
+  two: {
+  
   }
-  two:
-  one: {}
 }
