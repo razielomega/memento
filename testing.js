@@ -869,11 +869,11 @@ function printTree(obj, prefix, isLast, root_keys)
       let child = obj[key];
       let isLastChild = (i === child_keys.length - 1);
         
-        // Determine the correct branch symbol
-        let connector = isLastChild ? "└ " : "├ ";
+      // Determine the correct branch symbol
+      let connector = isLastChild ? "└ " : "├ ";
         
-        // Format the display name based on 'is_item' property
-        let displayName = child.is_item ? "[" + key + "]" : key;
+      // Format the display name based on 'is_item' property
+      let displayName = child.is_item ? "[" + key + "]" : key;
 
         // Append current line to result
         result += prefix + connector + displayName + "\n";
