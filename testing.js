@@ -854,18 +854,18 @@ function printTree(obj, prefix = "", isLast = true,  = []) {
   let keys = Object.keys(obj);
 
  // Filter out metadata properties to only count actual child objects
-  let childKeys = [];
+  let child_keys = [];
     for (let i = 0; i < keys.length; i++) {
         if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null) {
-            childKeys.push(keys[i]);
+            child_keys.push(keys[i]);
         }
     }
 
     // Process each child key
-    for (let i = 0; i < childKeys.length; i++) {
-        let key = childKeys[i];
+    for (let i = 0; i < child_keys.length; i++) {
+        let key = child_keys[i];
         let child = obj[key];
-        let isLastChild = (i === childKeys.length - 1);
+        let isLastChild = (i === child_keys.length - 1);
         
         // Determine the correct branch symbol
         let connector = isLastChild ? "└ " : "├ ";
