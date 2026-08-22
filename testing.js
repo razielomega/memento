@@ -860,7 +860,7 @@ let object = {
 
 function generateTreeString(obj) 
 {
-  let lines = ["object"];
+  let lines = [];
 
   function traverse(currentObj, prefix = "") {
     let keys = Object.keys(currentObj);
