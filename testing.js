@@ -853,10 +853,11 @@ function printTree(obj, prefix = "", isLast = true,  = []) {
   let result = "";
   let keys = Object.keys(obj);
 
- // Filter out metadata properties to only count actual child objects
+  // Filter out metadata properties to only count actual child objects
   let child_keys = [];
-    for (let i = 0; i < keys.length; i++) {
-        if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null) {
+    for (let i = 0; i < keys.length; i++) 
+    {
+      if (keys[i] !== "is_item" && typeof obj[keys[i]] === "object" && obj[keys[i]] !== null) {
             child_keys.push(keys[i]);
         }
     }
