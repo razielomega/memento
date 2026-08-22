@@ -361,7 +361,7 @@ let  Arr = {
         if (!current[element])
           current[element] = {};
   
-        // Move deep into the tree
+        // move to next level
         current = current[element];
   
         // If it is the last element, mark it as an item
