@@ -874,7 +874,7 @@ function generateTreeString(obj)
       let is_item = (current_obj[key].is_item === undefined) ? false : true;
 
       if (!is_last && is_item)
-        lines.push(prefix + "[" key + "]");
+        lines.push(prefix + "[" + key + "]");
       
       let connector = is_last ? (is_item ? "├ " : "└ ") : "├ ";
       let child_prefix = prefix + (is_last ? "   " : "│  ");
