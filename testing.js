@@ -842,6 +842,4 @@ object = {
     }
   },
   two: { four: { is_item: true } }
-  
-  }
 }
