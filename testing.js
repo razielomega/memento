@@ -864,7 +864,7 @@ function generateTreeString(obj)
 
   function traverse(current_obj, prefix) 
   {
-    prefix = db(prefix, "");
+    prefix = dp(prefix, "");
     
     let keys = Object.keys(current_obj);
     
