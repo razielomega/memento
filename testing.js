@@ -811,7 +811,7 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
-let current_tax;
+let current_tax = Lib.getFullTree("")
 
 let edit = uie.edit("folder/item");
 
