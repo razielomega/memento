@@ -894,7 +894,7 @@ function generateTreeString(obj)
     
     let keys = Object.keys(current_obj);
 
-    let cos = 
+    let cos = Obj.filterOutNestedKey(current_obj)
     
     keys.forEach((key, index) => 
     {
