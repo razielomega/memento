@@ -876,31 +876,57 @@ let object = {
   }
 };
 
-function printTree(obj, prefix = "") {
-  let keys = Object.keys(obj);
-  
-  keys.forEach((key, index) => {
-    let isLast = index === keys.length - 1;
-    let pointer = isLast ? "└ " : "├ ";
-    let childPrefix = prefix + (isLast ? "   " : "│  ");
-    
-    let value = obj[key];
-    let isNestedObject = value && typeof value === 'object' && !value.is_item;
-
-    if (isNestedObject) {
-      let childKeys = Object.keys(value).filter(k => k !== 'is_item');
-      let hasOnlyIsItem = childKeys.length === 0;
-
-      if (hasOnlyIsItem) {
-        println(prefix + pointer + "[" + key + "]");
-      } else {
-        println(prefix + pointer + key);
-        printTree(value, childPrefix);
-        println(childPrefix + "└ [" + key + "]");
-      }
+let object = {
+  one: {
+    is_item: true,
+    two: { 
+      three: { 
+        is_item: true 
+      },
+      is_item: true
     }
-  });
+  },
+  four: { 
+    five: { 
+      six: { 
+        is_item: true 
+      } 
+    }
+  }
+};
+
+function generateTreeString(obj) {
+  let lines = ["object"];
+
+  function traverse(currentObj, prefix = "") {
+    let keys = Object.keys(currentObj);
+    
+    keys.forEach((key, index) => {
+      let isLast = index === keys.length - 1;
+      let pointer = isLast ? "└ " : "├ ";
+      let childPrefix = prefix + (isLast ? "   " : "│  ");
+      
+      let value = currentObj[key];
+      let isNestedObject = value && typeof value === 'object' && !value.is_item;
+
+      if (isNestedObject) {
+        let childKeys = Object.keys(value).filter(k => k !== 'is_item');
+        let hasOnlyIsItem = childKeys.length === 0;
+
+        if (hasOnlyIsItem) {
+          lines.push(prefix + pointer + "[" + key + "]");
+        } else {
+          lines.push(prefix + pointer + key);
+          traverse(value, childPrefix);
+          lines.push(childPrefix + "└ [" + key + "]");
+        }
+      }
+    });
+  }
+
+  traverse(obj);
+  return lines.join("\n");
 }
 
-println("object");
-printTree(object);
+let resultString = generateTreeString(object);
+log(resultString); 
