@@ -871,7 +871,7 @@ function generateTreeString(obj)
     keys.forEach((key, index) => 
     {
       let is_last = index === keys.length - 1;
-      let is_item = 
+      let is_item = (obj.is_item)
       let connector = is_last ? "└ " : "├ ";
       let child_prefix = prefix + (is_last ? "   " : "│  ");
       
