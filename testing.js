@@ -824,6 +824,8 @@ let dlg = dialog()
   .negativeButton("No", () => { return true; })  
   .show();
 
+memento js scripting (use let instead of const) formatting 
+
 object
 ├ one
 │  ├ two
