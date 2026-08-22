@@ -837,7 +837,7 @@ object = {
   one: {
     two: { 
       three: { is_item: true },
-      is_item
+      is_item: true
     }
   },
   two: {
