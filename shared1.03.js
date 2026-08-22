@@ -383,24 +383,24 @@ let Obj = {
   // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
   filterOutNestedKey()
   {
-    function removeKeyNested(obj, targetKey) {
-  // Handle arrays: map over each item recursively
-  if (Array.isArray(obj)) {
-    return obj.map(item => removeKeyNested(item, targetKey));
+      function removeKeyNested(obj, targetKey) {
+    // Handle arrays: map over each item recursively
+    if (Array.isArray(obj)) {
+      return obj.map(item => removeKeyNested(item, targetKey));
+    }
+    
+    // Handle objects: filter keys and recurse into values
+    if (obj !== null && typeof obj === 'object') {
+      return Object.fromEntries(
+        Object.entries(obj)
+          .filter(([key]) => key !== targetKey) // Remove the target key
+          .map(([key, value]) => [key, removeKeyNested(value, targetKey)]) // Recurse
+      );
+    }
+    
+    // Return primitive values (strings, numbers, booleans, etc.) as-is
+    return obj;
   }
-  
-  // Handle objects: filter keys and recurse into values
-  if (obj !== null && typeof obj === 'object') {
-    return Object.fromEntries(
-      Object.entries(obj)
-        .filter(([key]) => key !== targetKey) // Remove the target key
-        .map(([key, value]) => [key, removeKeyNested(value, targetKey)]) // Recurse
-    );
-  }
-  
-  // Return primitive values (strings, numbers, booleans, etc.) as-is
-  return obj;
-}
 
   }
 }
