@@ -482,34 +482,7 @@ let Lib = {
       {
         let items = t.split("/");
         // variable to hold index where the value is not already a key in trees
-        let new_index = items.length;
-        
-        let getNewIndex = (current, index) => 
-        {
-          if (current.hasOwnProperty(items[index]))
-          {
-            if (index < items.length-1)
-            {
-              current = current[items[index]];
-              return getNewIndex(current, index+1);
-            }
-            else 
-              return index+1;
-          }
-          else
-            return index;
-        };
-        
-        new_index = getNewIndex(tree, 0);
-
-        let navigate = (existing, index) => 
-        {
-          let addItem = (updated, up_index) =>
-          {
-            if (up_index < items.length)
-            {
-              let next_new = addItem(updated, up_index+1);
-              updated[items[up_index]] = next_new;
+        ]] = next_new;
             }
             if (up_index === items.length)
             {
