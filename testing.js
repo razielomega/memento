@@ -893,11 +893,11 @@ function generateTreeString(obj)
     prefix = dp(prefix, "");
     
     let keys = Object.keys(current_obj);
-    let has_child_objs = Obj.filterOutNestedKey(current_obj, "is_item");
+    let filtered_obj = Obj.filterOutNestedKey(current_obj, "is_item");
     
     keys.forEach((key, index) => 
     {
-      let current_child_obj = 
+      let current_filt_obj = 
       let is_last = index === keys.length - 1;
       let is_item = (current_obj[key].is_item === undefined) ? false : true;
 
