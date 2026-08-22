@@ -910,6 +910,7 @@ function generateTreeString(obj)
       // if key is an item, push it to lines with current prefix
       if (is_item) 
         if (has_child)
+          if (is_last)
           lines.push(`[${key}]`);
       
       
