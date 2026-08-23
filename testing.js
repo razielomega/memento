@@ -968,7 +968,15 @@ let object = {
   }
 };
 
-/*where any item flagged as an item is reoeated :
+/*where any item flagged as an item that also has children is repeated :
 1
 1
+1.1
+1.2
+1.2
+1.2.1
+2
+2.1
+2.1.1
+2.2
 */
