@@ -402,14 +402,14 @@ let Obj = {
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
   trie: {
-    lines: [],
     format(obj, title)
     {
       title = dp(title, "\n");
       
-      this.trie.lines = [title];
+      let lines = [title];
+      let indices = [];
       traverse(obj, "");
-      return this.trie.lines.join("\n");
+      return lines.join("\n");
     
       function traverse(current_obj, prefix) 
       {
