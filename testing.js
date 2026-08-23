@@ -434,7 +434,7 @@ let Obj = {
     
           let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
 
-          let getLine = (connector, )
+          let getLine = (connector, val)
           // if key is an item, push it o lines with current prefix
           if (has_child)
           {
