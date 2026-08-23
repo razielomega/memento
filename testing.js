@@ -424,7 +424,9 @@ let Obj = {
           
           // check if current key is an item
           let is_item = (value.is_item === undefined) ? false : true;
+          // check if current key has a child ovject
           let has_child = (child_keys.length > 0) ? true: false;
+          // check if current key is the last child object
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
           let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
