@@ -404,7 +404,7 @@ let Obj = {
   trie: {
     getIndexes(obj, title)
     {
-      return this.trie.format(obj, title);
+      return this.trie.format(obj, title).h_indexes;
     },
     getFormatted(obj, title)
     {
