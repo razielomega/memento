@@ -153,7 +153,7 @@ let dp = Params.getDefaultParameter;
       getDefaultArg: da, 
       getDefaultParameter: dp } = Params;*/
 
-// *−−−⊣ print ⊢−−− // <#69D204>
+// *−−−⊣ Print ⊢−−− // <#69D204>
 let Print = {
   (input)
   message(input);
