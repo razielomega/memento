@@ -161,7 +161,8 @@ let Print = {
   {
     this.m(input);
     this.l(input);
-  }
+  },
+  j(input, tab)
 }
 // ?────￫  <#69D204>
 let pr = Print;
