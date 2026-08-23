@@ -431,7 +431,7 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-          let li = line_indexes.push(index);
+          let li = line_indexes.push(index+1);
           h_indexes.push(li);
           
           let value = current_obj[key];
