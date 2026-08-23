@@ -901,9 +901,10 @@ let uie = ui();
 //let ci = control.name;
 
 let current_tax = Lib.getFullTree("taxonomy");
-let trie = 
+let trie = printTrie(current_tax, "current");
 
-let tax_lines = printTrie(current_tax, "current");
+let tax_lines = trie.split("\n")
+let choices = tax_lines.forEach()
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
