@@ -936,7 +936,10 @@ function generateTreeString(obj)
       }
       else
       {
-        
+        if (is_item)
+        {
+          
+        }
       }
     }
   }
