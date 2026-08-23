@@ -950,10 +950,10 @@ function flattenObject(obj, prefix = '') {
 }
 
 how to flatten fhis in js: let object = {
-  one: {
+  a: {
     is_item: true,
-    two: { 
-      three: { 
+    b: { 
+      c: { 
         is_item: true 
       },
       is_item: true
