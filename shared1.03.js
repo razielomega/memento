@@ -179,7 +179,7 @@ let Print = {
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(args)
   {
-    
+    let vs = [...args];
   },
   // *−−−⊣ Print.json ⊢−−− // <#69D204>
   j(input, indent)
