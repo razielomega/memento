@@ -969,10 +969,5 @@ let object = {
 };
 
 /*both to:
-a
-a.b
-a.c
-a.c.d
-e.f.g
-e.h
+
 */
