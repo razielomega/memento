@@ -419,7 +419,7 @@ let Obj = {
       
       let lines = [title];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
-      traverse(obj, "", 0, []);
+      traverse(obj, "", 1, []);
       return { lines, h_indexes };
     
       function traverse(current_obj, prefix, h_index, line_indexes) 
