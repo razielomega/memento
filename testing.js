@@ -992,6 +992,8 @@ let object = {
 
 let obj = {
   format(a){
-    
+    let indexes = [];
+    let format = [];
+    return { indexes, format }
   }
 }
