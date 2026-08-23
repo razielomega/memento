@@ -939,7 +939,7 @@ function generateTreeString(obj)
         if (is_last)
           lines.push(`${prefix}└ ${key}`);
         else
-            lines.push(`${prefix}├ ${key}`);        
+          lines.push(`${prefix}├ ${key}`);        
       }
     }
   }
