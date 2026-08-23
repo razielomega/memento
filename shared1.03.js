@@ -179,8 +179,8 @@ let Print = {
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(delim, args)
   {
-    // *−−−⊣  function_name ⊢−−− // <#69D204>
-    function function_name(...args)
+    // *−−−⊣  vars ⊢−−− // <#69D204>
+    function vars(...args)
     {
       // set defaults
       let defaults = { key: value };
