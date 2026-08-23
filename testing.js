@@ -906,10 +906,9 @@ let trie = Obj.printTrie(current_tax, "current");
 let tax_lines = trie.split("\n")
 let choices = [""]
   
-tax_lines.forEach(t =>
-{
-  
-});
+tax_lines.forEach(t => choices.push(t));
+
+let choice = uie.choiceBox()
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
