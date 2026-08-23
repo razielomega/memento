@@ -1001,6 +1001,7 @@ let obj = {
     return indexes;
   },
   getFormats(a) {
-    let { formats } = this.format(a)
+    let { formats } = this.format(a);
+    return formats;
   }
 }
