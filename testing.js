@@ -949,7 +949,7 @@ function flattenObject(obj, prefix = '') {
   return result;
 }
 
-how to flatten this in js:
+//how to flatten this to an array of lines in js:
 
 let object = {
   a: {
