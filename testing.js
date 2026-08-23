@@ -961,10 +961,9 @@ let object = {
   },
   e: { 
     f: { 
-      g: { 
-        is_item: true 
-      } 
-    }
+      g: { is_item: true } 
+    },
+    h: {is_item: true}
   }
 };
 
