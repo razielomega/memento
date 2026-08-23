@@ -159,6 +159,8 @@ let Print = {
   message(input);
   log(input);
 }
+// ?────￫  <#69D204>
+let pr = Print;
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
 // must be called getVariableName({variable})
