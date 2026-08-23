@@ -380,7 +380,7 @@ let  Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
+  // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
   filterOutNestedKey(obj, key_to_filter)
   {
     // handle arrays: map over each item recursively
