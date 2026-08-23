@@ -968,6 +968,7 @@ let object = {
   }
 };
 
-/*both to:
-
+/*where any item flagged as an item is reoeated :
+1
+1
 */
