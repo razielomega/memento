@@ -404,6 +404,8 @@ let Obj = {
   trie: {
     getIndexes(obj, title)
     {
+      return this.trie.format(obj, title);
+    },
     format(obj, title)
     {
       title = dp(title, "\n");
