@@ -4,9 +4,13 @@
 
 
 
+
+
+
+
 print("version 1.0124");
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0;
 let UDN_TYPES = new Set(["undefined", "null"]);
