@@ -413,7 +413,7 @@ let Obj = {
     
       function traverse(current_obj, prefix, h_index) 
       {
-        h_index += "1";
+        h_index += 1;
         prefix = dp(prefix, "");
         
         let keys = Object.keys(current_obj);
