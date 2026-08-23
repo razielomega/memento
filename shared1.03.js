@@ -167,21 +167,21 @@ let Print = {
     this.l(input);
   },
   // *−−−⊣ json ⊢−−− // <#69D204>
-function json(input, indent)
-{
-  indent = dp(indent, 2);
-  try
+  function json(input, indent)
   {
-    if (input instanceof Set) 
-      return JSON.stringify([...input], null, indent);
-    else
-      return JSON.stringify(input, null, indent);
+    indent = dp(indent, 2);
+    try
+    {
+      if (input instanceof Set) 
+        return JSON.stringify([...input], null, indent);
+      else
+        return JSON.stringify(input, null, indent);
+    }
+    catch (error)
+    {
+      return nb.err("JSON error", line(), "", error);
+    }
   }
-  catch (error)
-  {
-    return nb.err("JSON error", line(), "", error);
-  }
-}
 }
 // ?────￫  <#69D204>
 let pr = Print;
