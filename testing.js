@@ -406,6 +406,10 @@ let Obj = {
     {
       return this.trie.format(obj, title);
     },
+    getFormatted(obj, title)
+    {
+      return this.trie.format(obj, title);
+    },
     format(obj, title)
     {
       title = dp(title, "\n");
