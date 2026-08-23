@@ -943,9 +943,6 @@ function generateTreeString(obj)
       }
     });
   }
-
-  traverse(obj);
-  return lines.join("\n");
 }
 
 let resultString = generateTreeString(object);
