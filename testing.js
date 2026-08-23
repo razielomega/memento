@@ -961,7 +961,7 @@ let object = {
   },
   e: { 
     f: { 
-      six: { 
+      g: { 
         is_item: true 
       } 
     }
