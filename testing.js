@@ -938,6 +938,7 @@ function generateTreeString(obj)
       {
         
       }
+    }
   }
 
   traverse(obj);
