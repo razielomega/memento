@@ -850,61 +850,6 @@ let dlg = dialog()
   .negativeButton("No", () => { return true; })  
   .show();
 
-memento js scripting (use let instead of const)
-
-i want to print an object formatted as below
-
-
-object
-├ one
-│  ├ two
-│  │ └ [three]
-│  └ [two]
-├ four
-│  └ five
-│    └ [six]
-└ [one]
-
-let object = {
-  one: {
-    is_item: true,
-    two: { 
-      three: { 
-        is_item: true 
-      },
-      is_item: true
-    }
-  },
-  four: { 
-    five: { 
-      six: { 
-        is_item: true 
-      } 
-    }
-  }
-};
-
-let object = {
-  one: {
-    is_item: true,
-    two: { 
-      three: { 
-        is_item: true 
-      },
-      is_item: true
-    }
-  },
-  four: { 
-    five: { 
-      six: { 
-        is_item: true 
-      }
-    },
-    seven: { is_item: true}
-  }
-};
-
-generateTreeString(object)
 
 function generateTreeString(obj) 
 {
