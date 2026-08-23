@@ -164,7 +164,8 @@ let Print = {
   { 
     message(input)
   },
-  // *−−−⊣ Print.log ⊢−−− // <
+  // *−−−⊣ Print.log ⊢−−− // <#4695E4>
+
   l(input) { log(input)},
   b(input)
   {
