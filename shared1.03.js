@@ -179,10 +179,10 @@ let Print = {
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(...args)
   {
-      // set defaults
-      let defaults = { key: value };
-      let { unnamed, named } = pua(args, defaults);
-      
+    // set defaults
+    let defaults = { key: value };
+    let { unnamed, named } = pua(args, defaults);
+    
       
     
     let vs = [...args];
