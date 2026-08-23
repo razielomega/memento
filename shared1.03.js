@@ -200,7 +200,7 @@ let Print = {
     }
     catch (error)
     {
-      return nb.err("JSON error", line(), "", error);
+      this.b(nb.err("JSON error", line(), "", error));
     }
   }
 }
