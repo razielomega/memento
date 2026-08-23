@@ -949,7 +949,8 @@ function flattenObject(obj, prefix = '') {
   return result;
 }
 
-how to flatten this in js: 
+how to flatten this in js:
+
 let object = {
   a: {
     is_item: true,
@@ -967,4 +968,4 @@ let object = {
   }
 };
 
-    
+both to:
