@@ -457,7 +457,7 @@ let Obj = {
                 lines.push(`${prefix}└ ${key}`);
                 
                 // extra push to repeat item
-                h_indexes.push(line_indexes);
+                h_indexes.push(li);
               }
               else
               {
