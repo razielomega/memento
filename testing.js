@@ -401,7 +401,7 @@ let Obj = {
     return obj;
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
-  printTrie(obj, title)
+  trie(obj, title)
   {
     title = dp(title, "\n");
     
