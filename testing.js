@@ -443,6 +443,8 @@ let Obj = {
               {
                 lines.push(`${prefix}├ [${key}]`);
                 lines.push(`${prefix}└ ${key}`);
+                line_indexes.push(h_index);
+
               }
               else
               {
