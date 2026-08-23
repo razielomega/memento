@@ -405,7 +405,8 @@ let Obj = {
   {
     title = dp(title, "\n");
     
-    let lines = (title === "") ?[] : [title];
+    let lines = (title === "") 
+      ? [] : [title];
     traverse(obj, "");
     return lines.join("\n");
   
