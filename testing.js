@@ -901,6 +901,7 @@ let uie = ui();
 //let ci = control.name;
 
 let current_tax = Lib.getFullTree("taxonomy");
+let trie = 
 
 let tax_lines = 
 let text = uie.text(Obj.printTrie(current_tax, "current"));
