@@ -994,6 +994,10 @@ let obj = {
   format(a){
     let indexes = [];
     let formats = [];
-    return { indexes, formats }
+    return { indexes, formats };
+  },
+  getIndexes(a){
+    
   }
+  
 }
