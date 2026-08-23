@@ -176,6 +176,11 @@ let Print = {
     this.m(input);
     this.l(input);
   },
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+  function_name()
+  {
+    
+  }
   // *−−−⊣ Print.json ⊢−−− // <#69D204>
   j(input, indent)
   {
