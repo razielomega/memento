@@ -180,7 +180,7 @@ let Print = {
   vars(...args)
   {
     // set defaults
-    let defaults = { key: value };
+    let defaults = { delim: ", " };
     let { unnamed, named } = pua(args, defaults);
     
       
