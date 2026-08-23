@@ -406,7 +406,7 @@ let Obj = {
     title = dp(title, "\n");
     
     let lines = [title];
-    traverse(obj);
+    traverse(obj, "");
     return lines.join("\n");
   
     function traverse(current_obj, prefix) 
