@@ -408,13 +408,13 @@ let Obj = {
       
       let lines = [title];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
-      traverse(obj, "", 0, []);
+      traverse(obj, "", 0);
       return lines.join("\n");
     
       function traverse(current_obj, prefix, h_index, line_indexes) 
       {
         prefix = dp(prefix, "");
-        line_indexes
+        line_indexes = dp(line_indexes, [h_index]);
         
         let keys = Object.keys(current_obj);
     
