@@ -399,6 +399,71 @@ let Obj = {
     
     // return primitive values as is
     return obj;
+  },
+  // *−−−⊣  printTrie ⊢−−− // <#69D204>
+  printTrie(obj, title)
+  {
+    title = dp(title, "\n");
+    
+    let lines = [title];
+    traverse(obj, "");
+    return lines.join("\n");
+  
+    function traverse(current_obj, prefix) 
+    {
+      prefix = dp(prefix, "");
+      
+      let filtered_obj = Obj.filterOutNestedKey(current_obj, "is_item");
+      
+      let keys = Object.keys(current_obj);
+      //let keys_filtered = Object.keys(filtered_obj);
+  
+      keys.forEach((key, index) => 
+      {
+        let value = current_obj[key];
+        let child_keys = Object.keys(value).filter(k => k !== 'is_item');
+        
+        // check if current key is an item
+        let is_item = (value.is_item === undefined) ? false : true;
+        let has_child = (child_keys.length > 0) ? true: false;
+        let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
+  
+        let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
+        
+        // if key is an item, push it o lines with current prefix
+        if (has_child)
+        {
+          if (is_item)
+          {
+            if (is_last)
+            {
+              lines.push(`${prefix}├ [${key}]`);
+              lines.push(`${prefix}└ ${key}`);
+            }
+            else
+            {
+              lines.push(`${prefix}├ [${key}]`);
+              lines.push(`${prefix}├ ${key}`);
+            }
+          }
+          else
+          {
+            if (is_last)
+              lines.push(`${prefix}└ ${key}`);
+            else
+              lines.push(`${prefix}├ ${key}`);
+          }
+          traverse(value, child_prefix);
+        }
+        else if (is_item)
+        {
+          if (is_last)
+            lines.push(`${prefix}└ [${key}]`);
+          else
+            lines.push(`${prefix}├ [${key}]`);        
+        }
+      });
+    }
   }
 };
 
@@ -834,6 +899,8 @@ function readFile(file_name)
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
+
+
 
 
 
