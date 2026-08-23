@@ -402,12 +402,12 @@ let Obj = {
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
   trie: {
-    get: [],
+    lines: [],
     format(obj, title)
     {
       title = dp(title, "\n");
       
-      let lines = [title];
+      this.lines = [title];
       traverse(obj, "");
       return lines.join("\n");
     
