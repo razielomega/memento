@@ -156,9 +156,12 @@ let dp = Params.getDefaultParameter;
 // note ────￫ Print <#C678FF>
 let Print = {
   m(input) { message(input)},
-  l(input) { log(input)}
-  message(input);
-  log(input);
+  l(input) { log(input)},
+  b(input)
+  {
+    this.m(input);
+    this.l(input);
+  }
 }
 // ?────￫  <#69D204>
 let pr = Print;
