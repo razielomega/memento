@@ -475,7 +475,7 @@ let Obj = {
               else
                 lines.push(`${prefix}├ ${key}`);
             }
-            traverse(value, child_prefix, index, line_indexes);
+            traverse(value, child_prefix, 1, line_indexes);
           }
           else if (is_item)
           {
