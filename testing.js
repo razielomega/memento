@@ -402,7 +402,7 @@ let Obj = {
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
   trie: {
-    
+    get: 
     format(obj, title)
     {
       title = dp(title, "\n");
