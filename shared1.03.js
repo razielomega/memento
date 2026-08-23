@@ -400,6 +400,7 @@ let Obj = {
     // return primitive values as is
     return obj;
   },
+  
   trie: {
     getIndexes(obj, title)
     {
