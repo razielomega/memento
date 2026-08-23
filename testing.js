@@ -408,7 +408,7 @@ let Obj = {
       
       let lines = [title];
       let indices = [];
-      traverse(obj, "", "");
+      traverse(obj, "", 0);
       return lines.join("\n");
     
       function traverse(current_obj, prefix, h_index) 
