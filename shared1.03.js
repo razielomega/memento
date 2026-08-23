@@ -194,9 +194,9 @@ let Print = {
     try
     {
       if (input instanceof Set) 
-        return JSON.stringify([...input], null, indent);
+        this.b(JSON.stringify([...input], null, indent));
       else
-        return JSON.stringify(input, null, indent);
+        this.b(JSON.stringify(input, null, indent));
     }
     catch (error)
     {
