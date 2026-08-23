@@ -177,14 +177,14 @@ let Print = {
     this.l(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
-  vars(delim, args)
-  
+  vars(...args)
+  {
       // set defaults
       let defaults = { key: value };
       let { unnamed, named } = pua(args, defaults);
       
       
-    }    
+    
     let vs = [...args];
     
   },
