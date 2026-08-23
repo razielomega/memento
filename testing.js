@@ -413,7 +413,6 @@ let Obj = {
     
       function traverse(current_obj, prefix, h_index) 
       {
-        h_index += 1;
         prefix = dp(prefix, "");
         
         let keys = Object.keys(current_obj);
@@ -421,7 +420,6 @@ let Obj = {
         keys.forEach((key, index) => 
         {
           let value = current_obj[key];
-          let current_h_index = index + 1;
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           // check if current key is an item
