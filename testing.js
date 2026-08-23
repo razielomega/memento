@@ -408,7 +408,7 @@ let Obj = {
     },
     getFormatted(obj, title)
     {
-      return this.trie.format(obj, title);
+      return this.trie.format(obj, title).lines;
     },
     format(obj, title)
     {
