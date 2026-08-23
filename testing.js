@@ -953,12 +953,10 @@ how to flatten this in js:
 let object = {
   a: {
     is_item: true,
-    b: { 
-      c: { 
+    b: { is_item: true },
+    c: { 
         d: { is_item: true },
         is_item: true 
-      },
-      is_item: true
     }
   },
   e: { 
