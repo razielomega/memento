@@ -401,89 +401,89 @@ let Obj = {
     return obj;
   },
   trie: {
-      getIndexes(obj, title)
+    getIndexes(obj, title)
+    {
+      return this.trie.format(obj, title).h_indexes;
+    },
+    getFormatted(obj, title)
+    {
+      return this.trie.format(obj, title).lines;
+    },
+    format(obj, title)
+    {
+      title = dp(title, "\n");
+      
+      let lines = [title];
+      let h_indexes = []; // [[1, 1, 2],[1, 2]]
+      traverse(obj, "", 0, []);
+      return { lines, h_indexes };
+    
+      function traverse(current_obj, prefix, h_index, line_indexes) 
       {
-        return this.trie.format(obj, title).h_indexes;
-      },
-      getFormatted(obj, title)
-      {
-        return this.trie.format(obj, title).lines;
-      },
-      format(obj, title)
-      {
-        title = dp(title, "\n");
+        prefix = dp(prefix, "");
+        line_indexes = dp(line_indexes, []);
         
-        let lines = [title];
-        let h_indexes = []; // [[1, 1, 2],[1, 2]]
-        traverse(obj, "", 0, []);
-        return { lines, h_indexes };
-      
-        function traverse(current_obj, prefix, h_index, line_indexes) 
+        let li = line_indexes.push(h_index);
+        h_indexes.push(li);
+        
+        let keys = Object.keys(current_obj);
+    
+        keys.forEach((key, index) => 
         {
-          prefix = dp(prefix, "");
-          line_indexes = dp(line_indexes, []);
+          let value = current_obj[key];
+          let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
-          let li = line_indexes.push(h_index);
-          h_indexes.push(li);
-          
-          let keys = Object.keys(current_obj);
-      
-          keys.forEach((key, index) => 
+          // check if current key is an item
+          let is_item = (value.is_item === undefined) ? false : true;
+          // check if current key has a child ovject
+          let has_child = (child_keys.length > 0) ? true: false;
+          // check if current key is the last child object
+          let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
+    
+          let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
+         
+          // if key is an item, push it o lines with current prefix
+          if (has_child)
           {
-            let value = current_obj[key];
-            let child_keys = Object.keys(value).filter(k => k !== 'is_item');
-            
-            // check if current key is an item
-            let is_item = (value.is_item === undefined) ? false : true;
-            // check if current key has a child ovject
-            let has_child = (child_keys.length > 0) ? true: false;
-            // check if current key is the last child object
-            let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
-      
-            let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
-           
-            // if key is an item, push it o lines with current prefix
-            if (has_child)
-            {
-              if (is_item)
-              {
-                if (is_last)
-                {
-                  lines.push(`${prefix}├ [${key}]`);
-                  lines.push(`${prefix}└ ${key}`);
-                  
-                  // extra push to repeat item
-                  h_indexes.push(line_indexes);
-                }
-                else
-                {
-                  lines.push(`${prefix}├ [${key}]`);
-                  lines.push(`${prefix}├ ${key}`);
-                  
-                  // extra push to repeat item
-                  h_indexes.push(line_indexes);
-                }
-              }
-              else
-              {
-                if (is_last)
-                  lines.push(`${prefix}└ ${key}`);
-                else
-                  lines.push(`${prefix}├ ${key}`);
-              }
-              traverse(value, child_prefix, index, line_indexes);
-            }
-            else if (is_item)
+            if (is_item)
             {
               if (is_last)
-                lines.push(`${prefix}└ [${key}]`);
+              {
+                lines.push(`${prefix}├ [${key}]`);
+                lines.push(`${prefix}└ ${key}`);
+                
+                // extra push to repeat item
+                h_indexes.push(line_indexes);
+              }
               else
-                lines.push(`${prefix}├ [${key}]`);        
+              {
+                lines.push(`${prefix}├ [${key}]`);
+                lines.push(`${prefix}├ ${key}`);
+                
+                // extra push to repeat item
+                h_indexes.push(line_indexes);
+              }
             }
-          });
-        }
+            else
+            {
+              if (is_last)
+                lines.push(`${prefix}└ ${key}`);
+              else
+                lines.push(`${prefix}├ ${key}`);
+            }
+            traverse(value, child_prefix, index, line_indexes);
+          }
+          else if (is_item)
+          {
+            if (is_last)
+              lines.push(`${prefix}└ [${key}]`);
+            else
+              lines.push(`${prefix}├ [${key}]`);        
+          }
+        });
       }
-   }
+    }
+ }
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
