@@ -402,6 +402,8 @@ let Obj = {
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
   trie: {
+    getIndexes(obj, title)
+    {
     format(obj, title)
     {
       title = dp(title, "\n");
