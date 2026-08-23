@@ -933,7 +933,6 @@ function generateTreeString(obj)
           }
           else
           {
-            lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}├ ${key}`);
           }
         }
