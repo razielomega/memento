@@ -941,7 +941,7 @@ function generateTreeString(obj)
         else
           lines.push(`${prefix}├ ${key}`);        
       }
-    }
+    });
   }
 
   traverse(obj);
