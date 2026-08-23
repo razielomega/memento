@@ -406,7 +406,7 @@ let Obj = {
     {
       return this.format(obj, title).h_indexes;
     },
-    // *────￫  <#69D204>
+    fun
     getFormatted(obj, title)
     {
       return this.format(obj, title).lines;
