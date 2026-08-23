@@ -934,12 +934,10 @@ function generateTreeString(obj)
         }
         traverse(value, child_prefix);
       }
-      else
+      else if (is_item)
       {
-        if (is_item)
-        {
           
-        }
+        
       }
     }
   }
