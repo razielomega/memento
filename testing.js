@@ -954,6 +954,7 @@ how to flatten fhis in js: let object = {
     is_item: true,
     b: { 
       c: { 
+        d: { is_item: true }
         is_item: true 
       },
       is_item: true
