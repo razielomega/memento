@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("version 1.0122");
+print("version 1.0123");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
