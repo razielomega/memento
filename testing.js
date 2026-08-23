@@ -904,9 +904,12 @@ let current_tax = Lib.getFullTree("taxonomy");
 let trie = printTrie(current_tax, "current");
 
 let tax_lines = trie.split("\n")
-let choices = 
+let choices = [""]
   
-  tax_lines.forEach()
+tax_lines.forEach(t =>
+{
+    
+});
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
