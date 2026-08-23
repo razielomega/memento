@@ -927,7 +927,16 @@ function generateTreeString(obj)
         }
         else
         {
-          
+          if (is_last)
+          {
+            lines.push(`${prefix}├ [${key}]`);
+            lines.push(`${prefix}└ ${key}`);
+          }
+          else
+          {
+            lines.push(`${prefix}├ [${key}]`);
+            lines.push(`${prefix}├ ${key}`);
+          }
         }
         traverse(value, child_prefix);
       }
