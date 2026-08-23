@@ -304,23 +304,6 @@ function validate(variable, ...args)
 // *────￫ val <#69D204>
 let val = validate;
 
-// *−−−⊣ json ⊢−−− // <#69D204>
-function json(input, indent)
-{
-  indent = dp(indent, 2);
-  try
-  {
-    if (input instanceof Set) 
-      return JSON.stringify([...input], null, indent);
-    else
-      return JSON.stringify(input, null, indent);
-  }
-  catch (error)
-  {
-    return nb.err("JSON error", line(), "", error);
-  }
-}
-
 // note ────￫ Str <#C678FF>
 let Str = {
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
