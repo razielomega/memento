@@ -401,9 +401,11 @@ let Obj = {
     return obj;
   },
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
-  printTrie()
+  printTrie(obj, title)
   {
-    let lines = ["\n"];
+    title = dp(title, "\n");
+    
+    let lines = [title];
     traverse(obj);
     return lines.join("\n");
   
