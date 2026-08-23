@@ -400,7 +400,7 @@ let Obj = {
     // return primitive values as is
     return obj;
   },
-   rie: {
+  trie: {
       getIndexes(obj, title)
       {
         return this.trie.format(obj, title).h_indexes;
