@@ -155,7 +155,7 @@ let dp = Params.getDefaultParameter;
 
 // *−−−⊣ print ⊢−−− // <#69D204>
 let Print = {
-  print(input)
+  (input)
   message(input);
   log(input);
 }
