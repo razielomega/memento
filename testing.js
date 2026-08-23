@@ -884,9 +884,31 @@ let object = {
   }
 };
 
+let object = {
+  one: {
+    is_item: true,
+    two: { 
+      three: { 
+        is_item: true 
+      },
+      is_item: true
+    }
+  },
+  four: { 
+    five: { 
+      six: { 
+        is_item: true 
+      }
+    },
+    seven: { is_item: true}
+  }
+};
+
+generateTreeString(object)
+
 function generateTreeString(obj) 
 {
-  let lines = [];
+  let lines = ["\n"];
   traverse(obj);
   return lines.join("\n");
 
@@ -909,7 +931,7 @@ function generateTreeString(obj)
       let has_child = (child_keys.length > 0) ? true: false;
       let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
 
-      let child_prefix = (is_last) ? `${prefix}    ` : `${prefix}|   `;
+      let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
       
       // if key is an item, push it o lines with current prefix
       if (has_child)
@@ -939,9 +961,9 @@ function generateTreeString(obj)
       else if (is_item)
       {
         if (is_last)
-          lines.push(`${prefix}└ ${key}`);
+          lines.push(`${prefix}└ [${key}]`);
         else
-          lines.push(`${prefix}├ ${key}`);        
+          lines.push(`${prefix}├ [${key}]`);        
       }
     });
   }
