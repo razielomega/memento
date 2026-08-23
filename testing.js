@@ -903,8 +903,7 @@ let uie = ui();
 let current_tax = Lib.getFullTree("taxonomy");
 let trie = 
 
-let tax_lines = 
-let text = uie.text(Obj.printTrie(current_tax, "current"));
+let tax_lines = printTrie(current_tax, "current");
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
