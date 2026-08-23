@@ -908,11 +908,11 @@ let choices = [""]
   
 tax_lines.forEach(t => choices.push(t));
 
-let choice = uie.choiceBox()
+let choice = uie.choiceBox(choices, 0);
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
-  text,
+  choice,
   edit
 ]);
 
