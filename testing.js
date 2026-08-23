@@ -929,3 +929,22 @@ let dlg = dialog()
   .show();
 
 
+function flattenObject(obj, prefix = '') {
+  let result = [];
+  let index = 1;
+
+  for (const key in obj) {
+    if (Object.hasOwn(obj, key)) {
+      const currentPath = prefix ? `${prefix}.${index}` : `${index}`;
+      
+      if (typeof obj[key] === 'object' && obj[key] !== null) {
+        result = result.concat(flattenObject(obj[key], currentPath));
+      } else {
+        result.push(currentPath);
+      }
+      index++;
+    }
+  }
+
+  return result;
+}
