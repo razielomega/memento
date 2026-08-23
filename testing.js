@@ -447,7 +447,7 @@ let Obj = {
               {
                 lines.push(`${prefix}├ [${key}]`);
                 lines.push(`${prefix}├ ${key}`);
-                indices.push(`${h_index}`)
+                indices.push(`${h_index.toString()}`)
               }
             }
             else
