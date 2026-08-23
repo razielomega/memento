@@ -166,8 +166,8 @@ let Print = {
     this.m(input);
     this.l(input);
   },
-  // *−−−⊣ json ⊢−−− // <#69D204>
-  function json(input, indent)
+  // *−−−⊣ Print.json ⊢−−− // <#69D204>
+  j(input, indent)
   {
     indent = dp(indent, 2);
     try
