@@ -6,7 +6,7 @@
 
 
 
-print("version 1.013");
+message("version 1.013");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
