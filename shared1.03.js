@@ -155,7 +155,8 @@ let dp = Params.getDefaultParameter;
 
 // note ────￫ Print <#C678FF>
 let Print = {
-  m(input)
+  m(input) { message(input)},
+  l(input) { log(input)}
   message(input);
   log(input);
 }
