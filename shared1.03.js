@@ -406,11 +406,7 @@ let Obj = {
     {
       return this.format(obj, title).h_indexes;
     },
-    // *−−−⊣  function_name ⊢−−− // <#69D204>
-    function function_name()
-    {
-      
-    }
+    // *−−−⊣  getFormatted ⊢−−− // <#69D204>
     getFormatted(obj, title)
     {
       return this.format(obj, title).lines;
