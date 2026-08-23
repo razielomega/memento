@@ -461,7 +461,7 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-          print(line_indexes);
+          pr.l(line_indexes);
           let li = line_indexes.push(index+1);
           h_indexes.push(li);
           
