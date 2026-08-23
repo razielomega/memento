@@ -444,7 +444,6 @@ let Obj = {
             {
               if (is_last)
               {
-                getLine("├ ",`[${key}]`);
                 lines.push(`${prefix}├ [${key}]`);
                 lines.push(`${prefix}└ ${key}`);
                 
