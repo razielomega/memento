@@ -182,7 +182,7 @@ let Print = {
     // set defaults
     let defaults = { delim: ", " };
     let { unnamed, named } = pua(args, defaults);
-    
+    delim = named.delim;
   },
   // *−−−⊣ Print.json ⊢−−− // <#69D204>
   j(input, indent)
