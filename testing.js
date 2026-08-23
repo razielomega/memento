@@ -918,19 +918,18 @@ function generateTreeString(obj)
           {
             lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}└ ${key}`);
-            traverse(value, child_prefix);
           }
           else
           {
             lines.push(`${prefix}├ [${key}]`);
             lines.push(`${prefix}├ ${key}`);
-            traverse(value, child_prefix);
           }
         }
         else
         {
           
         }
+        traverse(value, child_prefix);
       }
       else
       {
