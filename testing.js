@@ -411,7 +411,7 @@ let Obj = {
       traverse(obj, "", 0);
       return lines.join("\n");
     
-      function traverse(current_obj, prefix, h_index) 
+      function traverse(current_obj, prefix, h_index, line_indexes) 
       {
         prefix = dp(prefix, "");
         
