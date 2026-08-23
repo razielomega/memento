@@ -900,12 +900,8 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
-
-
-
-
 let current_tax = Lib.getFullTree("taxonomy");
-let text = uie.text(current_tax);
+let text = uie.text(Obj.printTrie(current_tax, "current"));
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([
