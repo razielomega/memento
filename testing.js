@@ -403,68 +403,68 @@ let Obj = {
   // *−−−⊣  printTrie ⊢−−− // <#69D204>
   trie: {
     format(obj, title)
-  {
-    title = dp(title, "\n");
-    
-    let lines = [title];
-    traverse(obj, "");
-    return lines.join("\n");
-  
-    function traverse(current_obj, prefix) 
     {
-      prefix = dp(prefix, "");
+      title = dp(title, "\n");
       
-      let filtered_obj = Obj.filterOutNestedKey(current_obj, "is_item");
-      
-      let keys = Object.keys(current_obj);
-      //let keys_filtered = Object.keys(filtered_obj);
-  
-      keys.forEach((key, index) => 
+      let lines = [title];
+      traverse(obj, "");
+      return lines.join("\n");
+    
+      function traverse(current_obj, prefix) 
       {
-        let value = current_obj[key];
-        let child_keys = Object.keys(value).filter(k => k !== 'is_item');
+        prefix = dp(prefix, "");
         
-        // check if current key is an item
-        let is_item = (value.is_item === undefined) ? false : true;
-        let has_child = (child_keys.length > 0) ? true: false;
-        let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
-  
-        let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
+        let filtered_obj = Obj.filterOutNestedKey(current_obj, "is_item");
         
-        // if key is an item, push it o lines with current prefix
-        if (has_child)
+        let keys = Object.keys(current_obj);
+        //let keys_filtered = Object.keys(filtered_obj);
+    
+        keys.forEach((key, index) => 
         {
-          if (is_item)
+          let value = current_obj[key];
+          let child_keys = Object.keys(value).filter(k => k !== 'is_item');
+          
+          // check if current key is an item
+          let is_item = (value.is_item === undefined) ? false : true;
+          let has_child = (child_keys.length > 0) ? true: false;
+          let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
+    
+          let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
+          
+          // if key is an item, push it o lines with current prefix
+          if (has_child)
           {
-            if (is_last)
+            if (is_item)
             {
-              lines.push(`${prefix}├ [${key}]`);
-              lines.push(`${prefix}└ ${key}`);
+              if (is_last)
+              {
+                lines.push(`${prefix}├ [${key}]`);
+                lines.push(`${prefix}└ ${key}`);
+              }
+              else
+              {
+                lines.push(`${prefix}├ [${key}]`);
+                lines.push(`${prefix}├ ${key}`);
+              }
             }
             else
             {
-              lines.push(`${prefix}├ [${key}]`);
-              lines.push(`${prefix}├ ${key}`);
+              if (is_last)
+                lines.push(`${prefix}└ ${key}`);
+              else
+                lines.push(`${prefix}├ ${key}`);
             }
+            traverse(value, child_prefix);
           }
-          else
+          else if (is_item)
           {
             if (is_last)
-              lines.push(`${prefix}└ ${key}`);
+              lines.push(`${prefix}└ [${key}]`);
             else
-              lines.push(`${prefix}├ ${key}`);
+              lines.push(`${prefix}├ [${key}]`);        
           }
-          traverse(value, child_prefix);
-        }
-        else if (is_item)
-        {
-          if (is_last)
-            lines.push(`${prefix}└ [${key}]`);
-          else
-            lines.push(`${prefix}├ [${key}]`);        
-        }
-      });
-    }
+        });
+      }
   }
 };
 
