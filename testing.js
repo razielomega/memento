@@ -414,6 +414,7 @@ let Obj = {
       function traverse(current_obj, prefix, h_index, line_indexes) 
       {
         prefix = dp(prefix, "");
+        line_indexes
         
         let keys = Object.keys(current_obj);
     
