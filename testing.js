@@ -905,10 +905,13 @@ let uie = ui();
 
 
 let current_tax = Lib.getFullTree("taxonomy");
-let text = uie.text(cu)
+let text = uie.text(current_tax);
 let edit = uie.edit("folder/item");
 
-let layout = uie.layout([]);
+let layout = uie.layout([
+  text,
+  edit
+]);
 
 let dlg = dialog()
   .title("add taxonomy folder")
