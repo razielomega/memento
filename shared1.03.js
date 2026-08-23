@@ -17,7 +17,7 @@ let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 // note ────￫ nb <#C678FF>
 let nb = {
