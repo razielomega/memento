@@ -961,7 +961,7 @@ let object = {
       is_item: true
     }
   },
-  four: { 
+  e: { 
     five: { 
       six: { 
         is_item: true 
