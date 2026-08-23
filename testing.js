@@ -411,8 +411,7 @@ let Obj = {
       let lines = [title];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
       traverse(obj, "", 0, []);
-      
-      return lines.join("\n");
+      return { lines, h_indexes);
     
       function traverse(current_obj, prefix, h_index, line_indexes) 
       {
