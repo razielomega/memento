@@ -938,24 +938,6 @@ function generateTreeString(obj)
       {
         
       }
-
-      
-        
-
-        
-        if (child_keys.length === 0) 
-        {
-          // if only has is_item
-          lines.push(prefix + connector + "[" + key + "]");
-        } 
-        else 
-        {
-          lines.push(prefix + connector + key);
-          traverse(value, child_prefix);
-          lines.push(child_prefix + "└ [" + key + "]");
-        }
-      }
-    });
   }
 
   traverse(obj);
