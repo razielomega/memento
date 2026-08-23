@@ -999,5 +999,7 @@ let obj = {
   getIndexes(a){
     let { indexes } = this.format(a)
   },
-  getFormats(a)
+  getFormats(a) {
+    let { formats } = this.format(a)
+  }
 }
