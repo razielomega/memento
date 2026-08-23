@@ -177,8 +177,9 @@ let Print = {
     this.l(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
-  vars(args)
+  vars(delim, args)
   {
+    
     let vs = [...args];
     
   },
