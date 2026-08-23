@@ -905,7 +905,7 @@ let uie = ui();
 
 
 let current_tax = Lib.getFullTree("taxonomy");
-
+let text = uie.text(cu)
 let edit = uie.edit("folder/item");
 
 let layout = uie.layout([]);
