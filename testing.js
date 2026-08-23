@@ -407,10 +407,9 @@ let Obj = {
     {
       title = dp(title, "\n");
       
-      this.lines = [title];
+      this.trie.lines = [title];
       traverse(obj, "");
-      return this
-        lines.join("\n");
+      return this.trie.lines.join("\n");
     
       function traverse(current_obj, prefix) 
       {
