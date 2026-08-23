@@ -427,13 +427,13 @@ let Obj = {
         prefix = dp(prefix, "");
         line_indexes = dp(line_indexes, []);
         
-        let li = line_indexes.push(h_index);
-        h_indexes.push(li);
-        
         let keys = Object.keys(current_obj);
     
         keys.forEach((key, index) => 
         {
+          let li = line_indexes.push(h_index);
+          h_indexes.push(li);
+          
           let value = current_obj[key];
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
