@@ -990,3 +990,8 @@ let object = {
 2.2
 */
 
+let obj = {
+  format(a){
+    
+  }
+}
