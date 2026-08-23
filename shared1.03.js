@@ -166,7 +166,11 @@ let Print = {
   },
   // *−−−⊣ Print.log ⊢−−− // <#4695E4>
 
-  l(input) { log(input)},
+  l(input) 
+  { 
+    log(input)
+  },
+  // *−−−⊣ Print.both ⊢−−− // <#4695E4>
   b(input)
   {
     this.m(input);
