@@ -66,7 +66,7 @@ let nb = {
     if (msg !== "") msg = `𖭰${msg}𖭱`;
     if (error !== "") error = `𖭰⟦${error}⟧𖭱`;
     
-    print([msg, lineno, error]
+    pr.b([msg, lineno, error]
       .filter(Boolean)
       .join(""));
   },
