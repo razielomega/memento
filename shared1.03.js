@@ -179,6 +179,7 @@ let Print = {
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(delim, args)
   {
+    delim = dp(delim, ", ");
     
     let vs = [...args];
     
