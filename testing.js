@@ -997,7 +997,7 @@ let obj = {
     return { indexes, formats };
   },
   getIndexes(a){
-    return this.format(a)
+    let { indexes } = this.format(a)
   }
   
 }
