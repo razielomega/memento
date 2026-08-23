@@ -415,8 +415,9 @@ let Obj = {
       {
         prefix = dp(prefix, "");
         line_indexes = dp(line_indexes, []);
-        line_indexes.push(h_index);
-        h_indexes.push(line_indexes);
+        
+        let li = line_indexes.push(h_index);
+        h_indexes.push(li);
         
         let keys = Object.keys(current_obj);
     
