@@ -407,7 +407,7 @@ let Obj = {
       title = dp(title, "\n");
       
       let lines = [title];
-      let h_indexes = []; // [[[1, 1, 2]]]
+      let h_indexes = []; // [[[1, 1, 2],[1, 2]]]
       traverse(obj, "", 0);
       return lines.join("\n");
     
