@@ -176,8 +176,8 @@ let Print = {
     this.m(input);
     this.l(input);
   },
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-  function_name()
+  // *−−−⊣  Print.vars ⊢−−− // <#69D204>
+  vars()
   {
     
   }
