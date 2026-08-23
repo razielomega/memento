@@ -948,3 +948,24 @@ function flattenObject(obj, prefix = '') {
 
   return result;
 }
+
+how to flatten fhis in js: let object = {
+  one: {
+    is_item: true,
+    two: { 
+      three: { 
+        is_item: true 
+      },
+      is_item: true
+    }
+  },
+  four: { 
+    five: { 
+      six: { 
+        is_item: true 
+      } 
+    }
+  }
+};
+
+    
