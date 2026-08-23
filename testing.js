@@ -443,6 +443,7 @@ let Obj = {
               {
                 lines.push(`${prefix}├ [${key}]`);
                 lines.push(`${prefix}└ ${key}`);
+                
                 // extra push to repeat item
                 h_indexes.push(line_indexes);
               }
@@ -450,6 +451,9 @@ let Obj = {
               {
                 lines.push(`${prefix}├ [${key}]`);
                 lines.push(`${prefix}├ ${key}`);
+                
+                // extra push to repeat item
+                h_indexes.push(line_indexes);
               }
             }
             else
