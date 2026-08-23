@@ -400,12 +400,13 @@ let Obj = {
     // return primitive values as is
     return obj;
   },
-  
+  // note ────￫ trie <#C678FF>
   trie: {
     getIndexes(obj, title)
     {
       return this.format(obj, title).h_indexes;
     },
+    // *────￫  <#69D204>
     getFormatted(obj, title)
     {
       return this.format(obj, title).lines;
