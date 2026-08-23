@@ -887,6 +887,8 @@ let object = {
 function generateTreeString(obj) 
 {
   let lines = [];
+  traverse(obj);
+  return lines.join("\n");
 
   function traverse(current_obj, prefix) 
   {
