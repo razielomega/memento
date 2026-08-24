@@ -544,11 +544,16 @@ let Obj = {
             else
               tree_lines.push(`${prefix_t}├ [${key}]`);        
           }*/
-
-          if (has_child) 
+          
+          if (is_item)
           {
-            traverse(value, duplicate, h_line, hil, child_prefix_t);
-
+            if (is_last)
+              tree_lines.push(`${prefix_t}└ [${key}]`);
+            else
+              tree_lines.push(`${prefix_t}├ [${key}]`);        
+          }
+          else if (has_child) 
+          {
             if (is_last)
             {
               tree_lines.push(`${prefix_t}└ ${key}`);
@@ -562,13 +567,8 @@ let Obj = {
             }
             else 
               tree_lines.push(`${prefix_t}├ ${key}`);           
-          }
-          else if (is_item)
-          {
-            if (is_last)
-              tree_lines.push(`${prefix_t}└ [${key}]`);
-            else
-              tree_lines.push(`${prefix_t}├ [${key}]`);        
+          
+            traverse(value, duplicate, h_line, hil, child_prefix_t);
           }
         });
       }
