@@ -366,6 +366,7 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
+  // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, prefix)
   {
     return Object.keys(obj).reduce((acc, k) => 
