@@ -475,12 +475,13 @@ let Obj = {
       let h_lines = [];
       let h_indexes = [];
       
-      traverse(obj, 1, [], "");
+      traverse(obj, 1, [], "", "");
       return { tree_lines, h_lines, h_indexes };
     
-      function traverse(current_obj, h_index, line_indexes, prefix_t, ) 
+      function traverse(current_obj, h_index, line_indexes, prefix_t, prefix_h) 
       {
         prefix_t = dp(prefix_t, "");
+        prefix_h = dp(prefix_h, "");
         
         let keys = Object.keys(current_obj);
     
