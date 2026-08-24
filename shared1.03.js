@@ -493,6 +493,7 @@ let Obj = {
           h_index_lines.push(hil); // add to main index array
           
           let value = current_obj[key];
+          // get filtered child of current value
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           // check if current key is an item
