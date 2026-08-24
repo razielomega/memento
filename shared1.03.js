@@ -189,9 +189,9 @@ let Print = {
       this.both(unnamed.join(delim));
   },
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
-  json(input)
+  json(input, indent)
   {
-    print(input);
+    print(Str.json(input, indent));
   }
 }
 var print = Print.both;
