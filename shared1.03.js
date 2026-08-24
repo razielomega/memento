@@ -488,9 +488,9 @@ let Obj = {
         keys.forEach((key, index) => 
         {
           let hi = []
-          let li = [...h_index_line];
-          li.push(index+1);
-          h_index_lines.push(li);
+          let hil = [...h_index_line];
+          hil.push(index+1);
+          h_index_lines.push(hil);
           
           let value = current_obj[key];
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
@@ -516,7 +516,7 @@ let Obj = {
                 tree_lines.push(`${prefix_t}└ ${key}`);
                 
                 // extra push to repeat item
-                h_index_lines.push(li);
+                h_index_lines.push(hil);
               }
               else
               {
@@ -524,7 +524,7 @@ let Obj = {
                 tree_lines.push(`${prefix_t}├ ${key}`);
                 
                 // extra push to repeat item
-                h_index_lines.push(li);
+                h_index_lines.push(hil);
               }
             }
             else
@@ -534,7 +534,7 @@ let Obj = {
               else
                 tree_lines.push(`${prefix_t}├ ${key}`);
             }
-            traverse(value, 1, li, child_prefix_t);
+            traverse(value, 1, hil, child_prefix_t);
           }
           else if (is_item)
           {
