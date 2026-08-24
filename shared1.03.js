@@ -393,11 +393,11 @@ let  Arr = {
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /**
    * 
-   * @returns {object}
+   * @returns {string}
    */
   getTrie(arrays)
     /**
-    @returns {object}
+    @returns {string}
     */
   {
     let root = {};
