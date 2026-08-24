@@ -281,6 +281,7 @@ let Type = {
 };
 
 // *−−−⊣ validate ⊢−−− // <#69D204>
+// fixme────￫ val <orangered>
 function validate(variable, ...args)
 {
   // ?set default arguments
@@ -322,12 +323,12 @@ function validate(variable, ...args)
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
-// *────￫ val <#69D204>
 let val = validate;
 
 // note ────￫ Str <#C678FF>
 let Str = {
-    // ?*−−−⊣ Print.json ⊢−−− // <#69D204>
+  // ?*−−−⊣ Print.json ⊢−−− // <#69D204>
+  // fixme────￫ json <orangered>
   json(input, indent)
   {
     indent = dp(indent, 2);
