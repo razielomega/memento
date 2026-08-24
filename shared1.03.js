@@ -505,7 +505,7 @@ let Obj = {
           // check if current key is the last child object
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
-          let prefix_h = has_child ? `${prefix_h}/` : prefix_h;
+          let prefix_h = has_child ? `${prefix_h}/${key}/` : prefix_h;
           h_lines.push()
           let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
             
