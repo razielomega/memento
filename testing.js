@@ -1049,7 +1049,8 @@ let obj = {
   }
 }
 
-const flattenObject = (obj, prefix = '') => {
+function flattenObject(obj, prefix)
+{
   return Object.keys(obj).reduce((acc, k) => {
     const pre = prefix ? `${prefix}.` : '';
     
