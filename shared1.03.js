@@ -188,7 +188,8 @@ pr.v = Print.vars;
 // fixme−−−⊣  print ⊢−−− // <#69D204>
 function print(input)
 {
-  
+  pr.m(input);
+  pr.l(input);
 }
 
 // fixme−−−⊣ getVariableName ⊢−−− // <orangered>
