@@ -160,13 +160,20 @@ let Print = {
   // *−−−⊣ Print.message ⊢−−− // <#69D204>
   message(input) 
   { 
-    message(input);
+    message(input)
+    return (this.j)
   },
   // *−−−⊣ Print.log ⊢−−− // <#69D204>
 
   log(input) 
   { 
-    log(input);
+    log(input)
+  },
+  // *−−−⊣ Print.both ⊢−−− // <#69D204>
+  both(input)
+  {
+    this.m(input);
+    this.l(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(...args)
@@ -177,20 +184,14 @@ let Print = {
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
-      this.l(unnamed.join(delim));
+      this.both(unnamed.join(delim));
   }
 }
 let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
+pr.b = Print.both;
 pr.v = Print.vars;
-
-// fixme−−−⊣  print ⊢−−− // <#69D204>
-function print(input)
-{
-  pr.m(input);
-  pr.l(input);
-}
 
 // fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
