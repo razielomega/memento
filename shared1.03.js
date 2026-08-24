@@ -560,7 +560,9 @@ let Obj = {
                 tree_lines.push(`${prefix_t}├ [${key}]`);
               }
             }
-            else
+            else 
+              tree_lines.push(`${prefix_t}├ ${key}`);
+
             
           }
         });
