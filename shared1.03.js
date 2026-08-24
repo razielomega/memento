@@ -523,9 +523,10 @@ let Obj = {
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
               }
-              tree_lines.push(`${prefix_t}└ ${key}`);
+              
               if (is_last)
               {
+                tree_lines.push(`${prefix_t}└ ${key}`);
               }
               else
               {
