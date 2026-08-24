@@ -191,7 +191,7 @@ let Print = {
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
   json(input)
   {
-    
+    print(input);
   }
 }
 var print = Print.both;
