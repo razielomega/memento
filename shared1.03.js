@@ -254,7 +254,7 @@ let line = getLineNumber;
 // note ────￫ Type <#C678FF>
 let Type = {
   // ?*−−−⊣ Type.get ⊢−−− // <#69D204>
-  // ?Source : https://stackoverflow.com/a/28475765
+  // Source : https://stackoverflow.com/a/28475765
   get(input)
   {
     return {}.toString
@@ -284,7 +284,7 @@ let Type = {
 // fixme────￫ val <orangered>
 function validate(variable, ...args)
 {
-  // ?set default arguments
+  // set default arguments
   let params = pna(args, ["req_len", "allow_udn"]);
   let req_len = da(params, "req_len", 0);
   let allow_udn = da(params, "allow_udn", false);
