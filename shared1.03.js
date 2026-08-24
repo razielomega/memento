@@ -489,7 +489,6 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-          ю
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
           hil.push(index+1);
