@@ -206,7 +206,6 @@ function getVariableName(variable)
     return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
   }
 }
-// *────￫ varname // <#69D204>
 let varname = getVariableName;
 
 // *−−−⊣ getLineNumber ⊢−−− // <#69D204>
