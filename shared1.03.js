@@ -188,7 +188,7 @@ let Print = {
   }
 }
 // ?────￫  <#69D204>
-let pr = Print;
+let pr = {};
 let m = message;
 let l = log;
 pr.m()
