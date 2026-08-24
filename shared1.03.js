@@ -480,6 +480,7 @@ let Obj = {
     
       function traverse(current_obj, duplicate, h_line, h_index_line, prefix_t, prefix_h) 
       {
+        duplicate = dp(duplicate, false);
         h_line = dp(h_line, "");
         h_index_line = dp(h_index_line, []);
         prefix_t = dp(prefix_t, "");
