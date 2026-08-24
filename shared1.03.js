@@ -459,9 +459,9 @@ let Obj = {
   // note ────￫ trie <#C678FF>
   trie: {
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
-    getIndexes(obj)
+    getIndexes(obj, duplicate)
     {
-      return this.format(obj).h_index_lines;
+      return this.format(obj, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj)
