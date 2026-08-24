@@ -552,7 +552,12 @@ let Obj = {
             if (is_last)
             {
               tree_lines.push(`${prefix_t}└ ${key}`);
-              if (is_item) 
+              if (is_item) // extra push to repeat item
+              if (duplicate)
+              {
+                h_index_lines.push(hil);
+                tree_lines.push(`${prefix_t}├ [${key}]`);
+              }
             }
           }
         });
