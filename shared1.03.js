@@ -138,7 +138,7 @@ let Params = {
   	if (params[param] !== undefined) return params[param];
     else return default_val;
   },
-  // *−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
+  // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   getDefaultParameter(variable, default_val) // <#4695E4>
   {
     if (variable === undefined) return default_val; 
