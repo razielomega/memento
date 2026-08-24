@@ -4,7 +4,7 @@
 
 
 
-log("version 1.13");
+log("version 1.14");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
