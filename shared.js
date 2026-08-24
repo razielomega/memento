@@ -489,7 +489,7 @@ let Obj = {
         h_line = dp(h_line, "");
         h_index_line = dp(h_index_line, []);
         prefix_t = dp(prefix_t, "");
-        print(duplicate)
+        
         let keys = Object.keys(current_obj);
     
         keys.forEach((key, index) => 
