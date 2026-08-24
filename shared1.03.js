@@ -167,12 +167,12 @@ let Print = {
   },
   // ?−−−⊣ Print.log ⊢−−− // <#4695E4>
 
-  l(input) 
+  log(input) 
   { 
     log(input)
   },
   // ?−−−⊣ Print.both ⊢−−− // <#4695E4>
-  b(input)
+  both(input)
   {
     this.m(input);
     this.l(input);
@@ -191,6 +191,7 @@ let Print = {
 }
 // ?────￫  <#69D204>
 let pr = Print;
+let 
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
 // must be called getVariableName({variable})
