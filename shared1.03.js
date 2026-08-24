@@ -391,6 +391,9 @@ let  Arr = {
     else return array.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  /**
+   * @return 
+   */
   getTrie(arrays)
   {
     let root = {};
