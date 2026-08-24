@@ -484,16 +484,16 @@ let Obj = {
         h_line = dp(h_line, "");
         h_index_line = dp(h_index_line, []);
         prefix_t = dp(prefix_t, "");
-        prefix_h = dp(prefix_h, "");
+        h_line = dp(h_line, "");
         
         let keys = Object.keys(current_obj);
     
         keys.forEach((key, index) => 
         {
           // update current h_line and add to main h_line array
-          prefix_h = `${prefix_h}/${key}`;
-          h_lines.push(prefix_h);
-          duplicate && h_lines.push(prefix_h);
+          h_line = `${h_line}/${key}`;
+          h_lines.push(h_line);
+          duplicate && h_lines.push(h_line);
 
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
