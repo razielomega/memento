@@ -189,8 +189,8 @@ let Print = {
 }
 // ?────￫  <#69D204>
 let pr = {};
-let pr.m = Print.message;
-let pr.l = Print.log;
+pr.m = Print.message;
+pr.l = Print.log;
 pr.m()
 
 // *−−−⊣ getVariableName ⊢−−− // <#4695E4>
