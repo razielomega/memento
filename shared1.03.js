@@ -193,8 +193,8 @@ pr.l = Print.log;
 pr.b = Print.both;
 pr.v = Print.vars;
 
-// *−−−⊣  function_name ⊢−−− // <#69D204>
-function function_name()
+// fixme−−−⊣  print ⊢−−− // <#69D204>
+function print(input)
 {
   
 }
