@@ -474,9 +474,10 @@ let Obj = {
       //title = dp(title, "\n");
       
       let tree_lines = [];
-      let h_indexes = []; // [[1, 1, 2],[1, 2]]
+      let h_lines = [];
+      let h_indexes = [];
       traverse(obj, "", 1, []);
-      return { tree_lines, h_indexes };
+      return { tree_lines, h_lines, h_indexes };
     
       function traverse(current_obj, h_index, line_indexes, prefix, ) 
       {
