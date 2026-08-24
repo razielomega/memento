@@ -531,11 +531,13 @@ let Obj = {
               }
               else
               {
-                tree_lines.push(`${prefix_t}├ [${key}]`);
+                if (duplicate)
+                {
+                  // extra push to repeat item
+                  h_index_lines.push(hil);
+                  tree_lines.push(`${prefix_t}├ [${key}]`);
+                }
                 tree_lines.push(`${prefix_t}├ ${key}`);
-                
-                // extra push to repeat item
-                h_index_lines.push(hil);
               }
             }
             else
