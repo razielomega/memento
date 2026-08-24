@@ -118,7 +118,7 @@ let Params = {
     let remains = [...args];
     let defined = {};
     
-    const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
+    let isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
     // get defaults obj from end or start & remove from remains
     if (remains.length > 0 && isObj(remains[remains.length - 1]))
@@ -985,9 +985,9 @@ function flattenObject(obj, prefix = '') {
   let result = [];
   let index = 1;
 
-  for (const key in obj) {
+  for (let key in obj) {
     if (Object.hasOwn(obj, key)) {
-      const currentPath = prefix ? `${prefix}.${index}` : `${index}`;
+      let currentPath = prefix ? `${prefix}.${index}` : `${index}`;
       
       if (typeof obj[key] === 'object' && obj[key] !== null) {
         result = result.concat(flattenObject(obj[key], currentPath));
@@ -1052,7 +1052,7 @@ let obj = {
 function flattenObject(obj, prefix)
 {
   return Object.keys(obj).reduce((acc, k) => {
-    const pre = prefix ? `${prefix}.` : '';
+    let pre = prefix ? `${prefix}.` : '';
     
     // Check if the value is a plain object and not null or an array
     if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k])) {
@@ -1063,4 +1063,4 @@ function flattenObject(obj, prefix)
     
     return acc;
   }, {});
-};
+}
