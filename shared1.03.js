@@ -187,7 +187,7 @@ let Print = {
       this.b(unnamed.join(delim));
   }
 }
-// ?────￫  <#69D204>
+// ?────￫ pr <#69D204>
 let pr = Print;
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
