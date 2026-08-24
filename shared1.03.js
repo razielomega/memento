@@ -849,7 +849,7 @@ let Ent = {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
   },
-  // ?*−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
+  // ?−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   /* differentiateNames ⊢−−− // <#69D204>
   * include desired spacing in delims
   * called on a specific entry */
