@@ -193,9 +193,9 @@ pr.l = Print.log;
 pr.b = Print.both;
 pr.v = Print.vars;
 
-// *−−−⊣ getVariableName ⊢−−− // <#69D204>
+// fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
-// ────￫ varname // <#4695E4>
+// ?────￫ varname // <#4695E4>
 function getVariableName(variable)  
 {
   try
