@@ -471,9 +471,9 @@ let Obj = {
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj, title)
     {
-      title = dp(title, "\n");
+      //title = dp(title, "\n");
       
-      let lines = [title];
+      let lines = [];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
       traverse(obj, "", 1, []);
       return { lines, h_indexes };
