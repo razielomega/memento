@@ -383,7 +383,7 @@ let  Arr = {
     
     return Object.keys(obj).reduce((acc, k) => 
     {
-      let pre = prefix ? `${prefix}.` : '';
+      let pre = prefix ? `${prefix}${delim}` : '';
       
       // check if the value is an object, and not null or an array
       if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
