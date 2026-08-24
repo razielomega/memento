@@ -559,6 +559,7 @@ let Obj = {
                 h_lines.push(h_line);
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
+                print(tree_lines)
               }
               
               tree_lines.push(`${prefix_t}└ ${key}`);
