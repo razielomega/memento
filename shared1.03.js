@@ -156,6 +156,7 @@ let dp = Params.getDefaultParameter;
       getDefaultParameter: dp } = Params;*/
 
 // note ────￫ Print <#C678FF>
+// ?────￫ pr <#69D204>
 let Print = {
   // ?*−−−⊣ Print.message ⊢−−− // <#4695E4>
   m(input) 
@@ -187,7 +188,6 @@ let Print = {
       this.b(unnamed.join(delim));
   }
 }
-// ?────￫ pr <#69D204>
 let pr = Print;
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
