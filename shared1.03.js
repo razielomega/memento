@@ -209,7 +209,7 @@ function getVariableName(variable)
 // ?────￫ varname // <#4695E4>
 let varname = getVariableName;
 
-// *−−−⊣ getLineNumber ⊢−−− // <#69D204>
+// fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
 function getLineNumber()  
 {
   let obj = {};
