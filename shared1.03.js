@@ -27,7 +27,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 let nb = {
   tracing: false,
   // always prints error message
-  // *−−−⊣ nb.err ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args)
   {
     let params = pna(args, ["return_val", "error", "toggle"]);
@@ -37,7 +37,7 @@ let nb = {
     
     return this.parse(msg, lineno, return_val, error, toggle);
   },
-  // *−−−⊣ nb.trace ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.trace ⊢−−− // <#69D204>
   // only prints when tracing set to true
   trace(msg, lineno, ...args)
   {
@@ -51,12 +51,12 @@ let nb = {
     else
       return return_val;
   },
-  // *−−−⊣ nb.wtf ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.wtf ⊢−−− // <#69D204>
   wtf(lineno, return_val)
   {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
-  // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.printFull ⊢−−− // <#69D204>
   printFull(msg, lineno, error)
   {
     msg = dp(msg, "");
@@ -70,7 +70,7 @@ let nb = {
       .filter(Boolean)
       .join(""));
   },
-  // *−−−⊣ nb.parse ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.parse ⊢−−− // <#69D204>
   parse(msg, lineno, return_val, error, toggle)
   {
     if(toggle === 1) 
@@ -81,7 +81,7 @@ let nb = {
 
 // note ────￫ Params <#C678FF>
 let Params = {
-  // *−−−⊣ parseNamedArgs ⊢−−− // <#69D204>
+  // ?−−−⊣ parseNamedArgs ⊢−−− // <#69D204>
   /**
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
@@ -114,7 +114,7 @@ let Params = {
     }
     return result;
   },
-  // *−−−⊣ parseUnnamedArgs ⊢−−− // <#69D204>
+  // ?−−−⊣ parseUnnamedArgs ⊢−−− // <#69D204>
   parseUnnamedArgs(args, defaults = {})
   {
     let remains = [...args];
@@ -159,25 +159,25 @@ let dp = Params.getDefaultParameter;
 
 // note ────￫ Print <#C678FF>
 let Print = {
-  // *−−−⊣ Print.message ⊢−−− // <#4695E4>
+  // ?−−−⊣ Print.message ⊢−−− // <#4695E4>
   m(input) 
   { 
     message(input)
     return (this.j)
   },
-  // *−−−⊣ Print.log ⊢−−− // <#4695E4>
+  // ?−−−⊣ Print.log ⊢−−− // <#4695E4>
 
   l(input) 
   { 
     log(input)
   },
-  // *−−−⊣ Print.both ⊢−−− // <#4695E4>
+  // ?−−−⊣ Print.both ⊢−−− // <#4695E4>
   b(input)
   {
     this.m(input);
     this.l(input);
   },
-  // *−−−⊣  Print.vars ⊢−−− // <#69D204>
+  // ?−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(...args)
   {
     // set defaults
@@ -253,7 +253,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 let Type = {
-  // *−−−⊣ Type.get ⊢−−− // <#69D204>
+  // ?−−−⊣ Type.get ⊢−−− // <#69D204>
   // Source : https://stackoverflow.com/a/28475765
   get(input)
   {
@@ -263,17 +263,17 @@ let Type = {
       .split("]")[0]//.slice(0, 1)
       .toLowerCase();
   },
-  // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive(type)
   {
     return PRIMITIVE_TYPES.has(type);
   },
-  // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
   isUDN(type)
   {
     return UDN_TYPES.has(type);
   },  
-  // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
   isArray(type)
   {
   	return ARRAY_TYPES.has(type);
@@ -327,7 +327,7 @@ let val = validate;
 
 // note ────￫ Str <#C678FF>
 let Str = {
-    // *−−−⊣ Print.json ⊢−−− // <#69D204>
+    // ?−−−⊣ Print.json ⊢−−− // <#69D204>
   json(input, indent)
   {
     indent = dp(indent, 2);
@@ -343,13 +343,13 @@ let Str = {
       this.b(nb.err("JSON error", line(), "", error));
     }
   },
-  // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
     let args = Array.prototype.slice.call(arguments, 1); 
     return args.join(delim);
   },
-  // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
   isEmpty(input)
   {
     if (validate(input) && typeof input === "string")
@@ -357,7 +357,7 @@ let Str = {
     else 
       return nb.err(`invalid input ${input}`, line(), false);
   },
-  // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML(content)
   {
     return content.replace(/<[^>]*>?/gm, '').trim();
@@ -366,7 +366,7 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-  // *−−−⊣  join ⊢−−− // <#69D204>
+  // ?−−−⊣  join ⊢−−− // <#69D204>
   join(array, delim, clean)
   {
     delim = dp(delim, "");
@@ -374,7 +374,7 @@ let  Arr = {
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
   },
-  // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  // ?−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   getTrie(arrays)
   {
     let root = {};
@@ -402,7 +402,7 @@ let  Arr = {
     }
     return root;
   },
-  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  // ?−−−⊣  getUnique ⊢−−− // <#69D204>
   getUnique(input)
   {
     return [...new Set(input)];
@@ -411,7 +411,7 @@ let  Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
+  // ?−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
   filterOutNestedKey(obj, key_to_filter)
   {
     // handle arrays: map over each item recursively
@@ -433,17 +433,17 @@ let Obj = {
   },
   // note ────￫ trie <#C678FF>
   trie: {
-    // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
+    // ?−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(obj, title)
     {
       return this.format(obj, title).h_indexes;
     },
-    // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
+    // ?−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj, title)
     {
       return this.format(obj, title).lines;
     },
-    // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
+    // ?−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj, title)
     {
       title = dp(title, "\n");
@@ -530,7 +530,7 @@ let ent = entry();
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
-  // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
     let params = pna(args, ["library_name", "library_id"]);
@@ -561,7 +561,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
-  // *−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
   entries(library) 
   {
     library = dp(library, libr);
@@ -575,7 +575,7 @@ let Lib = {
       return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
   },
-  // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
+  // ?−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   lastEntry(library) 
   {
     library = dp(library, libr);
@@ -589,7 +589,7 @@ let Lib = {
       return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
     }
   },
-  // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  // ?−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) 
   {
     let params = pna(args, ["exclude_id", "library"]);
@@ -608,7 +608,7 @@ let Lib = {
       return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
   },
-  // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
+  // ?−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   getFullTree(tree_field_name, library)
   {
     library = dp(library, libr);
@@ -633,7 +633,7 @@ let last = Lib.lastEntry();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
-  // *−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#69D204>
   value(input)
   {
     let type = validate(input) && Type.get(input);
@@ -641,7 +641,7 @@ let TypeMD = {
     if (type === "scriptablelist") return this.sub(input);
     else return type;
   },
-  // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library)
   {
     library = dp(library, libr);
@@ -674,7 +674,7 @@ let TypeMD = {
     else
       return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
   },
-  // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
   {
     let sub_types = [];
@@ -707,9 +707,9 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
+  // ?−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
   field: {
-    // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
+    // ?−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry, library)
     {
       entry = dp(entry, ent);
@@ -730,7 +730,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
+    // ?−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim)
     {
       delim = dp(delim, " | ");
@@ -753,7 +753,7 @@ let Ent = {
       
       return validate(full) && full.filter(Boolean).join(delim);
     },
-    // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
+    // ?−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub)
     {
       let n;
@@ -780,7 +780,7 @@ let Ent = {
       if (validate(n)) return n
       else return "";
     },
-    // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
+    // ?−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
     valIsUnique(value, field_name, entry, library, allow_udn)
     {
@@ -799,14 +799,14 @@ let Ent = {
       return validate(match) ? true : false;
     }
   },
-  // *−−−⊣ Ent.link ⊢−−− // <#69D204>
+  // ?−−−⊣ Ent.link ⊢−−− // <#69D204>
   link: {
-    // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
+    // ?−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     names(lf)
     {
       return validate(lf) && lf.map(l => l.name);
     },
-    // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
+    // ?−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
     sub(lf_name, sf_name, entry)
     {
@@ -819,7 +819,7 @@ let Ent = {
       else
         return nb.err(`invalid linked field ${lf_name}`, line());
     },
-    // *−−−⊣ Ent.link.attr ⊢−−− // <#69D204>
+    // ?−−−⊣ Ent.link.attr ⊢−−− // <#69D204>
     // get attrs of a linked entry
     attr(linked_ent, attr_name)
     {
@@ -833,7 +833,7 @@ let Ent = {
       }
     }
   },
-  // *−−−⊣ Ent.set ⊢−−− // <#69D204>
+  // ?−−−⊣ Ent.set ⊢−−− // <#69D204>
   set(field_name, value, entry)
   {
     entry = dp(entry, ent);
@@ -847,7 +847,7 @@ let Ent = {
       nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
     }
   },
-  // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
+  // ?−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   //differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
