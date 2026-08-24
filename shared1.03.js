@@ -195,6 +195,7 @@ pr.v = Print.vars;
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
 // must be called getVariableName({variable})
+// fixme────￫ varname // <#4695E4>
 function getVariableName(variable)  
 {
   try
@@ -206,7 +207,6 @@ function getVariableName(variable)
     return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
   }
 }
-// ?────￫ varname // <#4695E4>
 let varname = getVariableName;
 
 // fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
