@@ -391,12 +391,6 @@ let  Arr = {
     else return array.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
-  /**
-   * @param {string[]}
-   * @typedef {Object} TreeNode
-   * @property {TreeNode[]} [children]
-   * @returns {TreeNode}
-   */
   getTrie(arrays)
   {
     let root = {};
