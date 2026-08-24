@@ -169,8 +169,8 @@ let Print = {
   { 
     log(input)
   },
-  // *−−−⊣ Print.both ⊢−−− // <#69D204>
-  both(input)
+#69D204>
+  both(input)  // *−−−⊣ Print.both ⊢−−− // <
   {
     this.m(input);
     this.l(input);
