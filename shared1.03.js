@@ -476,7 +476,7 @@ let Obj = {
       let h_index_lines = [];
       
       traverse(obj);
-      return { tree_lines, h_lines, h_index_lines };
+      return { tree_lines, duplicate, h_lines, h_index_lines };
     
       function traverse(current_obj, h_line, h_index_line, prefix_t, prefix_h) 
       {
