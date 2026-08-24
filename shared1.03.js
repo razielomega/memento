@@ -280,7 +280,6 @@ let Type = {
   	return ARRAY_TYPES.has(type);
   }
 };
-
 // *−−−⊣ validate ⊢−−− // <#69D204>
 function validate(variable, ...args)
 {
