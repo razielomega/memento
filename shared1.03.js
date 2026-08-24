@@ -554,7 +554,7 @@ let Obj = {
               tree_lines.push(`${prefix_t}└ ${key}`);
               
               // extra push to repeat item
-              if (duplicate)
+              if (is_item && duplicate)
               {
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
