@@ -490,7 +490,7 @@ let Obj = {
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
           hil.push(index+1);
-          h_index_lines.push(hil);
+          h_index_lines.push(hil); // add to main index array
           
           let value = current_obj[key];
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
