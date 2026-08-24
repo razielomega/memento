@@ -377,7 +377,7 @@ let  Arr = {
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, args)
   {
-    
+    let params = pna(args, ["delim", "prefix"]);
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}.` : '';
