@@ -4,7 +4,7 @@
 // @ts-nocheck
 
 
-log("version 1.146");
+log("version 1.147");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
@@ -474,7 +474,7 @@ let Obj = {
       return this.parse(obj, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
-    parse(obj, duplicate)
+   /* parse(obj, duplicate)
     {    
       let tree_lines = [];
       let h_lines = [];
@@ -548,7 +548,7 @@ let Obj = {
               tree_lines.push(`${prefix_t}└ [${key}]`);
             else
               tree_lines.push(`${prefix_t}├ [${key}]`);        
-          }*/
+          }
 
           if (has_child) 
           {
@@ -581,7 +581,7 @@ let Obj = {
             traverse(value, duplicate, h_line, hil, child_prefix_t);
         });
       }
-    }
+    }*/
   }
 };
 
