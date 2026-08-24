@@ -459,7 +459,7 @@ let Obj = {
   // note ────￫ trie <#C678FF>
   trie: {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
-    getIndexes(obj, duplicate)
+    getHierarchy(obj, duplicate)
     {
       return this.parse(obj, duplicate).h_index_lines;
     },
