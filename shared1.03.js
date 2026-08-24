@@ -195,7 +195,7 @@ pr.v = Print.vars;
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
 // must be called getVariableName({variable})
-// fixme────￫ varname // <#4695E4>
+// ────￫ varname // <#4695E4>
 function getVariableName(variable)  
 {
   try
