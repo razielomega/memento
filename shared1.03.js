@@ -561,9 +561,11 @@ let Obj = {
               }
             }
             else 
-              tree_lines.push(`${prefix_t}├ ${key}`);
-
-            
+              tree_lines.push(`${prefix_t}├ ${key}`);           
+          }
+          else if (is_item)
+          {
+            if (is_last)
           }
         });
       }
