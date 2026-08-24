@@ -164,7 +164,7 @@ let Print = {
     return (this.j)
   },
   // ?*−−−⊣ Print.log ⊢−−− // <#4695E4>
-
+  // fixme────￫ pr.l <orangered>
   l(input) 
   { 
     log(input)
