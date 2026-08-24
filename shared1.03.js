@@ -54,7 +54,7 @@ let nb = {
   {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
-  // ?−−−⊣ nb.printFull  // *−−−⊣ ⊢−−− // <#69D204>
+  // ?−−−⊣ nb.printFull ⊢−−− // <#69D204>
   printFull(msg, lineno, error)
   {
     msg = dp(msg, "");
