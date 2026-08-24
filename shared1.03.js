@@ -466,7 +466,7 @@ let Obj = {
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj)
     {
-      return this.format(obj).lines;
+      return this.format(obj).tree_lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj)
@@ -476,7 +476,7 @@ let Obj = {
       let tree_lines = [];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
       traverse(obj, "", 1, []);
-      return { lines, h_indexes };
+      return { tree_lines, h_indexes };
     
       function traverse(current_obj, h_index, line_indexes, prefix, ) 
       {
@@ -510,16 +510,16 @@ let Obj = {
             {
               if (is_last)
               {
-                lines.push(`${prefix}├ [${key}]`);
-                lines.push(`${prefix}└ ${key}`);
+                tree_lines.push(`${prefix}├ [${key}]`);
+                tree_lines.push(`${prefix}└ ${key}`);
                 
                 // extra push to repeat item
                 h_indexes.push(li);
               }
               else
               {
-                lines.push(`${prefix}├ [${key}]`);
-                lines.push(`${prefix}├ ${key}`);
+                tree_lines.push(`${prefix}├ [${key}]`);
+                tree_lines.push(`${prefix}├ ${key}`);
                 
                 // extra push to repeat item
                 h_indexes.push(li);
@@ -528,18 +528,18 @@ let Obj = {
             else
             {
               if (is_last)
-                lines.push(`${prefix}└ ${key}`);
+                tree_lines.push(`${prefix}└ ${key}`);
               else
-                lines.push(`${prefix}├ ${key}`);
+                tree_lines.push(`${prefix}├ ${key}`);
             }
             traverse(value, 1, li, child_prefix);
           }
           else if (is_item)
           {
             if (is_last)
-              lines.push(`${prefix}└ [${key}]`);
+              tree_lines.push(`${prefix}└ [${key}]`);
             else
-              lines.push(`${prefix}├ [${key}]`);        
+              tree_lines.push(`${prefix}├ [${key}]`);        
           }
         });
       }
