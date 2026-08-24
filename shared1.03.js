@@ -398,9 +398,12 @@ let  Arr = {
    * @returns {TreeNode}
    */
   getTrie(arrays)
-    /**
-    @returns {string}
-    */
+  /**
+   * @param {string[]}
+   * @typedef {Object} TreeNode
+   * @property {TreeNode[]} [children]
+   * @returns {TreeNode}
+   */
   {
     let root = {};
   
