@@ -464,9 +464,9 @@ let Obj = {
       return this.format(obj, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
-    getFormatted(obj)
+    getFormatted(obj, duplicate)
     {
-      return this.format(obj).tree_lines;
+      return this.format(obj, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj, duplicate)
