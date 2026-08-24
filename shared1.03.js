@@ -192,7 +192,7 @@ let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
 pr.b = Print.both;
-pr
+pr.v = Print.vars;
 
 // *−−−⊣ getVariableName ⊢−−− // <#4695E4>
 // must be called getVariableName({variable})
