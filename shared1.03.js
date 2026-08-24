@@ -568,7 +568,7 @@ let Obj = {
             if (is_last)
               tree_lines.push(`${prefix_t}└ [${key}]`);
             else
-              
+              tree_lines.push(`${prefix_t}├ [${key}]`);        
           }
         });
       }
