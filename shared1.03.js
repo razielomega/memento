@@ -4,7 +4,7 @@
 // @ts-nocheck
 
 
-log("version 1.142");
+log("version 1.143");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
