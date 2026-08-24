@@ -552,7 +552,7 @@ let Obj = {
             if (is_last)
             {
               tree_lines.push(`${prefix_t}└ ${key}`);
-              
+              if (is_item) 
             }
           }
         });
