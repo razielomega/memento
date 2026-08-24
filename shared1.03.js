@@ -79,7 +79,7 @@ let nb = {
 
 // note ────￫ Params <#C678FF>
 let Params = {
-  // ?*−−−⊣ parseNamedArgs ⊢−−− // <#69D204>
+  // ?*−−−⊣ parseNamedArgs ⊢−−− // <>
   // fixme────￫ pr <orangered>
   /**
    * call:  function n(param, ...args) 
