@@ -158,14 +158,15 @@ let dp = Params.getDefaultParameter;
 // fixme────￫ pr <orangered>
 let Print = {
   // ?*−−−⊣ Print.message ⊢−−− // <#4695E4>
-  m(input) 
+  // fixme────￫ pr.m <orangered>
+  message(input) 
   { 
     message(input)
     return (this.j)
   },
   // ?*−−−⊣ Print.log ⊢−−− // <#4695E4>
   // fixme────￫ pr.l <orangered>
-  l(input) 
+  log(input) 
   { 
     log(input)
   },
