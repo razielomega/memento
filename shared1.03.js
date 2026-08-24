@@ -80,7 +80,7 @@ let nb = {
 // note ────￫ Params <#C678FF>
 let Params = {
   // ?*−−−⊣ parseNamedArgs ⊢−−− // <>
-  // fixme────￫ pr <orangered>
+  // fixme────￫ pna <orangered>
   /**
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
