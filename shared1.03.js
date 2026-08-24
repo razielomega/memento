@@ -464,7 +464,7 @@ let Obj = {
       return this.parse(obj, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
-    getFormatted(obj, duplicate)
+    getTree(obj, duplicate)
     {
       return this.parse(obj, duplicate).tree_lines;
     },
