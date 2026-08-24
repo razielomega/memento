@@ -470,12 +470,11 @@ let Obj = {
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj)
-    {
-      //title = dp(title, "\n");
-      
+    {    
       let tree_lines = [];
       let h_lines = [];
       let h_indexes = [];
+      
       traverse(obj, 1, [], "");
       return { tree_lines, h_lines, h_indexes };
     
