@@ -156,7 +156,7 @@ let dp = Params.getDefaultParameter;
       getDefaultParameter: dp } = Params;*/
 
 // note ────￫ Print <#C678FF>
-// highlight────￫ pr <#69D204>
+// fixme────￫ pr <#69D204>
 let Print = {
   // ?*−−−⊣ Print.message ⊢−−− // <#4695E4>
   m(input) 
