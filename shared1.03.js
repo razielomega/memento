@@ -367,20 +367,20 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let  Arr = {
   var flattenObject = (obj, prefix) => 
-{
-  return Object.keys(obj).reduce((acc, k) => 
   {
-    let pre = prefix ? `${prefix}.` : '';
-    
-    // check if the value is an object, and not null or an array
-    if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
-      Object.assign(acc, flattenObject(obj[k], pre + k));
-    else 
-      acc[pre + k] = obj[k];
-    
-    return acc;
-  }, {});
-};
+    return Object.keys(obj).reduce((acc, k) => 
+    {
+      let pre = prefix ? `${prefix}.` : '';
+      
+      // check if the value is an object, and not null or an array
+      if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
+        Object.assign(acc, flattenObject(obj[k], pre + k));
+      else 
+        acc[pre + k] = obj[k];
+      
+      return acc;
+    }, {});
+  };
 
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   join(array, delim, clean)
