@@ -851,8 +851,8 @@ let Ent = {
   },
   // ?*−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // differentiateNames ⊢−−− // <#69D204>
-  // include desired spacing in delims
-  // called on a specific entry
+  * include desired spacing in delims
+  * called on a specific entry
   differentiateNames(main_field, diff_field, name_field, ...args)
   {
     let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
