@@ -466,7 +466,7 @@ let Obj = {
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj)
     {
-      return this.format(obj, title).lines;
+      return this.format(obj).lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj)
