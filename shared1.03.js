@@ -323,7 +323,6 @@ function validate(variable, ...args)
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
-// ?────￫ val <#4695E4>
 let val = validate;
 
 // note ────￫ Str <#C678FF>
