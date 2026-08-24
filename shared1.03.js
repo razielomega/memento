@@ -112,7 +112,7 @@ let Params = {
     }
     return result;
   },
-  // *−−−⊣ parseUnnamedArgs ⊢−−− // <#69D204>
+  // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
   parseUnnamedArgs(args, defaults = {})
   {
     let remains = [...args];
