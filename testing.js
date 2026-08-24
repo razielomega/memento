@@ -1049,7 +1049,7 @@ let obj = {
   }
 }
 
-let flattenObject = (obj, prefix) => 
+const flattenObject = (obj, prefix) => 
 {
   return Object.keys(obj).reduce((acc, k) => 
   {
