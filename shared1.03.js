@@ -373,7 +373,7 @@ let Str = {
 
 
 // note ────￫ Arr <#C678FF>
-let  Arr = {
+let Arr = {
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, args)
   {
