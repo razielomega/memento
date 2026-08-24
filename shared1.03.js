@@ -394,7 +394,7 @@ let  Arr = {
   /**
    * @typedef {Object} TreeNode
    * @property {TreeNode[]} [children]
-   * @returns 
+   * @returns {TreeNode}
    */
   getTrie(arrays)
     /**
