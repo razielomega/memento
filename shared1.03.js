@@ -375,7 +375,7 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let Arr = {
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
-  flattenObject(obj, delim, prefix)
+  flattenObject(obj, delim, prefix_t)
   {    
     return Object.keys(obj).reduce((acc, k) => 
     {
@@ -481,7 +481,7 @@ let Obj = {
     
       function traverse(current_obj, h_index, line_indexes, prefix, ) 
       {
-        prefix = dp(prefix, "");
+        prefix_t = dp(prefix_t, "");
         //line_indexes = dp(line_indexes, []);
         
         let keys = Object.keys(current_obj);
@@ -502,25 +502,25 @@ let Obj = {
           // check if current key is the last child object
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
-          let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
+          let child_prefix = (is_last) ? `${prefix_t}    ` : `${prefix_t} |   `;
          
-          // if key is an item, push it o tree_lines with current prefix
+          // if key is an item, push it o tree_lines with current prefix_t
           if (has_child)
           {
             if (is_item)
             {
               if (is_last)
               {
-                tree_lines.push(`${prefix}├ [${key}]`);
-                tree_lines.push(`${prefix}└ ${key}`);
+                tree_lines.push(`${prefix_t}├ [${key}]`);
+                tree_lines.push(`${prefix_t}└ ${key}`);
                 
                 // extra push to repeat item
                 h_indexes.push(li);
               }
               else
               {
-                tree_lines.push(`${prefix}├ [${key}]`);
-                tree_lines.push(`${prefix}├ ${key}`);
+                tree_lines.push(`${prefix_t}├ [${key}]`);
+                tree_lines.push(`${prefix_t}├ ${key}`);
                 
                 // extra push to repeat item
                 h_indexes.push(li);
@@ -529,18 +529,18 @@ let Obj = {
             else
             {
               if (is_last)
-                tree_lines.push(`${prefix}└ ${key}`);
+                tree_lines.push(`${prefix_t}└ ${key}`);
               else
-                tree_lines.push(`${prefix}├ ${key}`);
+                tree_lines.push(`${prefix_t}├ ${key}`);
             }
             traverse(value, 1, li, child_prefix);
           }
           else if (is_item)
           {
             if (is_last)
-              tree_lines.push(`${prefix}└ [${key}]`);
+              tree_lines.push(`${prefix_t}└ [${key}]`);
             else
-              tree_lines.push(`${prefix}├ [${key}]`);        
+              tree_lines.push(`${prefix_t}├ [${key}]`);        
           }
         });
       }
