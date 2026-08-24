@@ -459,17 +459,17 @@ let Obj = {
   // note ────￫ trie <#C678FF>
   trie: {
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
-    getIndexes(obj, title)
+    getIndexes(obj)
     {
-      return this.format(obj, title).h_indexes;
+      return this.format(obj).h_indexes;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
-    getFormatted(obj, title)
+    getFormatted(obj)
     {
       return this.format(obj, title).lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
-    format(obj, title)
+    format(obj)
     {
       //title = dp(title, "\n");
       
