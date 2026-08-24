@@ -328,7 +328,7 @@ let val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
     // *−−−⊣ Print.json ⊢−−− // <#69D204>
-  j(input, indent)
+  json(input, indent)
   {
     indent = dp(indent, 2);
     try
