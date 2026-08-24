@@ -375,8 +375,9 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let  Arr = {
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
-  flattenObject(obj, prefix)
+  flattenObject(obj, prefix, delim)
   {
+    
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}.` : '';
