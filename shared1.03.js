@@ -172,8 +172,8 @@ let Print = {
   // ?−−−⊣ Print.both ⊢−−− // <#4695E4>
   both(input)
   {
-    this.m(input);
-    this.l(input);
+    this.message(input);
+    this.log(input);
   },
   // ?−−−⊣  Print.vars ⊢−−− // <#4695E4>
   vars(...args)
@@ -184,7 +184,7 @@ let Print = {
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
-      this.b(unnamed.join(delim));
+      this.both(unnamed.join(delim));
   }
 }
 // ?────￫  <#69D204>
