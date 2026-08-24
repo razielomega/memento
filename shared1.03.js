@@ -478,7 +478,7 @@ let Obj = {
       traverse(obj, 1, [], "", "");
       return { tree_lines, h_lines, h_indexes };
     
-      function traverse(current_obj, h_index, line_indexes, prefix_t, prefix_h) 
+      function traverse(current_obj, h_index, h_index_line, prefix_t, prefix_h) 
       {
         prefix_t = dp(prefix_t, "");
         prefix_h = dp(prefix_h, "");
@@ -488,7 +488,7 @@ let Obj = {
         keys.forEach((key, index) => 
         {
           let hi = []
-          let li = [...line_indexes];
+          let li = [...h_index_line];
           li.push(index+1);
           h_indexes.push(li);
           
