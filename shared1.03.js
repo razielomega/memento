@@ -193,6 +193,12 @@ pr.l = Print.log;
 pr.b = Print.both;
 pr.v = Print.vars;
 
+// *−−−⊣  function_name ⊢−−− // <#69D204>
+function function_name()
+{
+  
+}
+
 // fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
 // ?────￫ varname // <#4695E4>
