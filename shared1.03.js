@@ -395,6 +395,9 @@ let  Arr = {
    * @return {object}
    */
   getTrie(arrays)
+    /**
+    @return {object}
+    */
   {
     let root = {};
   
