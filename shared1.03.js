@@ -503,7 +503,7 @@ let Obj = {
     
           let child_prefix = (is_last) ? `${prefix}    ` : `${prefix} |   `;
          
-          // if key is an item, push it o lines with current prefix
+          // if key is an item, push it o tree_lines with current prefix
           if (has_child)
           {
             if (is_item)
