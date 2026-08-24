@@ -366,7 +366,7 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let  Arr = {
-  // *−−−⊣  join ⊢−−− // <#69D204>
+  // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   join(array, delim, clean)
   {
     delim = dp(delim, "");
