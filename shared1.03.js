@@ -190,7 +190,6 @@ let Print = {
 let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
-pr.b = Print.both;
 pr.v = Print.vars;
 
 // fixme−−−⊣  print ⊢−−− // <#69D204>
