@@ -190,7 +190,7 @@ let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
 pr.v = Print.vars;
-let print = Print.both;
+print = Print.both;
 
 // fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
