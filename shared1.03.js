@@ -709,6 +709,7 @@ let TypeMD = {
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // ?*−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
+  // fixme────￫ f <orangered>
   field: {
     // ?*−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry, library)
