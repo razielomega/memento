@@ -547,7 +547,7 @@ let Obj = {
               else
                 tree_lines.push(`${prefix_t}├ ${key}`);
             }
-            traverse(value, hil, child_prefix_t);
+            traverse(value, duplicate, hil, child_prefix_t);
           }
           else if (is_item)
           {
