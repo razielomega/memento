@@ -406,6 +406,7 @@ let  Arr = {
   
         // initialize nested object if it doesnt exist
         if (!current[element]) current[element] = {};
+  
         // move to next level
         current = current[element];
   
