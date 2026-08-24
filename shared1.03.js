@@ -172,8 +172,8 @@ let Print = {
   // *−−−⊣ Print.both ⊢−−− // <#69D204>
   both(input)
   {
-    this.message(input);
-    this.log(input);
+    this.m(input);
+    this.l(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(...args)
