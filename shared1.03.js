@@ -469,13 +469,13 @@ let Obj = {
       return this.format(obj).tree_lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
-    format(obj)
+    format(obj, duplicate)
     {    
       let tree_lines = [];
       let h_lines = [];
       let h_index_lines = [];
       
-      traverse(obj);
+      traverse(obj, duplicate);
       return { tree_lines, duplicate, h_lines, h_index_lines };
     
       function traverse(current_obj, h_line, h_index_line, prefix_t, prefix_h) 
