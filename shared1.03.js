@@ -461,15 +461,15 @@ let Obj = {
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(obj, duplicate)
     {
-      return this.format(obj, duplicate).h_index_lines;
+      return this.parse(obj, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj, duplicate)
     {
-      return this.format(obj, duplicate).tree_lines;
+      return this.parse(obj, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
-    format(obj, duplicate)
+    parse(obj, duplicate)
     {    
       let tree_lines = [];
       let h_lines = [];
