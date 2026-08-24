@@ -501,7 +501,7 @@ let Obj = {
           // check if current key is the last child object
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
-          let child_prefix = (is_last) ? `${prefix_t}    ` : `${prefix_t} |   `;
+          let child_prefix_t = (is_last) ? `${prefix_t}    ` : `${prefix_t} |   `;
          
           // if key is an item, push it o tree_lines with current prefix_t
           if (has_child)
@@ -532,7 +532,7 @@ let Obj = {
               else
                 tree_lines.push(`${prefix_t}├ ${key}`);
             }
-            traverse(value, 1, li, child_prefix);
+            traverse(value, 1, li, child_prefix_t);
           }
           else if (is_item)
           {
