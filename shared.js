@@ -186,7 +186,7 @@ let Print = {
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
-      this.both(unnamed.join(delim));
+      print(unnamed.join(delim));
   },
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
   json(input, indent)
