@@ -508,6 +508,7 @@ let Obj = {
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           // check if current key is an item
+          print(key.is_item)
           let is_item = (key.is_item === undefined) ? false : true;
           // check if current key has a child ovject
           let has_child = (child_keys.length > 0) ? true: false;
