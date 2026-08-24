@@ -392,7 +392,6 @@ let  Arr = {
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /**
-   * @param {}
    * @typedef {Object} TreeNode
    * @property {TreeNode[]} [children]
    * @returns {TreeNode}
