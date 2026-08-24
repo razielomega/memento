@@ -397,7 +397,7 @@ let  Arr = {
    * @property {TreeNode[]} [children]
    * @returns {TreeNode}
    */
-  getTrie(arrays)
+  getTrie(arrays:string[])
     /**
     @returns {string}
     */
