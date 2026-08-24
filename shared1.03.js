@@ -181,7 +181,7 @@ let Print = {
   // fixme────￫ pr.v <orangered>
   vars(...args)
   {
-    // ?set defaults
+    // set defaults
     let defaults = { delim: ", " };
     let { unnamed, named } = pua(args, defaults);
     let delim = named.delim;
