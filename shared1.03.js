@@ -191,8 +191,9 @@ let Print = {
 }
 // ?────￫  <#69D204>
 let pr = Print;
-let m = pr.message;
-let l = pr.log;
+let m = message;
+let l = log;
+pr.m()
 
 // *−−−⊣ getVariableName ⊢−−− // <#69D204>
 // must be called getVariableName({variable})
