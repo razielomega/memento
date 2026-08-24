@@ -195,8 +195,8 @@ let Print = {
   }
 }
 var print = Print.both;
-let pr = {};
 let pj = Print.json;
+let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
 pr.v = Print.vars;
