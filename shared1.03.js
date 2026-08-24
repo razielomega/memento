@@ -387,7 +387,7 @@ let  Arr = {
       
       // check if the value is an object, and not null or an array
       if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
-        Object.assign(acc, this.flattenObject(obj[k], pre + k));
+        Object.assign(acc, this.flattenObject(obj[k], {delim:delim, prefix: pre + k}));
       else 
         acc[pre + k] = obj[k];
       
