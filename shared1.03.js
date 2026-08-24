@@ -406,13 +406,11 @@ let  Arr = {
   
         // initialize nested object if it doesnt exist
         if (!current[element]) current[element] = {};
-  
         // move to next level
         current = current[element];
   
         // if last element, mark it as item
-        if (is_last)
-          current.is_item = true;
+        if (is_last) current.is_item = true;
       }
     }
     return root;
