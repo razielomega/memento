@@ -171,12 +171,14 @@ let Print = {
     log(input)
   },
   // ?*−−−⊣ Print.both ⊢−−− // <#4695E4>
-  b(input)
+  // fixme────￫ pr.b <orangered>
+  both(input)
   {
     this.m(input);
     this.l(input);
   },
   // ?*−−−⊣  Print.vars ⊢−−− // <#69D204>
+  // fixme────￫ pr.v <orangered>
   vars(...args)
   {
     // ?set defaults
