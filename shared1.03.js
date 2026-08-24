@@ -169,12 +169,6 @@ let Print = {
   { 
     log(input)
   },
-#69D204>
-  both(input)  // *−−−⊣ Print.both ⊢−−− // <
-  {
-    this.m(input);
-    this.l(input);
-  },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
   vars(...args)
   {
