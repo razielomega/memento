@@ -210,6 +210,7 @@ function getVariableName(variable)
 let varname = getVariableName;
 
 // fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
+// ?────￫ line // <#4695E4>
 function getLineNumber()  
 {
   let obj = {};
@@ -249,7 +250,6 @@ function getLineNumber()
   else
     return nb.err(`Invalid stack.`, line());
 }
-// ?────￫ line // <#4695E4>
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
