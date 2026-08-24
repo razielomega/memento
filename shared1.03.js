@@ -379,7 +379,8 @@ let  Arr = {
   {
     let params = pna(args, ["delim", "prefix"]);
     let delim = da(params, "delim", ".");
-    damin
+    let prefix = da(params, "prefix", "");
+    
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}.` : '';
