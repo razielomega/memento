@@ -463,8 +463,8 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-          pr.l(line_indexes);
-          let li = line_indexes.push(index+1);
+          let li = [...line_indexes];
+          li.push(index+1);
           h_indexes.push(li);
           
           let value = current_obj[key];
