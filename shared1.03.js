@@ -134,13 +134,13 @@ let Params = {
       named: { ...defaults, ...defined }
     };
   },
-  // *−−−⊣ getDefaultArg ⊢−−− // <#69D204>
+  // ?−−−⊣ getDefaultArg ⊢−−− // <#69D204>
   getDefaultArg(params, param, default_val) 
   {
   	if (params[param] !== undefined) return params[param];
     else return default_val;
   },
-  // *−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
+  // ?−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
   getDefaultParameter(variable, default_val) // <#69D204>
   {
     if (variable === undefined) return default_val; 
