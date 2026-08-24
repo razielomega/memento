@@ -497,8 +497,7 @@ let Obj = {
           // update current h_line and add to main h_line array
           h_line = `${h_line}/${key}`;
           h_lines.push(h_line);
-          if (duplicate) h_lines.push(h_line);
-print(h_lines)
+
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
           hil.push(index+1);
