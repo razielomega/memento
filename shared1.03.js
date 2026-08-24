@@ -187,22 +187,6 @@ let Print = {
 
     if (unnamed && unnamed.length > 0)
       this.b(unnamed.join(delim));
-  },
-  // *−−−⊣ Print.json ⊢−−− // <#69D204>
-  j(input, indent)
-  {
-    indent = dp(indent, 2);
-    try
-    {
-      if (input instanceof Set) 
-        this.b(JSON.stringify([...input], null, indent));
-      else
-        this.b(JSON.stringify(input, null, indent));
-    }
-    catch (error)
-    {
-      this.b(nb.err("JSON error", line(), "", error));
-    }
   }
 }
 // ?────￫  <#69D204>
