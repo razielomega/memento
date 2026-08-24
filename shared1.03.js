@@ -160,14 +160,13 @@ let Print = {
   // *−−−⊣ Print.message ⊢−−− // <#69D204>
   message(input) 
   { 
-    message(input)
-    return (this.j)
+    message(input);
   },
   // *−−−⊣ Print.log ⊢−−− // <#69D204>
 
   log(input) 
   { 
-    log(input)
+    log(input);
   },
   // *−−−⊣ Print.both ⊢−−− // <#69D204>
   both(input)
