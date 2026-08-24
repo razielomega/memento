@@ -327,6 +327,22 @@ let val = validate;
 
 // note ────￫ Str <#C678FF>
 let Str = {
+    // *−−−⊣ Print.json ⊢−−− // <#69D204>
+  j(input, indent)
+  {
+    indent = dp(indent, 2);
+    try
+    {
+      if (input instanceof Set) 
+        this.b(JSON.stringify([...input], null, indent));
+      else
+        this.b(JSON.stringify(input, null, indent));
+    }
+    catch (error)
+    {
+      this.b(nb.err("JSON error", line(), "", error));
+    }
+  },
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
