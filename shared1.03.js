@@ -139,13 +139,13 @@ let Params = {
     else return default_val;
   },
   // *−−−⊣ getDefaultParameter ⊢−−− // <#4695E4>
-  getDefaultParameter(variable, default_val) // <#69D204>
+  getDefaultParameter(variable, default_val) // <#4695E4>
   {
     if (variable === undefined) return default_val; 
     else return variable;
   } 
 }
-// ?────￫ pna, pua, da, dp <#69D204>
+// ?────￫ pna, pua, da, dp <#4695E4>
 let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
 let da = Params.getDefaultArg;
@@ -206,7 +206,7 @@ function getVariableName(variable)
     return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
   }
 }
-// ?────￫ varname // <#69D204>
+// ?────￫ varname // <#4695E4>
 let varname = getVariableName;
 
 // *−−−⊣ getLineNumber ⊢−−− // <#4695E4>
@@ -249,7 +249,7 @@ function getLineNumber()
   else
     return nb.err(`Invalid stack.`, line());
 }
-// ?────￫ line // <#69D204>
+// ?────￫ line // <#4695E4>
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
@@ -323,7 +323,7 @@ function validate(variable, ...args)
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
-// ?────￫ val <#69D204>
+// ?────￫ val <#4695E4>
 let val = validate;
 
 // note ────￫ Str <#C678FF>
