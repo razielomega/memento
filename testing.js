@@ -1051,7 +1051,8 @@ let obj = {
 
 let flattenObject = (obj, prefix) => 
 {
-  return Object.keys(obj).reduce((acc, k) => {
+  return Object.keys(obj).reduce((acc, k) => 
+  {
     let pre = prefix ? `${prefix}.` : '';
     
     // Check if the value is a plain object and not null or an array
