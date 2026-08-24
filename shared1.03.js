@@ -188,7 +188,7 @@ let Print = {
     if (unnamed && unnamed.length > 0)
       this.both(unnamed.join(delim));
   },
-  // ?────￫ Print.json <#4695E4>
+  // *−−−⊣  Print.json ⊢−−− // <#69D204>
   json(input)
   {
     
