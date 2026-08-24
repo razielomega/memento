@@ -461,7 +461,7 @@ let Obj = {
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(obj)
     {
-      return this.format(obj).h_indexes;
+      return this.format(obj).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj)
@@ -473,10 +473,10 @@ let Obj = {
     {    
       let tree_lines = [];
       let h_lines = [];
-      let h_indexes = [];
+      let h_index_lines = [];
       
       traverse(obj, 1, [], "", "");
-      return { tree_lines, h_lines, h_indexes };
+      return { tree_lines, h_lines, h_index_lines };
     
       function traverse(current_obj, h_index, h_index_line, prefix_t, prefix_h) 
       {
@@ -490,7 +490,7 @@ let Obj = {
           let hi = []
           let li = [...h_index_line];
           li.push(index+1);
-          h_indexes.push(li);
+          h_index_lines.push(li);
           
           let value = current_obj[key];
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
@@ -516,7 +516,7 @@ let Obj = {
                 tree_lines.push(`${prefix_t}└ ${key}`);
                 
                 // extra push to repeat item
-                h_indexes.push(li);
+                h_index_lines.push(li);
               }
               else
               {
@@ -524,7 +524,7 @@ let Obj = {
                 tree_lines.push(`${prefix_t}├ ${key}`);
                 
                 // extra push to repeat item
-                h_indexes.push(li);
+                h_index_lines.push(li);
               }
             }
             else
