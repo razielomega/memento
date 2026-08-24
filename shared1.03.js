@@ -461,14 +461,14 @@ let Obj = {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
     getHierarchy(obj, duplicate)
     {
-      return this.parse(obj, duplicate).h_index_lines;
+      return this.parse(obj, duplicate).h_lines;
     },
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(obj, duplicate)
     {
       return this.parse(obj, duplicate).h_index_lines;
     },
-    // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
+    // *−−−⊣  Obj.trie.getTree ⊢−−− // <#69D204>
     getTree(obj, duplicate)
     {
       return this.parse(obj, duplicate).tree_lines;
