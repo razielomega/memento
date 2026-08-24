@@ -186,7 +186,7 @@ let Print = {
       this.both(unnamed.join(delim));
   }
 }
-print = Print.both;
+let print = Print.both;
 let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
