@@ -1055,7 +1055,7 @@ let flattenObject = (obj, prefix) =>
   {
     let pre = prefix ? `${prefix}.` : '';
     
-    // check if the value is plain object and not null or an array
+    // check if the value is plain object and not null, or an array
     if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k])) {
       Object.assign(acc, flattenObject(obj[k], pre + k));
     } else {
