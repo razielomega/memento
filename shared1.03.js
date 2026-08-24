@@ -4,7 +4,7 @@
 
 
 
-message("version 1.1");
+message("version 1.11");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
