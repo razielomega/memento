@@ -506,6 +506,7 @@ let Obj = {
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
           let prefix_h = has_child ? `${prefix_h}/` : prefix_h;
+          
           let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
             
           // if key is an item, push it o tree_lines with current prefix_t
