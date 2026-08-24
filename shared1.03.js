@@ -405,8 +405,7 @@ let  Arr = {
         let is_last = i === arr.length - 1;
   
         // initialize nested object if it doesnt exist
-        if (!current[element])
-          current[element] = {};
+        if (!current[element]) current[element] = {};
   
         // move to next level
         current = current[element];
