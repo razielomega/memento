@@ -255,13 +255,12 @@ let line = getLineNumber;
 // note ────￫ Type <#C678FF>
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
-  // Source : https://stackoverflow.com/a/28475765
   get(input)
   {
     return {}.toString
       .call(input)
       .split(' ')[1]
-      .split("]")[0]//.slice(0, 1)
+      .split("]")[0]
       .toLowerCase();
   },
   // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
