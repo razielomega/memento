@@ -2,9 +2,11 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("version 1.084");
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 //
+
+message("version 1.015");
+
+// !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0;
 let UDN_TYPES = new Set(["undefined", "null"]);
@@ -17,7 +19,7 @@ let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 // note ────￫ nb <#C678FF>
 let nb = {
@@ -62,7 +64,7 @@ let nb = {
     if (msg !== "") msg = `𖭰${msg}𖭱`;
     if (error !== "") error = `𖭰⟦${error}⟧𖭱`;
     
-    print([msg, lineno, error]
+    pr.b([msg, lineno, error]
       .filter(Boolean)
       .join(""));
   },
@@ -137,13 +139,13 @@ let Params = {
     else return default_val;
   },
   // *−−−⊣ getDefaultParameter ⊢−−− // <#69D204>
-  getDefaultParameter(variable, default_val) // <#69D204>
+  getDefaultParameter(variable, default_val) // <#4695E4>
   {
     if (variable === undefined) return default_val; 
     else return variable;
   } 
 }
-// *────￫ pna, pua, da, dp <#69D204>
+// ?────￫ pna, pua, da, dp <#4695E4>
 let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
 let da = Params.getDefaultArg;
@@ -153,15 +155,47 @@ let dp = Params.getDefaultParameter;
       getDefaultArg: da, 
       getDefaultParameter: dp } = Params;*/
 
-// *−−−⊣ print ⊢−−− // <#69D204>
-function print(input) 
-{
-  message(input);
-  log(input);
-}
+// note ────￫ Print <#C678FF>
+let Print = {
+  // *−−−⊣ Print.message ⊢−−− // <#69D204>
+  message(input) 
+  { 
+    message(input)
+    return (this.j)
+  },
+  // *−−−⊣ Print.log ⊢−−− // <#69D204>
 
-// *−−−⊣ getVariableName ⊢−−− // <#69D204>
+  log(input) 
+  { 
+    log(input)
+  },
+  // *−−−⊣ Print.both ⊢−−− // <#69D204>
+  both(input)
+  {
+    this.m(input);
+    this.l(input);
+  },
+  // *−−−⊣  Print.vars ⊢−−− // <#69D204>
+  vars(...args)
+  {
+    // set defaults
+    let defaults = { delim: ", " };
+    let { unnamed, named } = pua(args, defaults);
+    let delim = named.delim;
+
+    if (unnamed && unnamed.length > 0)
+      this.both(unnamed.join(delim));
+  }
+}
+let pr = {};
+pr.m = Print.message;
+pr.l = Print.log;
+pr.b = Print.both;
+pr.v = Print.vars;
+
+// fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
+// ?────￫ varname // <#4695E4>
 function getVariableName(variable)  
 {
   try
@@ -173,10 +207,10 @@ function getVariableName(variable)
     return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
   }
 }
-// *────￫ varname // <#69D204>
 let varname = getVariableName;
 
-// *−−−⊣ getLineNumber ⊢−−− // <#69D204>
+// fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
+// ?────￫ line // <#4695E4>
 function getLineNumber()  
 {
   let obj = {};
@@ -216,7 +250,6 @@ function getLineNumber()
   else
     return nb.err(`Invalid stack.`, line());
 }
-// *────￫ line // <#69D204>
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
@@ -247,8 +280,8 @@ let Type = {
   	return ARRAY_TYPES.has(type);
   }
 };
-
-// *−−−⊣ validate ⊢−−− // <#69D204>
+// fixme−−−⊣ validate ⊢−−− // <orangered>
+// ?────￫ val <#4695E4>
 function validate(variable, ...args)
 {
   // set default arguments
@@ -290,28 +323,26 @@ function validate(variable, ...args)
   else 
     return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
-// *────￫ val <#69D204>
 let val = validate;
-
-// *−−−⊣ json ⊢−−− // <#69D204>
-function json(input, indent)
-{
-  indent = dp(indent, 2);
-  try
-  {
-    if (input instanceof Set) 
-      return JSON.stringify([...input], null, indent);
-    else
-      return JSON.stringify(input, null, indent);
-  }
-  catch (error)
-  {
-    return nb.err("JSON error", line(), "", error);
-  }
-}
 
 // note ────￫ Str <#C678FF>
 let Str = {
+  // *−−−⊣ Str.json ⊢−−− // <#69D204>
+  json(input, indent)
+  {
+    indent = dp(indent, 2);
+    try
+    {
+      if (input instanceof Set) 
+        return JSON.stringify([...input], null, indent);
+      else
+        return JSON.stringify(input, null, indent);
+    }
+    catch (error)
+    {
+      return nb.err("JSON error", line(), "", error);
+    }
+  },
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
   join(delim)
   {
@@ -371,7 +402,7 @@ let  Arr = {
     }
     return root;
   },
-  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  // *−−−⊣  Arr.getUnique ⊢−−− // <#69D204>
   getUnique(input)
   {
     return [...new Set(input)];
@@ -380,7 +411,7 @@ let  Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  // *−−−⊣  filterOutNestedKey ⊢−−− // <#69D204>
+  // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
   filterOutNestedKey(obj, key_to_filter)
   {
     // handle arrays: map over each item recursively
@@ -400,37 +431,41 @@ let Obj = {
     // return primitive values as is
     return obj;
   },
-  // *−−−⊣  printTrie ⊢−−− // <#69D204>
+  // note ────￫ trie <#C678FF>
   trie: {
+    // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(obj, title)
     {
-      return this.trie.format(obj, title).h_indexes;
+      return this.format(obj, title).h_indexes;
     },
+    // *−−−⊣  Obj.trie.getFormatted ⊢−−− // <#69D204>
     getFormatted(obj, title)
     {
-      return this.trie.format(obj, title).lines;
+      return this.format(obj, title).lines;
     },
+    // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
     format(obj, title)
     {
       title = dp(title, "\n");
       
       let lines = [title];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
-      traverse(obj, "", 0, []);
+      traverse(obj, "", 1, []);
       return { lines, h_indexes };
     
       function traverse(current_obj, prefix, h_index, line_indexes) 
       {
         prefix = dp(prefix, "");
-        line_indexes = dp(line_indexes, []);
-        
-        let li = line_indexes.push(h_index);
-        h_indexes.push(li);
+        //line_indexes = dp(line_indexes, []);
         
         let keys = Object.keys(current_obj);
     
         keys.forEach((key, index) => 
         {
+          let li = [...line_indexes];
+          li.push(index+1);
+          h_indexes.push(li);
+          
           let value = current_obj[key];
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
@@ -454,7 +489,7 @@ let Obj = {
                 lines.push(`${prefix}└ ${key}`);
                 
                 // extra push to repeat item
-                h_indexes.push(line_indexes);
+                h_indexes.push(li);
               }
               else
               {
@@ -462,7 +497,7 @@ let Obj = {
                 lines.push(`${prefix}├ ${key}`);
                 
                 // extra push to repeat item
-                h_indexes.push(line_indexes);
+                h_indexes.push(li);
               }
             }
             else
@@ -472,7 +507,7 @@ let Obj = {
               else
                 lines.push(`${prefix}├ ${key}`);
             }
-            traverse(value, child_prefix, index, line_indexes);
+            traverse(value, child_prefix, 1, li);
           }
           else if (is_item)
           {
@@ -919,6 +954,8 @@ function readFile(file_name)
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
+
+
 
 let current_tax = Lib.getFullTree("taxonomy");
 let trie = Obj.printTrie(current_tax, "current");
