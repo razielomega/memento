@@ -402,7 +402,7 @@ let  Arr = {
     }
     return root;
   },
-  // *−−−⊣  getUnique ⊢−−− // <#69D204>
+  // *−−−⊣  Arr.getUnique ⊢−−− // <#69D204>
   getUnique(input)
   {
     return [...new Set(input)];
