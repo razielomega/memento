@@ -1048,3 +1048,18 @@ let obj = {
     return formats;
   }
 }
+
+const flattenObject = (obj, prefix = '') => {
+  return Object.keys(obj).reduce((acc, k) => {
+    const pre = prefix ? `${prefix}.` : '';
+    
+    // Check if the value is a plain object and not null or an array
+    if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k])) {
+      Object.assign(acc, flattenObject(obj[k], pre + k));
+    } else {
+      acc[pre + k] = obj[k];
+    }
+    
+    return acc;
+  }, {});
+};
