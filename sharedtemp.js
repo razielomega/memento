@@ -4,7 +4,7 @@
 // @ts-nocheck
 
 
-log("version 1.145");
+log("version 1.146");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
@@ -508,7 +508,7 @@ let Obj = {
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           // check if current key is an item
-          let is_item = (value.is_item === undefined) ? false : true;
+          let is_item = (key.is_item === undefined) ? false : true;
           // check if current key has a child ovject
           let has_child = (child_keys.length > 0) ? true: false;
           // check if current key is the last child object
