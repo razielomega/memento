@@ -493,6 +493,7 @@ let Obj = {
           // update current h_line and add to main h_line array
           prefix_h = `${prefix_h}/${key}`;
           h_lines.push(prefix_h);
+          duplicate && 
 
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
