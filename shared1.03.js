@@ -281,6 +281,7 @@ let Type = {
   }
 };
 // *−−−⊣ validate ⊢−−− // <#69D204>
+// ?────￫ val <#4695E4>
 function validate(variable, ...args)
 {
   // set default arguments
