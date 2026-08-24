@@ -177,7 +177,7 @@ let Print = {
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
-      this.both(unnamed.join(delim));
+      this.l(unnamed.join(delim));
   }
 }
 let pr = {};
