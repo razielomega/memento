@@ -568,6 +568,9 @@ let Obj = {
             else
               tree_lines.push(`${prefix_t}├ [${key}]`);        
           }
+
+          if (has_child)             
+            traverse(value, duplicate, h_line, hil, child_prefix_t);
         });
       }
     }
