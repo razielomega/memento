@@ -375,19 +375,15 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let Arr = {
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
-  flattenObject(obj, args)
-  {
-    let params = pna(args, ["delim", "prefix"]);
-    let delim = da(params, "delim", ".");
-    let prefix = da(params, "prefix", "");
-    
+  flattenObject(obj, delim, prefix)
+  {    
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}${delim}` : '';
       
       // check if the value is an object, and not null or an array
       if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
-        Object.assign(acc, this.flattenObject(obj[k], {delim:delim, prefix: pre + k}));
+        Object.assign(acc, this.flattenObject(obj[k], delim, pre + k));
       else 
         acc[pre + k] = obj[k];
       
