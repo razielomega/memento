@@ -475,10 +475,10 @@ let Obj = {
       let h_lines = [];
       let h_index_lines = [];
       
-      traverse(obj, 1, [], "", "");
+      traverse(obj, [], "", "");
       return { tree_lines, h_lines, h_index_lines };
     
-      function traverse(current_obj, h_index, h_index_line, prefix_t, prefix_h) 
+      function traverse(current_obj, h_index_line, prefix_t, prefix_h) 
       {
         prefix_t = dp(prefix_t, "");
         prefix_h = dp(prefix_h, "");
@@ -536,7 +536,7 @@ let Obj = {
               else
                 tree_lines.push(`${prefix_t}├ ${key}`);
             }
-            traverse(value, 1, hil, child_prefix_t);
+            traverse(value, hil, child_prefix_t);
           }
           else if (is_item)
           {
