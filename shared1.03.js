@@ -473,7 +473,7 @@ let Obj = {
     {
       //title = dp(title, "\n");
       
-      let lines = [];
+      let tree_lines = [];
       let h_indexes = []; // [[1, 1, 2],[1, 2]]
       traverse(obj, "", 1, []);
       return { lines, h_indexes };
