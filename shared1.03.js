@@ -392,7 +392,7 @@ let  Arr = {
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /**
-   * @param {}
+   * @param {[str]} 
    * @return {object}
    */
   getTrie(arrays)
