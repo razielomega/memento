@@ -186,11 +186,11 @@ let Print = {
       this.both(unnamed.join(delim));
   }
 }
+print = Print.both;
 let pr = {};
 pr.m = Print.message;
 pr.l = Print.log;
 pr.v = Print.vars;
-print = Print.both;
 
 // fixme−−−⊣ getVariableName ⊢−−− // <orangered>
 // must be called getVariableName({variable})
