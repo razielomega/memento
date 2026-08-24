@@ -188,8 +188,8 @@ let Print = {
     if (unnamed && unnamed.length > 0)
       this.both(unnamed.join(delim));
   }
-  // ?────￫ function_name <#4695E4>
-  function_name()
+  // ?────￫ Print.json <#4695E4>
+  json(input)
   {
     
   }
