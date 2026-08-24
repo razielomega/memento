@@ -378,7 +378,8 @@ let  Arr = {
   flattenObject(obj, args)
   {
     let params = pna(args, ["delim", "prefix"]);
-    let delim = da(params, "delim", default);
+    let delim = da(params, "delim", ".");
+    damin
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}.` : '';
