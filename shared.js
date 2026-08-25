@@ -514,6 +514,8 @@ let Obj = {
           // update current h_line and add to main h_line array
           let prefix_h = (is_last && !has_child) ? h_line : `${h_line}/${key}`;
           h_lines.push(`${h_line}/${key}`);
+
+          if (is_item && has_child) 
           /*/ if key is an item, push it o tree_lines with current prefix_t
           if (has_child)
           {
