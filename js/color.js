@@ -1,12 +1,28 @@
+// version 2
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
+
 // @ts-nocheck
 
-// version 2
-c
-// 𝄛𝄛𝄛𝄛𝄛𝄛 COLOR MAP 𝄛𝄛𝄛𝄛𝄛𝄛 //
+
+
+// !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let colors = {
+  getHex(input)
+  {
+    let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
+  
+    if (regex.test(input))
+    {
+      if (input[0] === "#") return input;
+      else return`#${input}`;
+    }
+    else if (Object.keys(this).includes(input))
+      return this[input];
+    else
+      return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
+  },
   // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
   mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
   mdmainicon: '#2cb0a5', // 𝄘𝄘𝄘 mdmainicon 𝄘𝄘𝄘 // <#2cb0a5>
@@ -235,22 +251,4 @@ let colors = {
 	black: '#000000'
 };
 
-// 𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛 // <#00BFFF>
-// 𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛 FUNCTIONS 𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛 // <#00BFFF>
-// 𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛𝄛 // <#00BFFF>
-function getHex(input)
-{
-  let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
-
-  if (regex.test(input))
-  {
-    if (input[0] === "#")
-      return input;
-    else
-      return`#${input}`;
-  }
-  else if (Object.keys(colors).includes(input))
-    return colors[input];
-  else
-    return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
-}
+export {colors};
