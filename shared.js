@@ -511,16 +511,18 @@ let Obj = {
           let hil = [...h_index_line];
           hil.push(index+1);
           h_index_lines.push(hil); // add to main index array
-          
-          if (duplicate && has_child && is_item) 
+
+          if (key !== "is_item")
           {
-            h_lines.push(`${h_line}/${key}`);
-            h_index_lines.push(hil);
-            tree_lines.push(`${prefix_t}├ [${key}]`)
+            if (duplicate && has_child && is_item) 
+            {
+              h_lines.push(`${h_line}/${key}`);
+              h_index_lines.push(hil);
+              tree_lines.push(`${prefix_t}├ [${key}]`)
+            }
+  
+            tree_lines.push(prefix_t + cxn + suffix);
           }
-
-          tree_lines.push(prefix_t + cxn + suffix);
-
           /*if (has_child) 
           {
             if (is_last)
