@@ -513,7 +513,7 @@ let Obj = {
           let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
           // update current h_line and add to main h_line array
           let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
-          h_lines.push(`${h_line}/${key}`);
+          if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
 
           if (duplicate && has_child && is_item) 
           {
