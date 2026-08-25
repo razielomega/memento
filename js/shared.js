@@ -2,9 +2,9 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-import {list} from "./js/colors.js"
+import {list} from "colors.js"
 
-list
+list()
 
 log("version 1.154");
 
