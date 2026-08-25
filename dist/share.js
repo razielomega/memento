@@ -17,7 +17,7 @@ let MD_TYPES = new Set(["entry", "library"]);
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
-/* global pna, pua, da, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
