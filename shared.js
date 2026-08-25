@@ -510,10 +510,10 @@ let Obj = {
           // check if current key is the last child object
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
-          let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
           // update current h_line and add to main h_line array
           let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
+          let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
 
           let cxn = (is_last) ? "└ " : "├ ";
           let suffix = 
