@@ -556,11 +556,7 @@ let Obj = {
             if (is_last)
             {
               // extra push to repeat item
-              if (is_item && duplicate)
-              {
-                h_index_lines.push(hil);
-                tree_lines.push(`${prefix_t}├ [${key}]`);
-              }
+              
               
               tree_lines.push(`${prefix_t}└ ${key}`);
             }
