@@ -510,7 +510,12 @@ let Obj = {
 
           let cxn = (is_last) ? "└ " : "├ ";
           let suffix = 
-                      
+
+          // copy current h_index_line and add current index;
+          let hil = [...h_index_line];
+          hil.push(index+1);
+          h_index_lines.push(hil); // add to main index array
+          
           if (duplicate && has_child && is_item) 
           {
             h_lines.push(`${h_line}/${key}`);
