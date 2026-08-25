@@ -4,7 +4,7 @@
 
 // @ts-nocheck
 
-log("version 1.0")
+//log("version 1.0")
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let colors = {
