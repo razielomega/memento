@@ -3,8 +3,8 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 import list from "colors.js"
-color.list
 
+list()
 
 log("version 1.154");
 
