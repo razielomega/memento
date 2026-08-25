@@ -1,3 +1,3 @@
-export function list() { return "blue"};
+export function list(input) { return "blue"};
 
 //export list;
