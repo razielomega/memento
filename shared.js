@@ -473,7 +473,7 @@ let Obj = {
     {
       return this.parse(obj, duplicate).tree_lines;
     },
-    // *−−−⊣  Obj.trie.format ⊢−−− // <#69D204>
+    // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
     parse(obj, duplicate)
     {    
       let tree_lines = [];
