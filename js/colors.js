@@ -1,4 +1,4 @@
-export function list(input) 
+function foo(input) 
 { 
-  return "blue"
+  return input;
 }
