@@ -558,7 +558,7 @@ let Obj = {
               pr.v(is_item, duplicate)
               if (is_item && duplicate)
               {
-                h_lines.push(h_line);
+                h_lines.push(`${h_line}/${key}`);
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
                 print(tree_lines)
@@ -578,7 +578,7 @@ let Obj = {
           }
 
           if (has_child)             
-            traverse(value, duplicate, h_line, hil, child_prefix_t);
+            traverse(value, duplicate, prefix_h, hil, child_prefix_t);
         });
       }
     }
