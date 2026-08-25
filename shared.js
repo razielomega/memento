@@ -561,12 +561,7 @@ let Obj = {
           if (has_child) 
           {
             if (is_last)
-            {
-              // extra push to repeat item
-              
-              
               tree_lines.push(`${prefix_t}└ ${key}`);
-            }
             else 
               tree_lines.push(`${prefix_t}├ ${key}`);           
           }
