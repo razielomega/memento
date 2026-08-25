@@ -521,38 +521,6 @@ let Obj = {
             h_index_lines.push(hil);
             tree_lines.push(`${prefix_t}├ [${key}]`)
           }
-          /*/ if key is an item, push it o tree_lines with current prefix_t
-          if (has_child)
-          {
-            if (is_item)
-            {
-              // extra push to repeat item
-              if (duplicate)
-              {
-                h_index_lines.push(hil);
-                tree_lines.push(`${prefix_t}├ [${key}]`);
-              }
-              
-              if (is_last)
-                tree_lines.push(`${prefix_t}└ ${key}`);
-              else
-                tree_lines.push(`${prefix_t}├ ${key}`);
-            }
-            else
-            {
-              if (is_last)
-                tree_lines.push(`${prefix_t}└ ${key}`);
-              else
-                tree_lines.push(`${prefix_t}├ ${key}`);
-            }
-          }
-          else if (is_item)
-          {
-            if (is_last)
-              tree_lines.push(`${prefix_t}└ [${key}]`);
-            else
-              tree_lines.push(`${prefix_t}├ [${key}]`);        
-          }*/
 
           if (has_child) 
           {
