@@ -513,11 +513,10 @@ let Obj = {
           // update current h_line and add to main h_line array
           let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
-          let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
 
           let cxn = (is_last) ? "└ " : "├ ";
           let suffix = 
-            
+                      
           if (duplicate && has_child && is_item) 
           {
             h_lines.push(`${h_line}/${key}`);
@@ -539,6 +538,8 @@ let Obj = {
             else
               tree_lines.push(`${prefix_t}├ [${key}]`);        
           }
+
+          let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
 
           if (has_child)             
             traverse(value, duplicate, prefix_h, hil, child_prefix_t);
