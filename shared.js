@@ -518,12 +518,8 @@ let Obj = {
           if (duplicate && has_child && is_item) 
           {
             h_lines.push(`${h_line}/${key}`);
-
-            if (is_item)
-            {
-              h_index_lines.push(hil);
-              tree_lines.push(`${prefix_t}├ [${key}]`);
-             }
+            h_index_lines.push(hil);
+            tree_lines.push(`${prefix_t}├ [${key}]`)
           }
           /*/ if key is an item, push it o tree_lines with current prefix_t
           if (has_child)
