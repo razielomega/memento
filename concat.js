@@ -1,8 +1,8 @@
 const fs = require('fs');
 
 // files to combine in order
-const files = ['file1.js', 'file2.js'];
-const outputFile = 'bundle.js';
+const files = ['js/shared.js', 'js/color.js'];
+const outputFile = 'memento.js';
 
 let result = '';
 
