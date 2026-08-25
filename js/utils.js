@@ -1,0 +1,462 @@
+/* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/*jslint maxerr: 50000, white: true, browser: true */
+/*jshint laxbreak:true */
+// @ts-nocheck
+
+// note ────￫ Params <#C678FF>
+let Params = {
+  // *−−−⊣ Params.parseNamedArgs ⊢−−− // <#69D204>
+  /**
+   * call:  function n(param, ...args) 
+            let params = pna(args, ['b', 'c']);
+            let b = params.b !== undefined ? params.b : 1;
+            let c = params.c !== undefined ? params.c : 2;
+   */
+  // ?────￫ pna <#4695E4>
+  parseNamedArgs(args_array, param_names) 
+  {
+    let result = {};
+    let last_arg = args_array[args_array.length - 1];
+    
+    // check for a plain options object
+    let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
+  
+    // remove options object from the positional remains
+    if (has_options_obj) 
+      args_array.pop(); 
+    
+    // map parameters based on position or object key fallback
+    for (let i = 0; i < param_names.length; i++) 
+    {
+      let name = param_names[i];
+      
+      if (i < args_array.length)
+        result[name] = args_array[i];
+      else if (has_options_obj && last_arg[name] !== undefined) 
+        result[name] = last_arg[name];
+      else
+        result[name] = undefined;
+    }
+    return result;
+  },
+  // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
+  // ?────￫ pua <#4695E4>
+  parseUnnamedArgs(args, defaults = {})
+  {
+    let remains = [...args];
+    let defined = {};
+    
+    const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
+    
+    // get defaults obj from end or start & remove from remains
+    if (remains.length > 0 && isObj(remains[remains.length - 1]))
+      defined = remains.pop();
+    else if (remains.length > 0 && isObj(remains[0]))
+      defined = remains.shift();
+    
+    return {
+      unnamed: remains,
+      // Merge defaults with user options (user options take priority)
+      named: { ...defaults, ...defined }
+    };
+  },
+  // *−−−⊣ Params.getDefaultArg ⊢−−− // <#69D204>
+  // ?────￫ da <#4695E4>
+  getDefaultArg(params, param, default_val) 
+  {
+  	if (params[param] !== undefined) return params[param];
+    else return default_val;
+  },
+  // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
+  // ?────￫ dp <#4695E4>
+  getDefaultParameter(variable, default_val) // <#4695E4>
+  {
+    if (variable === undefined) return default_val; 
+    else return variable;
+  } 
+}
+let pna = Params.parseNamedArgs;
+let pua = Params.parseUnnamedArgs;
+let da = Params.getDefaultArg;
+let dp = Params.getDefaultParameter;
+/*let { parseNamedArgs: pna,
+      parseUnnamedArgs: pua,
+      getDefaultArg: da, 
+      getDefaultParameter: dp } = Params;*/
+
+// note ────￫ Print <#C678FF>
+let Print = {
+  // *−−−⊣ Print.message ⊢−−− // <#69D204>
+  message(input) 
+  { 
+    message(input);
+  },
+  // *−−−⊣ Print.log ⊢−−− // <#69D204>
+
+  log(input) 
+  { 
+    log(input);
+  },
+  // *−−−⊣ Print.both ⊢−−− // <#69D204>
+  both(input)
+  {
+    this.message(input);
+    this.log(input);
+  },
+  // *−−−⊣  Print.vars ⊢−−− // <#69D204>
+  vars(...args)
+  {
+    // set defaults
+    let defaults = { delim: ", " };
+    let { unnamed, named } = pua(args, defaults);
+    let delim = named.delim;
+
+    if (unnamed && unnamed.length > 0)
+      print(unnamed.join(delim));
+  },
+  // *−−−⊣  Print.json ⊢−−− // <#69D204>
+  json(input, indent)
+  {
+    print(Str.json(input, indent));
+  }
+}
+var print = Print.both;
+let pj = Print.json;
+let pr = {};
+pr.m = Print.message;
+pr.l = Print.log;
+pr.v = Print.vars;
+
+// fixme−−−⊣ getVariableName ⊢−−− // <orangered>
+// must be called getVariableName({variable})
+// ?────￫ varname // <#4695E4>
+function getVariableName(variable)  
+{
+  try
+  {
+    return Object.keys(variable)[0];
+  }
+  catch (error)
+  {
+    return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
+  }
+}
+let varname = getVariableName;
+
+// fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
+// ?────￫ line // <#4695E4>
+function getLineNumber()  
+{
+  let obj = {};
+  let full = [];
+  
+  if (Error.captureStackTrace)
+    Error.captureStackTrace(obj, getLineNumber);
+  else
+    obj.stack = ( new Error() ).stack;
+  
+  if (obj.stack)
+  {
+    let stck = obj.stack.split("\n");
+
+    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN_TYPES" is not defined.⟧𖭱
+    stck.forEach(s => 
+    {
+      let line = s.replace("at ", "")
+                  .replace(".js", "")
+                  .replace("(", "«")
+                  .replace(")", "»")
+                  .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GITHUB - ")
+                  .trim();
+      if (s !== "")
+        full.push(`[${line}]`);
+    });
+
+    full = full.reverse()
+      .join(" → ");
+    full = `𖭰${full}𖭱`;
+    
+    if (full)
+      return full;
+    else
+      return nb.err(`Full "${full}" is invalid.`, line());
+  }
+  else
+    return nb.err(`Invalid stack.`, line());
+}
+let line = getLineNumber; 
+
+// note ────￫ Type <#C678FF>
+let Type = {
+  // *−−−⊣ Type.get ⊢−−− // <#69D204>
+  get(input)
+  {
+    return {}.toString
+      .call(input)
+      .split(' ')[1]
+      .split("]")[0]
+      .toLowerCase();
+  },
+  // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
+  isPrimitive(type)
+  {
+    return PRIMITIVE_TYPES.has(type);
+  },
+  // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
+  isUDN(type)
+  {
+    return UDN_TYPES.has(type);
+  },  
+  // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
+  isArray(type)
+  {
+  	return ARRAY_TYPES.has(type);
+  }
+};
+// fixme−−−⊣ validate ⊢−−− // <orangered>
+// ?────￫ val <#4695E4>
+function validate(variable, ...args)
+{
+  // set default arguments
+  let params = pna(args, ["req_len", "allow_udn"]);
+  let req_len = da(params, "req_len", 0);
+  let allow_udn = da(params, "allow_udn", false);
+  
+  let type = Type.get(variable);
+
+  if (variable) 
+  {
+    let compare = (test) => 
+    {
+      if (test > req_len) return true 
+      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
+    }
+    
+    switch (true) 
+    {
+      case NO_LEN_TYPES.has(type):
+        return true;
+      case type === "entry":
+        return true;
+      case LEN_TYPES.has(type):
+        return compare(variable.length);
+      case SIZE_TYPES.has(type):
+        return compare(variable.size);
+      case type === "object":
+        return compare(variable.keys().length);
+      case type === "regex":
+        let source = variable.source.length;
+        return compare(source);
+      default:
+        return nb.err(`Unknown type "${type}."`, line(), false);
+    }
+  }
+  else if (allow_udn && (type === undefined || type === null))
+    return true;
+  else 
+    return nb.trace(`Variable ${variable} does not exist`, line(), false);
+}
+let val = validate;
+
+// note ────￫ Str <#C678FF>
+let Str = {
+  // *−−−⊣ Str.json ⊢−−− // <#69D204>
+  json(input, indent)
+  {
+    indent = dp(indent, 2);
+    try
+    {
+      if (input instanceof Set) 
+        return JSON.stringify([...input], null, indent);
+      else
+        return JSON.stringify(input, null, indent);
+    }
+    catch (error)
+    {
+      return nb.err("JSON error", line(), "", error);
+    }
+  },
+  // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
+  join(delim)
+  {
+    let args = Array.prototype.slice.call(arguments, 1); 
+    return args.join(delim);
+  },
+  // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
+  isEmpty(input)
+  {
+    if (validate(input) && typeof input === "string")
+      return !(/\S/.test(input))
+    else 
+      return nb.err(`invalid input ${input}`, line(), false);
+  },
+  // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
+  stripHTML(content)
+  {
+    return content.replace(/<[^>]*>?/gm, '').trim();
+  }
+}
+
+
+// note ────￫ Arr <#C678FF>
+let Arr = {
+  // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
+  flattenObject(obj, delim, prefix)
+  {    
+    return Object.keys(obj).reduce((acc, k) => 
+    {
+      let pre = prefix ? `${prefix}${delim}` : '';
+      
+      // check if the value is an object, and not null or an array
+      if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
+        Object.assign(acc, this.flattenObject(obj[k], delim, pre + k));
+      else 
+        acc[pre + k] = obj[k];
+      
+      return acc;
+    }, {});
+  },
+  // *−−−⊣  Arr.join ⊢−−− // <#69D204>
+  join(array, delim, clean)
+  {
+    delim = dp(delim, "");
+    clean = dp(clean, true);
+    
+    if (clean)
+      return array.filter(Boolean).join(delim);
+    else 
+      return array.join(delim);
+  },
+  // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  getTrie(arrays)
+  {
+    let root = {};
+  
+    for (let arr of arrays) 
+    {
+      let current = root;
+  
+      for (let i = 0; i < arr.length; i++) 
+      {
+        let element = arr[i];
+        let is_last = i === arr.length - 1;
+  
+        // initialize nested object if it doesnt exist
+        if (!current[element]) current[element] = {};
+  
+        // move to next level
+        current = current[element];
+  
+        // if last element, mark it as item
+        if (is_last) current.is_item = true;
+      }
+    }
+    return root;
+  },
+  // *−−−⊣  Arr.getUnique ⊢−−− // <#69D204>
+  getUnique(input)
+  {
+    return [...new Set(input)];
+  }
+}
+
+// note ────￫ Obj <#C678FF>
+let Obj = {
+  // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
+  filterOutNestedKey(obj, key_to_filter)
+  {
+    // handle arrays: map over each item recursively
+    if (Array.isArray(obj))
+      return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
+    
+    // handle objects: filter keys and recurse into values
+    if (obj !== null && typeof obj === 'object') 
+    {
+      return Object.fromEntries(
+        Object.entries(obj)
+          .filter(([key]) => key !== key_to_filter) // remove target key
+          .map(([key, value]) => [key, this.filterOutNestedKey(value, key_to_filter)]) // recurse
+      );
+    }
+    
+    // return primitive values as is
+    return obj;
+  },
+  // note ────￫ trie <#C678FF>
+  trie: {
+    // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
+    getHierarchy(obj, duplicate)
+    {
+      return this.parse(obj, duplicate).h_lines;
+    },
+    // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
+    getIndexes(obj, duplicate)
+    {
+      return this.parse(obj, duplicate).h_index_lines;
+    },
+    // *−−−⊣  Obj.trie.getTree ⊢−−− // <#69D204>
+    getTree(obj, duplicate)
+    {
+      return this.parse(obj, duplicate).tree_lines;
+    },
+    // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
+    parse(obj, duplicate)
+    {    
+      let tree_lines = [];
+      let h_lines = [];
+      let h_index_lines = [];
+      
+      traverse(obj, duplicate);
+      return { tree_lines, h_lines, h_index_lines };
+    
+      function traverse(current_obj, duplicate, h_line, h_index_line, prefix_t) 
+      {
+        duplicate = dp(duplicate, false);
+        h_line = dp(h_line, "");
+        h_index_line = dp(h_index_line, []);
+        prefix_t = dp(prefix_t, "");
+        
+        let keys = Object.keys(current_obj);
+    
+        keys.forEach((key, index) => 
+        {
+          let value = current_obj[key]; 
+          let child_keys = Object.keys(value).filter(k => k !== 'is_item');
+          
+          let is_item = (value.is_item === undefined) ? false : true;
+          let has_child = (child_keys.length > 0) ? true: false;
+          let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
+    
+          // update current h_line and add to main h_line array
+          if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
+
+          let cxn = (is_last) ? "└ " : "├ ";
+          let suffix = (duplicate && is_item && !has_child) ? `[${key}]` : key;
+
+          // copy current h_index_line and add current index;
+          let hil = [...h_index_line];
+          hil.push(index+1);
+          h_index_lines.push(hil); // add to main index array
+
+          if (key !== "is_item")
+          {
+            if (duplicate && has_child && is_item) 
+            {
+              h_lines.push(`${h_line}/${key}`);
+              h_index_lines.push(hil);
+              tree_lines.push(`${prefix_t}├ [${key}]`)
+            }
+  
+            tree_lines.push(prefix_t + cxn + suffix);
+          }
+
+          let child_prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
+          let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
+
+          if (has_child)             
+            traverse(value, duplicate, child_prefix_h, hil, child_prefix_t);
+        });
+      }
+    }
+  }
+};
