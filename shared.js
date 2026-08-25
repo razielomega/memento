@@ -515,7 +515,7 @@ let Obj = {
           let prefix_h = (is_last && !has_child) ? h_line : `${h_line}/${key}`;
           h_lines.push(`${h_line}/${key}`);
 
-          if (is_item && has_child) 
+          if (is_item && has_child) h_lines.push(`${h_line}/${key}`);
           /*/ if key is an item, push it o tree_lines with current prefix_t
           if (has_child)
           {
@@ -557,7 +557,6 @@ let Obj = {
               pr.v(is_item, duplicate)
               if (is_item && duplicate)
               {
-                h_lines.push(`${h_line}/${key}`);
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
               }
