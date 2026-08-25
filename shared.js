@@ -4,6 +4,7 @@
 // @ts-nocheck
 import list from "./color"
 color.list
+
 log("version 1.154");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
