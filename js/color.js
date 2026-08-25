@@ -3,9 +3,3 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-function foo(input) 
-{ 
-  return input;
-}
-
-export { foo };
