@@ -505,7 +505,7 @@ let Obj = {
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
 
           let cxn = (is_last) ? "└ " : "├ ";
-          let suffix = (duplicate && is_item && ((has_child && !is_last) || ())
+          let suffix = (duplicate && is_item && ((has_child && !is_last) || (!has_child && is_last))
 
           // copy current h_index_line and add current index;
           let hil = [...h_index_line];
