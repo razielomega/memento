@@ -1,3 +1,3 @@
-export list = { blue: "blue"};
+export function list() { return "blue"};
 
 //export list;
