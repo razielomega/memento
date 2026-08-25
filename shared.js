@@ -554,7 +554,6 @@ let Obj = {
             if (is_last)
             {
               // extra push to repeat item
-              pr.v(is_item, duplicate)
               if (is_item && duplicate)
               {
                 h_index_lines.push(hil);
