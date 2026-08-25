@@ -2,7 +2,7 @@ const gulp = require('gulp');
 const concat = require('gulp-concat');
 const { exec } = require('child_process');
 
-const files_to_concat = ['./js/shared.js', './js/color.js']; // Change to your paths
+const files_to_concat = ['./js/variables.js', './js/debug.js', './js/utils.js', './js/memento.js', './js/color.js']; 
 const output_folder = './dist';
 const output_file = 'share.js';
 
