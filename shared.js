@@ -494,11 +494,6 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-         // copy current h_index_line and add current index;
-          let hil = [...h_index_line];
-          hil.push(index+1);
-          h_index_lines.push(hil); // add to main index array
-          
           let value = current_obj[key]; // current key value
           // get filtered child of current value
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
