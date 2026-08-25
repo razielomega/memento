@@ -494,7 +494,7 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-          let value = current_obj[key]; // current key value
+          let value = current_obj[key]; 
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           let is_item = (value.is_item === undefined) ? false : true;
