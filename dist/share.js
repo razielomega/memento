@@ -961,8 +961,6 @@ function readFile(file_name)
 // !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 
-// version 1.1
-
 let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
