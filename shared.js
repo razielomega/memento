@@ -538,11 +538,11 @@ let Obj = {
               tree_lines.push(`${prefix_t}├ [${key}]`);        
           }
           
-          let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
+          let child_prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
 
           if (has_child)             
-            traverse(value, duplicate, prefix_h, hil, child_prefix_t);
+            traverse(value, duplicate, child_prefix_h, hil, child_prefix_t);
         });
       }
     }
