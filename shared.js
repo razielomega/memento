@@ -494,9 +494,7 @@ let Obj = {
     
         keys.forEach((key, index) => 
         {
-         
-
-          // copy current h_index_line and add current index;
+         // copy current h_index_line and add current index;
           let hil = [...h_index_line];
           hil.push(index+1);
           h_index_lines.push(hil); // add to main index array
@@ -506,7 +504,6 @@ let Obj = {
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           // check if current key is an item
-          print(key.is_item)
           let is_item = (value.is_item === undefined) ? false : true;
           // check if current key has a child ovject
           let has_child = (child_keys.length > 0) ? true: false;
@@ -561,7 +558,6 @@ let Obj = {
                 h_lines.push(`${h_line}/${key}`);
                 h_index_lines.push(hil);
                 tree_lines.push(`${prefix_t}├ [${key}]`);
-                print(tree_lines)
               }
               
               tree_lines.push(`${prefix_t}└ ${key}`);
