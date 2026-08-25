@@ -519,7 +519,7 @@ let Obj = {
             tree_lines.push(`${prefix_t}├ [${key}]`)
           }
 
-          tree_lines
+          tree_lines.push(prefix_t + cxn + suffix);
 
           /*if (has_child) 
           {
