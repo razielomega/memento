@@ -511,7 +511,6 @@ let Obj = {
           let is_last = (index === keys.length - 1 || (index === keys.length - 2 && keys[index+1] === "is_item")) ? true : false;
     
           // update current h_line and add to main h_line array
-          let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
 
           let cxn = (is_last) ? "└ " : "├ ";
