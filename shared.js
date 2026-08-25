@@ -519,7 +519,7 @@ let Obj = {
             tree_lines.push(`${prefix_t}├ [${key}]`)
           }
 
-          if (has_child) 
+          /*if (has_child) 
           {
             if (is_last)
               tree_lines.push(`${prefix_t}└ ${key}`);
@@ -532,7 +532,7 @@ let Obj = {
               tree_lines.push(`${prefix_t}└ [${key}]`);
             else
               tree_lines.push(`${prefix_t}├ [${key}]`);        
-          }
+          }*/
           
           let child_prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           let child_prefix_t = is_last ? `${prefix_t}    ` : `${prefix_t} |   `;
