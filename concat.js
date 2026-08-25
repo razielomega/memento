@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-// List the files you want to combine in order
+// files to combine in order
 const files = ['file1.js', 'file2.js'];
 const outputFile = 'bundle.js';
 
