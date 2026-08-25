@@ -515,6 +515,7 @@ let Obj = {
           let prefix_h = (is_last && !has_child && key !== "is_item") ? h_line : `${h_line}/${key}`;
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
 
+          let cxn = (is_last) ? 
           if (duplicate && has_child && is_item) 
           {
             h_lines.push(`${h_line}/${key}`);
