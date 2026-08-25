@@ -2,7 +2,6 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-import {color} from "./js/color.js"
 
 log("version 1.154");
 
