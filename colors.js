@@ -1,3 +1,3 @@
-let list = { blue: "blue"};
+export list = { blue: "blue"};
 
 export list;
