@@ -516,7 +516,8 @@ let Obj = {
           if (key !== "is_item") h_lines.push(`${h_line}/${key}`);
 
           let cxn = (is_last) ? "└ " : "├ ";
-          
+          let suffix = 
+            
           if (duplicate && has_child && is_item) 
           {
             h_lines.push(`${h_line}/${key}`);
