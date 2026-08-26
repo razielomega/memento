@@ -194,8 +194,7 @@ let Ent = {
     {
       entry = dp(entry, ent);
       library = dp(library, libr);
-
-      if (library !== libr)
+      
       try
       {
         let fld = entry.field(field_name);
