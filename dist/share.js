@@ -977,7 +977,11 @@ let uie = ui();
 //let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
 //let ci = control.name;
 
-
+let dlg = dialog()
+  .title("title")
+  .view(ui().layout([]))
+  .positiveButton("Yes", () => { return true; })
+  .negativeButton("No", () => { return true; })  .show();
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
