@@ -131,7 +131,7 @@ let Params = {
     
     const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
-    // get defaults obj from end or start & remove from remains
+    // get defaults trie from end or start & remove from remains
     if (remains.length > 0 && isObj(remains[remains.length - 1]))
       defined = remains.pop();
     else if (remains.length > 0 && isObj(remains[0]))
@@ -470,26 +470,26 @@ let Obj = {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
     getHierarchy(trie, duplicate)
     {
-      return this.parse(obj, duplicate).h_lines;
+      return this.parse(trie, duplicate).h_lines;
     },
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
     getIndexes(trie, duplicate)
     {
-      return this.parse(obj, duplicate).h_index_lines;
+      return this.parse(trie, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getTree ⊢−−− // <#69D204>
-    getTree(obj, duplicate)
+    getTree(trie, duplicate)
     {
-      return this.parse(obj, duplicate).tree_lines;
+      return this.parse(trie, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
-    parse(obj, duplicate)
+    parse(trie, duplicate)
     {    
       let tree_lines = [];
       let h_lines = [];
       let h_index_lines = [];
       
-      traverse(obj, duplicate);
+      traverse(trie, duplicate);
       return { tree_lines, h_lines, h_index_lines };
     
       function traverse(current_obj, duplicate, h_line, h_index_line, prefix_t) 
