@@ -754,23 +754,6 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    // *−−−⊣  Ent.field.getAttr ⊢−−− // <#69D204>
-    getAttr(attr_name, field_name, entry)
-    {
-      entry = dp(entry, ent);
-      
-      let fld = this.get(field_name, entry);
-      
-      try
-      {
-        let 
-      }
-      catch(error)
-      {
-        return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
-      }
-      
-    }
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim)
     {
