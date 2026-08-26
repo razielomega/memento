@@ -390,7 +390,7 @@ let Obj = {
       return this.parse(obj, duplicate).h_lines;
     },
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
-    getIndexes(obj, duplicate)
+    getIndexes(trie, duplicate)
     {
       return this.parse(obj, duplicate).h_index_lines;
     },
