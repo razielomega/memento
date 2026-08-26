@@ -754,6 +754,11 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
+    // *−−−⊣  function_name ⊢−−− // <#69D204>
+    function_name()
+    {
+      
+    }
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim)
     {
