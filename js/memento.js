@@ -210,8 +210,24 @@ let Ent = {
       }
     },
     // *−−−⊣  Ent.field.getAttr ⊢−−− // <#69D204>
-    getAttr()
+    getAttr(field_name, entry)
     {
+      entry = dp(entry, ent);
+      
+      try
+      {
+        let fld = entry.field(field_name);
+    
+        if (Type.get(fld) === "scriptablelist")
+          if (Type.get(fld[0]) === "entry")
+            return fld;
+          else return Array.from(fld);
+        else return fld;
+      }
+      catch(error)
+      {
+        return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
+      }
       
     }
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
