@@ -17,7 +17,7 @@ let Lib = {
     let library_name = da(params, "library_name", null);
     let library_id = da(params, "library_id", null);
 
-    if (validate(library_name)) 
+    if (val(library_name)) 
     {
       try
       {
@@ -28,7 +28,7 @@ let Lib = {
         return nb.err(`error accessing library ${library_name}`, line(), {error:error});
       }
     }
-    else if (validate(library_id))
+    else if (val(library_id))
     {
       try
       {
@@ -116,7 +116,7 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#69D204>
   value(input)
   {
-    let type = validate(input) && Type.get(input);
+    let type = val(input) && Type.get(input);
 
     if (type === "scriptablelist") return this.sub(input);
     else return type;
@@ -135,7 +135,7 @@ let TypeMD = {
       let t = Type.get(v);
 
       // handle arrays 
-      if (t === "scriptablelist" && validate(v))
+      if (t === "scriptablelist" && val(v))
         types.push(this.sub(v));
     });
     
@@ -164,7 +164,7 @@ let TypeMD = {
       sub_types.push(Type.get(sub)));
     
     // get only unique values
-    let sts = [...new Set(sub_types.filter(st => validate(st)))];
+    let sts = [...new Set(sub_types.filter(st => val(st)))];
 
     if (sts.length === 1)
     {
@@ -217,7 +217,7 @@ let Ent = {
 
       let full = [];
 
-      if (validate(fld))
+      if (val(fld))
       {
         let type = TypeMD.value(fld);
   
@@ -231,7 +231,7 @@ let Ent = {
           nb.err(`update Ent.field.join for type ${type}`, line());
       }
       
-      return validate(full) && full.filter(Boolean).join(delim);
+      return val(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub)
@@ -257,7 +257,7 @@ let Ent = {
       }
       else n = nb.err("Invalid main.", line(), "");
      
-      if (validate(n)) return n
+      if (val(n)) return n
       else return "";
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
@@ -273,10 +273,10 @@ let Ent = {
       // search library for entries with matching term
       // filter out query entry by id
       // filter in only the entry where the desired field value is identical
-      let match = validate(value) && library.find(value).filter(m => 
+      let match = val(value) && library.find(value).filter(m => 
         m.id !== entry.id && this.field.get(field_name, m) === value);
     
-      return validate(match) ? true : false;
+      return val(match) ? true : false;
     }
   },
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
@@ -284,7 +284,7 @@ let Ent = {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     names(lf)
     {
-      return validate(lf) && lf.map(l => l.name);
+      return val(lf) && lf.map(l => l.name);
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
@@ -294,7 +294,7 @@ let Ent = {
       
       let lf = this.field.get(lf_name, entry);
     
-      if (validate(lf))
+      if (val(lf))
         return lf.map(sub => this.field.get(sf_name, sub));
       else
         return nb.err(`invalid linked field ${lf_name}`, line());
@@ -352,7 +352,7 @@ let Ent = {
     let dd0 = diff_delims[0];
     let dd1 = diff_delims[1];
     
-    if (validate(main))
+    if (val(main))
     {
       // if new name doesn't match old, 
       if (main !== old_n)
@@ -365,7 +365,7 @@ let Ent = {
         let old_duplicates = old_matches
           .filter(match => match.name.split(dd0)[0] === old_ps);
       
-        if (validate(old_duplicates) && old_duplicates.length === 1)
+        if (val(old_duplicates) && old_duplicates.length === 1)
           Ent.set(name_field, old_ps, old_duplicates[0]);
       }
       else nb.trace(`Name ${main} is unique`, line(), {toggle:0})
@@ -380,14 +380,14 @@ let Ent = {
       {
         // update duplicate
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
-        let dup_n = (validate(dup_diff))
+        let dup_n = (val(dup_diff))
           ? Arr.join([main, dd0, dup_diff, dd1])
           : nb.err("Invalid duplicate diff name", line(), "");
     
         Ent.set(name_field, dup_n, matches[0]);
 
         // update main name
-        if (validate(diff)) 
+        if (val(diff)) 
           n = Arr.join([main, dd0, diff, dd1]);
         else
           nb.err(`Entry name ${main} is a duplicate but diff value "${diff} is invalid.`, line());
@@ -401,13 +401,13 @@ let Ent = {
     }
     else
     {
-      if (validate(diff))
+      if (val(diff))
         n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join("");
       else
         nb.err(`Both main and diff are invalid.`, line());
     }
     // set new name
-    if (validate(n)) Ent.set("name", n);
+    if (val(n)) Ent.set("name", n);
   }
 };
 let f = Ent.field;
