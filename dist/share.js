@@ -735,10 +735,9 @@ let Ent = {
   // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
   field: {
     // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
-    get(field_name, entry, library)
+    get(field_name, entry)
     {
       entry = dp(entry, ent);
-      library = dp(library, libr);
       
       try
       {
