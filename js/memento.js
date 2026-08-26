@@ -300,7 +300,7 @@ let Ent = {
     },
     // *−−−⊣ Ent.link.attr ⊢−−− // <#69D204>
     // get attrs of a linked entry
-    attr(linked_ent, attr_name)
+    getAttr(linked_ent, attr_name)
     {
       try
       {
