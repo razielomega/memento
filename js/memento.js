@@ -210,7 +210,7 @@ let Ent = {
       }
     },
     // *−−−⊣  Ent.field.getAttr ⊢−−− // <#69D204>
-    getAttr(field_name, entry)
+    getAttr(attr_name, field_name, entry)
     {
       entry = dp(entry, ent);
       
