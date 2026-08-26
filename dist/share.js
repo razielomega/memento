@@ -843,7 +843,7 @@ let Ent = {
       else
         return nb.err(`invalid linked field ${lf_name}`, line());
     },
-    // *−−−⊣ Ent.link.attr ⊢−−− // <#69D204>
+    // *−−−⊣ Ent.link.getAttr ⊢−−− // <#69D204>
     // get attrs of a linked entry
     getAttr(linked_ent, attr_name)
     {
