@@ -214,6 +214,8 @@ let Ent = {
     {
       entry = dp(entry, ent);
       
+      let fld = this.get(field_name, entry);
+      
       try
       {
         let fld = entry.field(field_name);
