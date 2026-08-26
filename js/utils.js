@@ -409,18 +409,18 @@ let Obj = {
       traverse(trie, duplicate);
       return { tree_lines, h_lines, h_index_lines };
     
-      function traverse(current_obj, duplicate, h_line, h_index_line, prefix_t) 
+      function traverse(current_trie, duplicate, h_line, h_index_line, prefix_t) 
       {
         duplicate = dp(duplicate, false);
         h_line = dp(h_line, "");
         h_index_line = dp(h_index_line, []);
         prefix_t = dp(prefix_t, "");
         
-        let keys = Object.keys(current_obj);
+        let keys = Object.keys(current_trie);
     
         keys.forEach((key, index) => 
         {
-          let value = current_obj[key]; 
+          let value = current_trie[key]; 
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
           let is_item = (value.is_item === undefined) ? false : true;
