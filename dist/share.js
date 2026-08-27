@@ -562,7 +562,7 @@ let  Ui = {
     dialogTxt(title)
     {
       let dlg = this.title(title);
-      dlg = this.txt
+      dlg = this.txt;
       
       /*.view(layout)
       .positiveButton("add", () => 
