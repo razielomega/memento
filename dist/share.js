@@ -561,6 +561,7 @@ let  Ui = {
   {
     
   },
+  // *−−−⊣  Ui.dialogTxt ⊢−−− // <#69D204>
   dialogTxt(title, )
   {
     let dlg = dialog()
