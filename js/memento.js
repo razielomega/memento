@@ -291,7 +291,7 @@ let Ent = {
        })
        .negativeButton("cancel", () => { return true; })  
        .show();
-    }
+    },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
     valIsUnique(value, field_name, entry, library, allow_udn)
