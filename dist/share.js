@@ -579,7 +579,7 @@ let  Ui = {
       let dlg = this.title(title);
       if val(dlg)
       {
-        dlg = this.txt(txt);
+        dlg = val(txt) && this.txt(txt);
       }
       
       /*.view(layout)
