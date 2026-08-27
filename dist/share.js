@@ -550,8 +550,6 @@ let Obj = {
 
 
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
 let uie = ui();
 
 let libr = lib();

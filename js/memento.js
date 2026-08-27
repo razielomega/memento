@@ -5,8 +5,6 @@
 
 
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
 let uie = ui();
 
 let libr = lib();
