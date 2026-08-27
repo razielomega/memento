@@ -25,9 +25,9 @@ let  Ui = {
         { stuff: stuffC, allowSkip: true }
       ];
       
-      let input = initialValue;
+      let input = dialog();
       
-      for (const step of steps) {
+      for (let step of steps) {
         // 1. Call your function using the current 'input' state
         let nextInput = addstuff(step.stuff, input);
       
