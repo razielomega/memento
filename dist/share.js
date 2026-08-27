@@ -582,7 +582,7 @@ let  Ui = {
     // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
     title(txt, dlg)
     {
-      return dialog().title(title);
+      return dlg.text(txt);
     }
   }
 }
