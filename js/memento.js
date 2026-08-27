@@ -40,7 +40,7 @@ let  Ui = {
       return dlg.text(txt);
     }
   }
-}
+};
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
