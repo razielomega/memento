@@ -37,11 +37,6 @@ let  Ui = {
       .negativeButton("cancel", () => { return true; })  
       .show();*/
     },
-    // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
-    title(title)
-    {
-      return dialog().title(title);
-    },
     // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
     txt(txt, dlg)
     {
