@@ -17,6 +17,7 @@ let  Ui = {
     showTxt(title, txt, pos, neg)
     {
       pos = dp(pos, Func.true);
+      neg = dp(neg, Func.true);
       let dlg = this.title(title);
       dlg = this.txt(txt);
       
