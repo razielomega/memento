@@ -26,7 +26,7 @@ let  Ui = {
     .negativeButton("cancel", () => { return true; })  
     .show();
   }
-  // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
+  he
   dialog: {
     
   }
