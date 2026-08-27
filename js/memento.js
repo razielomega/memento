@@ -23,15 +23,7 @@ let  Ui = {
 
       let dlg = dialog().title(title);
       
-      if (val(dlg))
-      {
-        dlg = val(txt) && dlg.txt(txt);
-
-        if (val(dlg))
-        {
-          dlg = 
-        }
-      }
+      
       
       /*.view(layout)
       .positiveButton("add", () => 
