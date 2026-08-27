@@ -581,7 +581,7 @@ let  Ui = {
       let dlg = dialog();
       
       dlg = (val(title)) && dlg.title(title);
-      dlg = (val(txt)) && dlg.title(title);
+      dlg = (val(txt)) && dlg.text(title);
 
       
       
