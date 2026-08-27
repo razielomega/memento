@@ -550,10 +550,9 @@ let Obj = {
 
 
 
-let uie = ui();
-
 let libr = lib();
 let ent = entry();
+let uie = ui();
 // let defaults = entryDefault();
 
 // note ────￫ Lib <#C678FF>
