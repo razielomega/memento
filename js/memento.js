@@ -13,21 +13,21 @@ let uie = ui();
 let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
-      // *−−−⊣  Ui.dialogTxt ⊢−−− // <#69D204>
-  dialogTxt(title, )
-  {
-    let dlg = dialog()
-    .title(title)
-    .view(layout)
-    .positiveButton("add", () => 
-    { 
-      new_folder = edit.text;
-      showNestedDialog(new_folder);
-      return true;
-    })
-    .negativeButton("cancel", () => { return true; })  
-    .show();
-  },
+        // *−−−⊣  Ui.dialogTxt ⊢−−− // <#69D204>
+    dialogTxt(title, )
+    {
+      let dlg = dialog()
+      .title(title)
+      .view(layout)
+      .positiveButton("add", () => 
+      { 
+        new_folder = edit.text;
+        showNestedDialog(new_folder);
+        return true;
+      })
+      .negativeButton("cancel", () => { return true; })  
+      .show();
+    },
     // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
     title(title, dlg)
     {
