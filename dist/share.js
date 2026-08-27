@@ -582,9 +582,7 @@ let  Ui = {
       
       dlg = (val(title)) && dlg.title(title);
       dlg = (val(txt)) && dlg.text(title);
-
-      
-      
+      dlg = 
       
       /*.view(layout)
       .positiveButton("add", () => 
