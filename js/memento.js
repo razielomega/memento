@@ -21,29 +21,29 @@ let  Ui = {
 
 
       // 1. Define your modifiers with their specific failure rules
-const modifiers = [
-  { value: x, allowSkip: true },  // If this fails validation, skip it and keep going
-  { value: y, allowSkip: false }, // If this fails validation, break and stop completely
-  { value: z, allowSkip: true }
-];
-
-let input = initialValue;
-
-// 2. Loop through each modifier object
-for (const step of modifiers) {
-  let nextInput = input + step.value;
-
-  // 3. Check if the new state is valid
-  if (validate(nextInput)) {
-    input = nextInput; 
-  } else {
-    // 4. Reassess based on the rule you defined above
-    if (!step.allowSkip) {
-      break; // Stop the whole chain immediately
-    }
-    // If allowSkip is true, it just does nothing and goes to the next iteration
-  }
-}
+      const modifiers = [
+        { value: x, allowSkip: true },  // If this fails validation, skip it and keep going
+        { value: y, allowSkip: false }, // If this fails validation, break and stop completely
+        { value: z, allowSkip: true }
+      ];
+      
+      let input = initialValue;
+      
+      // 2. Loop through each modifier object
+      for (const step of modifiers) {
+        let nextInput = input + step.value;
+      
+        // 3. Check if the new state is valid
+        if (validate(nextInput)) {
+          input = nextInput; 
+        } else {
+          // 4. Reassess based on the rule you defined above
+          if (!step.allowSkip) {
+            break; // Stop the whole chain immediately
+          }
+          // If allowSkip is true, it just does nothing and goes to the next iteration
+        }
+      }
 
       let dlg = this.title(title);
       if val(dlg)
