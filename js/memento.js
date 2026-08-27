@@ -28,7 +28,7 @@ let  Ui = {
   },
   // note ────￫ dialog <#C678FF>
   let  dialog = {
-    // *−−−⊣  title ⊢−−− // <#69D204>
+    // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
     title()
     {
       
