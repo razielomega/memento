@@ -86,6 +86,11 @@ let nb = {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+// note ────￫ Func <#C678FF>
+let Func = {
+  
+}
+
 // note ────￫ Params <#C678FF>
 let Params = {
   // *−−−⊣ Params.parseNamedArgs ⊢−−− // <#69D204>
