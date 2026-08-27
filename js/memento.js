@@ -23,8 +23,10 @@ let  Ui = {
 
       let dlg = dialog();
       
-      dlg = val(title)
-        ? dlg.title(title);
+      if (val(title))
+        dlg = dlg.title(title)
+
+      
       
       
       
