@@ -74,8 +74,17 @@ let Lib = {
   // *−−−⊣  function_name ⊢−−− // <#69D204>
   fields(library)
   {
+    library = dp(library, libr);
     
-  }
+    try
+    {
+      return library.lastEntry();
+    }
+    catch(error)
+    {
+      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+    }
+  },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) 
   {
