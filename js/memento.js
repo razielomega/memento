@@ -25,12 +25,9 @@ let  Ui = {
     })
     .negativeButton("cancel", () => { return true; })  
     .show();
-  }
+  },
   // note ────￫ dialog <#C678FF>
   let  dialog = {
-    
-  }
-  dialog: {
     
   }
 }
