@@ -16,32 +16,10 @@ let  Ui = {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
     showTxt(title, txt, pos, neg)
     {
+      title = dp(title, "");
+      text = dp(text, "");
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
-
-      let steps = [
-        { key: title, allowSkip: true },
-        { key: text, allowSkip: true },
-        { key: pos, allowSkip: false },
-        { key: neg, allowSkip: false }
-      ];
-      
-      let input = dialog();
-      
-      for (let step of steps) {
-        // 1. Call your function using the current 'input' state
-        let nextInput = addstuff(step.stuff, input);
-      
-        // 2. Validate the potential new state
-        if (validate(nextInput)) {
-          input = nextInput; // The variable updates itself here for the next loop
-        } else {
-          // 3. Reassess on failure
-          if (!step.allowSkip) {
-            break; 
-          }
-        }
-      }
 
 
       let dlg = this.title(title);
