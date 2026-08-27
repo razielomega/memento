@@ -46,7 +46,7 @@ let  Ui = {
       }
 
       let dlg = this.title(title);
-      if val(dlg)
+      if (val(dlg))
       {
         dlg = val(txt) && this.txt(txt);
       }
