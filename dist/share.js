@@ -562,7 +562,8 @@ let  Ui = {
     dialogTxt(title, )
     {
       let dlg = this.title(title);
-      .title(title)
+      dlg = this.txt
+      
       .view(layout)
       .positiveButton("add", () => 
       { 
@@ -574,7 +575,7 @@ let  Ui = {
       .show();
     },
     // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
-    title(title, dlg)
+    title(title)
     {
       return dialog().title(title);
     }
