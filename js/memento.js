@@ -13,7 +13,7 @@ let uie = ui();
 let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
-        // *−−−⊣  Ui.dialogTxt ⊢−−− // <#69D204>
+    // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
     dialogTxt(title, )
     {
       let dlg = dialog()
