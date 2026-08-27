@@ -22,7 +22,7 @@ let  Ui = {
 
       // 1. Define your modifiers with their specific failure rules
       const modifiers = [
-        { value: x, allowSkip: true },  // If this fails validation, skip it and keep going
+        { value: , allowSkip: true },  // If this fails validation, skip it and keep going
         { value: y, allowSkip: false }, // If this fails validation, break and stop completely
         { value: z, allowSkip: true }
       ];
