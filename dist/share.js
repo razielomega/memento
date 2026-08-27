@@ -582,7 +582,7 @@ let  Ui = {
       
       if (val(dlg))
       {
-        dlg = val(txt) && this.txt(txt);
+        dlg = val(txt) && dlg.txt(txt);
       }
       
       /*.view(layout)
