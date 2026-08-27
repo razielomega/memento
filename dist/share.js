@@ -553,9 +553,6 @@ let Obj = {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let uie = ui();
-//let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
-//let ci = control.name;
-
 
 let libr = lib();
 let ent = entry();
