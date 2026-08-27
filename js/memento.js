@@ -11,7 +11,11 @@ let uie = ui();
 
 // note ────￫ Ui <#C678FF>
 let  Ui = {
-  
+  // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
+  dialog()
+  {
+    
+  }
 }
 
 // note ────￫ Lib <#C678FF>
