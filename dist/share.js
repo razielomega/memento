@@ -572,10 +572,9 @@ let  Ui = {
     .show();
   }
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
-  dialog()
-  {
+  dialog: {
     
-  },
+  }
 }
 
 // note ────￫ Lib <#C678FF>
