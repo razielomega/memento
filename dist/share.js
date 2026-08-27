@@ -578,7 +578,7 @@ let  Ui = {
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
 
-      let dlg = this.title(title);
+      let dlg = dialog().title(title);
       if (val(dlg))
       {
         dlg = val(txt) && this.txt(txt);
