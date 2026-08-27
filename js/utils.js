@@ -236,7 +236,7 @@ function validate(variable, ...args)
     {
       case NO_LEN_TYPES.has(type):
         return true;
-      case type === "entry":
+      case MD_TYPES.has(type):
         return true;
       case LEN_TYPES.has(type):
         return compare(variable.length);
