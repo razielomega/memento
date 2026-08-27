@@ -25,7 +25,9 @@ let  Ui = {
       
       dlg = (val(title)) && dlg.title(title);
       dlg = (val(txt)) && dlg.text(title);
-      dlg = 
+      dlg = dlg.pos
+               .neg
+               .show();
       
       /*.view(layout)
       .positiveButton("add", () => 
