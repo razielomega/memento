@@ -8,7 +8,11 @@
 let libr = lib();
 let ent = entry();
 let uie = ui();
-// let defaults = entryDefault();
+
+// note ────￫ Ui <#C678FF>
+let  Ui = {
+  
+}
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
