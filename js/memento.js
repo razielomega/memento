@@ -25,19 +25,9 @@ let  Ui = {
       
       dlg = (val(title)) && dlg.title(title);
       dlg = (val(txt)) && dlg.text(title);
-      dlg = dlg.pos
-               .neg
-               .show();
-      
-      /*.view(layout)
-      .positiveButton("add", () => 
-      { 
-        new_folder = edit.text;
-        showNestedDialog(new_folder);
-        return true;
-      })
-      .negativeButton("cancel", () => { return true; })  
-      .show();*/
+      return dlg.pos
+                .neg
+                .show();
     },
     // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
     txt(txt, dlg)
