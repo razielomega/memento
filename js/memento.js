@@ -23,10 +23,9 @@ let  Ui = {
 
       let dlg = dialog();
       
-      if (val(title))
-        dlg = dlg.title(title)
+      dlg = (val(title)) && dlg.title(title);
+      dlg = (val(txt)) && dlg.title(title);
 
-      if ()
       
       
       
