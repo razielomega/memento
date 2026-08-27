@@ -578,7 +578,10 @@ let  Ui = {
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
 
-      let dlg = dialog().title(title);
+      let dlg = dialog();
+      
+      dlg = val(title)
+        ? dlg.title(title);
       
       
       
