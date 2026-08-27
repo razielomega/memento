@@ -22,6 +22,7 @@ let  Ui = {
       neg = dp(neg, Func.true);
 
       let dlg = dialog().title(title);
+      
       if (val(dlg))
       {
         dlg = val(txt) && this.txt(txt);
