@@ -29,7 +29,7 @@ let  Ui = {
   // note ────￫ dialog <#C678FF>
   let  dialog = {
     // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
-    itle(title, dlg)
+    title(title, dlg)
     {
       return dialog().title(title);
     }
