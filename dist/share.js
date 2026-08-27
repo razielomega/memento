@@ -573,7 +573,11 @@ let  Ui = {
   },
   // note ────￫ dialog <#C678FF>
   let  dialog = {
-    
+    // *−−−⊣  function_name ⊢−−− // <#69D204>
+    function_name()
+    {
+      
+    }
   }
 }
 
