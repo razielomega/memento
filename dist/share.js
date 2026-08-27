@@ -556,21 +556,6 @@ let uie = ui();
 
 // note ────￫ Ui <#C678FF>
 let  Ui = {
-  // *−−−⊣  Ui.dialogTxt ⊢−−− // <#69D204>
-  dialogTxt(title, )
-  {
-    let dlg = dialog()
-    .title(title)
-    .view(layout)
-    .positiveButton("add", () => 
-    { 
-      new_folder = edit.text;
-      showNestedDialog(new_folder);
-      return true;
-    })
-    .negativeButton("cancel", () => { return true; })  
-    .show();
-  },
   // note ────￫ dialog <#C678FF>
   let  dialog = {
     // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
