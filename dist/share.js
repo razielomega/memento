@@ -573,8 +573,7 @@ let  Ui = {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
     showTxt(title, txt, pos, neg)
     {
-      let func_true 
-      pos = dp(pos, null);
+      pos = dp(pos, Func.true);
       let dlg = this.title(title);
       dlg = this.txt(txt);
       
