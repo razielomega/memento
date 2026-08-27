@@ -560,7 +560,7 @@ let  Ui = {
   dialog()
   {
     let dlg = dialog()
-    .title("add taxonomy folder")
+    .title(title)
     .view(layout)
     .positiveButton("add", () => 
     { 
