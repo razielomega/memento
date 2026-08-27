@@ -18,6 +18,7 @@ let  Ui = {
     {
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
+      
       let dlg = this.title(title);
       dlg = this.txt(txt);
       
