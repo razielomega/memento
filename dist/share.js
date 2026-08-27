@@ -577,9 +577,10 @@ let  Ui = {
       neg = dp(neg, Func.true);
 
       let steps = [
-        { key: stuffA, allowSkip: true },
-        { key: stuffB, allowSkip: false },
-        { key: stuffC, allowSkip: true }
+        { key: title, allowSkip: true },
+        { key: text, allowSkip: true },
+        { key: pos, allowSkip: false },
+        { key: neg, allowSkip: false }
       ];
       
       let input = dialog();
