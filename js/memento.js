@@ -17,7 +17,7 @@ let  Ui = {
     showTxt(title, txt, positive_button, negative_button)
     {
       let dlg = this.title(title);
-      dlg = this.txt;
+      dlg = this.txt(txt);
       
       /*.view(layout)
       .positiveButton("add", () => 
