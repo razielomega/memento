@@ -26,6 +26,11 @@ let  Ui = {
       if (val(dlg))
       {
         dlg = val(txt) && dlg.txt(txt);
+
+        if (val(dlg))
+        {
+          dlg = 
+        }
       }
       
       /*.view(layout)
