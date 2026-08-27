@@ -808,17 +808,17 @@ let Ent = {
     clear()
     {
       let choice_box = uie.choiceBox(0, fields);
-
-let dlg = dialog()
- .title("choose field:")
- .view(uie.layout([choice_box]))
- .positiveButton("clear", () => 
- { 
-   
-   return true; 
- })
- .negativeButton("cancel", () => { return true; })  
- .show();
+      
+      let dlg = dialog()
+       .title("choose field:")
+       .view(uie.layout([choice_box]))
+       .positiveButton("clear", () => 
+       { 
+         
+         return true; 
+       })
+       .negativeButton("cancel", () => { return true; })  
+       .show();
     }
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
