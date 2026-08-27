@@ -616,6 +616,11 @@ let Lib = {
       return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
     }
   },
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+  fields()
+  {
+    
+  }
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) 
   {
