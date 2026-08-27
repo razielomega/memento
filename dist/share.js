@@ -549,6 +549,14 @@ let Obj = {
 // @ts-nocheck
 
 
+
+// !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+
+let uie = ui();
+//let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
+//let ci = control.name;
+
+
 let libr = lib();
 let ent = entry();
 // let defaults = entryDefault();
@@ -986,12 +994,6 @@ function readFile(file_name)
   }
 }
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
-
-let uie = ui();
-//let control = libByName("CTRL.widget").findById("Vk9pZEojMHA2O05Rd0RYaENiWjE");
-//let ci = control.name;
 
 
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
