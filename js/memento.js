@@ -20,8 +20,7 @@ let  Ui = {
       neg = dp(neg, Func.true);
       
       let dlg = this.title(title);
-      val(dlg)
-        ? dlg = this.txt(txt);
+      if val(dlg)dlg = this.txt(txt);
       
       /*.view(layout)
       .positiveButton("add", () => 
