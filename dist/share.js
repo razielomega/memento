@@ -657,6 +657,7 @@ let Lib = {
 
 let ents = Lib.entries();
 let last = Lib.lastEntry();
+let fields = 
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
