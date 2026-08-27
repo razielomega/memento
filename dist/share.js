@@ -564,7 +564,7 @@ let  Ui = {
       let dlg = this.title(title);
       dlg = this.txt
       
-      .view(layout)
+      /*.view(layout)
       .positiveButton("add", () => 
       { 
         new_folder = edit.text;
@@ -572,7 +572,7 @@ let  Ui = {
         return true;
       })
       .negativeButton("cancel", () => { return true; })  
-      .show();
+      .show();*/
     },
     // *−−−⊣  Ui.dialog.title ⊢−−− // <#69D204>
     title(title)
