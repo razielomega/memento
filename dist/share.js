@@ -804,6 +804,11 @@ let Ent = {
       if (val(n)) return n
       else return "";
     },
+    // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
+    clear()
+    {
+      
+    }
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
     valIsUnique(value, field_name, entry, library, allow_udn)
