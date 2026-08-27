@@ -576,29 +576,28 @@ let  Ui = {
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
 
-
-      const steps = [
-  { stuff: stuffA, allowSkip: true },
-  { stuff: stuffB, allowSkip: false },
-  { stuff: stuffC, allowSkip: true }
-];
-
-let input = initialValue;
-
-for (const step of steps) {
-  // 1. Call your function using the current 'input' state
-  let nextInput = addstuff(step.stuff, input);
-
-  // 2. Validate the potential new state
-  if (validate(nextInput)) {
-    input = nextInput; // The variable updates itself here for the next loop
-  } else {
-    // 3. Reassess on failure
-    if (!step.allowSkip) {
-      break; 
-    }
-  }
-}
+      let steps = [
+        { stuff: stuffA, allowSkip: true },
+        { stuff: stuffB, allowSkip: false },
+        { stuff: stuffC, allowSkip: true }
+      ];
+      
+      let input = initialValue;
+      
+      for (const step of steps) {
+        // 1. Call your function using the current 'input' state
+        let nextInput = addstuff(step.stuff, input);
+      
+        // 2. Validate the potential new state
+        if (validate(nextInput)) {
+          input = nextInput; // The variable updates itself here for the next loop
+        } else {
+          // 3. Reassess on failure
+          if (!step.allowSkip) {
+            break; 
+          }
+        }
+      }
 
 
       let dlg = this.title(title);
