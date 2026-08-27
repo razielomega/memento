@@ -559,7 +559,7 @@ let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
-    showTxt(title, txt, positive_button, negative_button)
+    showTxt(title, txt, pos, neg)
     {
       let dlg = this.title(title);
       dlg = this.txt(txt);
