@@ -578,7 +578,7 @@ let  Ui = {
       
       let dlg = this.title(title);
       val(dlg)
-        dlg = this.txt(txt);
+        ? dlg = this.txt(txt);
       
       /*.view(layout)
       .positiveButton("add", () => 
