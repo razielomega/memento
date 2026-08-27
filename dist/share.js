@@ -559,7 +559,17 @@ let  Ui = {
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog()
   {
-    
+    let dlg = dialog()
+    .title("add taxonomy folder")
+    .view(layout)
+    .positiveButton("add", () => 
+    { 
+      new_folder = edit.text;
+      showNestedDialog(new_folder);
+      return true;
+    })
+    .negativeButton("cancel", () => { return true; })  
+    .show();
   }
 }
 
