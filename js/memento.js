@@ -82,7 +82,7 @@ let Lib = {
     }
     catch(error)
     {
-      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+      return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
