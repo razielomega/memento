@@ -20,9 +20,9 @@ let  Ui = {
       neg = dp(neg, Func.true);
 
       let steps = [
-        { stuff: stuffA, allowSkip: true },
-        { stuff: stuffB, allowSkip: false },
-        { stuff: stuffC, allowSkip: true }
+        { key: stuffA, allowSkip: true },
+        { key: stuffB, allowSkip: false },
+        { key: stuffC, allowSkip: true }
       ];
       
       let input = dialog();
