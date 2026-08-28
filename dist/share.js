@@ -102,6 +102,7 @@ let Func = {
 let Params = {
   // *−−−⊣ Params.parseNamedArgs ⊢−−− // <#69D204>
   /**
+   * every NAMED 
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
             let b = params.b !== undefined ? params.b : 1;
