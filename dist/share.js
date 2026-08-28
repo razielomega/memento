@@ -611,9 +611,10 @@ let  Ui = {
     let st = da(params, "st", null);
 
     let fonts = {};
-    val(c) && font.color = 
+    val(c) && font.color = Colors.getHex(c);
+    val(si) && font.size = si;
     return uie.text(text).font({
-      color: Colors.getHex(c),
+      color: 
       size: si, 
       style: st
     });
