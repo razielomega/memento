@@ -585,7 +585,8 @@ let  Ui = {
     dlg = (val(txt)) && dlg.text(text);
     dlg = (val(view)) && dlg.view(view);
     return dlg.pos.neg.show();
-  }
+  },
+  
 };
 
 // note ────￫ Lib <#C678FF>
