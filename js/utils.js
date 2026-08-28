@@ -32,8 +32,7 @@ let Params = {
     let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
   
     // remove options object from the positional remains
-    if (has_options_obj) 
-      args_array.pop(); 
+    if (has_options_obj) args_array.pop(); 
     
     // map parameters based on position or object key fallback
     for (let i = 0; i < param_names.length; i++) 
