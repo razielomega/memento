@@ -570,23 +570,23 @@ let uie = ui();
 let  Ui = {
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(title, pos, neg, args)
-    {
-      let params = pna(args, ["txt", "view"]);
-      let txt = da(params, "txt", null);
-      let view = da(params, "view", null);
-      
-      title = dp(title, "");
-      pos = dp(pos, Func.true);
-      neg = dp(neg, Func.true);
+  {
+    let params = pna(args, ["txt", "view"]);
+    let txt = da(params, "txt", null);
+    let view = da(params, "view", null);
+    
+    title = dp(title, "");
+    pos = dp(pos, Func.true);
+    neg = dp(neg, Func.true);
 
-      let dlg = dialog();
-      
-      dlg = (val(title)) && dlg.title(title);
-      dlg = (val(txt)) && dlg.text(text);
-      dlg = (val(view)) && dlg.view(view);
-      return dlg.pos
-                .neg
-                .show();
+    let dlg = dialog();
+    
+    dlg = (val(title)) && dlg.title(title);
+    dlg = (val(txt)) && dlg.text(text);
+    dlg = (val(view)) && dlg.view(view);
+    return dlg.pos
+              .neg
+              .show();
     },
     // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
     txt(txt, )
