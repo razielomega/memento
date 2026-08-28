@@ -105,7 +105,7 @@ let Params = {
    * every NAMED parameter before ...args must be 
      included in the call
      → adding a default in the function definitoon
-       does not 
+       does not w9ork
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
             let b = params.b !== undefined ? params.b : 1;
