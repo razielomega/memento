@@ -1061,7 +1061,7 @@ function readFile(file_name)
 //log("version 1.0")
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
-let colors = {
+let Colors = {
   getHex(input)
   {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
