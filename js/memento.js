@@ -54,7 +54,7 @@ let  Ui = {
     let st = da(params, "st", null);
 
     let fonts = {};
-    val(c) && font.color = Colors.getHex(c);
+    font.color = val(c) && Colors.getHex(c);
     val(si) && font.size = si;
     val(st) && font.style = st;
     return uie.text(text).font(fonts);
