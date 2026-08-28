@@ -615,19 +615,19 @@ let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
-    let params = pna(args, ["library_name", "library_id"]);
-    let library_name = da(params, "library_name", null);
+    let params = pna(args, ["name", "library_id"]);
+    let name = da(params, "name", null);
     let library_id = da(params, "library_id", null);
 
-    if (val(library_name)) 
+    if (val(name)) 
     {
       try
       {
-        return libByName(library_name);
+        return libByName(name);
       }
       catch (error)
       {
-        return nb.err(`error accessing library ${library_name}`, line(), {error:error});
+        return nb.err(`error accessing library ${name}`, line(), {error:error});
       }
     }
     else if (val(library_id))
