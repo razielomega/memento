@@ -345,7 +345,7 @@ let Ent = {
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
-    valIsUnique(value, field_name, entry, library, allow_udn)
+    valIsUnique(value, field_name, allow_udn, entry, library, allow_udn)
     {
       field_name = dp(field_name, "name");
       entry = dp(entry, ent);
