@@ -5,8 +5,8 @@
 
 // note ────￫ Func <#C678FF>
 let Func = {
-  true: () => return true,
-  false: () => return false
+  true: () => true,
+  false: () => false
 }
 
 // note ────￫ Params <#C678FF>
