@@ -44,7 +44,7 @@ let  Ui = {
       size: si, 
       style: st
     });
-  }
+  },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text, ...args)
   {
