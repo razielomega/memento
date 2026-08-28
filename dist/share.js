@@ -449,6 +449,7 @@ let Arr = {
     return root;
   },
   // *−−−⊣  Arr.getUnique ⊢−−− // <#69D204>
+  // takes an input array and returns a set of unique values
   getUnique(input)
   {
     return [...new Set(input)];
