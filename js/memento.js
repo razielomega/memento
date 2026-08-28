@@ -38,11 +38,7 @@ let  Ui = {
     return dlg.show();
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text: (text, font) => uie.text(text).font(font)/*({
-      color: Colors.getHex(c),
-      size: si, 
-      style: st
-    });*/
+  text: (text, font) => uie.text(text).font(font)
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text, ...args)
