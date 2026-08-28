@@ -218,14 +218,15 @@ pr.v = Print.vars;
 // ?────￫ varname // <#4695E4>
 function getVariableName(variable)  
 {
-  try
-  {
-    return Object.keys(variable)[0];
-  }
-  catch (error)
-  {
-    return nb.err(`Could not retrieve variable name for ${variable}.`, line(), "", error);
-  }
+  // Source - https://stackoverflow.com/a/915010
+// Posted by Jonathan Fingland
+// Retrieved 2026-08-28, License - CC BY-SA 2.5
+
+var reg = /\(([\s\S]*?)\)/;
+var params = reg.exec(func);
+if (params) 
+     var param_names = params[1].split(',');
+
 }
 let varname = getVariableName;
 
