@@ -30,7 +30,7 @@ let  Ui = {
                 .show();
     },
     // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
-    txt(txt, dlg)
+    txt(txt, )
     {
       return dlg.text(txt);
     }
