@@ -130,23 +130,6 @@ pr.m = Print.message;
 pr.l = Print.log;
 pr.v = Print.vars;
 
-// fixme−−−⊣ getVariableName ⊢−−− // <orangered>
-// must be called getVariableName({variable})
-// ?────￫ varname // <#4695E4>
-function getVariableName(variable)  
-{
-  // Source - https://stackoverflow.com/a/915010
-// Posted by Jonathan Fingland
-// Retrieved 2026-08-28, License - CC BY-SA 2.5
-
-var reg = /\(([\s\S]*?)\)/;
-var params = reg.exec(func);
-if (params) 
-     var param_names = params[1].split(',');
-
-}
-let varname = getVariableName;
-
 // fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
 // ?────￫ line // <#4695E4>
 function getLineNumber()  
