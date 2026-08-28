@@ -571,8 +571,16 @@ let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
-    showTxt(title, txt, pos, neg)
+    showTxt(title, pos, neg, args)
     {
+      // *−−−⊣  function_name ⊢−−− // <#69D204>
+        function_name(param, ...args)
+      {
+        let params = pna(args, ["param"]);
+        let param = da(params, "param", default_value);
+        
+        
+      }
       title = dp(title, "");
       txt = dp(text, "");
       pos = dp(pos, Func.true);
