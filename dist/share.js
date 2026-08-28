@@ -313,7 +313,6 @@ let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   json(input, indent=2)
   {
-   // indent = dp(indent, 2);
     try
     {
       if (input instanceof Set) 
