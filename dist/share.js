@@ -88,11 +88,8 @@ let nb = {
 
 // note ────￫ Func <#C678FF>
 let Func = {
-  true()
-  {
-    return true;
-  },
-  false()
+  true: () => return true,
+  false: () =>
   {
     return false;
   }
