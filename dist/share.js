@@ -587,10 +587,10 @@ let  Ui = {
     return dlg.pos.neg.show();
   },
   // *−−−⊣  text ⊢−−− // <#69D204>
-    text(, ...args)
+    text(c, ...args)
   {
-    let params = pna(args, [""]);
-    let  = da(params, "", default_value);
+    let params = pna(args, ["c"]);
+    let c = da(params, "c", default_value);
     
     
   }
