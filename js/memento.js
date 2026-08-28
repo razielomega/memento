@@ -397,9 +397,9 @@ let Ent = {
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
-  set(field_name, value, entry)
+  set(field_name, value, entry=ent)
   {
-    entry = dp(entry, ent);
+    //entry = dp(entry, ent);
     
     try
     {
