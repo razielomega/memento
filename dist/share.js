@@ -570,7 +570,7 @@ let uie = ui();
 let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
-    // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
+    // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
     show(title, pos, neg, args)
     {
       let params = pna(args, ["txt", "view"]);
