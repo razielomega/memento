@@ -72,10 +72,10 @@ let Params = {
   },
   // *−−−⊣ Params.getDefaultArg ⊢−−− // <#69D204>
   // ?────￫ da <#4695E4>
-  getDefaultArg(params, param, default_val) 
+  getDefaultArg(ps, p, dv) 
   {
-  	if (params[param] !== undefined) return params[param];
-    else return default_val;
+  	if (ps[p] !== undefined) return ps[p];
+    else return dv;
   },
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
