@@ -615,7 +615,7 @@ let  Ui = {
       size: si, 
       style: st
     });
-  }
+  },
 };
 
 // note ────￫ Lib <#C678FF>
