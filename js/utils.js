@@ -244,11 +244,7 @@ let Str = {
     }
   },
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
-  join(delim)
-  {
-    let args = Array.prototype.slice.call(arguments, 1); 
-    return args.join(delim);
-  },
+  join(delim) => Array.prototype.slice.call(arguments, 1).join(delim),
   // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
   isEmpty(input)
   {
