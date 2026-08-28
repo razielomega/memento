@@ -24,7 +24,7 @@ let  Ui = {
       let dlg = dialog();
       
       dlg = (val(title)) && dlg.title(title);
-      dlg = (val(txt)) && dlg.text(title);
+      dlg = (val(txt)) && dlg.text(text);
       return dlg.pos
                 .neg
                 .show();
