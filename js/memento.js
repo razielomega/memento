@@ -29,7 +29,7 @@ let  Ui = {
     dlg = (val(view)) && dlg.view(view);
     return dlg.pos.neg.show();
   },
-  // *−−−⊣  text ⊢−−− // <#69D204>
+  // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text, ...args)
   {
     let params = pna(args, ["c", "si", "st"]);
