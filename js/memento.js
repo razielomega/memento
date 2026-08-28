@@ -95,9 +95,9 @@ let Lib = {
     else return nb.err(`no valid input given for Lib.get`, line())
   },
   // *−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
-  entries(library) 
+  entries(library=libr) 
   {
-    library = dp(library, libr);
+    //library = dp(library, libr);
     
     try
     {
@@ -109,9 +109,9 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
-  lastEntry(library) 
+  lastEntry(library=libr) 
   {
-    library = dp(library, libr);
+   // library = dp(library, libr);
     
     try
     {
