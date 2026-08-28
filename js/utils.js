@@ -271,9 +271,8 @@ let Arr = {
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   join(array, delim="", clean=true)
   {
-    let cleaned = (clean) && array.filter(Boolean).join(delim);
-    else 
-      return array.join(delim);
+    let cleaned = (clean) && array.filter(Boolean)
+    return cleaned.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   getTrie(arrays)
