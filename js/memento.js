@@ -13,6 +13,9 @@ let uie = ui();
 
 // note ────￫ Ui <#C678FF>
 let  Ui = {
+  font: {
+    
+  },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(title, pos, neg, ...args)
   {
