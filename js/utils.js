@@ -143,14 +143,11 @@ function getLineNumber()
         full.push(`［${line}］`);
     });
 
-    full = full.reverse()
-      .join(" → ");
+    full = full.reverse().join(" → ");
     full = `[${full}]`;
     
-    if (full)
-      return full;
-    else
-      return nb.err(`Full "${full}" is invalid.`, line());
+    if (full) return full;
+    else return nb.err(`Full "${full}" is invalid.`, line());
   }
   else
     return nb.err(`Invalid stack.`, line());
