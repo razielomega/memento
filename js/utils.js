@@ -186,7 +186,7 @@ function getLineNumber()
 
     full = full.reverse()
       .join(" → ");
-    full = `𖭰${full}𖭱`;
+    full = `[${full}]`;
     
     if (full)
       return full;
