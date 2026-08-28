@@ -14,7 +14,7 @@ let  Ui = {
   // note ────￫ dialog <#C678FF>
   dialog: {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
-    showTxt(title, pos, neg, args)
+    show(title, pos, neg, args)
     {
       let params = pna(args, ["txt", "view"]);
       let txt = da(params, "txt", null);
