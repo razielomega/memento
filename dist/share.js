@@ -747,7 +747,7 @@ let TypeMD = {
     else return type;
   },
   // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
-  field(field_name, library)
+  field(field_name, library=libr)
   {
     library = dp(library, libr);
   
