@@ -615,9 +615,9 @@ let Lib = {
   // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
-    let params = pna(args, ["name", "library_id"]);
+    let params = pna(args, ["name", "id"]);
     let name = da(params, "name", null);
-    let library_id = da(params, "library_id", null);
+    let id = da(params, "id", null);
 
     if (val(name)) 
     {
@@ -630,15 +630,15 @@ let Lib = {
         return nb.err(`error accessing library ${name}`, line(), {error:error});
       }
     }
-    else if (val(library_id))
+    else if (val(id))
     {
       try
       {
-        return libById(library_id);
+        return libById(id);
       }
       catch (error)
       {
-        return nb.err(`error accessing library ${library_id}`, line(), {error:error});
+        return nb.err(`error accessing library ${id}`, line(), {error:error});
       }
     }
     else return nb.err(`no valid input given for Lib.get`, line())
