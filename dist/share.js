@@ -573,13 +573,11 @@ let  Ui = {
     // *−−−⊣  Ui.dialog.showTxt ⊢−−− // <#69D204>
     showTxt(title, pos, neg, args)
     {
-
       let params = pna(args, ["txt", "view"]);
       let txt = da(params, "txt", null);
-      let view = da(params, "txt", null);
+      let view = da(params, "view", null);
       
       title = dp(title, "");
-      txt = dp(text, "");
       pos = dp(pos, Func.true);
       neg = dp(neg, Func.true);
 
