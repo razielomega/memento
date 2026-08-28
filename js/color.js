@@ -4,8 +4,6 @@
 
 // @ts-nocheck
 
-//log("version 1.0")
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
   getHex(input)
