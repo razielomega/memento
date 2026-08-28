@@ -354,7 +354,7 @@ let Arr = {
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   join(array, delim="", clean=true)
   {
-    if (clean)array.filter(Boolean).join(delim);
+    if (clean) array.filter(Boolean).join(delim);
     else 
       return array.join(delim);
   },
