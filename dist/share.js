@@ -930,7 +930,7 @@ let Ent = {
     // get a linked entry list's subfield
     sub(lf_name, sf_name, entry=ent)
     {
-      entry = dp(entry, ent);
+      //entry = dp(entry, ent);
       
       let lf = this.field.get(lf_name, entry);
     
