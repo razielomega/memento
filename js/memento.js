@@ -32,7 +32,7 @@ let  Ui = {
     dlg = (val(txt)) && dlg.text(text);
     dlg = (val(view)) && dlg.view(view);
     dlg = (val(pos)) && dlg.positiveButton(pos);
-    dlg = (val(view)) && dlg.view(view);
+    dlg = (val(neg)) && dlg.negativeButton(neg);
     return dlg.show();
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
