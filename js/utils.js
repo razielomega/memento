@@ -291,8 +291,8 @@ let Arr = {
         // initialize nested object if it doesnt exist
         if (!current[element]) current[element] = {};
   
-        // move to next level
-        current = current[element];
+        current = current[element]; // move to next level
+
   
         // if last element, mark it as item
         if (is_last) current.is_item = true;
