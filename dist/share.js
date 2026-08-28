@@ -158,7 +158,7 @@ let Params = {
   getDefaultArg: (ps, p, dv) => (ps[p] !== UD) ? ps[p] : dv,
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
-  getDefaultParameter(v, dv) => (v === UD) ? dv : v
+  getDefaultParameter: (v, dv) => (v === UD) ? dv : v
 };
 let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
