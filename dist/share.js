@@ -595,7 +595,9 @@ let  Ui = {
     let st = da(params, "st", null);
     
     return uie.text(text).font({
-      
+      color: c,
+      size: si, 
+      style: st
     });
     }
   }
