@@ -55,8 +55,8 @@ let  Ui = {
 
     let fonts = {};
     font.color = val(c) && Colors.getHex(c);
-    val(si) && font.size = si;
-    val(st) && font.style = st;
+    font.size = val(si) && si;
+    font.style = val(st) && st;
     return uie.text(text).font(fonts);
   },
 };
