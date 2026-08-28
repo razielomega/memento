@@ -515,18 +515,7 @@ let  Ui = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text, font) => uie.text(text).font(font),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit(text, ...args)
-  {
-    let params = pna(args, ["c", "si", "st"]);
-    let c = da(params, "c", null);
-    let si = da(params, "si", null);
-    let st = da(params, "st", null);
-
-    let fonts = {};
-    font.color = val(c) && Colors.getHex(c);
-    font.size = val(si) && si;
-    font.style = val(st) && st;
-    return uie.text(text).font(fonts);
+  edit(text, ...args) => uie.edit(text).font(fonts);
   }
 };
 
