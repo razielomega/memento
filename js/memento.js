@@ -29,8 +29,8 @@ let  Ui = {
     dlg = (val(view)) && dlg.view(view);
     return dlg.pos.neg.show();
   },
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-    function_name(param, ...args)
+  // *−−−⊣  text ⊢−−− // <#69D204>
+    text(param, ...args)
   {
     let params = pna(args, ["param"]);
     let param = da(params, "param", default_value);
