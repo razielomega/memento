@@ -587,12 +587,6 @@ let  Ui = {
     return dlg.pos
               .neg
               .show();
-    },
-    // *−−−⊣  Ui.dialog.txt ⊢−−− // <#69D204>
-    txt(txt, )
-    {
-      return dlg.text(txt);
-    }
   }
 };
 
