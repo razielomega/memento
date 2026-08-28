@@ -17,8 +17,9 @@ let  Ui = {
     showTxt(title, pos, neg, args)
     {
 
-        let params = pna(args, ["param"]);
-        let param = da(params, "param", default_value);
+      let params = pna(args, ["txt", "view"]);
+      let txt = da(params, "txt", null);
+      let view = da(params, "txt", null);
       
       title = dp(title, "");
       txt = dp(text, "");
