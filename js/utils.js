@@ -184,15 +184,9 @@ let Type = {
   // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
   // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
-  isUDN(type)
-  {
-    return UDN_TYPES.has(type);
-  },  
+  isUDN: (type) => UDN_TYPES.has(type),  
   // *−−−⊣ ᚐ᚜ Type.isArray ⊢−−− // <#69D204>
-  isArray(type)
-  {
-  	return ARRAY_TYPES.has(type);
-  }
+  isArray: (type) => ARRAY_TYPES.has(type)
 };
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
