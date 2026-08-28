@@ -356,9 +356,9 @@ let val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
-  json(input, indent)
+  json(input, indent=2)
   {
-    indent = dp(indent, 2);
+   // indent = dp(indent, 2);
     try
     {
       if (input instanceof Set) 
