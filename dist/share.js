@@ -590,7 +590,9 @@ let  Ui = {
     text(text, ...args)
   {
     let params = pna(args, ["c"]);
-    let c = da(params, "c", default_value);
+    let c = da(params, "c", null);
+    let si = da(params, "si", null);
+    let st = da(params, "st", null);
     
     
   }
