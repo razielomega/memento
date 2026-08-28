@@ -265,10 +265,7 @@ let Type = {
       .toLowerCase();
   },
   // *−−−⊣ ᚐ᚜ Type.isPrimitive ⊢−−− // <#69D204>
-  isPrimitive(type)
-  {
-    return PRIMITIVE_TYPES.has(type);
-  },
+  isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
   // *−−−⊣ ᚐ᚜ Type.isUDN ⊢−−− // <#69D204>
   isUDN(type)
   {
