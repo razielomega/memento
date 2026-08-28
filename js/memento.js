@@ -25,10 +25,6 @@ let  Ui = {
     let params = pna(args, ["txt", "view"]);
     let txt = da(params, "txt", null);
     let view = da(params, "view", null);
-    
-    title = dp(title, "");
-    pos = dp(pos, Func.true);
-    neg = dp(neg, Func.true);
 
     let dlg = dialog();
     
