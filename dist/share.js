@@ -587,8 +587,7 @@ let  Ui = {
     return dlg.show();
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text: (text, font) => uie.text(text).font(font)
-  },
+  text: (text, font) => uie.text(text).font(font),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text, ...args)
   {
