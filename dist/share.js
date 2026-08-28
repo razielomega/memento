@@ -327,15 +327,7 @@ let Str = {
     }
   },
   // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
-  join(delim) => Array.prototype.slice.call(arguments, 1).join(delim),
-  // *−−−⊣ ᚐ᚜ Str.isEmpty ⊢−−− // <#69D204>
-  isEmpty(input)
-  {
-    if (validate(input) && typeof input === "string")
-      return !(/\S/.test(input))
-    else 
-      return nb.err(`invalid input ${input}`, line(), false);
-  },
+  join: (delim) => Array.prototype.slice.call(arguments, 1).join(delim),
   // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
