@@ -52,7 +52,9 @@ let  Ui = {
     let c = da(params, "c", null);
     let si = da(params, "si", null);
     let st = da(params, "st", null);
-    
+
+    let fonts = {};
+    val(c) && font.color = 
     return uie.text(text).font({
       color: Colors.getHex(c),
       size: si, 
