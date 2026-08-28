@@ -585,6 +585,7 @@ let  Ui = {
       
       dlg = (val(title)) && dlg.title(title);
       dlg = (val(txt)) && dlg.text(text);
+      dlg = (val(view)) && dlg.view(view);
       return dlg.pos
                 .neg
                 .show();
