@@ -355,12 +355,7 @@ let Obj = {
       return { tree_lines, h_lines, h_index_lines };
     
       function traverse(current_trie, duplicate=false, h_line="", h_index_line=[], prefix_t="") 
-      {
-      /*  duplicate = dp(duplicate, false);
-        h_line = dp(h_line, "");
-        h_index_line = dp(h_index_line, []);
-        prefix_t = dp(prefix_t, "");*/
-        
+      {        
         let keys = Object.keys(current_trie);
     
         keys.forEach((key, index) => 
