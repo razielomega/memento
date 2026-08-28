@@ -30,7 +30,7 @@ let  Ui = {
     return dlg.pos.neg.show();
   },
   // *−−−⊣  text ⊢−−− // <#69D204>
-    text(text, ...args)
+  text(text, ...args)
   {
     let params = pna(args, ["c", "si", "st"]);
     let c = da(params, "c", null);
