@@ -158,11 +158,7 @@ let Params = {
   getDefaultArg: (ps, p, dv) => (ps[p] !== UD) ? ps[p] : dv,
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
-  getDefaultParameter(variable, default_val) // <#4695E4>
-  {
-    if (variable === undefined) return default_val; 
-    else return variable;
-  } 
+  getDefaultParameter(v, dv) => (v === UD) ? dv : v
 }
 let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
