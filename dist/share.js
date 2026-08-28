@@ -589,7 +589,7 @@ let  Ui = {
   // *−−−⊣  text ⊢−−− // <#69D204>
     text(text, ...args)
   {
-    let params = pna(args, ["c"]);
+    let params = pna(args, ["c", "si", "st"]);
     let c = da(params, "c", null);
     let si = da(params, "si", null);
     let st = da(params, "st", null);
