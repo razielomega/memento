@@ -20,7 +20,7 @@ let Params = {
   // *−−−⊣ Params.parseNamedArgs ⊢−−− // <#69D204>
   /**
    * every NAMED parameter before ...args must be included in the call
-     → 
+     → adding a default in the function definitoon d
    * call:  function n(param, ...args) 
             let params = pna(args, ['b', 'c']);
             let b = params.b !== undefined ? params.b : 1;
