@@ -42,7 +42,6 @@ let  Ui = {
       size: si, 
       style: st
     });
-    }
   }
 };
 
