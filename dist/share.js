@@ -155,8 +155,7 @@ let Params = {
   },
   // *−−−⊣ Params.getDefaultArg ⊢−−− // <#69D204>
   // ?────￫ da <#4695E4>
-  getDefaultArg: (ps, p, dv) => (ps[p] !== undefined) ? ps[p] : dv;
-  },
+  getDefaultArg: (ps, p, dv) => (ps[p] !== undefined) ? ps[p] : dv,
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
   getDefaultParameter(variable, default_val) // <#4695E4>
