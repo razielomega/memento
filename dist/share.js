@@ -412,10 +412,10 @@ let Arr = {
     }, {});
   },
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
-  join(array, delim, clean)
+  join(array, delim="", clean=true)
   {
-    delim = dp(delim, "");
-    clean = dp(clean, true);
+    //delim = dp(delim, "");
+    //clean = dp(clean, true);
     
     if (clean)
       return array.filter(Boolean).join(delim);
