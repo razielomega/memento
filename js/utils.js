@@ -80,10 +80,6 @@ let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
 let da = Params.getDefaultArg;
 let dp = Params.getDefaultParameter;
-/*let { parseNamedArgs: pna,
-      parseUnnamedArgs: pua,
-      getDefaultArg: da, 
-      getDefaultParameter: dp } = Params;*/
 
 // note ────￫ Print <#C678FF>
 let Print = {
