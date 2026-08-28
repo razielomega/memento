@@ -349,10 +349,7 @@ let Str = {
       return nb.err(`invalid input ${input}`, line(), false);
   },
   // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
-  stripHTML(content)
-  {
-    return content.replace(/<[^>]*>?/gm, '').trim();
-  }
+  stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
 
 
