@@ -515,7 +515,7 @@ let  Ui = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text, font) => uie.text(text).font(font),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit(text, ...args) => uie.edit(text).font(fonts);
+  edit: (text, font) => uie.edit(text).font(font)
   }
 };
 
