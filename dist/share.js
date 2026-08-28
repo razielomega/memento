@@ -588,12 +588,6 @@ let  Ui = {
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text, font)//...args)
-  {
-    /*let params = pna(args, ["c", "si", "st"]);
-    let c = da(params, "c", null);
-    let si = da(params, "si", null);
-    let st = da(params, "st", null);*/
-    
     return uie.text(text).font(font)/*({
       color: Colors.getHex(c),
       size: si, 
