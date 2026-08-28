@@ -928,7 +928,7 @@ let Ent = {
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
-    sub(lf_name, sf_name, entry)
+    sub(lf_name, sf_name, entry=ent)
     {
       entry = dp(entry, ent);
       
