@@ -411,8 +411,7 @@ let Arr = {
   // *−−−⊣  Arr.getUnique ⊢−−− // <#69D204>
   // takes an input array and returns a set of unique values
   getUnique: (input) => [...new Set(input)]
-  }
-}
+};
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
