@@ -280,7 +280,7 @@ let Ent = {
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ")
     {
-      delim = dp(delim, " | ");
+     // delim = dp(delim, " | ");
 
       let full = [];
 
