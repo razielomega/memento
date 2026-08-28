@@ -45,11 +45,11 @@ let  Ui = {
     let si = da(params, "si", null);
     let st = da(params, "st", null);*/
     
-    return uie.text(text).font({
+    return uie.text(text).font/*({
       color: Colors.getHex(c),
       size: si, 
       style: st
-    });
+    });*/
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text, ...args)
