@@ -835,7 +835,7 @@ let Ent = {
       }
     },
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
-    join(fld, delim)
+    join(fld, delim=" ⎪ ")
     {
       delim = dp(delim, " | ");
 
