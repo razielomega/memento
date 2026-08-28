@@ -12,9 +12,9 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ dialog <#C678FF>
-  dialog: {
+  dialog(title, pos, neg, args)
     // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
-    show(title, pos, neg, args)
+    show
     {
       let params = pna(args, ["txt", "view"]);
       let txt = da(params, "txt", null);
