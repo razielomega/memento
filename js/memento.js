@@ -53,7 +53,7 @@ let  Ui = {
     font.size = val(si) && si;
     font.style = val(st) && st;
     return uie.text(text).font(fonts);
-  },
+  }
 };
 
 // note ────￫ Lib <#C678FF>
