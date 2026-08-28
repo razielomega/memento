@@ -181,7 +181,7 @@ function getLineNumber()
                   .replace("https://raw.githubusercontent.com/razielomega/memento/main/","ɢɪᴛ‐‐ ")
                   .trim();
       if (s !== "")
-        full.push(`[${line}]`);
+        full.push(`[${line}⦌`);
     });
 
     full = full.reverse()
