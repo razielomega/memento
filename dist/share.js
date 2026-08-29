@@ -526,7 +526,7 @@ let  Ui = {
     return dlg.show();
   },
   // *−−−⊣  layout ⊢−−− // <#69D204>
-  const layout = (...args) =>
+  layout(...args)
   {
     let { n, uns } = pua(args, {h: false});
     let output = uie.layout([uns]);
