@@ -133,9 +133,7 @@ let Params = {
   },
   // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
   /**
-   * vars(...args)
-  {
-    // set defaults
+   * func(...args)  {
     let defaults = { delim: ", " };
     let { unnamed, named } = pua(args, defaults);
     let delim = named.delim;
