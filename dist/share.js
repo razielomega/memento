@@ -523,11 +523,7 @@ let  Ui = {
     return (val(font)) ? output.font(font) : output;  
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
-  choice(i=0, choices=[])
-  {
-    let output = uie.choiceBox(i, choices);
-    return (val(font)) ? output.font(font) : output;
-  }
+  choice: (i=0, choices=[]) => uie.choiceBox(i, choices)
 };
 
 // note ────￫ Lib <#C678FF>
