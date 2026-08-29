@@ -856,7 +856,8 @@ let Ent = {
       
       function showNestedDialog(selected_field)
       {
-        let text = uie.text()
+        // get field type
+        
         let nested_dialog = dialog()
           .title("confirm clear field")
           .view(layout)
