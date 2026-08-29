@@ -42,7 +42,10 @@ let  Ui = {
     return (val(font)) ? output.font(font) : output;
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit: (text="", font) => uie.edit(text).font(font),
+  edit(text="", font)
+  {
+    let output = uie.edit(text);
+    return (val(font)) ? output.font(font) : output;  },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], font)
   {
