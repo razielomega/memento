@@ -373,7 +373,6 @@ let Ent = {
       
       function showNestedDialog(selected_field)
       {
-
         
         let nested_dialog = dialog()
           .title("confirm clear field")
