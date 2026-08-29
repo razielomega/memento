@@ -31,12 +31,12 @@ let  Ui = {
       neg_txt: "cancel",
       neg: Func.true
     };
-    let { d, ud } = pua(args, defaults);
+    let { n, un } = pua(args, defaults);
     
-    let dlg = dialog().title(title);
+    let dlg = dialog().title(n.title);
     
-    dlg = (val(txt)) && dlg.text(text);
-    dlg = (val(view)) && dlg.view(view);
+    dlg = (val(n.txt)) && dlg.text(n.text);
+    dlg = (val(n.view)) && dlg.view(n.view);
     dlg = (val(pos)) && dlg.positiveButton(pos_txt, pos);
     dlg = (val(neg)) && dlg.negativeButton(neg_txt, neg);
     return dlg.show();
