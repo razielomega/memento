@@ -353,10 +353,7 @@ let Ent = {
       
       let lay = Ui.layout(choice_box);
       
-      let dlg = Ui.dialog({
-        title: "field to clear",
-        view: lay
-      });
+      di
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
