@@ -511,7 +511,7 @@ let  Ui = {
     return dlg.show();
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text(text, font)
+  text(text="", font)
   {
     let output = uie.text(text);
     return (val(font)) ? output.font(font) : output;
