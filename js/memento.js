@@ -353,6 +353,8 @@ let Ent = {
         showNestedDialog(selected_field);
         return true;
       }
+
+      let nested_pos_func = (selected_field)
       
       showMainDialog();
       
