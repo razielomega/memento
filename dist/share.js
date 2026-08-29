@@ -822,7 +822,7 @@ let Ent = {
     clear()
     {
       let choice_box = Ui.choice(0, fields, on_change);
-      
+      let 
       let posf = () => 
       {
         let sel_f = fields[choice_box.selected];
