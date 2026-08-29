@@ -345,7 +345,7 @@ let Ent = {
       {
         let sel_fn = fields[choice_box.selected];
         sel_f = f.get(sel_fn);
-        Ui.dialog()
+        Ui.dialog({title: "confirm"})
       }
       
       let lay = Ui.layout(choice_box);
