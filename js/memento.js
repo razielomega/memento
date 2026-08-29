@@ -31,10 +31,7 @@ let  Ui = {
       neg_txt: "cancel",
       neg: Func.true
     });
-    let txt = da(params, "txt", null);
-    let view = da(params, "view", null);
-    let pos_txt = da(params, "pos_txt", "confirm");
-    let neg_txt = da(params, "neg_txt", "cancel");
+    
 
     let dlg = dialog();
     
