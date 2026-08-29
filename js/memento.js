@@ -39,7 +39,7 @@ let  Ui = {
   text(text, font)
   {
     let output = uie.text(text);
-    
+    output = (val(font))
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit: (text, font) => uie.edit(text).font(font),
