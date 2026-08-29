@@ -340,7 +340,7 @@ let Ent = {
     {
       let choice_box = Ui.choice(0, fields);
       let selected = 0;
-      let on_change = 
+      let on_change = ()
       let lay = Ui.layout(choice_box);
 
       let posf = () => 
