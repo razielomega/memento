@@ -503,7 +503,7 @@ let  Ui = {
     size: 14
   },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
-  dialog(title="", pos=Func.true, neg=Func.true, ...args)
+  dialog(...args)
   {
     let defaults = {
       title: "",
