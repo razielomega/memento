@@ -22,7 +22,7 @@ let  Ui = {
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(title="", pos=Func.true, neg=Func.true, ...args)
   {
-    let defaults = pua(args, {
+    let defaults = {
       title: "",
       txt: null,
       view: null,
@@ -30,7 +30,8 @@ let  Ui = {
       pos: Func.true,
       neg_txt: "cancel",
       neg: Func.true
-    });
+    };
+    let {d: ud} = 
     
 
     let dlg = dialog().title(title);
