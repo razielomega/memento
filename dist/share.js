@@ -1000,9 +1000,6 @@ function readFile(file_name)
     return nb.err(`error: failed to read file ${f}`, line(), "", error);
   }
 }
-
-
-
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
