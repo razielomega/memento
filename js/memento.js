@@ -341,7 +341,7 @@ let Ent = {
       let choice_box = Ui.choice(0, fields, on_change);
       let selected_field;
       
-      let posf = () => 
+      let main_pos_func = () => 
       {
         // get choice box selection
         let selected_fieldname = fields[choice_box.selected];
