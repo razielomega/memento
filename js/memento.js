@@ -354,7 +354,10 @@ let Ent = {
         return true;
       }
 
-      let nested_pos_func = (selected_field)
+      let nested_pos_func = (selected_field) =>
+      {
+        
+      }
       
       showMainDialog();
       
