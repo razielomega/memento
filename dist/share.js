@@ -827,6 +827,7 @@ let Ent = {
       let posf = () => 
       {
         let selected_fieldname = fields[choice_box.selected];
+        
         selected_field = f.get(selected_fieldname);
         showNestedDialog(selected_field);
         return true;
