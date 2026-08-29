@@ -528,9 +528,7 @@ let  Ui = {
   // *−−−⊣  layout ⊢−−− // <#69D204>
   function layout(...args)
   {
-    // set defaults
-    let defaults = { key: value };
-    let { n, un } = pua(args, defaults);
+    let { n, un } = pua(args, {});
     
     
   },
