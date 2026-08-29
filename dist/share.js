@@ -517,6 +517,7 @@ let  Ui = {
     
 
     let dlg = dialog().title(title);
+    
     dlg = (val(txt)) && dlg.text(text);
     dlg = (val(view)) && dlg.view(view);
     dlg = (val(pos)) && dlg.positiveButton(pos_txt, pos);
