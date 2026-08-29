@@ -324,7 +324,7 @@ let Ent = {
     {
       let choice_box = Ui.choice(0, fields);
       
-      let dlg = 
+      let dlg = Ui.dialog
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
