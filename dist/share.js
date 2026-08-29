@@ -516,7 +516,6 @@ let  Ui = {
     };
     let {d, ud} = pua(args, defaults);
     
-
     let dlg = dialog().title(title);
     
     dlg = (val(txt)) && dlg.text(text);
