@@ -47,10 +47,6 @@ let  Ui = {
   {
     let { n, uns } = pua(args, {h: false});
     
-    uns.forEach(un =>
-    {
-        
-    })
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text="", font)
