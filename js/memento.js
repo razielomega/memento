@@ -42,18 +42,14 @@ let  Ui = {
       .negativeButton(n.neg_txt, n.neg);
     return dlg.show();
   },
-  // *−−−⊣  Ui.layout ⊢−−− // <#69D204>
-  layout(...args)
+  // *−−−⊣  layout ⊢−−− // <#69D204>
+  function layout(...args)
   {
-    // *−−−⊣  function_name ⊢−−− // <#69D204>
-    function function_name(...args)
-    {
-      // set defaults
-      let defaults = { key: value };
-      let { unnamed, named } = pua(args, defaults);
-      
-      
-    }
+    // set defaults
+    let defaults = { key: value };
+    let { unnamed, named } = pua(args, defaults);
+    
+    
   }
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text="", font)
