@@ -538,7 +538,7 @@ let  Ui = {
     return (val(font)) ? output.font(font) : output;  
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
-  choice: (i=0, choices=[]) => uie.choiceBox(i, choices)
+  choice: (i=0, choices=[], change=null) => uie.choiceBox(i, choices)
 };
 
 // note ────￫ Lib <#C678FF>
