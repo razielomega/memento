@@ -375,6 +375,7 @@ let Ent = {
       {
         // get field type
         
+        
         let nested_dialog = dialog()
           .title("confirm clear field")
           .view(layout)
