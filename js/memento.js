@@ -37,7 +37,7 @@ let  Ui = {
     
     dlg = (val(n.txt)) && dlg.text(n.text);
     dlg = (val(n.view)) && dlg.view(n.view);
-    dlg = (val(pos)) && dlg.positiveButton(pos_txt, pos);
+    dlg = dlg.positiveButton(n.pos_txt, n.pos);
     dlg = (val(neg)) && dlg.negativeButton(neg_txt, neg);
     return dlg.show();
   },
