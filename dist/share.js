@@ -826,6 +826,7 @@ let Ent = {
       
       let dlg = Ui.dialog({
         title: "field to clear",
+        view: lay
       });
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
