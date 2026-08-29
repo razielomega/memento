@@ -358,9 +358,9 @@ let Ent = {
       function showMainDialog()
       {
         let dlg = dialog()
-          .title("title")
+          .title("confirm")
           .view(layout)
-          .positiveButton("text", () => 
+          .positiveButton("confirm", () => 
           {
             return true;
           })
