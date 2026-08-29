@@ -797,7 +797,7 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let choice_box = uie.choiceBox(0, fields);
+      let choice_box = Ui.choice(0, fields);
       
       let dlg = dialog()
        .title("choose field:")
