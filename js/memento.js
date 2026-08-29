@@ -338,12 +338,12 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let sel = 0;
       let choice_box = Ui.choice(0, fields, on_change);
       
       let posf = () => 
       {
-        sel = choice_box.selected;
+        let sel_f = fields[choice_box.selected];
+        
       }
       
       let lay = Ui.layout(choice_box);
