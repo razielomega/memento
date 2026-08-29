@@ -513,7 +513,12 @@ let  Ui = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text, font) => uie.text(text).font(font),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit: (text, font) => uie.edit(text).font(font)
+  edit: (text, font) => uie.edit(text).font(font),
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+  function_name()
+  {
+    
+  }
 };
 
 // note ────￫ Lib <#C678FF>
