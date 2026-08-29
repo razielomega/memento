@@ -333,7 +333,9 @@ let Ent = {
     {
       let choice_box = Ui.choice(0, fields);
       
-      let dlg = Ui.dialog({title: "field to clear",)
+      let dlg = Ui.dialog({
+        title: "field to clear",
+      });
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
