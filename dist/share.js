@@ -541,7 +541,7 @@ let  Ui = {
   choice(i=0, choices=[], change=null)
   {
     let output = uie.choiceBox(i, choices);
-    return (change) ? output.onChange(change) else out0ut;
+    return (change) ? output.onChange(change) else output;
   }
 };
 
