@@ -354,8 +354,6 @@ let Ent = {
         return true;
       }
       
-      let lay = Ui.layout(choice_box);
-      
       showMainDialog();
       
       function showMainDialog()
