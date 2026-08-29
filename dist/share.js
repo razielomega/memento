@@ -514,7 +514,7 @@ let  Ui = {
       neg_txt: "cancel",
       neg: Func.true
     };
-    let {d, ud} = pua(args, defaults)
+    let {d, ud} = pua(args, defaults);
     
 
     let dlg = dialog().title(title);
