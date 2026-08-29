@@ -823,6 +823,11 @@ let Ent = {
     {
       let choice_box = Ui.choice(0, fields);
       let lay = Ui.layout(choice_box);
+
+      let posf = () => 
+      {
+        let sel = 
+      }
       
       let dlg = Ui.dialog({
         title: "field to clear",
