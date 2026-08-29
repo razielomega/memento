@@ -514,7 +514,7 @@ let  Ui = {
       neg_txt: "cancel",
       neg: Func.true
     };
-    let {d: ud} = 
+    let {d, ud} = 
     
 
     let dlg = dialog().title(title);
