@@ -842,12 +842,6 @@ let Ent = {
     // 
     valIsUnique(value, field_name="name", allow_udn=false, entry=ent, library=libr)
     {
-     /* field_name = dp(field_name, "name");
-      entry = dp(entry, ent);
-      library = dp(library, libr);
-      allow_udn = dp(allow_udn, false);*/
-      
-    
       // search library for entries with matching term
       // filter out query entry by id
       // filter in only the entry where the desired field value is identical
