@@ -39,8 +39,8 @@ let  Ui = {
   text: (text, font) => uie.text(text).font(font),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit: (text, font) => uie.edit(text).font(font),
-  // *−−−⊣  function_name ⊢−−− // <#69D204>
-  function_name()
+  // *−−−⊣  choice ⊢−−− // <#69D204>
+  choice()
   {
     
   }
