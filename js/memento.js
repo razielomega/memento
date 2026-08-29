@@ -362,6 +362,7 @@ let Ent = {
           .view(layout)
           .positiveButton("confirm", () => 
           {
+            showNestedDialog();
             return true;
           })
           .negativeButton("cancel", () => { return true; })
