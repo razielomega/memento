@@ -347,7 +347,7 @@ let Ent = {
         selected_field = f.get(selected_fieldname);
         Ui.dialog({
           selected_field
-          title: "confirm",
+          title: "confirm"
           
         });
       }
