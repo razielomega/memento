@@ -353,7 +353,33 @@ let Ent = {
       
       let lay = Ui.layout(choice_box);
       
-      di
+      showMainDialog();
+      
+      function showMainDialog()
+      {
+        let dlg = dialog()
+          .title("title")
+          .view(layout)
+          .positiveButton("text", () => 
+          {
+            return true;
+          })
+          .negativeButton("cancel", () => { return true; })
+          .show();
+      }
+      
+      function showNestedDialog()
+      {
+        let nested_dialog = dialog()
+          .title("confirm")
+          .view(layout)
+          .positiveButton("confirm", () => 
+          {
+            return true;
+          })
+          .negativeButton("cancel", () => { showMainDialog() })
+          .show();
+      }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     // 
