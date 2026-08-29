@@ -507,7 +507,7 @@ let  Ui = {
     dlg = (val(txt)) && dlg.text(text);
     dlg = (val(view)) && dlg.view(view);
     dlg = (val(pos)) && dlg.positiveButton(pos_txt, pos);
-    dlg = (val(neg)) && dlg.negativeButton(neg);
+    dlg = (val(neg)) && dlg.negativeButton(neg_txt, neg);
     return dlg.show();
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
