@@ -828,10 +828,8 @@ let Ent = {
       {
         let selected_fieldname = fields[choice_box.selected];
         selected_field = f.get(selected_fieldname);
-        Ui.dialog({
-          title: "confirm"
-          
-        });
+        showNestedDialog(selected_field);
+        return true;
       }
       
       let lay = Ui.layout(choice_box);
