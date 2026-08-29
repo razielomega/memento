@@ -824,12 +824,13 @@ let Ent = {
       let selected = 0;
       let on_change = (i) => selected = i;
       let choice_box = Ui.choice(0, fields, on_change);
-      let lay = Ui.layout(choice_box);
-
+      
       let posf = () => 
       {
         let sel = 
       }
+      
+      let lay = Ui.layout(choice_box);
       
       let dlg = Ui.dialog({
         title: "field to clear",
