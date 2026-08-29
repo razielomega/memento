@@ -22,7 +22,7 @@ let  Ui = {
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(title="", pos=Func.true, neg=Func.true, ...args)
   {
-    let params = pna(args, ["txt", "view"]);
+    let defaults = pua(args, ["txt", "view"]);
     let txt = da(params, "txt", null);
     let view = da(params, "view", null);
     let pos_txt = da(params, "pos_txt", "confirm");
