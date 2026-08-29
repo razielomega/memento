@@ -339,6 +339,7 @@ let Ent = {
     clear()
     {
       let choice_box = Ui.choice(0, fields);
+      let lay = Ui.layout(choice_box);
       
       let dlg = Ui.dialog({
         title: "field to clear",
