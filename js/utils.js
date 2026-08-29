@@ -49,6 +49,16 @@ let Params = {
     return result;
   },
   // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
+  /**
+   * vars(...args)
+  {
+    // set defaults
+    let defaults = { delim: ", " };
+    let { unnamed, named } = pua(args, defaults);
+    let delim = named.delim;
+
+    if (unnamed
+   */
   // ?────￫ pua <#4695E4>
   parseUnnamedArgs(args, defaults = {})
   {
