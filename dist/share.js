@@ -845,14 +845,14 @@ let Ent = {
           .view(layout)
           .positiveButton("confirm", () => 
           {
-            showNestedDialog();
+            showNestedDialog(selected_field);
             return true;
           })
           .negativeButton("cancel", () => { return true; })
           .show();
       }
       
-      function showNestedDialog()
+      function showNestedDialog(selected_field)
       {
         let nested_dialog = dialog()
           .title("confirm")
