@@ -25,6 +25,7 @@ let  Ui = {
     let params = pna(args, ["txt", "view"]);
     let txt = da(params, "txt", null);
     let view = da(params, "view", null);
+    let 
 
     let dlg = dialog();
     
