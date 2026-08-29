@@ -378,10 +378,7 @@ let Ent = {
         let nested_dialog = dialog()
           .title("confirm clear field")
           .view(layout)
-          .positiveButton("confirm", () => 
-          {
-            return true;
-          })
+          .positiveButton("confirm", nested_pos_func)
           .negativeButton("cancel", () => { showMainDialog() })
           .show();
       }
