@@ -343,9 +343,10 @@ let Ent = {
       
       let posf = () => 
       {
-        // 
+        // get choice box selection
         let selected_fieldname = fields[choice_box.selected];
-        
+
+        // get the field corresponding to the selection
         selected_field = f.get(selected_fieldname);
         
         showNestedDialog(selected_field);
