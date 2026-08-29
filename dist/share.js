@@ -844,10 +844,7 @@ let Ent = {
         let dlg = dialog()
           .title("confirm")
           .view(layout)
-          .positiveButton("confirm", () => 
-          {
-            
-          })
+          .positiveButton("confirm", main_pos_func)
           .negativeButton("cancel", () => { return true; })
           .show();
       }
