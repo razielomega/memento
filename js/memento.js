@@ -64,7 +64,7 @@ let  Ui = {
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
-  // *−−−⊣ ᚐ᚜ Lib.get ⊢−−− // <#69D204>
+  // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   get(...args)
   {
     let params = pna(args, ["name", "id"]);
@@ -95,7 +95,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
-  // *−−−⊣ ᚐ᚜ Lib.entries ⊢−−− // <#69D204>
+  // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   entries(library=libr) 
   {
     //library = dp(library, libr);
