@@ -829,7 +829,6 @@ let Ent = {
         let selected_fieldname = fields[choice_box.selected];
         selected_field = f.get(selected_fieldname);
         Ui.dialog({
-          selected_field
           title: "confirm"
           
         });
