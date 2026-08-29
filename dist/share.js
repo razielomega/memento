@@ -821,13 +821,12 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let selected = 0;
-      let on_change = (i) => selected = i;
+      let sel = 0;
       let choice_box = Ui.choice(0, fields, on_change);
       
       let posf = () => 
       {
-        
+        sel = 
       }
       
       let lay = Ui.layout(choice_box);
