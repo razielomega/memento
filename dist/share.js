@@ -832,7 +832,7 @@ let Ent = {
         // get the field corresponding to the selection
         selected_field = f.get(selected_fieldname);
 
-        // confirmatioj
+        // confirmation
         showNestedDialog(selected_field);
         return true;
       }
