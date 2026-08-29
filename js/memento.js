@@ -25,7 +25,8 @@ let  Ui = {
     let params = pna(args, ["txt", "view"]);
     let txt = da(params, "txt", null);
     let view = da(params, "view", null);
-    let 
+    let pos_txt = da(params, "pos_txt", "confirm");
+    let neg_txt = da(params, "neg_txt", "cancel");
 
     let dlg = dialog();
     
