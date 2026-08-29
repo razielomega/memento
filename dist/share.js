@@ -505,7 +505,15 @@ let  Ui = {
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(title="", pos=Func.true, neg=Func.true, ...args)
   {
-    let defaults = pua(args, ["txt", "view"]);
+    let defaults = pua(args, {
+      title: "",
+      txt: null,
+      view: null,
+      pos_txt: "confirm",
+      pos: Func.true,
+      neg_txt: "cancel",
+      neg: Func.true
+    });
     let txt = da(params, "txt", null);
     let view = da(params, "view", null);
     let pos_txt = da(params, "pos_txt", "confirm");
