@@ -343,7 +343,7 @@ let Ent = {
       
       let posf = () => 
       {
-        sel = 
+        sel = choice_box.selected;
       }
       
       let lay = Ui.layout(choice_box);
