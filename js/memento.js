@@ -50,7 +50,8 @@ let  Ui = {
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], font)
   {
-    
+    let output = uie.text(text);
+    return (val(font)) ? output.font(font) : output;
   }
 };
 
