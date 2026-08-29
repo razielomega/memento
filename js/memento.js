@@ -339,11 +339,12 @@ let Ent = {
     clear()
     {
       let choice_box = Ui.choice(0, fields, on_change);
-      let 
+      let sel_f;
+      
       let posf = () => 
       {
-        let sel_f = fields[choice_box.selected];
-        
+        let sel_fn = fields[choice_box.selected];
+        sel_f = f.get(sel_fn)
       }
       
       let lay = Ui.layout(choice_box);
