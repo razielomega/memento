@@ -136,7 +136,7 @@ let Params = {
    * func(...args)  {
     let defaults = { variable: default_val };
     let { unnamed, named } = pua(args, defaults);
-    let delim = named.delim;
+    let variablr = named.variable;
 
     if (unnamed
    */
