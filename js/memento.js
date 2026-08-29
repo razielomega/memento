@@ -45,9 +45,9 @@ let  Ui = {
   // *−−−⊣  layout ⊢−−− // <#69D204>
   function layout(...args)
   {
-    let { n, un } = pua(args, {});
+    let { n, uns } = pua(args, {});
     
-    
+    uns.forEach
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text="", font)
