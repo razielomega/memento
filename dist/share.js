@@ -754,8 +754,8 @@ let dt = Date_Time;
 let SL = "scriptablelist";
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
-LEN_TYPES.add("scriptablelist");
-ARRAY_TYPES.add("scriptablelist");
+LEN_TYPES.add(SL);
+ARRAY_TYPES.add(SL);
 
 let libr = lib();
 let ent = entry();
