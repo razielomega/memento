@@ -255,7 +255,7 @@ let TypeMd = {
     old_fields.forEach(old_field =>
       {
         if (Object.hasOwn(cfo, old_field.name))
-          if (cfo[])
+          if (cfo[old_field.name].type = )
       });
   }
 }
