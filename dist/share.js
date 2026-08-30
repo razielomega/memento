@@ -982,6 +982,11 @@ let TypeMd = {
   check()
   {
     let old_fields = f.get("fields_types", f_control);
+
+    old_fields.forEach(old_field =>
+    {
+      
+    })
   }
 }
 
