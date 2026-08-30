@@ -252,7 +252,7 @@ let TypeMd = {
           };
         });
     
-    old_fields.forEach(old_field =>
+    old_fields.forEach(of =>
       {
         
       });
