@@ -237,10 +237,11 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    let ofs = {};
+    let old_fields_obj = {};
+    let current_fields_obj = {};
     let old_fields = f.get("fields_types", f_control);
 
-    
+    fields.forEach()
 
     old_fields.filter(old_field => !old_field.name.includes("header"))
       .forEach(old_field =>
