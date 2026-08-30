@@ -212,20 +212,11 @@ let TypeMD = {
     // get type for each array value
     let st = Type.get(main_field.find(sub => val(sub)));
     
-
-      if (st === "string") return "string array";
-      else if (st === "entry") return "linked entries";
-      else if (st === "object") return "embedded object";
-      else if (st === "jslistitem") return "list";
-      else return nb.err(`update getFtype for type ${st}`, line(), st);
-    }
-    else if (sts.length === 0)
-      return "emptyscriptablelist";
-    else if (sts.length > 1)
-      return nb.err(`Somehow you got multiple field subtypes ("${sts}" length "${sts.length}"`, line());
-    else
-      return nb.err(`Length error for subtypes ("${sts}" length "${sts.length}"`, line());
-  }
+    if (st === "string") return "string array";
+    else if (st === "entry") return "linked entries";
+    else if (st === "object") return "embedded object";
+    else if (st === "jslistitem") return "list";
+    else return nb.err(`update getFtype for type ${st}`, line(), st);
 };
 
 // note ────￫ Ent <#C678FF>
