@@ -323,7 +323,7 @@ let Ent = {
       function showNestedDialog(selected_field)
       {
         // get field type
-        let type = TypeMd.
+        let type = TypeMd.value(selected_field)
         
         let nested_dialog = dialog()
           .title("confirm clear field")
