@@ -484,11 +484,12 @@ const end = new Date('2026-08-30T11:30:00');
 const diffInMs = end - start; // 9000000 ms
 
 const diffInMins = diffInMs / (1000 * 60);         // 150 minutes
-const diffInHours = diffInMs / (1000 * 60 * 60);    // 2.5 hours
+const diffInHours =     // 2.5 hours
 
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
-  toHrs: (time) => 
+  // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
+  toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
   now: () => new Date(),
