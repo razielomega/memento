@@ -985,7 +985,10 @@ let TypeMd = {
     let current_fields_obj = {};
     let old_fields = f.get("fields_types", f_control);
 
-    fields.forEach()
+    fields.forEach(fld => 
+      {
+        
+      })
 
     old_fields.filter(old_field => !old_field.name.includes("header"))
       .forEach(old_field =>
