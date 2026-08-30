@@ -200,18 +200,10 @@ let TypeMd = {
     let fld = f.get(field_name, e);
 
     if (Type.get(fld) === "scriptablelist")
-    {
-      // get type of first item in the list that is valif
-      let st = Type.get(fld.find(sub => val(sub)));
-    
-      if (st === "string") return "string array";
-      else if (st === "entry") return "linked entries";
-      else if (st === "object") return "embedded object";
-      else if (st === "jslistitem") return "list";
-      else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
-    }
+
     else return Type.get(fld);
   }
+  he
 }
 
 // note ────￫ Ent <#C678FF>
