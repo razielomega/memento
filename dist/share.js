@@ -981,8 +981,7 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    
-      
+    // get fields
   }
 }
 
