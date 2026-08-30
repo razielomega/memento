@@ -269,7 +269,7 @@ let TypeMd = {
           {
             old_field.sub = cfo[n].sub;
             updates.push(old_field);
-            print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
+            print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
           }
         }
       });
