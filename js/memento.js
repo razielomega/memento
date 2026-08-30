@@ -329,7 +329,7 @@ let Ent = {
         let type = Type.get(selected_field);
         let new_val;
         
-        if (UDN_TYPES.has(type)) new_val = UD;
+        if (UDN_TYPES.has(type)) new_val = null;
         else if (type === scriptablelist)
         
         let nested_dialog = dialog()
