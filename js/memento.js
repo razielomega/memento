@@ -223,9 +223,7 @@ let Ent = {
   field: {
     // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent)
-    {
-    //  entry = dp(entry, ent);
-      
+    {      
       try
       {
         let fld = entry.field(field_name);
@@ -244,8 +242,6 @@ let Ent = {
     // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ")
     {
-     // delim = dp(delim, " | ");
-
       let full = [];
 
       if (val(fld))
