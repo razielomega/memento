@@ -256,7 +256,7 @@ let TypeMd = {
       {
         let n = old_field.name
         if (Object.hasOwn(cfo, n))
-          if (cfo[n].type = )
+          if (cfo[n].type === )
       });
   }
 }
