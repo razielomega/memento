@@ -696,9 +696,7 @@ let TypeMD = {
         types.push(this.sub(v));
     });*/
 
-    Lib.entries(library).find(entry =>
-      f.get(field_name, entry)
-    })
+    Lib.entries(library).find(entry => val(f.get(field_name, entry)));
     
     let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
     let ut_len = unique_types.length;
