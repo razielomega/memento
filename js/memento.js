@@ -200,7 +200,7 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library=libr)
   {
-    Lib.entries(library).find(entry => val(f.get(field_name, entry)));
+    let e = Lib.entries(library).find(entry => val(f.get(field_name, entry)));
     
   },
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
