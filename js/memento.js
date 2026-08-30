@@ -134,9 +134,7 @@ let Lib = {
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr)
-  {
-    //library = dp(library, libr);
-    
+  {    
     try
     {
       return library.fields();
