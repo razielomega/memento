@@ -200,8 +200,6 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library=libr)
   {
-    //library = dp(library, libr);
-  
     let types = [];
   
     /* loop thru entries
