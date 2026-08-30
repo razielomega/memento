@@ -205,7 +205,7 @@ let TypeMD = {
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
 
-    if (Type.get(fld) === "scriptablelist") return this.sub()
+    if (Type.get(fld) === "scriptablelist") return this.sub(fld)
   },
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
