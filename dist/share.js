@@ -630,10 +630,7 @@ let Lib = {
   {
     try
     {
-      let q = library.find(query).filter(Boolean);
-      if (exclude_id)
-        return q.filter(match => match.id !== exclude_id);
-      else return q;
+      return library.findById()
     }
     catch(error)
     {
