@@ -146,7 +146,7 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  find(query, ...args) 
+  findId(id, library=libr) 
   {
     let params = pna(args, ["exclude_id", "library"]);
     let exclude_id = da(params, "exclude_id", null);
