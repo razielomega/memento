@@ -214,7 +214,6 @@ let TypeMD = {
       else if (st === "object") return "embedded object";
       else if (st === "jslistitem") return "list";
       else return nb.err(`update getFtype for type ${st}`, line(), st);
-};
     }
   }
 }
