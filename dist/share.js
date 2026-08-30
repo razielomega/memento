@@ -782,15 +782,7 @@ let Ent = {
       
       let main_pos_func = () => 
       {
-        // get choice box selection
-        let selected_fieldname = fields[choice_box.selected];
 
-        // get the field corresponding to the selection
-        selected_field = f.get(selected_fieldname);
-
-        // confirmation
-        showNestedDialog(selected_field);
-        return true;
       }
 
       let nested_pos_func = (selected_field) =>
@@ -805,7 +797,18 @@ let Ent = {
         let dlg = dialog()
           .title("confirm")
           .view(layout)
-          .positiveButton("confirm", main_pos_func)
+          .positiveButton("confirm", () =>
+            {
+              // get choice box selection
+              let selected_fieldname = fields[choice_box.selected];
+      
+              // get the field corresponding to the selection
+              selected_field = f.get(selected_fieldname);
+      
+              // confirmation
+              showNestedDialog(selected_field);
+              return true;
+            })
           .negativeButton("cancel", () => 
             { return true; })
           .show();
