@@ -146,11 +146,11 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  findId(id, library=libr) 
+  findEntById(id, library=libr) 
   {
     try
     {
-      return library.findById()
+      return library.findById(id);
     }
     catch(error)
     {
