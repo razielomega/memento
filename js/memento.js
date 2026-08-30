@@ -237,7 +237,6 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    // get fields
     let old_fields = f.get("fields_types", f_control);
   }
 }
