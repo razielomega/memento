@@ -1075,7 +1075,7 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let choice_box = Ui.choice(0, fields, );
+      let choice_box = Ui.choice(0, field_names, );
       let selected_field;
       
       showMainDialog();
@@ -1088,7 +1088,7 @@ let Ent = {
           .positiveButton("confirm", () =>
             {
               // get choice box selection
-              let selected_fieldname = fields[choice_box.selected];
+              let selected_fieldname = field_names[choice_box.selected];
       
               // get the field corresponding to the selection
               selected_field = f.get(selected_fieldname);
