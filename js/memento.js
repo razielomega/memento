@@ -242,9 +242,9 @@ let TypeMd = {
 
     old_fields.filter(old_field => !old_field.name.includes("header"))
       .forEach(old_field =>
-    {
+      {
       
-    })
+      })
   }
 }
 
