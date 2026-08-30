@@ -725,7 +725,7 @@ let Ent = {
         return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
       }
     },
-    // *−−−⊣ ᚑ᚜ Ent.field.join ⊢−−− // <#69D204>
+    // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ")
     {
       let full = [];
