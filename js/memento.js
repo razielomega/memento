@@ -329,7 +329,7 @@ let Ent = {
         let type = TypeMd.value(selected_field);
         let new_val;
 
-        if (UDN_TYPES.has(type))
+        if (UDN_TYPES.has(type)) 
         
         let nested_dialog = dialog()
           .title("confirm clear field")
