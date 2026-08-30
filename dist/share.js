@@ -698,6 +698,7 @@ let TypeMD = {
       else if (st === "jslistitem") return "list";
       else return nb.err(`update getFtype for type ${st}`, line(), st);
     }
+    else return Type.get(fld);
   }
 }
 
