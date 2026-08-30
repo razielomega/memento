@@ -213,10 +213,6 @@ let TypeMD = {
     let st = Type.get(main_field.find(sub => val(sub)));
     
 
-    if (sts.length === 1)
-    {
-      let st = sts[0];
-      
       if (st === "string") return "string array";
       else if (st === "entry") return "linked entries";
       else if (st === "object") return "embedded object";
