@@ -806,7 +806,7 @@ let Ent = {
       
       function showNestedDialog(selected_field)
       {
-        // get field type
+        // get selected field type
         let type = TypeMd.value(selected_field)
         
         let nested_dialog = dialog()
