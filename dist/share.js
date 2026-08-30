@@ -732,7 +732,7 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    let 
+    let edit_time = f.get("edit_time", f_control)
     if ()
   }
 }
