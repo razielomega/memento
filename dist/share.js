@@ -695,6 +695,8 @@ let TypeMD = {
       if (t === "scriptablelist" && val(v))
         types.push(this.sub(v));
     });*/
+
+    
     
     let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
     let ut_len = unique_types.length;
