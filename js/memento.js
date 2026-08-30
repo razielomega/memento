@@ -296,7 +296,7 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let choice_box = Ui.choice(0, fields, on_change);
+      let choice_box = Ui.choice(0, fields, );
       let selected_field;
       
       showMainDialog();
