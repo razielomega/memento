@@ -211,14 +211,7 @@ let TypeMD = {
   sub(main_field)
   {
     // find the first valid item and get its type
-    let st = Type.get(main_field.find(sub => val(sub)));
-    
-    if (st === "string") return "string array";
-    else if (st === "entry") return "linked entries";
-    else if (st === "object") return "embedded object";
-    else if (st === "jslistitem") return "list";
-    else return nb.err(`update getFtype for type ${st}`, line(), st);
-};
+  
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
