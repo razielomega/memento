@@ -246,7 +246,7 @@ let TypeMd = {
     fields.forEach(fld => 
       {
         let f_type = Type.get(f.get(fld, f_control));
-        let sub_type = (has_sub) ? Type.get(fld.find(sub => val(sub))) : null;
+        let sub_type = Type.sub(fld)
 
         current_fields_obj[fld] = {
           type: f_type,
