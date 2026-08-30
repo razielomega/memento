@@ -694,7 +694,8 @@ let TypeMD = {
   sub(main_field)
   {
     // find the first valid item and get its type
-  
+  }
+}
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
