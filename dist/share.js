@@ -817,7 +817,6 @@ let Ent = {
       }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
-    // 
     valIsUnique(value, field_name="name", allow_udn=false, entry=ent, library=libr)
     {
       // search library for entries with matching term
