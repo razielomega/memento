@@ -201,23 +201,7 @@ let TypeMD = {
   field(field_name, library=libr)
   {
     Lib.entries(library).find(entry => val(f.get(field_name, entry)));
-
     
-    
-    let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
-    let ut_len = unique_types.length;
-    
-    if (ut_len === 1)
-      return unique_types[0];
-    else if (ut_len > 1)
-      if (unique_types.includes("scriptablelist"))
-        return unique_types.filter(ut => ut !== "scriptablelist")[0];
-      else
-        return nb.err(`uhoh TypeMD.field has multiple types ${json(unique_types)}`, line(), types.join());
-    else if (ut_len === 0)
-      return undefined;
-    else
-      return nb.err(`uhoh TypeMD.field length of "${unique_types}" (${unique_types.length})`, line());
   },
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
