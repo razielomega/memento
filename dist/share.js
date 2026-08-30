@@ -799,7 +799,8 @@ let Ent = {
           .title("confirm")
           .view(layout)
           .positiveButton("confirm", main_pos_func)
-          .negativeButton("cancel", () => { return true; })
+          .negativeButton("cancel", () => 
+            { return true; })
           .show();
       }
       
@@ -812,7 +813,8 @@ let Ent = {
           .title("confirm clear field")
           .view(layout)
           .positiveButton("confirm", nested_pos_func)
-          .negativeButton("cancel", () => { showMainDialog() })
+          .negativeButton("cancel", () => 
+            { showMainDialog() })
           .show();
       }
     },
