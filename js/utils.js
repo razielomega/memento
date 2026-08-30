@@ -404,7 +404,7 @@ let Time = {
   // *−−−⊣  Time.now ⊢−−− // <#69D204>
   now(format=24)
   {
-    const time24 = new Date().toLocaleTimeString('en-US', { hour12: false });
+     = new Date().toLocaleTimeString('en-US', { hour12: false });
 
   }
 }
