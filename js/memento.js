@@ -247,7 +247,7 @@ let TypeMd = {
       {
         let f_type = Type.get(f.get(fld, f_control));
         let has_sub = (ARRAY_TYPES.has(f_type));
-        let sub_type = (has_sub) ? TypeMd
+        let sub_type = (has_sub) ? Type.get(fld.find(sub => val(sub)));
 
         current_fields_obj[fld] = {
           type: f_type,
