@@ -698,7 +698,7 @@ let TypeMD = {
 
     Lib.entries(library).find(entry =>
     {
-      
+      f.get(field_name, entry)
     })
     
     let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
