@@ -1013,6 +1013,7 @@ function readFile(file_name)
   }
 }
 
+// note ────￫ run <#C678FF>
 let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
   checkType()
