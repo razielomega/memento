@@ -997,6 +997,7 @@ let TypeMd = {
             sub: Type.sub(fld)
           };
         });
+    
     old_fields.forEach(old_field =>
       {
         let of_type = 
