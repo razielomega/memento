@@ -1018,11 +1018,11 @@ let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
   checkType()
   {
-  let edit_time = f.get("edit_time", f_control);
-  let compare = dt.compare(edit_time);
-      
-  if (dt.toHrs(compare) > 1)
-    }
+    let edit_time = f.get("edit_time", f_control);
+    let compare = dt.compare(edit_time);
+        
+    if (dt.toHrs(compare) > 1)
+  }
 }
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
