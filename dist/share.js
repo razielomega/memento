@@ -1000,7 +1000,7 @@ let TypeMd = {
     
     old_fields.forEach(old_field =>
       {
-        
+        if (Object.)
       });
   }
 }
