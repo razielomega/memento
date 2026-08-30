@@ -405,7 +405,6 @@ let Time = {
   now(format=24)
   {
     let hour12 = (format === 12) ? true : false;
-     = new Date().toLocaleTimeString('en-US', { hour12: false });
-
+    return new Date().toLocaleTimeString('en-US', { hour12: hour12 });
   }
 }

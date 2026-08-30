@@ -485,8 +485,7 @@ let Time = {
   now(format=24)
   {
     let hour12 = (format === 12) ? true : false;
-     = new Date().toLocaleTimeString('en-US', { hour12: false });
-
+    return new Date().toLocaleTimeString('en-US', { hour12: hour12 });
   }
 }
 /* global ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
