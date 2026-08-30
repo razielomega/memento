@@ -683,19 +683,6 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library=libr)
   {
-    let types = [];
-  
-    /* loop thru entries
-    ents.forEach(e => 
-    {
-      let v = e.field(field_name);
-      let t = Type.get(v);
-
-      // handle arrays 
-      if (t === "scriptablelist" && val(v))
-        types.push(this.sub(v));
-    });*/
-
     Lib.entries(library).find(entry => val(f.get(field_name, entry)));
 
     
