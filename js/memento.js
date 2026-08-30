@@ -205,12 +205,17 @@ let TypeMD = {
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
 
-    if (Type.get(fld) === "scriptablelist") return this.sub(fld)
-  },
-  // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
-  sub(main_field)
-  {
-    // find the first valid item and get its type
+    if (Type.get(fld) === "scriptablelist")
+    {
+        let st = Type.get(main_field.find(sub => val(sub)));
+    
+      if (st === "string") return "string array";
+      else if (st === "entry") return "linked entries";
+      else if (st === "object") return "embedded object";
+      else if (st === "jslistitem") return "list";
+      else return nb.err(`update getFtype for type ${st}`, line(), st);
+};
+    }
   }
 }
 
