@@ -994,7 +994,7 @@ let TypeMd = {
 
         
       });
-    old_fields.filter(old_field => !old_field.name.includes("header") && )
+    old_fields.filter(old_field => !old_field.name.includes("header") && !old_field.name.includes("control"))
       .forEach(old_field =>
       {
         
