@@ -687,6 +687,7 @@ let TypeMd = {
     else return Type.get(fld);
   }
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
+  // helper function for this.value and this.field
   sub(main_field)
   {
     // get type of first item in the list that is valif
