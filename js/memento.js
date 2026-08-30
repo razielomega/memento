@@ -7,6 +7,10 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+let SL = "scriptablelist";
+let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
+let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
+
 let libr = lib();
 let ent = entry();
 let uie = ui();
