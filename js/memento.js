@@ -104,9 +104,7 @@ let Lib = {
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   entries(library=libr) 
-  {
-    //library = dp(library, libr);
-    
+  {    
     try
     {
       return library.entries();
@@ -119,8 +117,6 @@ let Lib = {
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   lastEntry(library=libr) 
   {
-   // library = dp(library, libr);
-    
     try
     {
       return library.lastEntry();
