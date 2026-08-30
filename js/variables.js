@@ -3,8 +3,6 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-log("version 1.154");
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0;
