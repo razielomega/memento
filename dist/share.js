@@ -993,7 +993,7 @@ let TypeMd = {
           let fld = f.get(fn, f_control);
           
           val(fld) && current_fields_obj[fld] = {
-            type: Type.get(f.get(fld, f_control)),
+            type: Type.get(fld),
             sub: Type.sub(fld)
           };
         });
