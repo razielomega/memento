@@ -249,7 +249,7 @@ let TypeMd = {
           val(fld) && current_fields_obj[fld] = {
             type: Type.get(f.get(fld, f_control)),
             sub: Type.sub(fld)
-          }
+          };
         });
     old_fields.forEach(old_field =>
       {
