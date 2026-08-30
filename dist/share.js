@@ -478,13 +478,6 @@ let Obj = {
     }
   }
 };
-const start = new Date('2026-08-30T09:00:00');
-const end = new Date('2026-08-30T11:30:00');
-
-const diffInMs = end - start; // 9000000 ms
-
-const diffInMins = diffInMs / (1000 * 60);         // 150 minutes
-const diffInHours =     // 2.5 hours
 
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
