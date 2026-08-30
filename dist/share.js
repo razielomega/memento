@@ -943,7 +943,7 @@ let Lib = {
 
 let ents = Lib.entries();
 let last = Lib.lastEntry();
-let fields = Lib.fields();
+let field_names = Lib.fields();
 let f_control = Lib.findEntById("TWRTbHZPSzs8Km91Y3JzViV3ISg", Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"}))
 
 // note ────￫ TypeMd <#C678FF>
