@@ -1014,6 +1014,7 @@ function readFile(file_name)
 }
 
 let run = {
+  // *−−−⊣  run.checkType ⊢−−− // <#69D204>
   checkType()
   {
   let edit_time = f.get("edit_time", f_control);
