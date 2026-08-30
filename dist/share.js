@@ -677,7 +677,7 @@ let Lib = {
 let ents = Lib.entries();
 let last = Lib.lastEntry();
 let fields = Lib.fields();
-let f_control = 
+let f_control = Lib.findEntById()
 
 // note ────￫ TypeMd <#C678FF>
 let TypeMd = {
