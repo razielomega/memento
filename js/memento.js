@@ -326,7 +326,7 @@ let Ent = {
       function showNestedDialog(selected_field)
       {
         // get selected field type
-        let type = TypeMd.value(selected_field);
+        let type = Type.get(selected_field);
         let new_val;
         
         if (UDN_TYPES.has(type)) new_val = UD;
