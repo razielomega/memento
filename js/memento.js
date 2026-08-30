@@ -200,7 +200,6 @@ let TypeMd = {
     let fld = f.get(field_name, e);
 
     if (Type.get(fld) === "scriptablelist")
-
     else return Type.get(fld);
   }
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
