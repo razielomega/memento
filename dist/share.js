@@ -625,7 +625,7 @@ let Lib = {
       return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
     }
   },
-  // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  // *−−−⊣ Lib.findEntById ⊢−−− // <#69D204>
   findEntById(id, library=libr) 
   {
     try
