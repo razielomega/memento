@@ -409,10 +409,7 @@ let Date_Time = {
   // ?────￫ now <#4695E4>
   now: () => new Date(),
   // *−−−⊣  compare ⊢−−− // <#69D204>
-  compare(start, end=now())
-  {
-    let diff = Math.abs(start - end);
-  }
+  compare: (start, end=now())Math.abs(start - end)
 };
 let now = Date_Time.now;
 let dt = Date_Time;
