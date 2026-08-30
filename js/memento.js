@@ -237,7 +237,7 @@ let TypeMd = {
   check()
   {
     let old_fields_obj = {};
-    let current_fields_obj = {};
+    let cfo = {};
     let old_fields = f.get("fields_types", f_control);
 
     // parse current existing fields
@@ -246,7 +246,7 @@ let TypeMd = {
         {
           let fld = f.get(fn, f_control);
           
-          val(fld) && current_fields_obj[fld] = {
+          val(fld) && cfo[fld] = {
             type: Type.get(fld),
             sub: Type.sub(fld)
           };
@@ -254,7 +254,7 @@ let TypeMd = {
     
     old_fields.forEach(old_field =>
       {
-        if (Object.hasOwn(current_fields_obj, old_field.name))
+        if (Object.hasOwn(cfo, old_field.name))
           if ()
       });
   }
