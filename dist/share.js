@@ -479,8 +479,16 @@ let Obj = {
   }
 };
 
+// note ────￫ Time <#C678FF>
 let Time = {
-  
+  // *−−−⊣  Time.now ⊢−−− // <#69D204>
+  now()
+  {
+    const time24 = new Date().toLocaleTimeString('en-US', { hour12: false });
+console.log(time24); 
+// Output example: "09:14:00"
+
+  }
 }
 /* global ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
