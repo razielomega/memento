@@ -671,7 +671,7 @@ let TypeMd = {
   {
     let type = val(input) && Type.get(input);
 
-    if (type === "scriptablelist") return this.sub(input);
+    if (type === SL) return this.sub(input);
     else return type;
   },
   // *−−−⊣ TypeMd.field ⊢−−− // <#69D204>
@@ -682,7 +682,7 @@ let TypeMd = {
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
 
-    if (Type.get(fld) === "scriptablelist")
+    if (Type.get(fld) === SL)
       return this.sub(fld)
     else return Type.get(fld);
   }
@@ -712,7 +712,7 @@ let Ent = {
       {
         let fld = entry.field(field_name);
     
-        if (Type.get(fld) === "scriptablelist")
+        if (Type.get(fld) === SL)
           if (Type.get(fld[0]) === "entry")
             return fld;
           else return Array.from(fld);
