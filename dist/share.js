@@ -990,10 +990,6 @@ let TypeMd = {
 
     // parse current existing fields
     fields.forEach(fld => 
-      {
-        let f_type = ;
-        let sub_type = ;
-
         current_fields_obj[fld] = {
           type: Type.get(f.get(fld, f_control)),
           sub: Type.sub(fld)
