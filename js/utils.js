@@ -172,7 +172,7 @@ let Type = {
       .split("]")[0]
       .toLowerCase();
   },
-  hea
+  
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
