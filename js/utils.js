@@ -175,7 +175,7 @@ let Type = {
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub(input)
   {
-    Type.get(main_field.find(sub => val(sub)));
+    return this.get(input.find(sub => val(sub)));
   }
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
