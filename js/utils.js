@@ -402,5 +402,7 @@ let Obj = {
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
+  // ?────￫ now <#4695E4>
   now: () => new Date()
 };
+let now = Date_Time.now;
