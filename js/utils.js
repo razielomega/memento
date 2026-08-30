@@ -401,6 +401,7 @@ let Obj = {
 
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
+  toHrs: (time) => 
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
   now: () => new Date(),
