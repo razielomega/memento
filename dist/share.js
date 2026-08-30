@@ -1003,6 +1003,7 @@ let TypeMd = {
         let n = old_field.name;
         
         if (Object.hasOwn(cfo, n))
+        {
           if (old_field.type !== cfo[n].type)
           {
             old_field.type = cfo[n].type;
@@ -1010,6 +1011,8 @@ let TypeMd = {
             updates.push(old_field);
             print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
           }
+          else if (old_field.sub !== cfo[n].sub)
+        }
       });
   }
 }
