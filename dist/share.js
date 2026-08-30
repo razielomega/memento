@@ -692,7 +692,7 @@ let TypeMD = {
     let sub_types = [];
     
     // get type for each array value
-    main_field.forEach(sub => 
+    main_field.find(sub => 
       sub_types.push(Type.get(sub)));
     
     // get only unique values
