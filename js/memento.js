@@ -217,7 +217,7 @@ let TypeMd = {
   
     if (st === "string") return "string_array";
     else if (st === "entry") return "linked_entries";
-    else if (st === "object") return "embedded object";
+    else if (st === "object") return "embedded_object";
     else if (st === "jslistitem") return "list";
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
   }
