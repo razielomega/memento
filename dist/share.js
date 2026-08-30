@@ -1022,6 +1022,7 @@ let run = {
     let compare = dt.compare(edit_time);
         
     if (dt.toHrs(compare) > 1)
+      TypeMd.check
   }
 }
 /* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/

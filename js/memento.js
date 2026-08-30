@@ -527,5 +527,6 @@ let run = {
     let compare = dt.compare(edit_time);
         
     if (dt.toHrs(compare) > 1)
+      TypeMd.check
   }
 }
