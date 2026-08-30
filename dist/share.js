@@ -690,7 +690,7 @@ let TypeMD = {
 
     if (Type.get(fld) === "scriptablelist")
     {
-      let st = Type.get(main_field.find(sub => val(sub)));
+      let st = Type.get(fld.find(sub => val(sub)));
     
       if (st === "string") return "string array";
       else if (st === "entry") return "linked entries";
