@@ -254,7 +254,7 @@ let TypeMd = {
     
     old_fields.forEach(old_field =>
       {
-        if (Object.)
+        if (Object.hasOwn(current_fields_obj, old_field.name))
       });
   }
 }
