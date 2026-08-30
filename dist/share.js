@@ -991,12 +991,12 @@ let TypeMd = {
     // parse current existing fields
     fields.forEach(fld => 
       {
-        let f_type = Type.get(f.get(fld, f_control));
-        let sub_type = Type.sub(fld);
+        let f_type = ;
+        let sub_type = ;
 
         current_fields_obj[fld] = {
-          type: f_type,
-          sub: sub_type
+          type: Type.get(f.get(fld, f_control)),
+          sub: Type.sub(fld)
         }
       });
     old_fields.filter(old_field => !old_field.name.includes("header") && !old_field.name.includes("control"))
