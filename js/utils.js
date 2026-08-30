@@ -398,3 +398,7 @@ let Obj = {
     }
   }
 };
+
+let Time = {
+  
+}
