@@ -501,7 +501,11 @@ let Type = {
       .split("]")[0]
       .toLowerCase();
   },
-  
+  // *−−−⊣  Type.sub ⊢−−− // <#69D204>
+  sub(input)
+  {
+    Type.get(main_field.find(sub => val(sub)));
+  }
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
