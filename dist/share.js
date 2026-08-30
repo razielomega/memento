@@ -697,7 +697,7 @@ let TypeMd = {
     let st = Type.get(main_field.find(sub => val(sub)));
   
     if (st === "string") return "string_array";
-    else if (st === "entry") return "linked entries";
+    else if (st === "entry") return "linked_entries";
     else if (st === "object") return "embedded object";
     else if (st === "jslistitem") return "list";
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
@@ -737,7 +737,7 @@ let Ent = {
   
         if (type === "string")
           full = [fld];
-        else if (type === "linked entries")
+        else if (type === "linked_entries")
           fld.forEach(fd => full.push(fd.name))
         else if (Type.isArray(type))
           fld.forEach(fd => full.push(fd));
