@@ -808,9 +808,10 @@ let Ent = {
       {
         // get selected field type
         let type = TypeMd.value(selected_field);
-        let new_val;
-
-        if (UDN_TYPES.has(type)) 
+    
+        let new_val (UDN_TYPES.has(type))
+          ? UD
+          : 
         
         let nested_dialog = dialog()
           .title("confirm clear field")
