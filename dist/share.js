@@ -9,7 +9,6 @@ let UD = void 0;
 let UDN_TYPES = new Set(["undefined", "null"]);
 
 let ARRAY_TYPES = new Set(["array", "string array", "scriptablelist"]);
-let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
