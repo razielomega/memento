@@ -982,7 +982,7 @@ let TypeMd = {
   check()
   {
     // get fields
-    let old_fields = f.get("fields_types", )
+    let old_fields = f.get("fields_types", f_control);
   }
 }
 
