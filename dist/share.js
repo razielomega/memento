@@ -1021,7 +1021,7 @@ let TypeMd = {
         }
         else
         {
-          delete old_field[n]
+          delete old_field[n];
         }
       });
   }
