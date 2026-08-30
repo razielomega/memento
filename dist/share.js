@@ -686,9 +686,9 @@ let TypeMD = {
     // get first entry with a valid value for the input field
     let e = Lib.entries(library).find(entry => 
       val(f.get(field_name, entry)));
-    let t = f.get(field_name, e);
+    let t = ;
 
-    if (t === "scriptablelist")
+    if (f.get(field_name, e) === "scriptablelist")
   },
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
