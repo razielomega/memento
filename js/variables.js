@@ -5,6 +5,8 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+let SL = "scriptablelist";
+
 let UD = void 0;
 let UDN_TYPES = new Set(["undefined", "null"]);
 
