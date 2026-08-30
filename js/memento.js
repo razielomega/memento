@@ -517,16 +517,3 @@ function readFile(file_name)
     return nb.err(`error: failed to read file ${f}`, line(), "", error);
   }
 }
-
-// note ────￫ run <#C678FF>
-let run = {
-  // *−−−⊣  run.checkType ⊢−−− // <#69D204>
-  checks()
-  {
-    let edit_time = f.get("edit_time", f_control);
-    let compare = dt.compare(edit_time);
-        
-    if (dt.toHrs(compare) > 1)
-      TypeMd.check
-  }
-}
