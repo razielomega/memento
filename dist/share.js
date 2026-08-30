@@ -488,6 +488,8 @@ const diffInHours =     // 2.5 hours
 
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
+  // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
+  toMins: (time) => time / (1000 * 60),
   // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
