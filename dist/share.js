@@ -672,7 +672,7 @@ let fields = Lib.fields();
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
-  // *−−−⊣ ᚐ᚜ TypeMD.value ⊢−−− // <#69D204>
+  // *−−−⊣ TypeMD.value ⊢−−− // <#69D204>
   value(input)
   {
     let type = val(input) && Type.get(input);
@@ -680,7 +680,7 @@ let TypeMD = {
     if (type === "scriptablelist") return this.sub(input);
     else return type;
   },
-  // *−−−⊣ ᚐ᚜ TypeMD.field ⊢−−− // <#69D204>
+  // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library=libr)
   {
     // get first entry with a valid value for the input field
@@ -705,9 +705,9 @@ let TypeMD = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
-  // *−−−⊣ ᚐ᚜ Ent.field ⊢−−− // <#69D204>
+  // *−−−⊣ Ent.field ⊢−−− // <#69D204>
   field: {
-    // *−−−⊣ ᚑ᚜ Ent.field.get ⊢−−− // <#69D204>
+    // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent)
     {      
       try
