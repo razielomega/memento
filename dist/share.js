@@ -735,7 +735,8 @@ let TypeMd = {
     let edit_time = f.get("edit_time", f_control);
     let compare = dt.compare(edit_time);
     
-    if (dt.toHrs())
+    if (dt.toHrs(compare) > 1)
+      
   }
 }
 
