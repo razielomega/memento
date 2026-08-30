@@ -695,8 +695,6 @@ let TypeMD = {
     // get type for each array value
     let st = Type.get(main_field.find(sub => val(sub)));
     
-    // get only unique values
-    let sts = [...new Set(sub_types.filter(st => val(st)))];
 
     if (sts.length === 1)
     {
