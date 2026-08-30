@@ -243,7 +243,7 @@ let TypeMd = {
     let old_fields = f.get("fields_types", f_control);
 
     // parse current existing fields
-    fields.filter(fld => !fld.includes("header") && !fld.includes("control"))
+    .filter(fld => !fld.includes("header") && !fld.includes("control"))
       .forEach(fld => 
         current_fields_obj[fld] = {
           type: Type.get(f.get(fld, f_control)),
@@ -329,7 +329,7 @@ let Ent = {
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear()
     {
-      let choice_box = Ui.choice(0, fields, );
+      let choice_box = Ui.choice(0, , );
       let selected_field;
       
       showMainDialog();
@@ -342,7 +342,7 @@ let Ent = {
           .positiveButton("confirm", () =>
             {
               // get choice box selection
-              let selected_fieldname = fields[choice_box.selected];
+              let selected_fieldname = [choice_box.selected];
       
               // get the field corresponding to the selection
               selected_field = f.get(selected_fieldname);
