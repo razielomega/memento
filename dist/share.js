@@ -684,7 +684,7 @@ let TypeMd = {
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
 
-    if (ARRAY_TYPES.has(Typr.get(fld)))
+    if (ARRAY_TYPES.has(Type.get(fld)))
       return this.sub(fld)
     else return Type.get(fld);
   },
