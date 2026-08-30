@@ -405,7 +405,7 @@ let Date_Time = {
   // ?────￫ now <#4695E4>
   now: () => new Date(),
   // *−−−⊣  compare ⊢−−− // <#69D204>
-  compare(start, end=now)
+  compare(start, end=now())
   {
     
   }
