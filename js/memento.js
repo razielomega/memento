@@ -207,6 +207,7 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
   {
+    // find the first valid item and get its type
     let st = Type.get(main_field.find(sub => val(sub)));
     
     if (st === "string") return "string array";
