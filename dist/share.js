@@ -689,16 +689,14 @@ let TypeMd = {
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
   sub(main_field)
   {
-        {
-      // get type of first item in the list that is valif
-      let st = Type.get(main_field.find(sub => val(sub)));
-    
-      if (st === "string") return "string array";
-      else if (st === "entry") return "linked entries";
-      else if (st === "object") return "embedded object";
-      else if (st === "jslistitem") return "list";
-      else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
-    }
+    // get type of first item in the list that is valif
+    let st = Type.get(main_field.find(sub => val(sub)));
+  
+    if (st === "string") return "string array";
+    else if (st === "entry") return "linked entries";
+    else if (st === "object") return "embedded object";
+    else if (st === "jslistitem") return "list";
+    else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
   }
 }
 
