@@ -402,9 +402,5 @@ let Obj = {
 // note ────￫ Time <#C678FF>
 let Time = {
   // *−−−⊣  Time.now ⊢−−− // <#69D204>
-  now(is12)
-  {
-    let hour12 = (format === 12) ? true : false;
-    return new Date().toLocaleTimeString('en-US', { hour12: hour12 });
-  }
-}
+  now(is12=false) => new Date().toLocaleTimeString('en-US', { hour12: is12 });
+};
