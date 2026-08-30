@@ -981,7 +981,7 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    let 
+    let ofs = {};
     let old_fields = f.get("fields_types", f_control);
 
     old_fields.forEach(old_field =>
