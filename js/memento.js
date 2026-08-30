@@ -236,9 +236,9 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check()
   {
-    let old_fields_obj = {};
     let cfo = {};
     let old_fields = f.get("fields_types", f_control);
+    let updates = [];
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control"))
@@ -259,7 +259,6 @@ let TypeMd = {
         if (Object.hasOwn(cfo, n))
           if (old_field.type !== cfo[n].type)
           {
-            let eo = f.get()
             print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
           }
       });
