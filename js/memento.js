@@ -220,6 +220,11 @@ let TypeMd = {
     else if (st === "object") return "embedded_object";
     else if (st === "jslistitem") return "list";
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
+  },
+  // *−−−⊣  check ⊢−−− // <#69D204>
+  check()
+  {
+    
   }
 }
 
