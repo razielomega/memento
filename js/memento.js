@@ -204,7 +204,7 @@ let TypeMD = {
   
     let types = [];
   
-    // loop thru entries
+    /* loop thru entries
     ents.forEach(e => 
     {
       let v = e.field(field_name);
@@ -213,7 +213,7 @@ let TypeMD = {
       // handle arrays 
       if (t === "scriptablelist" && val(v))
         types.push(this.sub(v));
-    });
+    });*/
     
     let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
     let ut_len = unique_types.length;
