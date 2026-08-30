@@ -336,7 +336,7 @@ let Ent = {
         let type = TypeMd.value(selected_field);
         let new_val;
 
-        if (type === )
+        if ()
         
         let nested_dialog = dialog()
           .title("confirm clear field")
