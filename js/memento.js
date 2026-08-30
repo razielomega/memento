@@ -9,7 +9,8 @@
 
 let SL = "scriptablelist";
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
-let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
+
+LEN_TYPES.add("scriptablelist");
 
 let libr = lib();
 let ent = entry();
