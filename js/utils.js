@@ -407,7 +407,7 @@ let Date_Time = {
   // *−−−⊣  compare ⊢−−− // <#69D204>
   compare(start, end=now())
   {
-    let diff = Math.abs(start - end)
+    let diff = Math.abs(start - end);
   }
 };
 let now = Date_Time.now;
