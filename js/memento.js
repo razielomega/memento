@@ -330,7 +330,7 @@ let Ent = {
         let new_val;
         
         if (UDN_TYPES.has(type)) new_val = UD;
-        else if (type ===)
+        else if (type === scriptablelist)
         
         let nested_dialog = dialog()
           .title("confirm clear field")
