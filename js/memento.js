@@ -213,7 +213,10 @@ let TypeMD = {
         types.push(this.sub(v));
     });*/
 
-    Lib.entries(library).find()
+    Lib.entries(library).find(entry =>
+    {
+      
+    })
     
     let unique_types = [... new Set(types.filter(type => !Type.isUDN(type)))];
     let ut_len = unique_types.length;
