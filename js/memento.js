@@ -323,7 +323,7 @@ let Ent = {
       function showNestedDialog(selected_field)
       {
         // get field type
-        
+        let type = 
         
         let nested_dialog = dialog()
           .title("confirm clear field")
