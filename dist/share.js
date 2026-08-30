@@ -696,7 +696,7 @@ let TypeMd = {
     // get type of first item in the list that is valif
     let st = Type.get(main_field.find(sub => val(sub)));
   
-    if (st === "string") return "string array";
+    if (st === "string") return "string_array";
     else if (st === "entry") return "linked entries";
     else if (st === "object") return "embedded object";
     else if (st === "jslistitem") return "list";
