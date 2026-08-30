@@ -986,6 +986,7 @@ let TypeMd = {
     let current_fields_obj = {};
     let old_fields = f.get("fields_types", f_control);
 
+    // parse current existing fields
     fields.forEach(fld => 
       {
         let f_type = Type.get(f.get(fld, f_control));
