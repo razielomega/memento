@@ -402,5 +402,5 @@ let Obj = {
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
-  now: (is12=false) => new Date().toLocaleTimeString('en-US', { hour12: is12 })
+  now: () => new Date().toLocaleTimeString('en-US', { hour12: is12 })
 };
