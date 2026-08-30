@@ -987,7 +987,8 @@ let TypeMd = {
 
     fields.forEach(fld => 
       {
-        let f_type = Type.get(f.get(fld, f_control))
+        let f_type = Type.get(f.get(fld, f_control));
+        
       });
     old_fields.filter(old_field => !old_field.name.includes("header"))
       .forEach(old_field =>
