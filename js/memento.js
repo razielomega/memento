@@ -161,9 +161,7 @@ let Lib = {
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   getFullTree(tree_field_name, library=libr)
-  {
-   // library = dp(library, libr);
-    
+  {   
     let es = this.entries(library);
     let tree_arrays = [];
 
