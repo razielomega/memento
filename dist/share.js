@@ -732,7 +732,7 @@ let TypeMd = {
   // *−−−⊣  check ⊢−−− // <#69D204>
   check(edit_time)
   {
-    
+    if ()
   }
 }
 
