@@ -996,7 +996,7 @@ let TypeMd = {
 
         current_fields_obj[fld] = {
           type: f_type,
-          sub: 
+          sub: sub_type
         }
       });
     old_fields.filter(old_field => !old_field.name.includes("header") && !old_field.name.includes("control"))
