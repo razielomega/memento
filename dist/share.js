@@ -780,16 +780,6 @@ let Ent = {
       let choice_box = Ui.choice(0, fields, on_change);
       let selected_field;
       
-      let main_pos_func = () => 
-      {
-
-      }
-
-      let nested_pos_func = (selected_field) =>
-      {
-        
-      }
-      
       showMainDialog();
       
       function showMainDialog()
