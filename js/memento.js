@@ -207,9 +207,6 @@ let TypeMD = {
   // *−−−⊣ ᚐ᚜ TypeMD.sub ⊢−−− // <#69D204>
   sub(main_field)
   {
-    let sub_types = [];
-    
-    // get type for each array value
     let st = Type.get(main_field.find(sub => val(sub)));
     
     if (st === "string") return "string array";
