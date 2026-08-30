@@ -808,7 +808,7 @@ let Ent = {
       {
         // get selected field type
         let type = TypeMd.value(selected_field);
-
+        let new_val;
         
         
         let nested_dialog = dialog()
