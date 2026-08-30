@@ -173,9 +173,7 @@ let Type = {
       .toLowerCase();
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
-  sub(input)
-  {
-    return (this.get(input.find(sub => val(sub)));
+  sub: (input) => (Array.isArray(input) ? this.get(input.find(sub => val(sub)));
   }
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
