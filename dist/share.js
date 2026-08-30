@@ -730,7 +730,7 @@ let TypeMd = {
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
   },
   // *−−−⊣  check ⊢−−− // <#69D204>
-  check(edit_time)
+  check()
   {
     let 
     if ()
