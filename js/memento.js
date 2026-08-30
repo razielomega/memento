@@ -519,8 +519,11 @@ function readFile(file_name)
 }
 
 let run = {
+  checkType()
+  {
   let edit_time = f.get("edit_time", f_control);
   let compare = dt.compare(edit_time);
       
   if (dt.toHrs(compare) > 1)
     }
+}
