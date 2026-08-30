@@ -690,6 +690,7 @@ let TypeMD = {
 
     if (Type.get(fld) === "scriptablelist")
     {
+      // get type of first item in the list that is valif
       let st = Type.get(fld.find(sub => val(sub)));
     
       if (st === "string") return "string array";
