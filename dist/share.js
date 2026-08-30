@@ -687,11 +687,11 @@ let TypeMd = {
     else return Type.get(fld);
   }
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
-  sub()
+  sub(main_field)
   {
         {
       // get type of first item in the list that is valif
-      let st = Type.get(fld.find(sub => val(sub)));
+      let st = Type.get(main_field.find(sub => val(sub)));
     
       if (st === "string") return "string array";
       else if (st === "entry") return "linked entries";
