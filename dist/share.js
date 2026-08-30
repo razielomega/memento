@@ -697,7 +697,7 @@ let TypeMD = {
       else if (st === "entry") return "linked entries";
       else if (st === "object") return "embedded object";
       else if (st === "jslistitem") return "list";
-      else return nb.err(`update getFtype for type ${st}`, line(), st);
+      else return nb.err(`update TypeMd for type ${st}`, line(), st);
     }
     else return Type.get(fld);
   }
