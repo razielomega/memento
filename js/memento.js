@@ -207,7 +207,7 @@ let TypeMd = {
     if (Type.get(fld) === SL)
       return this.sub(fld)
     else return Type.get(fld);
-  }
+  },
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
   // helper function for this.value and this.field
   sub(main_field)
