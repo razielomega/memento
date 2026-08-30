@@ -405,8 +405,6 @@ let Time = {
   now()
   {
     const time24 = new Date().toLocaleTimeString('en-US', { hour12: false });
-console.log(time24); 
-// Output example: "09:14:00"
 
   }
 }
