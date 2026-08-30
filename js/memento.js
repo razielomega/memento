@@ -244,6 +244,8 @@ let TypeMd = {
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control"))
       .forEach(fn => 
         {
+          let fld = f.get(fn, f_control);
+          
           current_fields_obj[fld] = {
             type: Type.get(f.get(fld, f_control)),
             sub: Type.sub(fld)
