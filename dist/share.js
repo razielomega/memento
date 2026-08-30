@@ -478,7 +478,7 @@ let Obj = {
     }
   }
 };
-/* global LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
@@ -673,7 +673,7 @@ let TypeMd = {
   {
     let type = val(input) && Type.get(input);
 
-    if (type === SL) return this.sub(input);
+    if (ARRAY_TYPES.has(type)) return this.sub(input);
     else return type;
   },
   // *−−−⊣ TypeMd.field ⊢−−− // <#69D204>
