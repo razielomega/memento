@@ -147,8 +147,10 @@ let Lib = {
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   getEntry(...args) 
   {
-    let params = pna(args, ["param"]);
-    let param = da(params, "param", default_value);
+    let params = pna(args, ["id", "name", "library"]);
+    let id = da(params, "id", null);
+    let name = da(params, "name", null);
+    let library = da(params, "id", null);
     
     try
     {
