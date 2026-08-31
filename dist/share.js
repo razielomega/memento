@@ -24,10 +24,18 @@ let SIZE_TYPES = new Set(["map", "set"]);
 let Colors = {
   // note ────￫ Colors.convert <#C678FF>
   // *−−−⊣  Colors.convert.RGBtoHEX ⊢−−− // <#69D204>
-  RGBtoHEX()
-  {
-    
-  }
+  RGBtoHEX(r, g, b) {
+    let toHex = (component) => {
+    const hex = Math.max(0, Math.min(255, component)).toString(16);
+    return hex.length === 1 ? '0' + hex : hex;
+  };
+  return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
+}
+
+// Example usage:
+console.log(rgbToHex(52, 152, 219)); // "#3498db"
+
+  },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
