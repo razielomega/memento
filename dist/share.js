@@ -994,7 +994,7 @@ let TypeMd = {
         {
           let fld = f.get(fn, f_control);
           
-          if val(fld) 
+          if (val(fld))
           {
             cfo[fld] = {
               type: Type.get(fld),
