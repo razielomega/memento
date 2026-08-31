@@ -60,7 +60,7 @@ let Colors = {
       h: Math.round(h * 360),
       s: Math.round(s * 100),
       l: Math.round(l * 100)
-  };
+    }
   }
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
