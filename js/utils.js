@@ -63,7 +63,7 @@ let Params = {
     let remains = [...args];
     let defined = {};
     
-    const isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
+    let isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
     
     // get defaults trie from end or start & remove from remains
     if (remains.length > 0 && isObj(remains[remains.length - 1]))
@@ -411,17 +411,17 @@ let Date_Time = {
   // ?────￫ now <#4695E4>
   now()
   {
-    const now = new Date();
+    let now = new Date();
 
-    const year = now.getFullYear();               // e.g., 2026
-    const month = String(now.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed
-    const day = String(now.getDate()).padStart(2, '0');       // e.g., 31
+    let year = now.getFullYear();               // e.g., 2026
+    let month = String(now.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed
+    let day = String(now.getDate()).padStart(2, '0');       // e.g., 31
     
-    const hours = String(now.getHours()).padStart(2, '0');
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-    const seconds = String(now.getSeconds()).padStart(2, '0');
+    let hours = String(now.getHours()).padStart(2, '0');
+    let minutes = String(now.getMinutes()).padStart(2, '0');
+    let seconds = String(now.getSeconds()).padStart(2, '0');
     
-    const formattedDateTime = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+    let formattedDateTime = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   compare: (start, end=now()) => Math.abs(start - end)
