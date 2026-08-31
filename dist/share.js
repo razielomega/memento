@@ -785,8 +785,7 @@ let  Ui = {
     size: 14
   },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
-  dialog(...args)
-  {
+  dialog(...args) {
     let defaults = {
       title: "",
       txt: null,
