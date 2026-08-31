@@ -558,10 +558,13 @@ function readFile(file_name)
   {
     return nb.err(`error: failed to read file ${f}`, line(), "", error);
   }
-}
+};
 
 // note ────￫ changelog <#C678FF>
 let  changelog = 
 {
-  
-}
+  update()
+  {
+    
+  }
+};
