@@ -54,12 +54,12 @@ let Colors = {
         case b: h = (r - g) / d + 4; break;
       }
       h /= 6;
-  }
-
-  return {
-    h: Math.round(h * 360),
-    s: Math.round(s * 100),
-    l: Math.round(l * 100)
+    }
+  
+    return {
+      h: Math.round(h * 360),
+      s: Math.round(s * 100),
+      l: Math.round(l * 100)
   };
 }
 
