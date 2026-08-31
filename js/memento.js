@@ -268,10 +268,7 @@ let Ent = {
           else return Array.from(fld);
         else return fld;
       }
-      catch(error)
-      {
-        return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error);
-      }
+      catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error); }
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ")
