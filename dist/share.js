@@ -808,15 +808,13 @@ let  Ui = {
     return dlg.show();
   },
   // *−−−⊣  layout ⊢−−− // <#69D204>
-  layout(...args)
-  {
+  layout(...args) {
     let { n, uns } = pua(args, {h: false});
     let output = uie.layout([uns]);
     return (h) ? output.horizontal() : output;
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text(text="", font)
-  {
+  text(text="", font) {
     let output = uie.text(text);
     return (val(font)) ? output.font(font) : output;
   },
