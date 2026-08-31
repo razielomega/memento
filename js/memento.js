@@ -535,6 +535,6 @@ let  changelog =
 {
   update(entry=ent, library=libr)
   {
-    let changelog = 
+   // let changelog = 
   }
 };
