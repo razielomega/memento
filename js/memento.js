@@ -563,8 +563,8 @@ function readFile(file_name)
 // note ────￫ changelog <#C678FF>
 let  changelog = 
 {
-  update()
+  update(entry=ent, library=libr)
   {
-    
+    let changelog = 
   }
 };

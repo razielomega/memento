@@ -1309,9 +1309,9 @@ function readFile(file_name)
 // note ────￫ changelog <#C678FF>
 let  changelog = 
 {
-  update()
+  update(entry=ent, library=libr)
   {
-    
+    let changelog = 
   }
 };
 /* global f_control, f, dt, TypeMd, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
