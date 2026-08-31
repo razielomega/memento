@@ -750,7 +750,7 @@ let Date_Time = {
     let minutes = String(now.getMinutes()).padStart(2, '0');
     let seconds = String(now.getSeconds()).padStart(2, '0');
     
-    return formattedDateTime = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+    return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   compare: (start, end=now()) => Math.abs(start - end)
