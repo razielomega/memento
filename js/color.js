@@ -17,19 +17,19 @@ let Colors = {
   },
   // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
   hexToRgb(hex) {
-  // remove hash if it exists
-  hex = hex.replace(/^#/, "");
-
-  // handle shorthand
-  if (hex.length === 3)
-    hex = hex.split("".map(char => char + char).join("");
-
-  let num = parseInt(hex, 16);
-  return {
-    r: (num >> 16) & 255,
-    g: (num >> 8) & 255,
-    b: num & 255
-  };
+    // remove hash if it exists
+    hex = hex.replace(/^#/, "");
+  
+    // handle shorthand
+    if (hex.length === 3)
+      hex = hex.split("".map(char => char + char).join("");
+  
+    let num = parseInt(hex, 16);
+    return {
+      r: (num >> 16) & 255,
+      g: (num >> 8) & 255,
+      b: num & 255
+    };
   }
 
 // Example usage:
