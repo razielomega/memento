@@ -1263,6 +1263,9 @@ function readFile(file_name)
 // note ────￫ changelog <#C678FF>
 let changelog = 
 {
+  /* <div style="text-align: center;">
+  <b><i><u><strike>
+  <font size="6" style="color: rgb(63, 81, 181); background-color: rgb(233, 30, 99);">Test</font></strike></u></i></b></div> */
   update(entry=ent)
   {
     let old_chl = f.get("changelog", entry);
