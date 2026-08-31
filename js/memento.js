@@ -107,9 +107,7 @@ let Lib = {
   {    
     try { return library.entries();
     }
-    catch(error)
-    {
-      return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
+    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
     }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
@@ -117,9 +115,7 @@ let Lib = {
   {
     try { return library.lastEntry();
     }
-    catch(error)
-    {
-      return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
+    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
     }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
@@ -127,9 +123,7 @@ let Lib = {
   {    
     try { return library.fields();
     }
-    catch(error)
-    {
-      return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
+    catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
     }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
@@ -160,9 +154,7 @@ let Lib = {
         return q.filter(match => match.id !== exclude_id);
       else return q;
     }
-    catch(error)
-    {
-      return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
+    catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error});
     }
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
