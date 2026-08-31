@@ -901,7 +901,7 @@ let Lib = {
     if (id)
     {
       try { return library.findById(id); }
-      catch(error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
+      catch(error) { return nb.err(`Error getting entry id ${id} from library "${library.name}"`, line(), { error:error }); }
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
