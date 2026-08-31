@@ -26,10 +26,10 @@ let Colors = {
   // *−−−⊣  Colors.convert.RGBtoHEX ⊢−−− // <#69D204>
   RGBtoHEX(r, g, b) {
     let toHex = (component) => {
-      const hex = Math.max(0, Math.min(255, component)).toString(16);
+      let hex = Math.max(0, Math.min(255, component)).toString(16);
       return hex.length === 1 ? '0' + hex : hex;
-  };
-  return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
+    };
+    return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
 }
 
 // Example usage:
