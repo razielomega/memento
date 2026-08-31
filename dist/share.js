@@ -890,8 +890,8 @@ let Lib = {
       return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
     }
   },
-  // *−−−⊣ Lib.findEntById ⊢−−− // <#69D204>
-  findEntById(id, library=libr) 
+  // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
+  getEntry(id, library=libr) 
   {
     try
     {
@@ -942,7 +942,7 @@ let Lib = {
 let ents = Lib.entries();
 let last = Lib.lastEntry();
 let field_names = Lib.fields();
-let f_control = Lib.findEntById("TWRTbHZPSzs8Km91Y3JzViV3ISg", Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"}))
+let f_control = Lib.getEntry("TWRTbHZPSzs8Km91Y3JzViV3ISg", Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"}))
 
 // note ────￫ TypeMd <#C678FF>
 let TypeMd = {
