@@ -15,6 +15,7 @@ let Colors = {
     };
     return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
   },
+  // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
