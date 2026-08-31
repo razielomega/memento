@@ -1130,9 +1130,7 @@ let Ent = {
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
   link: {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
-    names(lf)
-    {
-      return val(lf) && lf.map(l => l.name);
+    names(lf) => val(lf) && lf.map(l => l.name);
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
