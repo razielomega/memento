@@ -898,7 +898,7 @@ let Lib = {
     let name = da(params, "name", null);
     let library = da(params, "library", libr);
 
-    if 
+    if (id)
     try
     {
       return library.findById(id);
