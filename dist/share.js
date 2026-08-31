@@ -41,6 +41,7 @@ let Colors = {
       hex = hex.split("".map(char => char + char).join(""));
   
     let num = parseInt(hex, 16);
+    
     return {
       r: (num >> 16) & 255,
       g: (num >> 8) & 255,
