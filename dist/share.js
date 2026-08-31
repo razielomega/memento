@@ -893,7 +893,9 @@ let Lib = {
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   getEntry(id, library=libr) 
   {
-    da
+    let params = pna(args, ["param"]);
+    let param = da(params, "param", default_value);
+    
     try
     {
       return library.findById(id);
