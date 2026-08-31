@@ -891,7 +891,7 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
-  getEntry() 
+  getEntry(...args) 
   {
     let params = pna(args, ["param"]);
     let param = da(params, "param", default_value);
