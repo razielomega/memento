@@ -7,8 +7,8 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
   // note ────￫ Colors.convert <#C678FF>
-  // *−−−⊣  Colors.convert.RGBtoHEX ⊢−−− // <#69D204>
-  RGBtoHEX(r, g, b) {
+  // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
+  RGBtoHex(r, g, b) {
     let toHex = (component) => {
       let hex = Math.max(0, Math.min(255, component)).toString(16);
       return hex.length === 1 ? '0' + hex : hex;
