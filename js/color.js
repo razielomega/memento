@@ -6,12 +6,10 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
-  getHex(input)
-  {
+  getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
   
-    if (regex.test(input))
-    {
+    if (regex.test(input)){
       if (input[0] === "#") return input;
       else return`#${input}`;
     }
