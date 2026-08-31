@@ -14,11 +14,6 @@ let Colors = {
       return hex.length === 1 ? '0' + hex : hex;
     };
     return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
-}
-
-// Example usage:
-console.log(rgbToHex(52, 152, 219)); // "#3498db"
-
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
