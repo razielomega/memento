@@ -92,13 +92,8 @@ let Lib = {
     }
     else if (val(id))
     {
-      try
-      {
-        return libById(id);
-      }
-      catch (error)
-      {
-        return nb.err(`error accessing library ${id}`, line(), {error:error});
+      try { return libById(id); }
+      catch (error) { return nb.err(`error accessing library ${id}`, line(), {error:error});
       }
     }
     else return nb.err(`no valid input given for Lib.get`, line())
