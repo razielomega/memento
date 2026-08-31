@@ -33,8 +33,8 @@ let Colors = {
   },
   // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
   hexToRgb(hex) {
-  // Remove the hash if it exists
-  hex = hex.replace(/^#/, '');
+  // remove hash if it exists
+  hex = hex.replace(/^#/, "");
 
   // Handle shorthand like "FFF"
   if (hex.length === 3) {
