@@ -7,6 +7,7 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+import { getHex } from '../../../../../../../../sdcard/DropsyncFiles/testing/colors.js';
 let SL = "scriptablelist";
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
@@ -457,6 +458,6 @@ let changelog = {
   Test</font></strike></u></i></b></div> */
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = ``<font style=${getHex("mdgreen")}>${now()}</font>`;
+    let time = `<font style=${getHex("mdgreen")}>${now()}</font>`;
   }
 };
