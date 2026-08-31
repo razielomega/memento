@@ -91,7 +91,9 @@ let Lib = {
     }
     else if (val(id))
     {
-      try { return libById(id);
+      try
+      {
+        return libById(id);
       }
       catch (error)
       {
@@ -285,7 +287,9 @@ let Ent = {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent)
     {      
-      try { let fld = entry.field(field_name);
+      try
+      {
+        let fld = entry.field(field_name);
     
         if (Type.get(fld) === SL)
           if (Type.get(fld[0]) === "entry")
@@ -433,7 +437,9 @@ let Ent = {
     // get attrs of a linked entry
     getAttr(attr_name, linked_ent)
     {
-      try { return linked_ent.attr(attr_name);
+      try
+      {
+        return linked_ent.attr(attr_name);
       }
       catch(error)
       {
