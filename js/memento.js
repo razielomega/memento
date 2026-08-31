@@ -107,15 +107,13 @@ let Lib = {
   lastEntry(library=libr) 
   {
     try { return library.lastEntry(); }
-    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error}); }
+    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { error:error }); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr)
   {    
-    try { return library.fields();
-    }
-    catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), {error:error});
-    }
+    try { return library.fields(); }
+    catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), { error:error }); }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   getEntry(...args) 
@@ -145,7 +143,7 @@ let Lib = {
         return q.filter(match => match.id !== exclude_id);
       else return q;
     }
-    catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), {error:error}); }
+    catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   getFullTree(tree_field_name, library=libr)
@@ -419,7 +417,7 @@ let Ent = {
       }
       catch(error)
       {
-        nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), {error:error});
+        nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error });
       }
     }
   },
@@ -432,7 +430,7 @@ let Ent = {
     }
     catch (error)
     {
-      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), {error:error});
+      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error });
     }
   },
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
