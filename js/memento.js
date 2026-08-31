@@ -384,7 +384,7 @@ let Ent = {
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
   link: {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
-    names(lf) => val(lf) && lf.map(l => l.name);
+    names(link_field) => val(link_field) && link_field.map(l => l.name);
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
@@ -392,10 +392,10 @@ let Ent = {
     {
       //entry = dp(entry, ent);
       
-      let lf = this.field.get(lf_name, entry);
+      let link_field = this.field.get(lf_name, entry);
     
-      if (val(lf))
-        return lf.map(sub => this.field.get(sf_name, sub));
+      if (val(link_field))
+        return link_field.map(sub => this.field.get(sf_name, sub));
       else
         return nb.err(`invalid linked field ${lf_name}`, line());
     },
