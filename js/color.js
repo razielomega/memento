@@ -61,11 +61,6 @@ let Colors = {
       s: Math.round(s * 100),
       l: Math.round(l * 100)
   };
-}
-
-// Example Usage:
-console.log(rgbToHsl(52, 152, 219)); // { h: 204, s: 70, l: 53 }
-
   }
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
