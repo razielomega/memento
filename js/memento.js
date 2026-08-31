@@ -506,6 +506,6 @@ let changelog =
 {
   update(entry=ent)
   {
-    let changelog = 
+    let changelog = f.get("changelog", entry);
   }
 };
