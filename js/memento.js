@@ -147,6 +147,7 @@ let Lib = {
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   getEntry(id, library=libr) 
   {
+    
     try
     {
       return library.findById(id);
