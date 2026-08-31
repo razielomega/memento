@@ -851,9 +851,7 @@ let Lib = {
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   entries(library=libr) 
   {    
-    try
-    {
-      return library.entries();
+    try { return library.entries();
     }
     catch(error)
     {
@@ -863,9 +861,7 @@ let Lib = {
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   lastEntry(library=libr) 
   {
-    try
-    {
-      return library.lastEntry();
+    try { return library.lastEntry();
     }
     catch(error)
     {
@@ -875,9 +871,7 @@ let Lib = {
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr)
   {    
-    try
-    {
-      return library.fields();
+    try { return library.fields();
     }
     catch(error)
     {
@@ -1198,9 +1192,7 @@ let Ent = {
   {
     //entry = dp(entry, ent);
     
-    try
-    {
-      entry.set(field_name, value);
+    try { entry.set(field_name, value);
     }
     catch (error)
     {
