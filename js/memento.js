@@ -154,16 +154,14 @@ let f_control = Lib.getEntry("TWRTbHZPSzs8Km91Y3JzViV3ISg", Lib.get({id: "Tk1TVU
 // note ────￫ TypeMd <#C678FF>
 let TypeMd = {
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
-  value(input)
-  {
+  value(input) {
     let type = val(input) && Type.get(input);
 
     if (ARRAY_TYPES.has(type)) return this.sub(input);
     else return type;
   },
   // *−−−⊣ TypeMd.field ⊢−−− // <#69D204>
-  field(field_name, library=libr)
-  {
+  field(field_name, library=libr) {
     // get first entry with a valid value for the input field
     let e = Lib.entries(library).find(entry => 
       val(f.get(field_name, entry)));
