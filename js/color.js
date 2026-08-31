@@ -20,10 +20,9 @@ let Colors = {
   // remove hash if it exists
   hex = hex.replace(/^#/, "");
 
-  // Handle shorthand like "FFF"
-  if (hex.length === 3) {
-    hex = hex.split('').map(char => char + char).join('');
-  }
+  // handle shorthand
+  if (hex.length === 3)
+    hex = hex.split("".map(char => char + char).join('');
 
   const num = parseInt(hex, 16);
   return {
