@@ -471,15 +471,13 @@ let Ent = {
 let f = Ent.field;
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
-function readFile(file_name)
-{
+function readFile(file_name) {
   try { return file(file_name).readAll(); } 
   catch (error) { return nb.err(`error: failed to read file ${f}`, line(), "", error); }
 }
 
 // note ────￫ changelog <#C678FF>
-let changelog = 
-{
+let changelog =  {
   /* <div style="text-align: center;">
   <b><i><u><strike>
   <font size="6" style="color: rgb(63, 81, 181); background-color: rgb(233, 30, 99);">
