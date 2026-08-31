@@ -392,7 +392,7 @@ let Ent = {
       let link_field = this.get(link_field_name, entry);
     
       if (val(link_field))
-        return link_field.map(sub => this.get(sub_field_name, sub));
+        return link_field.map(link => this.get(sub_field_name, link));
       else
         return nb.err(`invalid linked field ${link_field_name}`, line());
     },
