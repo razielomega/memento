@@ -7,14 +7,6 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
   // note ────￫ Colors.convert <#C678FF>
-  // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
-  RGBtoHex(r, g, b) {
-    let toHex = (component) => {
-      let hex = Math.max(0, Math.min(255, component)).toString(16);
-      return hex.length === 1 ? "0" + hex : hex;
-    };
-    return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
-  },
   // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
   hexToRgb(hex) {
     // remove hash if it exists
@@ -31,6 +23,14 @@ let Colors = {
       g: (num >> 8) & 255,
       b: num & 255
     };
+  },
+  // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
+  RGBtoHex(r, g, b) {
+    let toHex = (component) => {
+      let hex = Math.max(0, Math.min(255, component)).toString(16);
+      return hex.length === 1 ? "0" + hex : hex;
+    };
+    return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
   },
   // *−−−⊣  Colors.convert.RGBtoHSL ⊢−−− // <#69D204>
   RGBtoHSL(r, g, b) {
