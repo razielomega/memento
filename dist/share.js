@@ -14,7 +14,7 @@ let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array"]);
 let SIZE_TYPES = new Set(["map", "set"]);
-/* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global nb, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
