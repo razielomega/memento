@@ -6,6 +6,12 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
+  // note ────￫ Colors.convert <#C678FF>
+  // *−−−⊣  Colors.convert.RGBtoHEX ⊢−−− // <#69D204>
+  RGBtoHEX()
+  {
+    
+  }
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
@@ -19,6 +25,7 @@ let Colors = {
     else
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
   },
+  // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
