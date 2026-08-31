@@ -890,8 +890,7 @@ let Lib = {
     catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
-  getFullTree(tree_field_name, library=libr)
-  {   
+  getFullTree(tree_field_name, library=libr) {   
     let es = this.entries(library);
     let tree_arrays = [];
 
