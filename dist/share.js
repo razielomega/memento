@@ -49,9 +49,7 @@ let Colors = {
     };
   },
   // *−−−⊣  Colors.convert.RGBtoHSL ⊢−−− // <#69D204>
-  RGBtoHSL()
-  {
-    function rgbToHsl(r, g, b) {
+  RGBtoHSL(r, g, b) {
   r /= 255;
   g /= 255;
   b /= 255;
