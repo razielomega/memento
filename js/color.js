@@ -16,7 +16,7 @@ let Colors = {
     return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
   },
   // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
-  function hexToRgb(hex) {
+  hexToRgb(hex) {
   // Remove the hash if it exists
   hex = hex.replace(/^#/, '');
 
