@@ -31,8 +31,8 @@ let Colors = {
       if (input[0] === "#") return input;
       else return`#${input}`;
     }
-    else if (Object.keys(this).includes(input))
-      return this[input];
+    else if (Object.keys(this.names).includes(input))
+      return this.names[input];
     else
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
   },
