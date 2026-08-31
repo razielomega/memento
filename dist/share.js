@@ -1146,14 +1146,8 @@ let Ent = {
     // get attrs of a linked entry
     getAttr(attr_name, linked_ent)
     {
-      try
-      {
-        return linked_ent.attr(attr_name);
-      }
-      catch(error)
-      {
-        nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error });
-      }
+      try { return linked_ent.attr(attr_name); }
+      catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
