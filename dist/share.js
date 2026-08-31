@@ -742,9 +742,9 @@ let Date_Time = {
   {
     let now = new Date();
 
-    let year = now.getFullYear();               // e.g., 2026
-    let month = String(now.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed
-    let day = String(now.getDate()).padStart(2, '0');       // e.g., 31
+    let year = now.getFullYear();               
+    let month = String(now.getMonth() + 1).padStart(2, '0'); 
+    let day = String(now.getDate()).padStart(2, '0');
     
     let hours = String(now.getHours()).padStart(2, '0');
     let minutes = String(now.getMinutes()).padStart(2, '0');
