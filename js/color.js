@@ -30,7 +30,7 @@ let Colors = {
     g: (num >> 8) & 255,
     b: num & 255
   };
-}
+  }
 
 // Example usage:
 console.log(hexToRgb("#3498db")); // { r: 52, g: 152, b: 219 }
