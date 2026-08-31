@@ -20,6 +20,7 @@ let Colors = {
     else
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
   },
+  
   // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
   mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
   mdmainicon: '#2cb0a5', // 𝄘𝄘𝄘 mdmainicon 𝄘𝄘𝄘 // <#2cb0a5>
