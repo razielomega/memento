@@ -151,7 +151,8 @@ let Lib = {
     let id = da(params, "id", null);
     let name = da(params, "name", null);
     let library = da(params, "library", libr);
-    
+
+    if 
     try
     {
       return library.findById(id);
