@@ -743,7 +743,7 @@ let Date_Time = {
     let now = new Date();
 
     let year = now.getFullYear();               
-    let month = String(now.getMonth() + 1).padStart(2, '0'); 
+    let month = String(now.getMonth() + 1).padStart(2, '0');  // january is 0
     let day = String(now.getDate()).padStart(2, '0');
     
     let hours = String(now.getHours()).padStart(2, '0');
