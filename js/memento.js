@@ -100,18 +100,14 @@ let Lib = {
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   entries(library=libr) 
   {    
-    try { return library.entries();
-    }
-    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), [], error);
-    }
+    try { return library.entries(); }
+    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), [], error); }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   lastEntry(library=libr) 
   {
-    try { return library.lastEntry();
-    }
-    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error});
-    }
+    try { return library.lastEntry(); }
+    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), {error:error}); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr)
