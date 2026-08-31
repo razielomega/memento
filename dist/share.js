@@ -1152,15 +1152,9 @@ let Ent = {
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   set(field_name, value, entry=ent)
-  {
-    //entry = dp(entry, ent);
-    
-    try { entry.set(field_name, value);
-    }
-    catch (error)
-    {
-      nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error });
-    }
+  {    
+    try { entry.set(field_name, value); }
+    catch (error) { nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error }); }
   },
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
