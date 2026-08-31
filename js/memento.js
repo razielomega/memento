@@ -150,7 +150,7 @@ let Lib = {
     let params = pna(args, ["id", "name", "library"]);
     let id = da(params, "id", null);
     let name = da(params, "name", null);
-    let library = da(params, "id", null);
+    let library = da(params, "library", libr);
     
     try
     {
