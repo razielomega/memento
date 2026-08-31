@@ -1135,7 +1135,7 @@ let Ent = {
     // get a linked entry list's subfield
     sub(link_field_name, sub_field_name, entry=ent)
     {      
-      let link_field = this.field.get(link_field_name, entry);
+      let link_field = this.get(link_field_name, entry);
     
       if (val(link_field))
         return link_field.map(sub => this.field.get(sub_field_name, sub));
