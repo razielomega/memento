@@ -60,14 +60,12 @@ let  Ui = {
     return (val(font)) ? output.font(font) : output;
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit(text="", font)
-  {
+  edit(text="", font) {
     let output = uie.edit(text);
     return (val(font)) ? output.font(font) : output;  
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
-  choice(i=0, choices=[], change=null)
-  {
+  choice(i=0, choices=[], change=null) {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
   }
@@ -76,52 +74,44 @@ let  Ui = {
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
-  get(...args)
-  {
+  get(...args) {
     let params = pna(args, ["name", "id"]);
     let name = da(params, "name", null);
     let id = da(params, "id", null);
 
-    if (val(name)) 
-    {
+    if (val(name)) {
       try { return libByName(name); }
       catch (error) { return nb.err(`error accessing library ${name}`, line(), { error:error} ); }
     }
-    else if (val(id))
-    {
+    else if (val(id)) {
       try { return libById(id); }
       catch (error) { return nb.err(`error accessing library ${id}`, line(), { error:error }); }
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
-  entries(library=libr) 
-  {    
+  entries(library=libr) {    
     try { return library.entries(); }
     catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), [], error); }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
-  lastEntry(library=libr) 
-  {
+  lastEntry(library=libr) {
     try { return library.lastEntry(); }
     catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { error:error }); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
-  fields(library=libr)
-  {    
+  fields(library=libr) {    
     try { return library.fields(); }
     catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), { error:error }); }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
-  getEntry(...args) 
-  {
+  getEntry(...args) {
     let params = pna(args, ["id", "name", "library"]);
     let id = da(params, "id", null);
     let name = da(params, "name", null);
     let library = da(params, "library", libr);
 
-    if (id)
-    {
+    if (id) {
       try { return library.findById(id); }
       catch(error) { return nb.err(`Error getting entry id ${id} from library "${library.name}"`, line(), { error:error }); }
     }
