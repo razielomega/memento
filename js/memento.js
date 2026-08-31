@@ -117,14 +117,12 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
-  find(query, ...args) 
-  {
+  find(query, ...args) {
     let params = pna(args, ["exclude_id", "library"]);
     let exclude_id = da(params, "exclude_id", null);
     let library = da(params, "library", libr);
     
-    try
-    {
+    try {
       let q = library.find(query).filter(Boolean);
       
       if (exclude_id) return q.filter(match => match.id !== exclude_id);
