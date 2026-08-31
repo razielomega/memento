@@ -949,8 +949,7 @@ let TypeMd = {
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control"))
-      .forEach(fn => 
-        {
+      .forEach(fn =>  {
           let fld = f.get(fn, f_control);
           
           if (val(fld))
@@ -961,8 +960,7 @@ let TypeMd = {
         });
 
     // loop thru all old field eos and check if the field still exists and the type is the same
-    old_fields.forEach(old_field =>
-      {
+    old_fields.forEach(old_field => {
         let n = old_field.name;
         
         if (Object.hasOwn(cfo, n)) {
@@ -978,8 +976,7 @@ let TypeMd = {
             print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
           }
         }
-        else
-        {
+        else {
           delete old_field[n];
         }
       });
@@ -991,10 +988,8 @@ let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
-    get(field_name, entry=ent)
-    {      
-      try
-      {
+    get(field_name, entry=ent) {      
+      try {
         let fld = entry.field(field_name);
     
         if (Type.get(fld) === SL)
@@ -1006,12 +1001,10 @@ let Ent = {
       catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error); }
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
-    join(fld, delim=" ⎪ ")
-    {
+    join(fld, delim=" ⎪ ") {
       let full = [];
 
-      if (val(fld))
-      {
+      if (val(fld)) {
         let type = TypeMd.value(fld);
   
         if (type === "string")
@@ -1027,18 +1020,14 @@ let Ent = {
       return val(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
-    subJoin(main, sub)
-    {
+    subJoin(main, sub) {
       let n;
       
-      if (val(main))
-      {
+      if (val(main)) {
         main = f.join(main);
       
-        if (val(main))
-        {
-          if (val(sub)) 
-          {
+        if (val(main)) {
+          if (val(sub))  {
             sub = f.join(sub);
             
             if (val(sub)) n = `${main} (${sub})`;
@@ -1054,20 +1043,17 @@ let Ent = {
       else return "";
     },
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
-    clear()
-    {
+    clear() {
       let choice_box = Ui.choice(0, field_names, );
       let selected_field;
       
       showMainDialog();
       
-      function showMainDialog()
-      {
+      function showMainDialog() {
         let dlg = dialog()
           .title("confirm")
           .view(layout)
-          .positiveButton("confirm", () =>
-            {
+          .positiveButton("confirm", () => {
               // get choice box selection
               let selected_fieldname = field_names[choice_box.selected];
       
@@ -1078,13 +1064,11 @@ let Ent = {
               showNestedDialog(selected_field);
               return true;
             })
-          .negativeButton("cancel", () => 
-            { return true; })
+          .negativeButton("cancel", () =>  { return true; })
           .show();
       }
       
-      function showNestedDialog(selected_field)
-      {
+      function showNestedDialog(selected_field) {
         // get selected field type
         let type = Type.get(selected_field);
         let new_val;
@@ -1095,18 +1079,15 @@ let Ent = {
         let nested_dialog = dialog()
           .title("confirm clear field")
           .view()
-          .positiveButton("confirm", () =>
-            {
+          .positiveButton("confirm", () => {
               return true;
             })
-          .negativeButton("cancel", () => 
-            { showMainDialog() })
+          .negativeButton("cancel", () =>  { showMainDialog() })
           .show();
       }
     },
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
-    valIsUnique(value, field_name="name", allow_udn=false, entry=ent, library=libr)
-    {
+    valIsUnique(value, field_name="name", allow_udn=false, entry=ent, library=libr) {
       // search library for entries with matching term
       // filter out query entry by id
       // filter in only the entry where the desired field value is identical
@@ -1122,8 +1103,7 @@ let Ent = {
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
-    sub(link_field_name, sub_field_name, entry=ent)
-    {      
+    sub(link_field_name, sub_field_name, entry=ent) {      
       let link_field = this.get(link_field_name, entry);
     
       if (val(link_field))
@@ -1133,23 +1113,20 @@ let Ent = {
     },
     // *−−−⊣ Ent.link.getAttr ⊢−−− // <#69D204>
     // get attrs of a linked entry
-    getAttr(attr_name, linked_ent)
-    {
+    getAttr(attr_name, linked_ent) {
       try { return linked_ent.attr(attr_name); }
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
-  set(field_name, value, entry=ent)
-  {    
+  set(field_name, value, entry=ent) {    
     try { entry.set(field_name, value); }
     catch (error) { nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error }); }
   },
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
-  differentiateNames(main_field, diff_field, name_field, ...args)
-  {
+  differentiateNames(main_field, diff_field, name_field, ...args) {
     let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
     let entry = da(params, "entry", ent);
     let library = da(params, "library", libr);
@@ -1169,11 +1146,9 @@ let Ent = {
     let dd0 = diff_delims[0];
     let dd1 = diff_delims[1];
     
-    if (val(main))
-    {
+    if (val(main)) {
       // if new name doesn't match old, 
-      if (main !== old_n)
-      {
+      if (main !== old_n) {
         // find names with old parameters 
         let old_ps = old_n.split(dd0)[0];
         let old_matches = Lib.find(old_ps, {exclude_id: entry.id});
@@ -1193,8 +1168,7 @@ let Ent = {
         .filter(match => match.name === n);
     
       // update current duplicate name && main name
-      if (matches.length === 1)
-      {
+      if (matches.length === 1) {
         // update duplicate
         let dup_diff = f.join(f.get(diff_field, matches[0]), " | ");      
         let dup_n = (val(dup_diff))
@@ -1216,8 +1190,7 @@ let Ent = {
       else
         nb.error("Error finding duplicates.", line());
     }
-    else
-    {
+    else {
       if (val(diff))
         n = [generic_name, diff_only_delims[0], diff, diff_only_delims[1]].filter(Boolean).join("");
       else
@@ -1241,8 +1214,7 @@ let changelog =  {
   <b><i><u><strike>
   <font size="6" style="color: rgb(63, 81, 181); background-color: rgb(233, 30, 99);">
   Test</font></strike></u></i></b></div> */
-  update(entry=ent)
-  {
+  update(entry=ent) {
     let old_chl = f.get("changelog", entry);
   }
 };
