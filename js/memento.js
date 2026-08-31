@@ -190,7 +190,7 @@ let TypeMd = {
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control"))
-      .forEach(fn =>  {
+      .forEach(fn => {
           let fld = f.get(fn, f_control);
           
           if (val(fld))
@@ -268,7 +268,7 @@ let Ent = {
         main = f.join(main);
       
         if (val(main)) {
-          if (val(sub))  {
+          if (val(sub)) {
             sub = f.join(sub);
             
             if (val(sub)) n = `${main} (${sub})`;
@@ -305,7 +305,7 @@ let Ent = {
               showNestedDialog(selected_field);
               return true;
             })
-          .negativeButton("cancel", () =>  { return true; })
+          .negativeButton("cancel", () => { return true; })
           .show();
       }
       
@@ -323,7 +323,7 @@ let Ent = {
           .positiveButton("confirm", () => {
               return true;
             })
-          .negativeButton("cancel", () =>  { showMainDialog() })
+          .negativeButton("cancel", () => { showMainDialog() })
           .show();
       }
     },
@@ -450,7 +450,7 @@ function readFile(file_name) {
 }
 
 // note ────￫ changelog <#C678FF>
-let changelog =  {
+let changelog = {
   /* <div style="text-align: center;">
   <b><i><u><strike>
   <font size="6" style="color: rgb(63, 81, 181); background-color: rgb(233, 30, 99);">
