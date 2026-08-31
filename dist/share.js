@@ -46,7 +46,7 @@ let Colors = {
   mdbluedarkdark: '#394A51', // 𝄘𝄘𝄘 mdbluedarkdark 𝄘𝄘𝄘 // <#394A51>
   mdaquamarine: '#85EDBA', // 𝄘𝄘𝄘 mdaquamarine 𝄘𝄘𝄘 // <#85EDBA>
   mdgreen: '#6AAB73', // 𝄘𝄘𝄘 mdgreen 𝄘𝄘𝄘 // <#6AAB73>
-  // mdyellow: '#29ABB8',
+  mdyellow: '#EEFF41',
   mdyelloworange: '#FCB84D', // 𝄘𝄘𝄘 mdyelloworange 𝄘𝄘𝄘 // <#FCB84D>
   mdorange: '#EB6B44', // 𝄘𝄘𝄘 mdorange 𝄘𝄘𝄘 // <#EB6B44>
   mdred: '#ED4457', // 𝄘𝄘𝄘 mdred 𝄘𝄘𝄘 // <#ED4457>
