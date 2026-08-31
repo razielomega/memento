@@ -1216,6 +1216,7 @@ let changelog = {
   Test</font></strike></u></i></b></div> */
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
+    let time = now();
   }
 };
 /* global f_control, f, dt, TypeMd, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
