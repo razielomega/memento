@@ -58,9 +58,9 @@ let Colors = {
     let min = Math.min(r, g, b);
     let h, s, l = (max + min) / 2;
   
-    if (max === min) {
+    if (max === min) 
       h = s = 0; // Achromatic (gray)
-    } else {
+    else {
       const d = max - min;
       s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
   
