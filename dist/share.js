@@ -1133,7 +1133,7 @@ let Ent = {
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
-    sub(lf_name, sf_name, entry=ent)
+    sub(link_field_name, sf_name, entry=ent)
     {      
       let link_field = this.field.get(lf_name, entry);
     
