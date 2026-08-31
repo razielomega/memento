@@ -54,8 +54,8 @@ let Colors = {
     g /= 255;
     b /= 255;
   
-    const max = Math.max(r, g, b);
-    const min = Math.min(r, g, b);
+    let max = Math.max(r, g, b);
+    let min = Math.min(r, g, b);
     let h, s, l = (max + min) / 2;
   
     if (max === min) {
