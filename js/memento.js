@@ -457,6 +457,6 @@ let changelog = {
   Test</font></strike></u></i></b></div> */
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = now();
+    let time = now()
   }
 };
