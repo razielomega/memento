@@ -11,7 +11,7 @@ let Colors = {
   RGBtoHex(r, g, b) {
     let toHex = (component) => {
       let hex = Math.max(0, Math.min(255, component)).toString(16);
-      return hex.length === 1 ? '0' + hex : hex;
+      return hex.length === 1 ? "0" + hex : hex;
     };
     return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
   },
