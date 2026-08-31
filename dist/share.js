@@ -1276,8 +1276,7 @@ let changelog =
 // note ────￫ run <#C678FF>
 let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
-  checks()
-  {
+  checks()  {
     let edit_time = f.get("edit_time", f_control);
     let compare = dt.compare(edit_time);
         
