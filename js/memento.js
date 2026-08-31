@@ -172,8 +172,7 @@ let TypeMd = {
   },
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
   // helper function for this.value and this.field
-  sub(main_field)
-  {
+  sub(main_field) {
     // get type of first item in the list that is valif
     let st = Type.get(main_field.find(sub => val(sub)));
   
@@ -184,8 +183,7 @@ let TypeMd = {
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
   },
   // *−−−⊣  check ⊢−−− // <#69D204>
-  check()
-  {
+  check() {
     let cfo = {};
     let old_fields = f.get("fields_types", f_control);
     let updates = [];
