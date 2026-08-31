@@ -1135,9 +1135,7 @@ let Ent = {
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
     sub(lf_name, sf_name, entry=ent)
-    {
-      //entry = dp(entry, ent);
-      
+    {      
       let link_field = this.field.get(lf_name, entry);
     
       if (val(link_field))
