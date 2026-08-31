@@ -502,10 +502,7 @@ function readFile(file_name)
     let f = file(file_name);
     return f.readAll();
   } 
-  catch (error) 
-  {
-    return nb.err(`error: failed to read file ${f}`, line(), "", error);
-  }
+  catch (error) { return nb.err(`error: failed to read file ${f}`, line(), "", error); }
 }
 
 // note ────￫ changelog <#C678FF>
