@@ -77,7 +77,7 @@ let Colors = {
       s: Math.round(s * 100),
       l: Math.round(l * 100)
     }
-  }
+  },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
