@@ -7,7 +7,6 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-import { getHex } from '../../../../../../../../sdcard/DropsyncFiles/testing/colors.js';
 let SL = "scriptablelist";
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
