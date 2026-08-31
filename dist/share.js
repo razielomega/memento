@@ -1243,11 +1243,7 @@ let f = Ent.field;
 // *−−−⊣ readFile ⊢−−− // <#69D204>
 function readFile(file_name)
 {
-  try 
-  {
-    let f = file(file_name);
-    return f.readAll();
-  } 
+  try { return file(file_name).readAll(); } 
   catch (error) { return nb.err(`error: failed to read file ${f}`, line(), "", error); }
 }
 
