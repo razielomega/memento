@@ -265,9 +265,11 @@ let Arr = {
         else return current;
       }
       let parseSubRange = (start_index) => {
+        let first;
+        let last;
         for (let r = start_index; r < range.length; r++) {
-          let first = range[r];
-          let last = getNext(r, r+1);
+          first = range[r];
+          last = getNext(r, r+1);
         }
       }
     }
