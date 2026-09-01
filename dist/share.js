@@ -306,7 +306,7 @@ let Colors = {
       };
     },
     // *−−−⊣  Colors.convert.HSLtoHex ⊢−−− // <#69D204>
-    HSLtoHex()
+    HSLtoHex(h, s, l)
     {
       
     }
