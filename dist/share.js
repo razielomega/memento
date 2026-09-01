@@ -40,6 +40,11 @@ let Colors = {
       b: num & 255
     };
   },
+  // *−−−⊣  HSLtoRGB ⊢−−− // <#69D204>
+  HSLtoRGB()
+  {
+    
+  }
   // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
   RGBtoHex(r, g, b) {
     let toHex = (component) => {
