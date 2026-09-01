@@ -399,4 +399,5 @@ function getMidContrast(light="#FFF", dark="#000") {
       }
     }
   }
+  return hsl;
 }
