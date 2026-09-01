@@ -364,7 +364,7 @@ function getMidContrast(light="#FFF", dark="#000") {
         let { rd, gd, bd } = c.cv.hexToRGB(rd, gd, bd);
         let lum = c.cntr.getLuminance(r, g, b);
         let lum_light = c.cntr.getLuminance(rl, gl, bl);
-        let lum_light = c.cntr.getLuminance(rd, gd, bd);
+        let lum_dark = c.cntr.getLuminance(rd, gd, bd);
       })
     })
   });
