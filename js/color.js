@@ -253,8 +253,7 @@ let Colors = {
   // note ────￫ Colors.convert <#C678FF>
   convert: {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
-    hexToHSL(hex)
-    {
+    hexToHSL(hex) {
       let { r, g, b } = this.hexToRGB(hex);
       return this.RGBtoHSL(r, g, b);
     },
