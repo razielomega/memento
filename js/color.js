@@ -396,6 +396,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
                   hsl.set(h, hm);
                 }
               }
+              hsl.set(a, am);
             }
             
             // if h is not in map, add with current sl
