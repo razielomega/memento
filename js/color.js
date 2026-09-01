@@ -330,6 +330,7 @@ let Colors = {
       });
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     }
+  }
 };
 var c = {};
 c.get = Colors.getHex;
