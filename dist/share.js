@@ -758,8 +758,8 @@ let Arr = {
 
       let getNext = (current, next) => {
         if (range[next] = range[current] + 1) {
-          if (next === range.length - 1)
-          return getNext(next, next + 1);
+          if (next === range.length - 1) return next;
+          else return getNext(next, next + 1);
         }
         else return current;
       }
