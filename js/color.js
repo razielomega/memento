@@ -356,9 +356,9 @@ function getMidContrast(light="#FFF", dark="#000") {
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
 
-  for (let i = 0; i <= h.length; i++) {
-    for (let j = 0; j <= s.length; j++) {
-      for (let k = 0; k <= l.length; k) {
+  for (let h = 0; h <= hs.length; h++) {
+    for (let s = 0; s <= ss.length; s++) {
+      for (let l = 0; l <= ls.length; l++) {
         let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
         let { rl, gl, bl } = c.cv.hexToRGB(light);
         let { rd, gd, bd } = c.cv.hexToRGB(dark);
