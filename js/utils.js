@@ -272,7 +272,7 @@ let Arr = {
           first = range[r];
           last_index = getNext(r, r+1);
         }
-        if ()
+        if (start)
       }
     }
     return output;
