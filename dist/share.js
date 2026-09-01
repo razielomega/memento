@@ -278,8 +278,6 @@ let c = {
       // Source - https://stackoverflow.com/a/5624139
 // Posted by Tim Down, modified by community. See post 'Timeline' for change history
 // Retrieved 2026-09-01, License - CC BY-SA 4.0
-
-function hexToRgb(hex) {
       // Expand shorthand form (e.g. "03F") to full form (e.g. "0033FF")
       var shorthandRegex = /^#?([a-f\d])([a-f\d])([a-f\d])$/i;
       hex = hex.replace(shorthandRegex, function(m, r, g, b) {
