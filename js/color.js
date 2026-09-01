@@ -320,5 +320,5 @@ let Colors = {
   	black: '#000000'
   }
 };
-let c = {};
+var c = {};
 c.get = Colors.getHex;
