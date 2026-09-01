@@ -756,12 +756,12 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let getNext = (sub_range, current, next) => {
-        if (sub_range[next] = sub_range[current]+1) return getNext()
+      let getNext = (current, next) => {
+        if (range[next] = range[current]+1) return getNext()
       }
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
-        let last = getNext(range, r, r+1);
+        let last = getNext(r, r+1);
       }
     }
     return output;
