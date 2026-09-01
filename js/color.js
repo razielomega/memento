@@ -256,8 +256,8 @@ let Colors = {
     hexToHSL(hex)
     {
       let { r, g, b } = this.hexToRGB(hex);
-      return this.RGBtoHSL
-    }
+      return this.RGBtoHSL(r, g, b);
+    },
     // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
     hexToRGB(hex) {
       // remove hash if it exists
