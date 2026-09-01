@@ -257,10 +257,10 @@ let Arr = {
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   rangeToString(range) {
     let output = "";
-    if (val(range)) {
+    if (val(range, {req_len=2})) {
       range.sort();
     }
-  }
+  },
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
   {    
