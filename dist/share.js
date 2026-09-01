@@ -792,7 +792,7 @@ let Arr = {
       if (i < sorted.length && sorted[i] === current + 1) {
         current = sorted[i];
       } else {
-        // Range broken or reached the end: push the group to output
+        // if range is broken or reached the end: push the group to output
         if (start === current) {
           output.push(start);
         } else {
