@@ -293,7 +293,7 @@ let Colors = {
     HSLtoHex(h, s, l) {
       let { r, g, b } = this.HSLtoRGB(h, s, l);
       return this.RGBtoHex(r, g, b);
-    }
+    },
     // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
     RGBtoHex(r, g, b) {
       let toHex = (component) => {
