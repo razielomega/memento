@@ -975,7 +975,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let SL = "scriptablelist";
-let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
 LEN_TYPES.add(SL);
 ARRAY_TYPES.add(SL);

@@ -8,7 +8,6 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let SL = "scriptablelist";
-let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
 LEN_TYPES.add(SL);
 ARRAY_TYPES.add(SL);
