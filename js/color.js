@@ -374,7 +374,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         am.set(b, bm);
       }
     }
-    hsl.set(a, am);
+    abc.set(a, am);
   }
 
   for (let h = 0; h <= hs.length; h++) {
