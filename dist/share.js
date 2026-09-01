@@ -919,20 +919,20 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
     for (let s = 0; s <= 100; s++) {
       for (let l = 0; l <= 100; l++) {
         // get rgbs
-        let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
-        let { r:rl, g:gl, b:bl } = c.cv.hexToRGB(light);
+        let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
+        let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
         
         // get luminanace and first contrast ratio
-        let lum = c.cntr.getLuminance(r, g, b);
-        let lum_light = c.cntr.getLuminance(rl, gl, bl);
-        let cr_light = c.cntr.getContrastRatio(lum, lum_light);
+        let lum = Color.cntr.getLuminance(r, g, b);
+        let lum_light = Color.cntr.getLuminance(rl, gl, bl);
+        let cr_light = Color.cntr.getContrastRatio(lum, lum_light);
         
         // if first contrast ratio passes, get second
         if (cr_light < 7) break;
         else {
-          let { r:rd, g:gd, b:bd } = c.cv.hexToRGB(dark);
-          let lum_dark = c.cntr.getLuminance(rd, gd, bd);
-          let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
+          let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
+          let lum_dark = Color.cntr.getLuminance(rd, gd, bd);
+          let cr_dark = Color.cntr.getContrastRatio(lum, lum_light);
 
           if (cr_dark < 7) break;
           else {
