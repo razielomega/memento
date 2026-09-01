@@ -401,7 +401,7 @@ function getMidContrast(light="#FFF", dark="#000") {
                 let hs = hm.get(s); // get current s map
                 
                 hs.push(l); // add l
-                hm.set(s, hl);
+                hm.set(s, hs);
                 
               }
             }
