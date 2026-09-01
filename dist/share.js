@@ -373,8 +373,8 @@ function getMidContrast(light="#FFF", dark="#000") {
   let ls = Arr.getRange(0, 100);
 
   for (let i = 0; i <= h.length; i++) {
-       ss.forEach(s => {
-      ls.forEach(l => {
+    for (let j = 0; j <= s.length; j++) {
+      for (let k = 0; k <= l.length; k) {
         let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
         let { rl, gl, bl } = c.cv.hexToRGB(light);
         let { rd, gd, bd } = c.cv.hexToRGB(dark);
@@ -386,9 +386,9 @@ function getMidContrast(light="#FFF", dark="#000") {
         if (cr_light < 4.5) 
         let lum_dark = c.cntr.getLuminance(rd, gd, bd);
         let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
-      })
-    })
-  });
+      }
+    }
+  }
 }
 /* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
