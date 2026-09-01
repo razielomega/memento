@@ -357,7 +357,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let ls = Arr.getRange(0, 100);
   let hsl = new Map();
 
-   let to_map = (a, b, c) => {
+  let to_map = (a, b, c) => {
     let am;
     if (!hsl.has(a)) am = new Map( [ [b, [c]] ] );
     else {
