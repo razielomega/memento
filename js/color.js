@@ -352,3 +352,6 @@ let Colors = {
 var c = {};
 c.get = Colors.getHex;
 
+function getBWcontrast() {
+  
+}
