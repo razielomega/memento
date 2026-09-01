@@ -382,6 +382,7 @@ function getMidContrast(light="#FFF", dark="#000") {
               else {
                 let hs = hm.get(s);
                 
+                hs.push(l);
               }
             }
           }
