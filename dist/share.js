@@ -422,7 +422,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
 
           if (cr_dark < 4.5) break;
           else {
-            hsl = 
+            hsl = toMap(h, s, l, hsl);
           }
         }
       }
