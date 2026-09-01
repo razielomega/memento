@@ -378,8 +378,8 @@ function getMidContrast(light="#FFF", dark="#000") {
             if (!hsl.has(h)) hsl.set(h, new Map( [ s, [l] ] ));
             else {
               let hm = hsl.get(h);
-
               if (!hm.has(s)) hm.set(s, [l]);
+              else 
             }
           }
         }
