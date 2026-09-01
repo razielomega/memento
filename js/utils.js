@@ -260,9 +260,12 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let getLast = (next)
+      let getLast = (next) => {
+        
+      }
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
+        let last = getLast(r+1);
       }
     }
     return output;
