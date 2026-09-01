@@ -262,7 +262,7 @@ let Arr = {
 
       let getNext = (current, next) => {
         if (range[next] = range[current]+1) return getNext(next, next+1);
-        else return range[current];
+        else return current;
       }
       let parseSubRange = (start_index) => {
         for (let r = start_index; r < range.length; r++) {
