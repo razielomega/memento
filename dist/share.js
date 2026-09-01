@@ -269,7 +269,7 @@ let Colors = {
   // note ────￫ Colors.convert <#C678FF>
   convert: {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
-    hexToHSL()
+    hexToHSL(hex)
     {
       
     }
