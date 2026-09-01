@@ -955,6 +955,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       }
     }
   }
+  console.log(count_l + " " + count_d);
   return hsl;
   
   // helper function: if a is not in map, add with current bc
