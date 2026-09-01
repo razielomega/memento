@@ -133,8 +133,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
 
-            hsl = toMap(h, s, l, hsl);
-          }
+          hsl = toMap(h, s, l, hsl);
         }
       }
     }
