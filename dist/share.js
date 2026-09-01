@@ -757,7 +757,10 @@ let Arr = {
       range.sort();
 
       let getNext = (current, next) => {
-        else if (range[next] = range[current] + 1) return getNext(next, next + 1);
+        if (range[next] = range[current] + 1) {
+          if (next === range.length - 1)
+          return getNext(next, next + 1);
+        }
         else return current;
       }
       let parseSubRange = (start_index) => {
