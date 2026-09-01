@@ -353,5 +353,5 @@ var c = {};
 c.get = Colors.getHex;
 
 function getBWcontrast() {
-  
+  let hs = Arr.getRange()
 }
