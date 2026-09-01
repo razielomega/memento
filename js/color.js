@@ -380,7 +380,11 @@ function getMidContrast(light="#FFF", dark="#000") {
             else {
               let hm = hsl.get(h); // get current h map
               // if h map doesnt have current s, add with l
-              if (!hm.has(s)) hm.set(s, [l]);
+              if (!hm.has(s)) 
+              {
+                hm.set(s, [l]);
+                hsl.set(h, hm);
+              }
               else {
                 let sm = hm.get(s); // get current s map
                 
