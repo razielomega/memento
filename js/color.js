@@ -351,6 +351,8 @@ let Colors = {
 };
 var c = {};
 c.get = Colors.getHex;
+c.cv = {};
+c.cv.
 
 function getMidContrast(light="#FFF", dark="#000") {
   let hs = Arr.getRange(0, 360);
