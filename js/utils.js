@@ -280,7 +280,7 @@ let Arr = {
         if (last_index < range.length - 1) parseSubRange(last_index)
       }
     }
-    return output;
+    return output.join();
   },
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
