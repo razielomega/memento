@@ -22,92 +22,6 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
-  // note ────￫ Colors.convert <#C678FF>
-  convert: {
-    // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
-    hexToRgb(hex) {
-      // remove hash if it exists
-      hex = hex.replace(/^#/, "");
-    
-      // handle shorthand
-      if (hex.length === 3)
-        hex = hex.split("".map(char => char + char).join(""));
-    
-      let num = parseInt(hex, 16);
-      
-      return {
-        r: (num >> 16) & 255,
-        g: (num >> 8) & 255,
-        b: num & 255
-      };
-    },
-    // *−−−⊣  Colors.convert.HSLtoRGB ⊢−−− // <#69D204>
-    HSLtoRGB(h, s, l) {
-      s /= 100;
-      l /= 100;
-    
-      let k = n => (n + h / 30) % 12;
-      let a = s * Math.min(l, 1 - l);
-      let f = n => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)));
-    
-      return {
-        r: Math.round(255 * f(0)),
-        g: Math.round(255 * f(8)),
-        b: Math.round(255 * f(4))
-      };
-    },
-    // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
-    RGBtoHex(r, g, b) {
-      let toHex = (component) => {
-        let hex = Math.max(0, Math.min(255, component)).toString(16);
-        return hex.length === 1 ? "0" + hex : hex;
-      };
-      return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
-    },
-    // *−−−⊣  Colors.convert.RGBtoHSL ⊢−−− // <#69D204>
-    RGBtoHSL(r, g, b) {
-      r /= 255;
-      g /= 255;
-      b /= 255;
-    
-      let max = Math.max(r, g, b);
-      let min = Math.min(r, g, b);
-      let h, s, l = (max + min) / 2;
-    
-      if (max === min) 
-        h = s = 0; // Achromatic (gray)
-      else {
-        const d = max - min;
-        s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
-    
-        switch (max) {
-          case r: h = (g - b) / d + (g < b ? 6 : 0); break;
-          case g: h = (b - r) / d + 2; break;
-          case b: h = (r - g) / d + 4; break;
-        }
-        h /= 6;
-      }
-    
-      return {
-        h: Math.round(h * 360),
-        s: Math.round(s * 100),
-        l: Math.round(l * 100)
-      }
-    }
-  },
-  // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
-  getHex(input) {
-    let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
-  
-    if (regex.test(input)) {
-      if (input[0] === "#") return input;
-      else return`#${input}`;
-    }
-    else if (Object.keys(this.names).includes(input))
-      return this.names[input];
-    else
-      return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
-  },
   // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
@@ -336,6 +250,97 @@ let Colors = {
   	slategray: '#708090',
   	darkslategray: '#2F4F4F',
   	black: '#000000'
+  },
+  // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
+  getHex(input) {
+    let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
+  
+    if (regex.test(input)) {
+      if (input[0] === "#") return input;
+      else return`#${input}`;
+    }
+    else if (Object.keys(this.names).includes(input))
+      return this.names[input];
+    else
+      return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
+  },
+  // note ────￫ Colors.convert <#C678FF>
+  convert: {
+    // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
+    hexToRgb(hex) {
+      // remove hash if it exists
+      hex = hex.replace(/^#/, "");
+    
+      // handle shorthand
+      if (hex.length === 3)
+        hex = hex.split("".map(char => char + char).join(""));
+    
+      let num = parseInt(hex, 16);
+      
+      return {
+        r: (num >> 16) & 255,
+        g: (num >> 8) & 255,
+        b: num & 255
+      };
+    },
+    // *−−−⊣  Colors.convert.HSLtoRGB ⊢−−− // <#69D204>
+    HSLtoRGB(h, s, l) {
+      s /= 100;
+      l /= 100;
+    
+      let k = n => (n + h / 30) % 12;
+      let a = s * Math.min(l, 1 - l);
+      let f = n => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)));
+    
+      return {
+        r: Math.round(255 * f(0)),
+        g: Math.round(255 * f(8)),
+        b: Math.round(255 * f(4))
+      };
+    },
+    // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
+    RGBtoHex(r, g, b) {
+      let toHex = (component) => {
+        let hex = Math.max(0, Math.min(255, component)).toString(16);
+        return hex.length === 1 ? "0" + hex : hex;
+      };
+      return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
+    },
+    // *−−−⊣  Colors.convert.RGBtoHSL ⊢−−− // <#69D204>
+    RGBtoHSL(r, g, b) {
+      r /= 255;
+      g /= 255;
+      b /= 255;
+    
+      let max = Math.max(r, g, b);
+      let min = Math.min(r, g, b);
+      let h, s, l = (max + min) / 2;
+    
+      if (max === min) 
+        h = s = 0; // Achromatic (gray)
+      else {
+        const d = max - min;
+        s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+    
+        switch (max) {
+          case r: h = (g - b) / d + (g < b ? 6 : 0); break;
+          case g: h = (b - r) / d + 2; break;
+          case b: h = (r - g) / d + 4; break;
+        }
+        h /= 6;
+      }
+    
+      return {
+        h: Math.round(h * 360),
+        s: Math.round(s * 100),
+        l: Math.round(l * 100)
+      }
+    }
+  },
+  // note ────￫ contrast <#C678FF>
+  let  contrast = 
+  {
+    
   }
 };
 var c = {};
