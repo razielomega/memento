@@ -20,7 +20,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 // @ts-nocheck
 
-
+let Colors = {
   // note ────￫ Colors.convert <#C678FF>
   cv: {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
