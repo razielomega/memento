@@ -262,3 +262,4 @@ let c = {
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
   }
 }
+c.get = c.getHex;
