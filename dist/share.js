@@ -170,7 +170,6 @@ let c = {
   	deepskyblue: '#00BFFF', // 𝄘𝄘𝄘 deepskyblue 𝄘𝄘𝄘 // <#00BFFF>
   	dodgerblue: '#1E90FF', // 𝄘𝄘𝄘 dodgerblue 𝄘𝄘𝄘 // <#1E90FF>
   	cornflowerblue: '#6495ED', // 𝄘𝄘𝄘 cornflowerblue 𝄘𝄘𝄘 // <#6495ED>
-  	mediumslateblue: '#7B68EE', 
   	royalblue: '#41690', 
   	blue: '#0000FF', 
   	mediumblue: '#0000CD', 
