@@ -769,7 +769,7 @@ let Arr = {
           last_index = getNext(r, r+1);
         }
         if (start_index === last_index) output.push(range[start_index]);
-        else
+        else output.push(`${range[start_index]}-${range[last_index]}`);
       }
     }
     return output;
