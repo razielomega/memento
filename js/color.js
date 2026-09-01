@@ -7,6 +7,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 let Colors = {
   // note ────￫ Colors.convert <#C678FF>
+  convert: {
   // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
   hexToRgb(hex) {
     // remove hash if it exists
