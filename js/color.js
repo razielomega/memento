@@ -368,5 +368,5 @@ function getMidContrast(light="#FFF", dark="#000") {
         let lum_light = c.cntr.getLuminance(rd, gd, bd);
       })
     })
-  })
+  });
 }
