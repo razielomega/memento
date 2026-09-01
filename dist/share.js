@@ -391,7 +391,7 @@ function getMidContrast(light="#FFF", dark="#000") {
 
           if (cr_dark < 4.5) break;
           else {
-            if (!hsl.has(h)) hsl.set(h, new Map([ s, new Map([l, []])]));
+            if (!hsl.has(h)) hsl.set(h, new Map([ s, [l]]));
             else {
               let hm = hsl.get(h);
 
