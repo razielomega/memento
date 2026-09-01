@@ -943,6 +943,26 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
     }
   }
   return hsl;
+
+  // helper function: if a is not in map, add with current bc
+  let toMap = (a, b, d, abc) => {
+    let am;
+    
+    if (!abc.has(a)) am = new Map( [ [b, [d]] ] );
+    else {
+      am = abc.get(a); // get current a map
+      
+      // if a map doesnt have current b, add with Color
+      if (!am.has(b)) am.set(b, [d]);
+      else {
+        let bm = am.get(b); // get current b map
+        
+        bm.push(d); // add Color
+        am.set(b, bm);
+      }
+    }
+    abc.set(a, am);
+  }
 }
 /* global now, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
