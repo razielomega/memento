@@ -123,6 +123,8 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         // get luminanace and first contrast ratio
         let lum = Color.contrast.getLuminance(r, g, b);
 
+        if (lum < 0.179 || lum > 0.183) continue;
+        else {
           let lum_light = Color.contrast.getLuminance(rl, gl, bl);
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           
