@@ -365,7 +365,6 @@ let c = {
     }
   }
 };
-c.get = c.getHex;
 
 function getMidContrast(light="#FFFFFF", dark="#000000") {
   // get hsl ranges
