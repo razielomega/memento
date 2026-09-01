@@ -295,7 +295,8 @@ let Arr = {
       // if next number is consecutive, update the current pointer
       if (i < sorted.length && sorted[i] === current + 1) {
         current = sorted[i];
-      } else {
+      } 
+      else {
         // if range is broken or reached the end: push the group to output
         if (start === current) {
           output.push(start);
