@@ -128,21 +128,21 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
 
         if (lum < 0.179 || lum > 0.183) continue;
         else {
-        let lum_light = Color.contrast.getLuminance(rl, gl, bl);
-        let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
-        
-        // if first contrast ratio passes, get second
-        if (cr_light < 0.179 || cr_light > 0.183) continue;
-        else {
-          count_l++;
-          let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
-          let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
-          let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
-          if (cr_dark < 0.179 || cr_dark > 0.183) continue;
+          let lum_light = Color.contrast.getLuminance(rl, gl, bl);
+          let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
+          
+          // if first contrast ratio passes, get second
+          if (cr_light < 0.179 || cr_light > 0.183) continue;
           else {
-            count_d++
-            hsl = toMap(h, s, l, hsl);
-          }
+            count_l++;
+            let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
+            let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
+            let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
+            if (cr_dark < 0.179 || cr_dark > 0.183) continue;
+            else {
+              count_d++
+              hsl = toMap(h, s, l, hsl);
+            }
         }
       }
     }
