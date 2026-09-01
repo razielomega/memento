@@ -261,8 +261,8 @@ let Arr = {
       range.sort();
 
       let getNext = (current, next) => {
-        if (next )
-        else if (range[next] = range[current]+1) return getNext(next, next+1);
+        if (next === range.length - 1)
+        else if (range[next] = range[current] + 1) return getNext(next, next + 1);
         else return current;
       }
       let parseSubRange = (start_index) => {
@@ -271,7 +271,7 @@ let Arr = {
         
         for (let r = start_index; r < range.length; r++) {
           first = range[r];
-          last_index = getNext(r, r+1);
+          last_index = getNext(r, r + 1);
         }
         
         if (start_index === last_index) output.push(first);
