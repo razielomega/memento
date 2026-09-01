@@ -373,7 +373,7 @@ function getMidContrast(light="#FFF", dark="#000") {
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
 
-  
+  h
 }
 /* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */

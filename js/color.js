@@ -357,5 +357,5 @@ function getMidContrast(light="#FFF", dark="#000") {
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
 
-  
+  h
 }
