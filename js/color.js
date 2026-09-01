@@ -88,7 +88,7 @@ let Color = {
     }
   },
   // note ────￫ contrast <#C678FF>
-  cntr:  {
+  contrast:  {
     getLuminance(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
@@ -146,16 +146,16 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         let { rl, gl, bl } = Color.cv.hexToRGB(light);
 
         // get luminanace and first contrast ratio
-        let lum = Color.cntr.getLuminance(r, g, b);
-        let lum_light = Color.cntr.getLuminance(rl, gl, bl);
-        let cr_light = Color.cntr.getContrastRatio(lum, lum_light);
+        let lum = Color.contrast.getLuminance(r, g, b);
+        let lum_light = Color.contrast.getLuminance(rl, gl, bl);
+        let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
 
         // if first contrast ratio passes, get second
         if (cr_light < 4.5) break;
         else {
           let { rd, gd, bd } = Color.cv.hexToRGB(dark);
-          let lum_dark = Color.cntr.getLuminance(rd, gd, bd);
-          let cr_dark = Color.cntr.getContrastRatio(lum, lum_light);
+          let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
+          let cr_dark = Color.contrast.getContrastRatio(lum, lum_light);
 
           if (cr_dark < 4.5) break;
           else {
