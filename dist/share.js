@@ -758,7 +758,7 @@ let Arr = {
 
       let findLast = ()
       for (let r = 0; r < range.length; r++) {
-        
+        let first = range[0];
       }
     }
     return output;
