@@ -272,7 +272,7 @@ c.get = c.getHex;
 
 // @ts-nocheck
 
-let Colors = {
+let Color = {
   // note ────￫ Colors.convert <#C678FF>
   cv: {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
@@ -394,12 +394,12 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
     else {
       am = abc.get(a); // get current a map
       
-      // if a map doesnt have current b, add with c
+      // if a map doesnt have current b, add with Color
       if (!am.has(b)) am.set(b, [d]);
       else {
         let bm = am.get(b); // get current b map
         
-        bm.push(d); // add c
+        bm.push(d); // add Color
         am.set(b, bm);
       }
     }
@@ -410,20 +410,20 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
     for (let s = 0; s <= ss.length; s++) {
       for (let l = 0; l <= ls.length; l++) {
         // get rgbs
-        let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
-        let { rl, gl, bl } = c.cv.hexToRGB(light);
+        let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
+        let { rl, gl, bl } = Color.cv.hexToRGB(light);
 
         // get luminanace and first contrast ratio
-        let lum = c.cntr.getLuminance(r, g, b);
-        let lum_light = c.cntr.getLuminance(rl, gl, bl);
-        let cr_light = c.cntr.getContrastRatio(lum, lum_light);
+        let lum = Color.cntr.getLuminance(r, g, b);
+        let lum_light = Color.cntr.getLuminance(rl, gl, bl);
+        let cr_light = Color.cntr.getContrastRatio(lum, lum_light);
 
         // if first contrast ratio passes, get second
         if (cr_light < 4.5) break;
         else {
-          let { rd, gd, bd } = c.cv.hexToRGB(dark);
-          let lum_dark = c.cntr.getLuminance(rd, gd, bd);
-          let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
+          let { rd, gd, bd } = Color.cv.hexToRGB(dark);
+          let lum_dark = Color.cntr.getLuminance(rd, gd, bd);
+          let cr_dark = Color.cntr.getContrastRatio(lum, lum_light);
 
           if (cr_dark < 4.5) break;
           else {
