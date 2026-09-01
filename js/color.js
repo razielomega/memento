@@ -334,7 +334,7 @@ let c = {
     }
   },
   // note ────￫ contrast <#C678FF>
-  ct:  {
+  cntr:  {
     getLuminance(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
