@@ -311,12 +311,7 @@ let Arr = {
     }
   
     return output.join(',');
-  }
-  
-  // Example usage:
-  console.log(rangeToString([1, 2, 3, 5, 7, 8, 10])); 
-  // Output: "1-3,5,7-8,10"
-
+  },
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
   {    
