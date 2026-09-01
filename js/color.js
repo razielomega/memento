@@ -138,7 +138,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_light);
           if (cr_dark < 7) break;
           else {
-            console.log(cr_light);
+            count_d++
             hsl = toMap(h, s, l, hsl);
           }
         }
