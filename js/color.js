@@ -355,7 +355,7 @@ function getMidContrast(light="#FFF", dark="#000") {
   let hs = Arr.getRange(0, 360);
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
-  let hsl = {};
+  let hsl = new Map;
 
   for (let h = 0; h <= hs.length; h++) {
     for (let s = 0; s <= ss.length; s++) {
