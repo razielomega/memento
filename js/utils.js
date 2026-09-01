@@ -265,7 +265,7 @@ let Arr = {
       }
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
-        let last = getLast(first, r+1);
+        let last = getNext(first, r+1);
       }
     }
     return output;
