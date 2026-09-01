@@ -14,3 +14,5 @@ let run = {
       TypeMd.check();
   }
 }
+
+console.log(getMidContrast())
