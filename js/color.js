@@ -305,3 +305,5 @@ let Colors = {
   	black: '#000000'
   }
 };
+let c = {}
+c.get = 
