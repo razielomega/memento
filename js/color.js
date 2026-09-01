@@ -252,6 +252,11 @@ let Colors = {
   },
   // note ────￫ Colors.convert <#C678FF>
   convert: {
+    // *−−−⊣  hexToHSL ⊢−−− // <#69D204>
+    hexToHSL()
+    {
+      
+    }
     // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
     hexToRgb(hex) {
       // remove hash if it exists
