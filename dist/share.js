@@ -395,7 +395,7 @@ function getMidContrast(light="#FFF", dark="#000") {
             else {
               let hm = hsl.get(h);
 
-              if ()
+              if (!hm.has(s))
             }
           }
         }
