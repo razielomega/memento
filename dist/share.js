@@ -773,7 +773,7 @@ let Arr = {
         if (start_index === last_index) output.push(first);
         else output.push(`${first}-${range[last_index]}`);
 
-        if (last_index < range.length - 1)
+        if (last_index < range.length - 1) parseSubRange(last_index)
       }
     }
     return output;
