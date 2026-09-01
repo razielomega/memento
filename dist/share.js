@@ -365,7 +365,8 @@ let c = {
     }
   }
 };
-let c.get = c.getHex;
+var c = {};
+c.get = Colors.getHex;
 
 function getMidContrast(light="#FFF", dark="#000") {
   let hs = Arr.getRange(0, 360);
@@ -375,7 +376,7 @@ function getMidContrast(light="#FFF", dark="#000") {
   hs.forEach(h => {
     ss.forEach(s => {
       ls.forEach(l => {
-        let l_light = 
+        let l_light = Colors.
       })
     })
   })
