@@ -376,7 +376,9 @@ function getMidContrast(light="#FFF", dark="#000") {
   hs.forEach(h => {
     ss.forEach(s => {
       ls.forEach(l => {
-        let l_light = c.cntr.getLuminance()
+        let { r, g, b } = c.cv.HSLtoRGB(h, s, l)
+        let l_light = c.cntr.getLuminance(r, g, b);
+        let l_dark 
       })
     })
   })
