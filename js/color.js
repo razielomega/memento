@@ -358,7 +358,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let hsl = new Map();
 
   // if a is not in map, add with current bc
-  let to_map = (a, b, c) => {
+  let to_map = (a, b, c, abc) => {
     let am;
     
     if (!hsl.has(a)) am = new Map( [ [b, [c]] ] );
