@@ -915,26 +915,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
-  // helper function: if a is not in map, add with current bc
-  let toMap = (a, b, d, abc) => {
-    let am;
-    
-    if (!abc.has(a)) am = new Map( [ [b, [d]] ] );
-    else {
-      am = abc.get(a); // get current a map
-      
-      // if a map doesnt have current b, add with Color
-      if (!am.has(b)) am.set(b, [d]);
-      else {
-        let bm = am.get(b); // get current b map
-        
-        bm.push(d); // add Color
-        am.set(b, bm);
-      }
-    }
-    abc.set(a, am);
-  }
-
   for (let h = 0; h <= hs.length; h++) {
     for (let s = 0; s <= ss.length; s++) {
       for (let l = 0; l <= ls.length; l++) {
