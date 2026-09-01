@@ -260,7 +260,7 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let findLast = ()
+      let getLast = ()
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
       }
