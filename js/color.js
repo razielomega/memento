@@ -255,10 +255,11 @@ let Colors = {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
     hexToHSL(hex)
     {
-      let { r, g, b } = hexToRgb
+      let { r, g, b } = this.hexToRGB(hex);
+      return this.RGBtoHSL
     }
     // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
-    hexToRgb(hex) {
+    hexToRGB(hex) {
       // remove hash if it exists
       hex = hex.replace(/^#/, "");
     
