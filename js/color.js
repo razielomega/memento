@@ -165,5 +165,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       }
     }
     abc.set(a, am);
+    return abc;
   }
 }
