@@ -375,12 +375,7 @@ function getMidContrast(light="#FFF", dark="#000") {
 
           if (cr_dark < 4.5) break;
           else {
-            if (!hsl.has(h)) {
-              hsl.get(h)
-            }
-            else {
-              hsl.set(h, new Map());
-            }
+            if (!hsl.has(h) hsl.set(h, new Map());
           }
         }
       }
