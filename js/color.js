@@ -147,10 +147,11 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   }
   if (hsl) {
     for (let [key, value] of hsl) {
-    for (let [k, val] of value) {
-      val = Arr.rangeToString(val);
-      value.set(k, val);
-      hsl.set(key, value);
+      for (let [k, val] of value) {
+        val = Arr.rangeToString(val);
+        value.set(k, val);
+        hsl.set(key, value);
+      }
     }
   }
   return hsl;
