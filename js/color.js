@@ -276,10 +276,6 @@ function hexToRgb(hex) {
     g: parseInt(result[2], 16),
     b: parseInt(result[3], 16)
   } : null;
-}
-
-alert(hexToRgb("#0033ff").g); // "51";
-alert(hexToRgb("#03f").g); // "51";
     },
     // *−−−⊣  Colors.convert.HSLtoRGB ⊢−−− // <#69D204>
     HSLtoRGB(h, s, l) {
