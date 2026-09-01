@@ -251,7 +251,7 @@ let c = {
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
   },
   // note ────￫ Colors.convert <#C678FF>
-  convert: {
+  cv: {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
     hexToHSL(hex) {
       let { r, g, b } = this.hexToRGB(hex);
