@@ -7,7 +7,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
 // note ────￫ Colors <#C678FF>
-let Colors = {
+let c = {
   // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
