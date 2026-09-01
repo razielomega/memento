@@ -756,7 +756,7 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let getLast = ()
+      let getLast = (next)
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
       }
