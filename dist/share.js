@@ -402,7 +402,7 @@ function getMidContrast(light="#FFF", dark="#000") {
                 
                 sm.push(l); // add l
                 hm.set(s, sm);
-                
+                hsl.set(h, hm);
               }
             }
           }
