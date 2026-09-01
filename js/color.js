@@ -118,24 +118,23 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       for (let l = 0; l <= 100; l++) {
         // get rgbs
         let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
-        let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
+        let lum = Color.contrast.getLuminance(r, g, b);
         
         // get luminanace and first contrast ratio
-        let lum = Color.contrast.getLuminance(r, g, b);
 
         if (lum < 0.179 || lum > 0.183) continue;
         else {
-          let lum_light = Color.contrast.getLuminance(rl, gl, bl);
-          let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
+          let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
+          let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
           
-            let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
-            let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
-            let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
-            if (cr_dark < 0.179 || cr_dark > 0.183) continue;
-            else {
-              count_d++
-              hsl = toMap(h, s, l, hsl);
-            }
+          let lum_light = Colyuhor.contrast.getLuminance(rl, gl, bl);
+          let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
+         
+          let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
+          let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
+
+            hsl = toMap(h, s, l, hsl);
+          }
         }
       }
     }
