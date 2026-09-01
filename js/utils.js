@@ -257,8 +257,9 @@ let Arr = {
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   rangeToString(range) {
     let output = "";
-    range.sort();
-    if (val(range))
+    if (val(range)) {
+      range.sort();
+    }
   }
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
