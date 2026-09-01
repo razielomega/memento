@@ -262,7 +262,7 @@ let Arr = {
 
       let findLast = ()
       for (let r = 0; r < range.length; r++) {
-        
+        if (r)
       }
     }
     return output;
