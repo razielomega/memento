@@ -925,9 +925,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let lum_light = Color.contrast.getLuminance(rl, gl, bl);
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           
-          // if first contrast ratio passes, get second
-          else {
-            count_l++;
             let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
             let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
             let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
