@@ -40,11 +40,6 @@ let Colors = {
     g: Math.round(255 * f(8)),
     b: Math.round(255 * f(4))
   };
-}
-
-// Example usage:
-console.log(hslToRgb(204, 70, 53)); // { r: 52, g: 152, b: 219 }
-
   },
   // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
   RGBtoHex(r, g, b) {
