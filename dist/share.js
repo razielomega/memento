@@ -259,7 +259,7 @@ let c = {
     else if (Object.keys(this.names).includes(input))
       return this.names[input];
     else {
-      log(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`
+      log(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`);
       return "#FFFFFF";
     }
   }
