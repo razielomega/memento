@@ -330,7 +330,7 @@ let Colors = {
       });
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
-    function getContrastRatio(l1, l2) {
+    getContrastRatio(l1, l2) {
       const lighter = Math.max(l1, l2);
       const darker = Math.min(l1, l2);
       return (lighter + 0.05) / (darker + 0.05);
