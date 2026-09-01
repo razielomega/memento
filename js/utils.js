@@ -284,7 +284,7 @@ let Arr = {
   },
   function rangeToString(range) {
     // Validate that the array exists and has items
-    if (!range || range.length === 0) return "";
+    if (!val(range)) return "";
   
     // Sort numerically (default .sort() treats numbers as strings!)
     let sorted = [...range].sort((a, b) => a - b);
