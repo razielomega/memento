@@ -375,8 +375,7 @@ function getMidContrast(light="#FFF", dark="#000") {
 
           if (cr_dark < 4.5) break;
           else {
-            let sa = hsl[h]
-            hsl[h] = 
+            let sa = hsl.get
           }
         }
       }
