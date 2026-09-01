@@ -781,7 +781,6 @@ let Arr = {
   function rangeToString(range) {
     if (!val(range)) return "";
   
-    // Sort numerically (default .sort() treats numbers as strings!)
     let sorted = [...range].sort((a, b) => a - b);
     let output = [];
     
