@@ -131,7 +131,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       else {
         let bm = am.get(b); // get current b map
         
-        bm.push(c); // add c
+        bm.push(d); // add c
         am.set(b, bm);
       }
     }
