@@ -360,7 +360,9 @@ function getMidContrast(light="#FFF", dark="#000") {
   hs.forEach(h => {
     ss.forEach(s => {
       ls.forEach(l => {
-        let { r, g, b } = c.cv.HSLtoRGB(h, s, l)
+        let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
+        let { rl, gl, bl } = c.cv.hexToRGB(rl, gl, bl);
+        let { rd, gd, bd } = c.cv.hexToRGB(rd, gd, bd);
         let lum = c.cntr.getLuminance(r, g, b);
         let l_light = c.cntr.getLuminance(r, g, b);
         let l_dark 
