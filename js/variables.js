@@ -3,6 +3,8 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0;
@@ -15,7 +17,7 @@ let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
+// !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 // note ────￫ c <#C678FF>
 let c = {
