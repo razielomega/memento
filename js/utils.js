@@ -261,7 +261,8 @@ let Arr = {
       range.sort();
 
       let getNext = (current, next) => {
-        if (range[next] = range[current]+1) return getNext()
+        if (range[next] = range[current]+1) return getNext(next, next+1);
+        else return range[current];
       }
       for (let r = 0; r < range.length; r++) {
         let first = range[r];
