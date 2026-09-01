@@ -289,6 +289,11 @@ let Colors = {
         b: Math.round(255 * f(4))
       };
     },
+    // *−−−⊣  Colors.convert.HSLtoHex ⊢−−− // <#69D204>
+    HSLtoHex()
+    {
+      
+    }
     // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
     RGBtoHex(r, g, b) {
       let toHex = (component) => {
