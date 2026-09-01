@@ -17,7 +17,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
 
-// note ────￫ Colors <#C678FF>
+// note ────￫ c<#C678FF>
 let c = {
   // note ────￫ Colors.names <#C678FF>
   names: {
