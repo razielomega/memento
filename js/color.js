@@ -105,11 +105,6 @@ let Color = {
 };
 
 function getMidContrast(light="#FFFFFF", dark="#000000") {
-  // get hsl ranges
-  let hs = Arr.getRange(0, 360);
-  let ss = Arr.getRange(0, 100);
-  let ls = Arr.getRange(0, 100);
-
   // declare maps for each hsl config
   let hsl = new Map();
   let hls = new Map();
