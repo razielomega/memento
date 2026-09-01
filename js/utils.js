@@ -260,7 +260,7 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let getNext = (sub_range, current, next) => {
+      let getNext = (current, next) => {
         if (range[next] = range[current]+1) return getNext(next, next+1);
         else return range[current];
       }
