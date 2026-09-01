@@ -129,7 +129,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
         
         // if first contrast ratio passes, get second
-        if (cr_light < 6) continue;
+        if (cr_light < 0.179 || cr_light > 0.183) continue;
         else {
           count_l++;
           let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
