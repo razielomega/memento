@@ -252,6 +252,12 @@ let Str = {
 
 // note ────￫ Arr <#C678FF>
 let Arr = {
+  // *−−−⊣  Arr.getRange ⊢−−− // <#69D204>
+  getRange()
+  {
+    const range = (start, end) => 
+  Array.from({ length: end - start + 1 }, (v, i) => start + i);
+  }
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
   {    
