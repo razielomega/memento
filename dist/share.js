@@ -757,7 +757,7 @@ let Arr = {
       range.sort();
 
       let findLast = ()
-      for (let r = ranged[0]; r < range.length; r++) {
+      for (let r = 0; r < range.length; r++) {
         if (range[r+1] === r+1)
       }
     }
