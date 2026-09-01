@@ -356,6 +356,8 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
   let hsl = new Map();
+  let lhs = new Map();
+  let 
 
   // if a is not in map, add with current bc
   let toMap = (a, b, c, abc) => {
