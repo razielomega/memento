@@ -282,6 +282,43 @@ let Arr = {
     }
     return output.join();
   },
+  function rangeToString(range) {
+  // Validate that the array exists and has items
+  if (!range || range.length === 0) return "";
+
+  // Sort numerically (default .sort() treats numbers as strings!)
+  let sorted = [...range].sort((a, b) => a - b);
+  let output = [];
+  
+  let start = sorted[0];
+  let current = sorted[0];
+
+  for (let i = 1; i <= sorted.length; i++) {
+    // If the next number is consecutive, just update the current pointer
+    if (i < sorted.length && sorted[i] === current + 1) {
+      current = sorted[i];
+    } else {
+      // Range broken or reached the end: push the group to output
+      if (start === current) {
+        output.push(start);
+      } else {
+        output.push(`${start}-${current}`);
+      }
+      // Reset pointers for the next sub-range
+      if (i < sorted.length) {
+        start = sorted[i];
+        current = sorted[i];
+      }
+    }
+  }
+
+  return output.join(',');
+}
+
+// Example usage:
+console.log(rangeToString([1, 2, 3, 5, 7, 8, 10])); 
+// Output: "1-3,5,7-8,10"
+
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
   {    
