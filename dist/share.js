@@ -374,22 +374,22 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let hsl = new Map();
 
    let to_map = (a, b, c) => {
-              let am;
-              if (!hsl.has(a)) am = new Map( [ [b, [c]] ] );
-              else {
-                am = hsl.get(a); // get current a map
-                
-                // if a map doesnt have current b, add with c
-                if (!am.has(b)) am.set(b, [c]);
-                else {
-                  let bm = am.get(b); // get current b map
-                  
-                  bm.push(c); // add c
-                  am.set(b, bm);
-                }
-              }
-              hsl.set(a, am);
-            }
+    let am;
+    if (!hsl.has(a)) am = new Map( [ [b, [c]] ] );
+    else {
+      am = hsl.get(a); // get current a map
+      
+      // if a map doesnt have current b, add with c
+      if (!am.has(b)) am.set(b, [c]);
+      else {
+        let bm = am.get(b); // get current b map
+        
+        bm.push(c); // add c
+        am.set(b, bm);
+      }
+    }
+    hsl.set(a, am);
+  }
 
   for (let h = 0; h <= hs.length; h++) {
     for (let s = 0; s <= ss.length; s++) {
