@@ -279,8 +279,8 @@ let c = {
       hex = hex.replace(/^#/, "");
     
       // handle shorthand
-      if (hex.length === 3)
-        hex = hex.split("".map(char => char + char).join(""));
+      //if (hex.length === 3)
+        //hex = hex.split("".map(char => char + char).join(""));
     
       let num = parseInt(hex, 16);
       
