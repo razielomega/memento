@@ -399,7 +399,10 @@ function getMidContrast(light="#FFF", dark="#000") {
               if (!hm.has(s)) hm.set(s, [l]);
               else {
                 let hs = hm.get(s); // get current s map
+                
                 hs.push(l); // add l
+                hm.set(s, )
+                
               }
             }
           }
