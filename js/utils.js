@@ -271,7 +271,8 @@ let Arr = {
         let first = range[start_index];
         let last_index;
         
-        for (let r = start_index; r < range.length; r++) last_index = getNext(r, r + 1);
+        for (let r = start_index; r < range.length; r++) 
+          last_index = getNext(r, r + 1);
         
         if (start_index === last_index) output.push(first);
         else output.push(`${first}-${range[last_index]}`);
