@@ -167,5 +167,3 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   }
   return hsl;
 }
-
-getMidContrast();
