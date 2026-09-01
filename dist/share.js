@@ -768,7 +768,7 @@ let Arr = {
           first = range[r];
           last_index = getNext(r, r+1);
         }
-        if (start)
+        if (start_index === last_index)
       }
     }
     return output;
