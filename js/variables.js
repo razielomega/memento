@@ -10,6 +10,8 @@
 let UD = void 0;
 let UDN_TYPES = new Set(["undefined", "null"]);
 
+let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
+
 let ARRAY_TYPES = new Set(["array"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 
