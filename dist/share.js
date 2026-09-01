@@ -392,6 +392,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           if (cr_dark < 4.5) break;
           else {
             let to_map = (a, b, c) => {
+              let am;
               if (!hsl.has(a)) {
                 let am = new Map( [ [b, [c]] ] );
               }
