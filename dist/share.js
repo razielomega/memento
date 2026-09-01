@@ -376,7 +376,7 @@ function getMidContrast(light="#FFF", dark="#000") {
   hs.forEach(h => {
     ss.forEach(s => {
       ls.forEach(l => {
-        
+        let 
       })
     })
   })
