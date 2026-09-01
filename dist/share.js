@@ -756,8 +756,8 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
-      let getNext = (current, next) => {
-        if (range[next] = range[current]+1) return getNext(next, next+1);
+      let getNext = (sub_range, current, next) => {
+        if (sub_range[next] = range[current]+1) return getNext(next, next+1);
         else return range[current];
       }
       for (let r = 0; r < range.length; r++) {
