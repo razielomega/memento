@@ -932,7 +932,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
           let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
-          if (cr_dark < 0.179 ) continue;
+          if (cr_dark < 0.179 || cr_dark > 0.183) continue;
           else {
             count_d++
             hsl = toMap(h, s, l, hsl);
