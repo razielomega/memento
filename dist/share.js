@@ -271,7 +271,7 @@ let Colors = {
     // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
     hexToHSL(hex)
     {
-      
+      let { r, g, b } = 
     }
     // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
     hexToRgb(hex) {
