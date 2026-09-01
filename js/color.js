@@ -352,7 +352,7 @@ let Colors = {
 var c = {};
 c.get = Colors.getHex;
 
-function getMidContrast() {
+function getMidContrast(light=) {
   let hs = Arr.getRange(0, 360);
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
