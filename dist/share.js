@@ -762,11 +762,11 @@ let Arr = {
       }
       let parseSubRange = (start_index) => {
         let first;
-        let last;
+        let last_index;
         
         for (let r = start_index; r < range.length; r++) {
           first = range[r];
-          last = getNext(r, r+1);
+          last_index = getNext(r, r+1);
         }
         
       }
