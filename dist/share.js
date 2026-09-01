@@ -796,7 +796,8 @@ let Arr = {
         // if range is broken or reached the end: push the group to output
         if (start === current) {
           output.push(start);
-        } else {
+        } 
+        else {
           output.push(`${start}-${current}`);
         }
         // Reset pointers for the next sub-range
