@@ -756,15 +756,15 @@ let Arr = {
     if (val(range)) {
       range.sort();
 
+      let getNext = (sub_range, current, next) => {
+        if (sub_range[next] = sub_range[current]+1) return getNext(next, next+1);
+        else return sub_range[current];
+      }
       let parseSubRange = (sub_range) => {
         for (let r = 0; r < range.length; r++) {
           let first = range[r];
           let last = getNext(r, r+1);
         }
-      }
-      let getNext = (sub_range, current, next) => {
-        if (sub_range[next] = sub_range[current]+1) return getNext(next, next+1);
-        else return sub_range[current];
       }
     }
     return output;
