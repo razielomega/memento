@@ -349,7 +349,6 @@ let c = {
     }
   }
 };
-var c = {};
 c.get = c.getHex;
 
 function getMidContrast(light="#FFF", dark="#000") {
