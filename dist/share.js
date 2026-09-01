@@ -761,7 +761,7 @@ let Arr = {
         else return current;
       }
       let parseSubRange = (start_index) => {
-        let first;
+        let first = range[start_index];
         let last_index;
         
         for (let r = start_index; r < range.length; r++) {
