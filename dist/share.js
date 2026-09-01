@@ -924,7 +924,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
           let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
           
-          let lum_light = Colyuhor.contrast.getLuminance(rl, gl, bl);
+          let lum_light = Color.contrast.getLuminance(rl, gl, bl);
           let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
          
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
