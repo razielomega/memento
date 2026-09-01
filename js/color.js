@@ -365,7 +365,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
-  // if a is not in map, add with current bc
+  // helper function: if a is not in map, add with current bc
   let toMap = (a, b, c, abc) => {
     let am;
     
