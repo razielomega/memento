@@ -282,7 +282,7 @@ let Arr = {
     }
     return output.join();
   },
-  function rangeToString(range) {
+  rangeToString(range) {
     if (!val(range)) return "";
   
     let sorted = [...range].sort((a, b) => a - b);
