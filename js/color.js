@@ -322,8 +322,7 @@ let Colors = {
     }
   },
   // note ────￫ contrast <#C678FF>
-  let  contrast = 
-  {
+  contrast:  {
     
   }
 };
