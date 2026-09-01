@@ -40,7 +40,7 @@ let Colors = {
       b: num & 255
     };
   },
-  // *−−−⊣  HSLtoRGB ⊢−−− // <#69D204>
+  // *−−−⊣  Colors.convert.HSLtoRGB ⊢−−− // <#69D204>
   HSLtoRGB()
   {
     
