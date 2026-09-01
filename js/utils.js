@@ -283,7 +283,6 @@ let Arr = {
     return output.join();
   },
   function rangeToString(range) {
-    // Validate that the array exists and has items
     if (!val(range)) return "";
   
     // Sort numerically (default .sort() treats numbers as strings!)
