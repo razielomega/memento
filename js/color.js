@@ -380,14 +380,17 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   for (let h = 0; h <= hs.length; h++) {
     for (let s = 0; s <= ss.length; s++) {
       for (let l = 0; l <= ls.length; l++) {
+        // get rgbs
         let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
         let { rl, gl, bl } = c.cv.hexToRGB(light);
         let { rd, gd, bd } = c.cv.hexToRGB(dark);
-        
+
+        // get luminanace and first contrast ratio
         let lum = c.cntr.getLuminance(r, g, b);
         let lum_light = c.cntr.getLuminance(rl, gl, bl);
         let cr_light = c.cntr.getContrastRatio(lum, lum_light);
 
+        // if first contrast ratio passes, get second
         if (cr_light < 4.5) break;
         else {
           let lum_dark = c.cntr.getLuminance(rd, gd, bd);
