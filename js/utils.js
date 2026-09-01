@@ -292,7 +292,7 @@ let Arr = {
     let current = sorted[0];
   
     for (let i = 1; i <= sorted.length; i++) {
-      // If the next number is consecutive, just update the current pointer
+      // if next number is consecutive, update the current pointer
       if (i < sorted.length && sorted[i] === current + 1) {
         current = sorted[i];
       } else {
