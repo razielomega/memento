@@ -752,33 +752,6 @@ let Arr = {
   getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   rangeToString(range) {
-    let output = [];
-    if (val(range)) {
-      range.sort();
-
-      let getNext = (current, next) => {
-        if (range[next] = range[current] + 1) {
-          if (next === range.length - 1) return next;
-          else return getNext(next, next + 1);
-        }
-        else return current;
-      }
-      let parseSubRange = (start_index) => {
-        let first = range[start_index];
-        let last_index;
-        
-        for (let r = start_index; r < range.length; r++) 
-          last_index = getNext(r, r + 1);
-        
-        if (start_index === last_index) output.push(first);
-        else output.push(`${first}-${range[last_index]}`);
-
-        if (last_index < range.length - 1) parseSubRange(last_index)
-      }
-    }
-    return output.join();
-  },
-  rangeToString(range) {
     if (!val(range)) return "";
   
     let sorted = [...range].sort((a, b) => a - b);
@@ -800,7 +773,7 @@ let Arr = {
         else {
           output.push(`${start}-${current}`);
         }
-        // Reset pointers for the next sub-range
+        // reset pointers for the next sub-range
         if (i < sorted.length) {
           start = sorted[i];
           current = sorted[i];
