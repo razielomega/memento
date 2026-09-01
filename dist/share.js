@@ -371,7 +371,7 @@ function getMidContrast(light="#FFF", dark="#000") {
   let hs = Arr.getRange(0, 360);
   let ss = Arr.getRange(0, 100);
   let ls = Arr.getRange(0, 100);
-  let l_range = 0;
+  let hsl = {};
 
   for (let h = 0; h <= hs.length; h++) {
     for (let s = 0; s <= ss.length; s++) {
@@ -391,7 +391,7 @@ function getMidContrast(light="#FFF", dark="#000") {
 
           if (cr_dark < 4.5) break;
           else {
-            l_range = 
+            
           }
         }
       }
