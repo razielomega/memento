@@ -750,7 +750,7 @@ let Str = {
 let Arr = {
   // *−−−⊣  Arr.getRange ⊢−−− // <#69D204>
   getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
-  hea
+  head
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
   flattenObject(obj, delim, prefix)
   {    
