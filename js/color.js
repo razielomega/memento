@@ -367,9 +367,12 @@ function getMidContrast(light="#FFF", dark="#000") {
         let lum_light = c.cntr.getLuminance(rl, gl, bl);
         let cr_light = c.cntr.getContrastRatio(lum, lum_light);
 
-        if (cr_light < 4.5) 
-        let lum_dark = c.cntr.getLuminance(rd, gd, bd);
-        let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
+        if (cr_light < 4.5) break;
+        else {
+          let lum_dark = c.cntr.getLuminance(rd, gd, bd);
+          let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
+      
+        }
       }
     }
   }
