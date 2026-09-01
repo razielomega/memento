@@ -21,6 +21,8 @@ let SIZE_TYPES = new Set(["map", "set"]);
 // @ts-nocheck
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 //
+
+// note ────￫ Colors <#C678FF>
 let Colors = {
   // note ────￫ Colors.names <#C678FF>
   names: {
