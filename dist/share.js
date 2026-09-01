@@ -915,26 +915,26 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
-  for (let h = 0; h <= hs.length; h++) {
-    for (let s = 0; s <= ss.length; s++) {
-      for (let l = 0; l <= ls.length; l++) {
+  for (let h = 0; h <= 10; h++) {
+    for (let s = 0; s <= 100; s++) {
+      for (let l = 0; l <= 100; l++) {
         // get rgbs
-        let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
-        let { rl, gl, bl } = Color.cv.hexToRGB(light);
-
+        let { r, g, b } = c.cv.HSLtoRGB(h, s, l);
+        let { r:rl, g:gl, b:bl } = c.cv.hexToRGB(light);
+        
         // get luminanace and first contrast ratio
-        let lum = Color.contrast.getLuminance(r, g, b);
-        let lum_light = Color.contrast.getLuminance(rl, gl, bl);
-        let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
-
+        let lum = c.cntr.getLuminance(r, g, b);
+        let lum_light = c.cntr.getLuminance(rl, gl, bl);
+        let cr_light = c.cntr.getContrastRatio(lum, lum_light);
+        
         // if first contrast ratio passes, get second
-        if (cr_light < 4.5) break;
+        if (cr_light < 7) break;
         else {
-          let { rd, gd, bd } = Color.cv.hexToRGB(dark);
-          let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
-          let cr_dark = Color.contrast.getContrastRatio(lum, lum_light);
+          let { r:rd, g:gd, b:bd } = c.cv.hexToRGB(dark);
+          let lum_dark = c.cntr.getLuminance(rd, gd, bd);
+          let cr_dark = c.cntr.getContrastRatio(lum, lum_light);
 
-          if (cr_dark < 4.5) break;
+          if (cr_dark < 7) break;
           else {
             hsl = toMap(h, s, l, hsl);
           }
@@ -942,8 +942,15 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       }
     }
   }
+  for (let [key, value] of hsl) {
+    for (let [k, val] of value) {
+      val = Arr.rangeToString(val);
+      value.set(k, val);
+      hsl.set(key, value);
+    }
+  }
   return hsl;
-
+  
   // helper function: if a is not in map, add with current bc
   let toMap = (a, b, d, abc) => {
     let am;
