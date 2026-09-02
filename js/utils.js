@@ -106,7 +106,7 @@ let Print = {
   {
     // set defaults
     let defaults = { delim: ", " };
-    let { unnamed, named } = pua(args, defaults);
+    let { named, unnamed } = pua(args, defaults);
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
