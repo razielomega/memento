@@ -921,7 +921,7 @@ function getContrasting(...colors)
     color = c.getHex(color);
     
     let { r, g, b } = Color.cv.hexToRGB(color);
-    lums.push(Color.contrast.getLuminance(r, g, b))
+    lums.push(Color.contrast.getLuminance(r, g, b));
   })
 }
 
