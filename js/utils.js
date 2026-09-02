@@ -30,8 +30,7 @@ let Params = {
             let c = params.c !== undefined ? params.c : 2;
    */
   // ?────￫ pna <#4695E4>
-  parseNamedArgs(args_array, param_names) 
-  {
+  parseNamedArgs(args_array, param_names) {
     let result = {};
     let last_arg = args_array[args_array.length - 1];
     
@@ -42,8 +41,7 @@ let Params = {
     if (has_options_obj) args_array.pop(); 
     
     // map parameters based on position or object key fallback
-    for (let i = 0; i < param_names.length; i++) 
-    {
+    for (let i = 0; i < param_names.length; i++) {
       let name = param_names[i];
       
       if (i < args_array.length)
