@@ -122,7 +122,9 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 
   let lum_min = (lum_light - 0.175) / cr;
   let lum_max = cr * lum_dark + 0.175;
-
+  console.log(lum_max);
+  console.log(lum_min);
+  
   for (let h = 0; h <= 10; h++) {
     for (let s = 0; s <= 100; s++) {
       for (let l = 0; l <= 100; l++) {
