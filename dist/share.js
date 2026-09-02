@@ -919,6 +919,11 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
+  let lum_light = Color.contrast.getLuminance(rl, gl, bl);
+  let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
+
+  let lum_min = 
+
   for (let h = 0; h <= 10; h++) {
     for (let s = 0; s <= 100; s++) {
       for (let l = 0; l <= 100; l++) {
@@ -927,10 +932,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         let lum = Color.contrast.getLuminance(r, g, b);
         // get luminanace and first contrast ratio
 
-        let lum_light = Color.contrast.getLuminance(rl, gl, bl);
-        let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
-
-        let lum_min = 
         if (lum < 0.179 || lum > 0.183) continue;
         else {
           let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
