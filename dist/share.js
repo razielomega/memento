@@ -267,7 +267,7 @@ let c = {
     }
   }
 }
-c.get = c.getHex;
+let c = Color
 
 
 /* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/

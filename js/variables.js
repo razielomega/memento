@@ -267,5 +267,5 @@ let c = {
     }
   }
 }
-c.get = c.getHex;
+let c = Color
 
