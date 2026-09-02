@@ -919,6 +919,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
+  // get min and max lums for the input colors
   let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
   let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
   
