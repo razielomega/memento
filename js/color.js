@@ -113,7 +113,7 @@ let Color = {
       let y_max = (order[1] === "h") ? 360 : 100;
       let z_max = (order[2] === "h") ? 360 : 100;
 
-      
+      for (let x = 0; x <= x_max; x++)
     }
   }
 };
