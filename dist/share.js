@@ -836,7 +836,7 @@ let Color = {
         b: parseInt(result[3], 16)
       } : null;
     },
-    // *−−−⊣  Colors.convert.HSLtoRGB ⊢−−− // <#69D204>
+    // *−−−⊣  Color.convert.HSLtoRGB ⊢−−− // <#69D204>
     HSLtoRGB(h, s, l) {
       s /= 100;
       l /= 100;
@@ -856,7 +856,7 @@ let Color = {
       let { r, g, b } = this.HSLtoRGB(h, s, l);
       return this.RGBtoHex(r, g, b);
     },
-    // *−−−⊣  Colors.convert.RGBtoHex ⊢−−− // <#69D204>
+    // *−−−⊣  Color.convert.RGBtoHex ⊢−−− // <#69D204>
     RGBtoHex(r, g, b) {
       let toHex = (component) => {
         let hex = Math.max(0, Math.min(255, component)).toString(16);
@@ -864,7 +864,7 @@ let Color = {
       };
       return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
     },
-    // *−−−⊣  Colors.convert.RGBtoHSL ⊢−−− // <#69D204>
+    // *−−−⊣  Color.convert.RGBtoHSL ⊢−−− // <#69D204>
     RGBtoHSL(r, g, b) {
       r /= 255;
       g /= 255;
