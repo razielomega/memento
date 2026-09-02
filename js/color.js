@@ -105,7 +105,7 @@ let Color = {
 };
 
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
-function getContrasting(...args)
+function getContrasting(...colors)
 {
   // set defaults
   let defaults = { input: c.white };
