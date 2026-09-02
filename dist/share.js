@@ -929,6 +929,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
 
         let lum_light = Color.contrast.getLuminance(rl, gl, bl);
         let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
+        
         if (lum < 0.179 || lum > 0.183) continue;
         else {
           let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
