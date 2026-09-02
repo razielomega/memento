@@ -107,11 +107,13 @@ let Color = {
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
 function getContrasting(...colors)
 {
+  let lums = [];
+  
   colors.forEach(color => {
     color = c.getHex(color);
     
     let { r, g, b } = Color.cv.hexToRGB(color);
-
+    lums.push(Color.contrast.getLuminance(r, g, b))
   })
 }
 
