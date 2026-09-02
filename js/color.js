@@ -113,6 +113,9 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let slh = new Map();
   let shl = new Map();
 
+  let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
+  let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
+  
   let lum_light = Color.contrast.getLuminance(rl, gl, bl);
   let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
 
@@ -129,9 +132,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
 
         if (lum < lum_min || lum > lum_max) continue;
         else {
-          let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
-          let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
-          
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
 
