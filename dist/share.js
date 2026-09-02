@@ -910,6 +910,8 @@ let Color = {
   }
 };
 
+
+
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   // declare maps for each hsl config
   let hsl = new Map();
