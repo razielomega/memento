@@ -107,9 +107,9 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(order, func, ...args)
     {
-      let x_max = (order[0] === "h") ? 360 : 100;
-      let y_max = (order[1] === "h") ? 360 : 100;
-      let z_max = (order[2] === "h") ? 360 : 100;
+      let x_max_def = (order[0] === "h") ? 360 : 100;
+      let y_max_def = (order[1] === "h") ? 360 : 100;
+      let z_max_def = (order[2] === "h") ? 360 : 100;
       
       let params = pna(args, ["x_step", "y_step", "z_step"]);
       let x_step = da(params, "x_step", 1);
