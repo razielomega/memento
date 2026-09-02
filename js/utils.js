@@ -35,7 +35,7 @@ let Params = {
     let result = {};
     let last_arg = args_array[args_array.length - 1];
     
-    // check for a plain options object
+    // check if args contains an options object at the end
     let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
   
     // remove options object from the positional remains
