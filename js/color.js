@@ -149,7 +149,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   }
   return shl;
   
-  // helper function: if a is not in map, add with current bc
+  // helper function: if a is not in map, add with current bd
   function toMap(a, b, d, abc) {
     let am;
     if (!abc || abc === undefined) abc = new Map([ [a, new Map( [ [b, [d]] ] )]])
@@ -157,7 +157,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
     else {
       am = abc.get(a); // get current a map
       
-      // if a map doesnt have current b, add with Color
+      // if a map doesnt have current b, add with d
       if (!am.has(b)) am.set(b, [d]);
       else {
         let bm = am.get(b); // get current b map
