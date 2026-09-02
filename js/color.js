@@ -144,8 +144,8 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   }
   for (let [key, value] of shl) {
     for (let [k, val] of value) {
-      val = Arr.rangeToString(val);
-      value.set(k, val);
+      let new_val = Arr.rangeToString(val);
+      value.set(k, new_val);
       shl.set(key, value);
     }
   }
