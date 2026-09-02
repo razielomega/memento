@@ -21,6 +21,8 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+let HSL = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
+
 // note ────￫ Colors <#C678FF>
 let Colors = {
   // note ────￫ Colors.names <#C678FF>
