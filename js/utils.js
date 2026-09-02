@@ -4,6 +4,10 @@
 // @ts-nocheck
 
 
+// note ────￫ math <#C678FF>
+let m = {
+  
+}
 
 // note ────￫ Func <#C678FF>
 let Func = {
