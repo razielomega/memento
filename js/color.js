@@ -132,7 +132,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
           let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
           
-         
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
 
