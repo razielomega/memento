@@ -910,7 +910,15 @@ let Color = {
   }
 };
 
-function getContrasting(input, ...args)
+function getContrasting(input, ...// *−−−⊣  function_name ⊢−−− // <#69D204>
+function function_name(...args)
+{
+  // set defaults
+  let defaults = { key: value };
+  let { named, unnamed } = pua(args, defaults);
+  
+  
+})
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   // declare maps for each hsl config
