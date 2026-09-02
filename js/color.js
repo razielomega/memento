@@ -110,7 +110,12 @@ let Color = {
       let x_max_def = (order[0] === "h") ? 360 : 100;
       let y_max_def = (order[1] === "h") ? 360 : 100;
       let z_max_def = (order[2] === "h") ? 360 : 100;
-      
+
+      let defaults = {
+        x_step: 1,
+        y_step: 1,
+        z_step: 1,
+      }
       let params = pna(args, ["x_step", "y_step", "z_step"]);
       let x_step = da(params, "x_step", 1);
       let y_step = da(params, "y_step", 1);
