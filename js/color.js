@@ -120,8 +120,8 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let lum_light = Color.contrast.getLuminance(rl, gl, bl);
   let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
 
-  let lum_min = (lum_light - 0.175) / cr;
-  let lum_max = cr * lum_dark + 0.175;
+  let lum_max = (lum_light - 0.175) / cr;
+  let lum_min = cr * lum_dark + 0.175;
   console.log(lum_max);
   console.log(lum_min);
   
