@@ -112,7 +112,7 @@ function getContrasting(...args)
   let { input_array, compare } = pua(args, defaults);
   let input = c.getHex(input_array[0]);
 
-  let { r, g, b } = Color.cv.
+  let { r, g, b } = Color.cv.hexToRGB(input);
   compare.forEach(comp => {
     comp = c.getHex(comp);
     
