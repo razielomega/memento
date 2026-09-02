@@ -107,7 +107,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(x, y, z, order)
     {
-      if (!HSL.has(order) return nb.err(`Incorrect order ${order}`)
+      if (!HSL.has(order) return nb.err(`Incorrect order ${order}`, line());
       let x_max = (order[0] === "h") ? 360 : 100;
       let y_max = (order[1] === "h") ? 360 : 100;
       let z_max = (order[2] === "h") ? 360 : 100;
