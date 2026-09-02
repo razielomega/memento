@@ -111,7 +111,9 @@ function getContrasting(...args)
   let defaults = { input: c.white };
   let { main, compare } = pua(args, defaults);
   
-  
+  compare.forEach(c => {
+    
+  })
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
