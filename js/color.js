@@ -102,7 +102,7 @@ let Color = {
       return (lighter + 0.05) / (darker + 0.05);
     }
   },
-  
+  obj
 };
 
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
