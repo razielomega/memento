@@ -105,12 +105,12 @@ let Color = {
   // note ────￫ loop <#C678FF>
   loop: {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
-    hsl(x, y, z, type)
+    hsl(x, y, z, order)
     {
       if (!HSL.has(type) return
-      let x_max = (type[0] === "h") ? 360 : 100;
-      let y_max = (type[1] === "h") ? 360 : 100;
-      let z_max = (type[2] === "h") ? 360 : 100;
+      let x_max = (order[0] === "h") ? 360 : 100;
+      let y_max = (order[1] === "h") ? 360 : 100;
+      let z_max = (order[2] === "h") ? 360 : 100;
     }
   }
 };
