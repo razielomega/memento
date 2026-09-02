@@ -342,13 +342,13 @@ let nb = {
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
   round: (input, places) => return Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
-}
+};
 
 // note ────￫ Func <#C678FF>
 let Func = {
   true: () => true,
   false: () => false
-}
+};
 
 // note ────￫ Params <#C678FF>
 let Params = {
