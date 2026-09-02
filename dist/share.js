@@ -917,7 +917,7 @@ function getContrasting(...args)
 {
   // set defaults
   let defaults = { input: c.white };
-  let { named, unnamed } = pua(args, defaults);
+  let { input, unnamed } = pua(args, defaults);
   
   
 }
