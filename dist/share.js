@@ -918,10 +918,10 @@ function getContrasting(...args)
   // set defaults
   let defaults = { input: c.white };
   let { input_array, compare } = pua(args, defaults);
-  
+  let input = c.getHex(input_array[0]);
+
   compare.forEach(comp => {
     comp = c.getHex(comp);
-    let input = c.getHex(input_array[0]);
     
   })
 }
