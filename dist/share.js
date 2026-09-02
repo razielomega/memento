@@ -922,12 +922,12 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let lum_light = Color.contrast.getLuminance(rl, gl, bl);
   let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
 
+  let lum_min = 4.5 * 
 
   for (let h = 0; h <= 10; h++) {
     for (let s = 0; s <= 100; s++) {
       for (let l = 0; l <= 100; l++) {
         // get rgbs
-  let lum_min = 4.5 * 
         let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
         let lum = Color.contrast.getLuminance(r, g, b);
         // get luminanace and first contrast ratio
