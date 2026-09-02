@@ -23,7 +23,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 // note ────￫ Colors <#C678FF>
 let Colors = {
-  // note ────￫ c.names <#C678FF>
+  // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
