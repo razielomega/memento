@@ -107,7 +107,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(x, y, z, type)
     {
-      let x_max = 
+      let x_max = (type === "hsl")
     }
   }
 };
