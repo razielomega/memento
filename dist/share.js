@@ -922,7 +922,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
   let lum_light = Color.contrast.getLuminance(rl, gl, bl);
   let lum_dark = Color.contrast.getLuminance(rd, gd, bd);
 
-  let lum_min = 
+  let lum_min = 4.5 * 
 
   for (let h = 0; h <= 10; h++) {
     for (let s = 0; s <= 100; s++) {
