@@ -107,9 +107,6 @@ let Color = {
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
 function getContrasting(...colors)
 {
-  // set defaults
-  let defaults = { input: c.white };
-  let { input_array, compare } = pua(args, defaults);
   let input = c.getHex(input_array[0]);
 
   let { r, g, b } = Color.cv.hexToRGB(input);
