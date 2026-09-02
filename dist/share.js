@@ -934,7 +934,6 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
         // get rgbs
         let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
         let lum = Color.contrast.getLuminance(r, g, b);
-        // get luminanace and first contrast ratio
 
         if (lum < lum_min || lum > lum_max) continue;
         else {
