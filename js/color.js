@@ -116,6 +116,8 @@ function getContrasting(...args)
   compare.forEach(comp => {
     comp = c.getHex(comp);
     
+    let { r:rc, g:gc, b:bc } = Color.cv.hexToRGB(input);
+
   })
 }
 
