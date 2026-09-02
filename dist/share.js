@@ -341,9 +341,7 @@ let nb = {
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
-  round(input, places) {
-    return Math.round(input * Math.pow(10, places)) /
-  }
+  round: (input, places) => return Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
 }
 
 // note ────￫ Func <#C678FF>
