@@ -915,8 +915,11 @@ let Color = {
   // note ────￫ loop <#C678FF>
   loop: {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
-    hsl(order, func)
+    hsl(order, func, ...args)
     {
+      let params = pna(args, ["step"]);
+      let param = da(params, "param", default_value);
+      
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
       let x_max = (order[0] === "h") ? 360 : 100;
