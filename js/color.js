@@ -108,7 +108,9 @@ let Color = {
     hsl(order, func, ...args)
     {
       let params = pna(args, ["x_step"]);
-      let param = da(params, "param", default_value);
+      let x_step = da(params, "x_step", 1);
+      let y_step = da(params, "y_step", 1);
+      let z_step = da(params, "z_step", 1);
       
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
