@@ -921,7 +921,7 @@ function getContrasting(...args)
   
   compare.forEach(comp => {
     comp = c.getHex(comp);
-    let 
+    let input = c.input_array[0];
   })
 }
 
