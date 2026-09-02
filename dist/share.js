@@ -917,6 +917,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(x, y, z, type)
     {
+      if (!HSL.has(type) return
       let x_max = (type[0] === "h") ? 360 : 100;
       let y_max = (type[1] === "h") ? 360 : 100;
       let z_max = (type[2] === "h") ? 360 : 100;
