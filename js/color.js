@@ -101,7 +101,8 @@ let Color = {
       let darker = Math.min(l1, l2);
       return (lighter + 0.05) / (darker + 0.05);
     }
-  }
+  },
+  
 };
 
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
