@@ -108,7 +108,7 @@ let Color = {
 function getContrasting(...args)
 {
   // set defaults
-  let defaults = { input: "white" };
+  let defaults = { input: c.white };
   let { named, unnamed } = pua(args, defaults);
   
   
