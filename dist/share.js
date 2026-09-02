@@ -939,7 +939,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
           let cr_light = Color.contrast.getContrastRatio(lum, lum_light);
           let cr_dark = Color.contrast.getContrastRatio(lum, lum_dark);
 
-          hsl = toMap(h, s, l, hsl);
+          shl = toMap(s, h, l, shl);
         }
       }
     }
@@ -951,7 +951,7 @@ function getMidContrast(light="#FFFFFF", dark="#000000") {
       hsl.set(key, value);
     }
   }
-  return hsl;
+  return shl;
   
   // helper function: if a is not in map, add with current bc
   function toMap(a, b, d, abc) {
