@@ -105,7 +105,7 @@ let Color = {
   // note ────￫ loop <#C678FF>
   loop: {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
-    hsl(x, y, z, order)
+    hsl(order, func)
     {
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
