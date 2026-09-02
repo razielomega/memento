@@ -921,7 +921,9 @@ function getContrasting(...colors)
     color = c.getHex(color);
     let { r, g, b } = Color.cv.hexToRGB(color);
     lums.push(Color.contrast.getLuminance(r, g, b));
-  })
+  });
+
+  
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
