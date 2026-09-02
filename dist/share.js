@@ -946,11 +946,11 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
       }
     }
   }
-  for (let [key, value] of hsl) {
+  for (let [key, value] of shl) {
     for (let [k, val] of value) {
       val = Arr.rangeToString(val);
       value.set(k, val);
-      hsl.set(key, value);
+      shl.set(key, value);
     }
   }
   return shl;
