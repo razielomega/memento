@@ -341,8 +341,8 @@ let nb = {
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
-  round(places) {
-    return Math.round()
+  round(input, places) {
+    return Math.round(input )
   }
 }
 
