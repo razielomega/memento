@@ -917,7 +917,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(order, func, ...args)
     {
-      let params = pna(args, ["step"]);
+      let params = pna(args, ["x_step"]);
       let param = da(params, "param", default_value);
       
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
