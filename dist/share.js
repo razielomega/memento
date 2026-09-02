@@ -917,7 +917,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(order, func, ...args)
     {
-      let params = pna(args, ["x_step"]);
+      let params = pna(args, ["x_step", "y_step", "z_step"]);
       let x_step = da(params, "x_step", 1);
       let y_step = da(params, "y_step", 1);
       let z_step = da(params, "z_step", 1);
