@@ -913,7 +913,7 @@ let Color = {
   // note ────￫ loop <#C678FF>
   loop: {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
-    hsl()
+    hsl(h, s, l, type)
     {
       
     }
