@@ -110,7 +110,7 @@ function getContrasting(...colors)
   colors.forEach(color => {
     color = c.getHex(color);
     
-    let { r:rc, g:gc, b:bc } = Color.cv.hexToRGB(color);
+    let { r, g, b } = Color.cv.hexToRGB(color);
 
   })
 }
