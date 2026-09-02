@@ -5,14 +5,14 @@
 // @ts-nocheck
 
 let Color = {
-  // note ────￫ Colors.convert <#C678FF>
+  // note ────￫ Color.convert <#C678FF>
   cv: {
-    // *−−−⊣  Colors.convert.hexToHSL ⊢−−− // <#69D204>
+    // *−−−⊣  Color.convert.hexToHSL ⊢−−− // <#69D204>
     hexToHSL(hex) {
       let { r, g, b } = this.hexToRGB(hex);
       return this.RGBtoHSL(r, g, b);
     },
-    // *−−−⊣  Colors.convert.hexToRGB ⊢−−− // <#69D204>
+    // *−−−⊣  Color.convert.hexToRGB ⊢−−− // <#69D204>
     // Source - https://stackoverflow.com/a/5624139
     hexToRGB(hex) {
       // Expand shorthand form (e.g. "03F") to full form (e.g. "0033FF")
