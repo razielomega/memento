@@ -267,5 +267,5 @@ let Colors = {
     }
   }
 }
-let c = Colors;
+let c = Colors.names;
 

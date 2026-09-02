@@ -267,7 +267,7 @@ let Colors = {
     }
   }
 }
-let c = Colors;
+let c = Colors.names;
 
 
 /* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
