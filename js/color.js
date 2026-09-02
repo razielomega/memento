@@ -107,13 +107,10 @@ let Color = {
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
 function getContrasting(...colors)
 {
-  let input = c.getHex(input_array[0]);
-
-  let { r, g, b } = Color.cv.hexToRGB(input);
-  compare.forEach(comp => {
-    comp = c.getHex(comp);
+  colors.forEach(color => {
+    color = c.getHex(color);
     
-    let { r:rc, g:gc, b:bc } = Color.cv.hexToRGB(comp);
+    let { r:rc, g:gc, b:bc } = Color.cv.hexToRGB(color);
 
   })
 }
