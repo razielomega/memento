@@ -270,9 +270,9 @@ let Str = {
       return nb.err("JSON error", line(), "", error);
     }
   },
-  // *−−−⊣ ᚐ᚜ Str.join ⊢−−− // <#69D204>
+  // *−−−⊣ Str.join ⊢−−− // <#69D204>
   join: (delim) => Array.prototype.slice.call(arguments, 1).join(delim),
-  // *−−−⊣ ᚐ᚜ Str.stripHTML ⊢−−− // <#69D204>
+  // *−−−⊣ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
 
