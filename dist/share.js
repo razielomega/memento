@@ -947,6 +947,8 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(order, func, ...args)
     {
+      if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
+      
       let x_max_def = (order[0] === "h") ? 360 : 100;
       let y_max_def = (order[1] === "h") ? 360 : 100;
       let z_max_def = (order[2] === "h") ? 360 : 100;
@@ -961,7 +963,6 @@ let Color = {
             x_min, y_min, z_min,
             x_max, y_max, z_max } = pna(args, defaults);
       
-      if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
 
       //for (let x = 0; x <= x_max; x+= step)
