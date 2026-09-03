@@ -455,7 +455,7 @@ let Params = {
   // ?────￫ dp <#4695E4>
   getDefaultParameter: (v, dv) => (v === UD) ? dv : v
 };
-let pna = Params.parseNamedArgsOLD;
+let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
 let da = Params.getDefaultArg;
 let dp = Params.getDefaultParameter;
