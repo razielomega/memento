@@ -379,6 +379,7 @@ let Params = {
       // parse defaults for any params outside obj that werent entered by user
       else if (defaults_obj[POSITIONAL].has(key)) 
         results[key] = defaults_obj[key];
+      // parse 
       else 
         results[key] = args_obj[key];
     }
