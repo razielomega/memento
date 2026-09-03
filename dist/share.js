@@ -358,6 +358,11 @@ let Func = {
 
 // note ────￫ Params <#C678FF>
 let Params = {
+  // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
+  parseNamedArgs()
+  {
+    
+  }
   // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
   /**
    * every NAMED parameter before ...args must be 
