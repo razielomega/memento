@@ -20,7 +20,7 @@ let LEN_TYPES = new Set(["string", "array"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-  let POSITIONAL = Symbol('positional');
+let POSITIONAL = Symbol('positional');
 
 p(7, {two:9, three:5})
 
