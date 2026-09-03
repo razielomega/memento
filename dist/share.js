@@ -614,7 +614,7 @@ let Str = {
   
     // change start position to after start_str
     let start_pos = start_index + start_str.length;  
-    let end_index = str.indexOf(end_str, start_pos);
+    let end_index = input.indexOf(end_str, start_pos);
   
     if (end_index === -1) return ""; // end string not found
   
