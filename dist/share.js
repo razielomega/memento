@@ -1163,13 +1163,8 @@ let Lib = {
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   getEntry(...args) {
-    let defaults = {
-      
-    }
-    let params = pna(args, ["id", "name", "library"]);
-    let id = da(params, "id", null);
-    let name = da(params, "name", null);
-    let library = da(params, "library", libr);
+    let defaults = { id: null, name: null, library: libr }
+    let { id, name, library } = pna(args, defaults);
 
     if (id) {
       try { return library.findById(id); }
