@@ -215,9 +215,7 @@ let Type = {
 };
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
-function validate(variable, ...args)
-{
-  // set default args
+function validate(variable, ...args) {  // set default args
   let defaults = {
     req_len: 0,
     allow_udn: false
