@@ -35,8 +35,10 @@ let Params = {
 
       if (i < args_array.length) 
         results[key] = args_array[i];
-      else if (defaults_obj[POSITIONAL].has(key)) results[key] = defaults_obj[key];
-      else results[key] = args_obj[key];
+      else if (defaults_obj[POSITIONAL].has(key)) 
+        results[key] = defaults_obj[key];
+      else 
+        results[key] = args_obj[key];
     }
   return results;
 }
