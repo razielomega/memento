@@ -19,9 +19,7 @@ let Func = {
 // note ────￫ Params <#C678FF>
 let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
-  parseNamedArgs()
-  {
-function parse(args_array, defaults_obj) {
+  parseNamedArgs(args_array, defaults_obj) {
     let results = {};
     let last_arg = args_array[args_array.length -1]
     // check if args contains an options object at the end
