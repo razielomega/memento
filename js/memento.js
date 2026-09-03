@@ -375,7 +375,7 @@ let Ent = {
       diff_delims: [" (", ")"],
       diff_only_delims: ["", ""],
       generic_name: "generic"
-    }
+    };
     let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
     let entry = da(params, "entry", ent);
     let library = da(params, "library", libr);
