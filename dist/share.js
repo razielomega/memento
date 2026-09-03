@@ -359,23 +359,23 @@ let Func = {
 // note ────￫ Params <#C678FF>
 let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
-  parseNamedArgs(args_array, def_obj) {
+  parseNamedArgs(args_arr, def_obj) {
     let results = {};
-    let last_arg = args_array[args_array.length -1]
+    let last_arg = args_arr[args_arr.length -1]
     
     // check if args contains an options object at the end
     let has_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
 
     // remove options object from the positional remains
-    let args_obj = (has_obj) ? args_array.pop() : null;
+    let args_obj = (has_obj) ? args_arr.pop() : null;
     let def_keys = Object.keys(def_obj); 
 
     for (let i = 0; i < def_keys.length; i++) {
       let key = def_keys[i];
 
       // parse first params that arent in the obj
-      if (i < args_array.length) 
-        results[key] = args_array[i];
+      if (i < args_arr.length) 
+        results[key] = args_arr[i];
       // parse defaults for any params outside obj not entered by user
       else if (def_obj[POSITIONAL].has(key)) 
         results[key] = def_obj[key];
@@ -398,22 +398,22 @@ let Params = {
             let c = params.c !== undefined ? params.c : 2;
    */
   // ?────￫ pna <#4695E4>
-  parseNamedArgsOLD(args_array, param_names) {
+  parseNamedArgsOLD(args_arr, param_names) {
     let result = {};
-    let last_arg = args_array[args_array.length - 1];
+    let last_arg = args_arr[args_arr.length - 1];
     
     // check if args contains an options object at the end
     let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
   
     // remove options object from the positional remains
-    if (has_options_obj) args_array.pop(); 
+    if (has_options_obj) args_arr.pop(); 
     
     // map parameters based on position or object key fallback
     for (let i = 0; i < param_names.length; i++) {
       let name = param_names[i];
       
-      if (i < args_array.length)
-        result[name] = args_array[i];
+      if (i < args_arr.length)
+        result[name] = args_arr[i];
       else if (has_options_obj && last_arg[name] !== undefined) 
         result[name] = last_arg[name];
       else
