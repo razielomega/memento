@@ -690,12 +690,10 @@ let Arr = {
   getTrie(arrays) {
     let root = {};
   
-    for (let arr of arrays) 
-    {
+    for (let arr of arrays) {
       let current = root;
   
-      for (let i = 0; i < arr.length; i++) 
-      {
+      for (let i = 0; i < arr.length; i++) {
         let element = arr[i];
         let is_last = i === arr.length - 1;
   
