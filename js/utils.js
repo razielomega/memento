@@ -45,6 +45,14 @@ let Params = {
     }
     return results;
   },
+
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+    function_name(param, ...args)
+  {
+    let defaults = {
+  param1: default_val1,
+  param2: default_val2
+  }
   // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
   /**
    * every NAMED parameter before ...args must be 
