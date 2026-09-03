@@ -55,7 +55,6 @@ let Params = {
             let b = params.b !== undefined ? params.b : 1;
             let c = params.c !== undefined ? params.c : 2;
    */
-  // ?────￫ pna <#4695E4>
   parseNamedArgsOLD(args_arr, param_names) {
     let result = {};
     let last_arg = args_arr[args_arr.length - 1];
