@@ -21,17 +21,6 @@ let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   parseNamedArgs()
   {
-    function p(main, ...args) {
-  let defaults = {
-    one: 1,
-    two: 2,
-    three: 3
-  };
-  defaults[POSITIONAL] = new Set(["main", "one"]);
-
-  let { main, one, two, three } = parse(args, defaults)
-}
-
 function parse(args_array, defaults_obj) {
     let results = {};
     let last_arg = args_array[args_array.length -1]
