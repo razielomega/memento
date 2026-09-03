@@ -368,6 +368,7 @@ let Ent = {
   // include desired spacing in delims
   // called on a specific entry
   differentiateNames(main_field, diff_field, name_field, ...args) {
+    let defaults = { }
     let params = pna(args, ["entry", "library", "main_delim", "diff_delims", "diff_only_delims", "generic_name"]);  
     let entry = da(params, "entry", ent);
     let library = da(params, "library", libr);
