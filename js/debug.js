@@ -14,11 +14,9 @@ let nb = {
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args)
   {
-    let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", undefined);
-    let error = da(params, "error", "");
-    let toggle = da(params, "toggle", 1);
-    
+    let defaults = { return_val: undefined, error: "", toggle: 1 };
+    let { return_val, error, toggle } = pna(args, defaults);
+   
     return this.parse(msg, lineno, return_val, error, toggle);
   },
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
