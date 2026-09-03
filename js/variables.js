@@ -18,7 +18,7 @@ let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 let LEN_TYPES = new Set(["string", "array"]);
 let SIZE_TYPES = new Set(["map", "set"]);
-}
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 
