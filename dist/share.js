@@ -838,7 +838,7 @@ let Date_Time = {
 };
 var now = Date_Time.now;
 let dt = Date_Time;
-/* global pna, Arr, nb, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global pna, HSL_TYPES, Arr, nb, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
@@ -947,7 +947,7 @@ let Color = {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
     hsl(order, func, ...args)
     {
-      if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
+      if (!HSL_TYPES.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
       let x_max_def = (order[0] === "h") ? 360 : 100;
       let y_max_def = (order[1] === "h") ? 360 : 100;
