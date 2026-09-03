@@ -770,8 +770,7 @@ let Obj = {
           h_index_lines.push(hil); // add to main index array
 
           if (key !== "is_item") {
-            if (duplicate && has_child && is_item) 
-            {
+            if (duplicate && has_child && is_item) {
               h_lines.push(`${h_line}/${key}`);
               h_index_lines.push(hil);
               tree_lines.push(`${prefix_t}├ [${key}]`)
