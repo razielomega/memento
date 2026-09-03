@@ -39,7 +39,6 @@ let Params = {
       // parse defaults for any remaining params not entered by user
       else if (def_obj[POSITIONAL].has(key) || (!def_obj[POSITIONAL].has(key) && !args_obj.hasOwnProperty(key)))
         results[key] = def_obj[key];
-      // parse defaults for params inside obj not entered by user
       else
         results[key] = args_obj[key];
     }
