@@ -412,8 +412,7 @@ let Obj = {
       {        
         let keys = Object.keys(current_trie);
     
-        keys.forEach((key, index) => 
-        {
+        keys.forEach((key, index) => {
           let value = current_trie[key]; 
           let child_keys = Object.keys(value).filter(k => k !== 'is_item');
           
