@@ -963,7 +963,7 @@ let Color = {
             x_min, y_min, z_min,
             x_max, y_max, z_max } = pna(args, defaults);
 
-      for (let x = x_min; x <= x_max; x+= step)
+      for (let x = x_min; x <= x_max; x+= x_step)
     }
   }
 };
