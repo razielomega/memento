@@ -419,7 +419,6 @@ let Params = {
     return {
       unnamed: remains,
       named: { ...defaults, ...defined } // merge defaults with user options (user options take priority)
-
     };
   },
   // *−−−⊣ Params.getDefaultArg ⊢−−− // <#69D204>
