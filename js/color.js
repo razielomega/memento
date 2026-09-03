@@ -124,7 +124,7 @@ let Color = {
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
 
-      for (let x = 0; x <= x_max; x+= step)
+      //for (let x = 0; x <= x_max; x+= step)
     }
   }
 };
