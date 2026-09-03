@@ -361,7 +361,37 @@ let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   parseNamedArgs()
   {
-    
+    function p(main, ...args) {
+  let defaults = {
+    one: 1,
+    two: 2,
+    three: 3
+  };
+  defaults[POSITIONAL] = new Set(["main", "one"]);
+
+  let { main, one, two, three } = parse(args, defaults)
+}
+
+function parse(args_array, defaults_obj) {
+    let results = {};
+    let last_arg = args_array[args_array.length -1]
+    // check if args contains an options object at the end
+    let has_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
+
+    // remove options object from the positional remains
+    let args_obj = (has_obj) ? args_array.pop() : null;
+    let def_keys = Object.keys(defaults_obj); 
+log(args_array.length)
+    for (let i = 0; i < def_keys.length; i++) {
+      let key = def_keys[i];
+
+      if (i < args_array.length) 
+        results[key] = args_array[i];
+      else if (defaults_obj[POSITIONAL].has(key)) results[key] = defaults_obj[key];
+      else results[key] = args_obj[key];
+    }
+  return results;
+}
   }
   // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
   /**
