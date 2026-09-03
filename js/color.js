@@ -126,7 +126,7 @@ let Color = {
       for (let x = x_min; x <= x_max; x += x_step) {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
-            func;
+            func();
           }
         }
       }
