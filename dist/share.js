@@ -562,9 +562,6 @@ function validate(variable, ...args)
   };
 
   let { req_len, allow_udn } = pna(args, defaults);
-  let params = pna(args, ["req_len", "allow_udn"]);
-  let req_len = da(params, "req_len", 0);
-  let allow_udn = da(params, "allow_udn", false);
   
   let type = Type.get(variable);
 
