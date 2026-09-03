@@ -77,10 +77,9 @@ let Lib = {
     let defaults = {
       name: null,
       id: null
-    }
-    let params = pna(args, ["name", "id"]);
-    let name = da(params, "name", null);
-    let id = da(params, "id", null);
+    };
+    
+    let { name, id } = pna(args, defaults);
 
     if (val(name)) {
       try { return libByName(name); }
