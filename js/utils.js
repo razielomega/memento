@@ -273,9 +273,23 @@ let Str = {
   // *−−−⊣ Str.join ⊢−−− // <#69D204>
   join: (delim) => Array.slice.call(arguments, 1).join(delim),
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
-  getStrBetween()
-  {
-    
+  getStrBetween(input, start_str, end_str) {
+    let str = test.toString();
+  let start_str = "function test(";
+  let end_str = ", ...args";
+  let start_index = str.indexOf(start_str);
+
+  if (start_index === -1) return ""; // start string not found
+
+  // change start position to after start_str
+  let start_pos = start_index + start_str.length;  
+  let end_index = str.indexOf(end_str, start_pos);
+
+  if (end_index === -1) return ""; // end string not found
+
+  return str.substring(start_pos, end_index);
+}
+
   }
   // *−−−⊣ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
