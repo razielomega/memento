@@ -959,7 +959,7 @@ let Color = {
 };
 
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
-function getContrasting(ratio=7, ...colors)
+function getContrasting(ratio, ...colors)
 {
   let set_lums = [];
   
