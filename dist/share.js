@@ -1133,11 +1133,7 @@ let  Ui = {
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   get(...args) {
-    let defaults = {
-      name: null,
-      id: null
-    };
-    
+    let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
 
     if (val(name)) {
