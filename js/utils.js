@@ -266,9 +266,7 @@ let Str = {
       else
         return JSON.stringify(input, null, indent);
     }
-    catch (error) {
-      return nb.err("JSON error", line(), "", error);
-    }
+    catch (error) { return nb.err("JSON error", line(), "", error); }
   },
   // *−−−⊣ Str.join ⊢−−− // <#69D204>
   join: (delim) => Array.slice.call(arguments, 1).join(delim),
