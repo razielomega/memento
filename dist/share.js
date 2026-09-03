@@ -1176,7 +1176,7 @@ let Lib = {
       try { return library.findByKey(name); }
       catch(error) { return nb.err(`Error getting entry name ${name} from library "${library.name}"`, line(), { error:error }); }
     }
-    else return nb.
+    else return nb.err()
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) {
