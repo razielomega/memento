@@ -121,8 +121,6 @@ let Lib = {
   find(query, ...args) {
     let defaults = { exclude_id: null, library: libr };
     let { exclude_id, library } = pna(args, defaults;
-    let exclude_id = da(params, "exclude_id", null);
-    let library = da(params, "library", libr);
     
     try {
       let q = library.find(query).filter(Boolean);
