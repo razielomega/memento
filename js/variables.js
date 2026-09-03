@@ -21,7 +21,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-let POSITIONAL = new Symbol()
+let POSITIONAL = Symbol()
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
