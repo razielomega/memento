@@ -432,8 +432,7 @@ let Obj = {
           hil.push(index+1);
           h_index_lines.push(hil); // add to main index array
 
-          if (key !== "is_item")
-          {
+          if (key !== "is_item") {
             if (duplicate && has_child && is_item) 
             {
               h_lines.push(`${h_line}/${key}`);
