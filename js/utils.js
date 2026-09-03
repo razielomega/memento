@@ -221,16 +221,13 @@ function validate(variable, ...args) {
   
   let type = Type.get(variable);
 
-  if (variable) 
-  {
-    let compare = (test) => 
-    {
+  if (variable) {
+    let compare = (test) => {
       if (test > req_len) return true 
       else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
     }
     
-    switch (true) 
-    {
+    switch (true) {
       case NO_LEN_TYPES.has(type):
         return true;
       case MD_TYPES.has(type):
