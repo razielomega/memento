@@ -555,7 +555,11 @@ let Type = {
 // ?────￫ val <#4695E4>
 function validate(variable, ...args)
 {
-  // set default arguments
+  // set default args
+  let defaults = {
+    req_len: 0,
+    allow_udn: false
+  };
   let params = pna(args, ["req_len", "allow_udn"]);
   let req_len = da(params, "req_len", 0);
   let allow_udn = da(params, "allow_udn", false);
