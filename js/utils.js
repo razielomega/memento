@@ -21,7 +21,7 @@ let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   parseNamedArgs(args_arr, def_obj) {
     let results = {};
-    let last_arg = args_arr[args_arr.length -1]
+    let last_arg = args_arr[args_arr.length - 1];
     
     // check if args contains an options object at the end
     let has_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
