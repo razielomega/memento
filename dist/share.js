@@ -301,11 +301,9 @@ let nb = {
   // only prints when tracing set to true
   trace(msg, lineno, ...args)
   {
-    let params = pna(args, ["return_val", "error", "toggle"]);
-    let return_val = da(params, "return_val", undefined);
-    let error = da(params, "error", "");
-    let toggle = da(params, "toggle", 0);
-    
+    let defaults = { return_val: undefined, error: "", toggle: 0 };
+    let { return_val, error, toggle } = pna(args, defaults);
+  
     if (this.tracing && toggle === 1)
       return this.parse(msg, lineno, return_val, error);
     else
