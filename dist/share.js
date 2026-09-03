@@ -1179,7 +1179,7 @@ let Lib = {
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) {
     let defaults = { exclude_id: null, library: libr };
-    let { exclude_id, library } = pna(args, defaults;
+    let { exclude_id, library } = pna(args, defaults);
     
     try {
       let q = library.find(query).filter(Boolean);
