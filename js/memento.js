@@ -74,6 +74,10 @@ let  Ui = {
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   get(...args) {
+    let defaults = {
+      name: null,
+      id: null
+    }
     let params = pna(args, ["name", "id"]);
     let name = da(params, "name", null);
     let id = da(params, "id", null);
