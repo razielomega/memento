@@ -612,7 +612,11 @@ let Str = {
   },
   // *−−−⊣ Str.join ⊢−−− // <#69D204>
   join: (delim) => Array.slice.call(arguments, 1).join(delim),
-  
+  // *−−−⊣  function_name ⊢−−− // <#69D204>
+  function_name()
+  {
+    
+  }
   // *−−−⊣ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
