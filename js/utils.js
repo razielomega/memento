@@ -29,7 +29,7 @@ let Params = {
     // remove options object from the positional remains
     let args_obj = (has_obj) ? args_array.pop() : null;
     let def_keys = Object.keys(defaults_obj); 
-log(args_array.length)
+
     for (let i = 0; i < def_keys.length; i++) {
       let key = def_keys[i];
 
