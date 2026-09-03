@@ -18,7 +18,7 @@ let Func = {
 
 // note ────￫ Params <#C678FF>
 let Params = {
-  // *−−−⊣ Params.parseNamedArgs ⊢−−− // <#69D204>
+  // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
   /**
    * every NAMED parameter before ...args must be 
      included in the call
@@ -30,7 +30,7 @@ let Params = {
             let c = params.c !== undefined ? params.c : 2;
    */
   // ?────￫ pna <#4695E4>
-  parseNamedArgs(args_array, param_names) {
+  parseNamedArgsOLD(args_array, param_names) {
     let result = {};
     let last_arg = args_array[args_array.length - 1];
     
@@ -88,7 +88,7 @@ let Params = {
   // ?────￫ dp <#4695E4>
   getDefaultParameter: (v, dv) => (v === UD) ? dv : v
 };
-let pna = Params.parseNamedArgs;
+let pna = Params.parseNamedArgsOLD;
 let pua = Params.parseUnnamedArgs;
 let da = Params.getDefaultArg;
 let dp = Params.getDefaultParameter;
