@@ -957,7 +957,7 @@ let Color = {
         z_step: 1,
       }
 
-      let { x_step, y_step, z_step } = pna(args, defaults)
+      let { x_step, y_step, z_step } = pna(args, defaults);
       
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
