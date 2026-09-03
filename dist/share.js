@@ -431,8 +431,7 @@ let Params = {
     if (unnamed
    */
   // ?────￫ pua <#4695E4>
-  parseUnnamedArgs(args, defaults = {})
-  {
+  parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
     let defined = {};
     
@@ -468,14 +467,12 @@ let Print = {
   // *−−−⊣ Print.log ⊢−−− // <#69D204>
   log: (input) => log(input),
   // *−−−⊣ Print.both ⊢−−− // <#69D204>
-  both(input)
-  {
+  both(input) {
     this.message(input);
     this.log(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
-  vars(...args)
-  {
+  vars(...args) {
     // set defaults
     let defaults = { delim: ", " };
     let { named, unnamed } = pua(args, defaults);
@@ -506,8 +503,7 @@ function getLineNumber()
   else
     obj.stack = ( new Error() ).stack;
   
-  if (obj.stack)
-  {
+  if (obj.stack) {
     let stck = obj.stack.split("\n");
 
     //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN_TYPES" is not defined.⟧𖭱
@@ -536,8 +532,7 @@ let line = getLineNumber;
 // note ────￫ Type <#C678FF>
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
-  get(input)
-  {
+  get(input) {
     return {}.toString
       .call(input)
       .split(' ')[1]
@@ -603,8 +598,7 @@ let val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
-  json(input, indent=2)
-  {
+  json(input, indent=2) {
     try
     {
       if (input instanceof Set) 
@@ -612,8 +606,7 @@ let Str = {
       else
         return JSON.stringify(input, null, indent);
     }
-    catch (error)
-    {
+    catch (error) {
       return nb.err("JSON error", line(), "", error);
     }
   },
@@ -662,8 +655,7 @@ let Arr = {
     return output.join(",");
   },
   // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
-  flattenObject(obj, delim, prefix)
-  {    
+  flattenObject(obj, delim, prefix) {    
     return Object.keys(obj).reduce((acc, k) => 
     {
       let pre = prefix ? `${prefix}${delim}` : '';
@@ -678,14 +670,12 @@ let Arr = {
     }, {});
   },
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
-  join(array, delim="", clean=true)
-  {
+  join(array, delim="", clean=true) {
     let cleaned = (clean) && array.filter(Boolean)
     return cleaned.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
-  getTrie(arrays)
-  {
+  getTrie(arrays) {
     let root = {};
   
     for (let arr of arrays) 
@@ -717,8 +707,7 @@ let Arr = {
 // note ────￫ Obj <#C678FF>
 let Obj = {
   // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
-  filterOutNestedKey(obj, key_to_filter)
-  {
+  filterOutNestedKey(obj, key_to_filter) {
     // handle arrays: map over each item recursively
     if (Array.isArray(obj))
       return obj.map(item => this.filterOutNestedKey(item, key_to_filter));
@@ -739,23 +728,19 @@ let Obj = {
   // note ────￫ trie <#C678FF>
   trie: {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
-    getHierarchy(trie, duplicate)
-    {
+    getHierarchy(trie, duplicate) {
       return this.parse(trie, duplicate).h_lines;
     },
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
-    getIndexes(trie, duplicate)
-    {
+    getIndexes(trie, duplicate) {
       return this.parse(trie, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getTree ⊢−−− // <#69D204>
-    getTree(trie, duplicate)
-    {
+    getTree(trie, duplicate) {
       return this.parse(trie, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
-    parse(trie, duplicate)
-    {    
+    parse(trie, duplicate) {    
       let tree_lines = [];
       let h_lines = [];
       let h_index_lines = [];
@@ -818,8 +803,7 @@ let Date_Time = {
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
-  now()
-  {
+  now() {
     let now = new Date();
 
     let year = now.getFullYear();               
