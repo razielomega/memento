@@ -36,7 +36,7 @@ let Params = {
       // parse first params that arent in the obj
       if (i < args_arr.length) 
         results[key] = args_arr[i];
-      // parse defaults for any params outside obj not entered by user
+      // parse defaults for any params outside obj not entered by user OR 
       else if (def_obj[POSITIONAL].has(key) || (!def_obj[POSITIONAL].has(key) && !args_obj.hasOwnProperty(key)))
         results[key] = def_obj[key];
       // parse defaults for params inside obj not entered by user
