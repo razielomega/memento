@@ -117,11 +117,9 @@ let Color = {
         x_max: x_max_def, y_max: y_max_def, z_max: z_max_def
       }
 
-      let { 
-        x_step, y_step, z_step,
-        x_min, y_min, z_min,
-        x_max, y_max, z_max
-      } = pna(args, defaults);
+      let { x_step, y_step, z_step,
+            x_min, y_min, z_min,
+            x_max, y_max, z_max } = pna(args, defaults);
       
       if (!HSL.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
