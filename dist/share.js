@@ -376,10 +376,10 @@ let Params = {
       // parse first params that arent in the obj
       if (i < args_array.length) 
         results[key] = args_array[i];
-      // parse defaults for any params outside obj that werent entered by user
+      // parse defaults for any params outside obj not entered by user
       else if (defaults_obj[POSITIONAL].has(key)) 
         results[key] = defaults_obj[key];
-      // parse 
+      // parse defaults for params inside obj not entered by user
       else 
         results[key] = args_obj[key];
     }
