@@ -268,7 +268,7 @@ let Str = {
   join: (delim) => Array.slice.call(arguments, 1).join(delim),
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
   getStrBetween(input, start_str, end_str) {
-    let start_index = str.indexOf(start_str);
+    let start_index = input.indexOf(start_str);
   
     if (start_index === -1) return ""; // start string not found
   
