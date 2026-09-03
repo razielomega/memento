@@ -625,9 +625,7 @@ let Str = {
     if (end_index === -1) return ""; // end string not found
   
     return str.substring(start_pos, end_index);
-}
-
-  }
+  },
   // *−−−⊣ Str.stripHTML ⊢−−− // <#69D204>
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
