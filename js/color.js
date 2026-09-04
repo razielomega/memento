@@ -150,6 +150,7 @@ function getContrasting(ratio, ...colors)
   });
 
   
+  
   Color.loop.hsl("hls", compare)
 
   function compare(...args) {
