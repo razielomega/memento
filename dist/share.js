@@ -903,7 +903,7 @@ let Color = {
         l: Math.round(l * 100)
       }
     },
-    // *−−−⊣  Color.contrast.CRtoLum ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
     RGBtoLum(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
@@ -911,12 +911,12 @@ let Color = {
       });
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
-    // *−−−⊣  Color.contrast.CRtoLum ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
     CRtoLum()
     {
       
     },
-    // *−−−⊣  Color.contrast.lumToCR ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.lumToCR ⊢−−− // <#69D204>
     lumToCR(l1, l2) {
       let lighter = Math.max(l1, l2);
       let darker = Math.min(l1, l2);
@@ -964,7 +964,7 @@ function getContrasting(ratio, ...colors)
     color = c.getHex(color);
     
     let { r, g, b } = Color.cv.hexToRGB(color);
-    set_lums.push(Color.contrast.RGBtoLum(r, g, b));
+    set_lums.push(Color.cv.RGBtoLum(r, g, b));
   });
 
   
@@ -973,7 +973,7 @@ function getContrasting(ratio, ...colors)
   function compare(...args) {
     let [ h, l, s ] = args;
     let { r, g, b } = Color.cv.HSLToRGB(h, s, l);
-    let lum = Color.contrast.RGBtoLum(r, g, b);
+    let lum = Color.cv.RGBtoLum(r, g, b);
   }
 }
 
@@ -990,8 +990,8 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
   let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
   
-  let lum_light = Color.contrast.RGBtoLum(rl, gl, bl);
-  let lum_dark = Color.contrast.RGBtoLum(rd, gd, bd);
+  let lum_light = Color.cv.RGBtoLum(rl, gl, bl);
+  let lum_dark = Color.cv.RGBtoLum(rd, gd, bd);
 
   let lum_max = (lum_light - 0.175) / cr;
   let lum_min = cr * lum_dark + 0.175;
@@ -1003,12 +1003,12 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
       for (let l = 0; l <= 100; l++) {
         // get rgbs
         let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
-        let lum = Color.contrast.RGBtoLum(r, g, b);
+        let lum = Color.cv.RGBtoLum(r, g, b);
         
         if (lum < lum_min || lum > lum_max) continue;
         else {
-          let cr_light = Color.contrast.lumToCR(lum, lum_light);
-          let cr_dark = Color.contrast.lumToCR(lum, lum_dark);
+          let cr_light = Color.cv.lumToCR(lum, lum_light);
+          let cr_dark = Color.cv.lumToCR(lum, lum_dark);
 
           shl = toMap(s, h, l, shl);
         }
