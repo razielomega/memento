@@ -146,6 +146,7 @@ function getContrasting(ratio, ...colors)
   ratio = dp(ratio, 7);
   
   let set_lums = [];
+  let contrast_
 
   // loop thru input colors and get the luminance for each
   colors.forEach(color => {
