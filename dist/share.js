@@ -912,7 +912,7 @@ let Color = {
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
     // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
-    CRtoLum(cr, lum)
+    CRtoLumLight(cr, lum_dark)
     {
       
     },
