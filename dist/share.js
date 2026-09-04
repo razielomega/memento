@@ -906,7 +906,7 @@ let Color = {
   },
   // note ────￫ contrast <#C678FF>
   contrast:  {
-    // *−−−⊣  Color.contrast.getLumFromRatio ⊢−−− // <#69D204>
+    // *−−−⊣  Color.contrast.CRtoLum ⊢−−− // <#69D204>
     RGBtoLum(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
@@ -914,8 +914,8 @@ let Color = {
       });
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
-    // *−−−⊣  Color.contrast.getLumFromRatio ⊢−−− // <#69D204>
-    getLumFromRatio()
+    // *−−−⊣  Color.contrast.CRtoLum ⊢−−− // <#69D204>
+    CRtoLum()
     {
       
     },
