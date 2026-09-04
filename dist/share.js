@@ -366,7 +366,7 @@ let Params = {
     let has_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
 
     // remove options object from the positional remains
-    let args_obj = (has_obj) ? args_arr.pop() : null;
+    let args_obj = (has_obj) ? args_arr.pop() : {};
     let def_keys = Object.keys(def_obj); 
 
     for (let i = 0; i < def_keys.length; i++) {
