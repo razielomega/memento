@@ -156,7 +156,7 @@ function getContrasting(ratio, ...colors)
     let { r, g, b } = Color.cv.hexToRGB(color);
     set_lums.push(Color.cv.RGBtoLum(r, g, b));
   });
-console.log(set_lums)
+  console.log(set_lums)
   // get the lightest and darkest input luminance
   let lum_light = Math.max(...set_lums);
   let lum_dark = Math.min(...set_lums);
