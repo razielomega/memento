@@ -12,7 +12,7 @@ let UDN_TYPES = new Set(["undefined", "null"]);
 
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
-let ARRAY_TYPES = new Set(["array"]);
+let ARRAY_TYPES = new Set(["array","scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
