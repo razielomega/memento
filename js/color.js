@@ -167,7 +167,7 @@ function getContrasting(ratio, ...colors)
   // loop thru all hsl values and compare each to lum mon/max
   Color.loop.hsl("hls", compare, contrast_colors)
 
-  return(hls.join("\n"));
+  return(contrast_colors.join("\n"));
   
   function compare(...params) {
     let [ h, l, s, hls ] = params;
