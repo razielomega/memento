@@ -990,8 +990,8 @@ function getContrasting(ratio, ...colors)
   // loop thru all hsl values and compare each to lum mon/max
   Color.loop.hsl("hls", compare)
 
-  function compare(...args) {
-    let [ h, l, s ] = args;
+  function compare(...params) {
+    let [ h, l, s ] = params;
     let { r, g, b } = Color.cv.HSLToRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
 
