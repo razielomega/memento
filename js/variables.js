@@ -3,7 +3,9 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-
+hi: function(attr) {
+  
+},kdkk
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
