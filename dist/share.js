@@ -997,7 +997,7 @@ function getContrasting(ratio, ...colors)
     let pass = false;
     
     if (lum > lum_max) {
-      console.log(ratio + " "+ Color.cv.CRtoLumLight(ratio, lum))
+      //console.log(ratio + " "+ Color.cv.CRtoLumLight(ratio, lum))
       if (ratio >= Color.cv.lumToCR(lum_max, lum)) pass = true;
     }
     else if (lum < lum_min) {
