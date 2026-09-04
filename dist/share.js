@@ -986,7 +986,7 @@ function getContrasting(ratio, ...colors)
   let lum_min = Math.min(...set_lums);
   
   // loop thru all hsl values and compare each to lum mon/max
-  contrast_colors = Color.loop.hsl("hls", compare, contrast_colors)
+  contrast_colors = Color.loop.hsl("hls", compare, contrast_colors, {y_min:25,y_max:75})
 
   return(contrast_colors.join("\n"));
   
