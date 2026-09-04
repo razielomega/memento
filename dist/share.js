@@ -963,7 +963,7 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.contrast.getLuminance(r, g, b));
   });
 
-  
+  Colors.loop.hsl("")
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
