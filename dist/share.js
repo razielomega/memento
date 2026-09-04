@@ -998,7 +998,7 @@ function getContrasting(ratio, ...colors)
 
     if (lum < lum_min || lum > lum_max) return hls;
 
-    hls.push(h, l, s, Color.cv.)
+    hls.push(h, l, s, Color.cv.RGBtoHex(r, g, b), lum)
   }
 }
 
