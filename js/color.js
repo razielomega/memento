@@ -176,7 +176,7 @@ function getContrasting(ratio, ...colors)
     let lum = Color.cv.RGBtoLum(r, g, b);
 
     if (lum > lum_max) {
-      if (lum >= CRtoLumLight)
+      if (lum >= CRtoLumLight) 
     }
 
 
