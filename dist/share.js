@@ -921,7 +921,7 @@ let Color = {
     // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
     CRtoLumMin: (cr=7, lum_dark=0) => (cr * (lum_dark + 0.05)) - 0.05,
     // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
-    CRtoLumMax: (cr=7, lum_light=1) => (lum_light + 0.05) / cr - 0.05,
+    CRtoLumMax: (cr=7, lum_light=1) => ((lum_light + 0.05) / cr) - 0.05,
     // *−−−⊣  Color.cv.lumToCR ⊢−−− // <#69D204>
     lumToCR(l1, l2) {
       let lighter = Math.max(l1, l2);
