@@ -949,7 +949,7 @@ let Color = {
       let { x_step, y_step, z_step,
             x_min, y_min, z_min,
             x_max, y_max, z_max } = pna(args, defaults);
-
+      console.log()
       for (let x = x_min; x <= x_max; x += x_step) {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
