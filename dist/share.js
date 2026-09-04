@@ -822,14 +822,14 @@ let dt = Date_Time;
 // @ts-nocheck
 
 let Color = {
-  // note ────￫ Color.convert <#C678FF>
+  // note ────￫ Color.cv <#C678FF>
   cv: {
-    // *−−−⊣  Color.convert.hexToHSL ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.hexToHSL ⊢−−− // <#69D204>
     hexToHSL(hex) {
       let { r, g, b } = this.hexToRGB(hex);
       return this.RGBtoHSL(r, g, b);
     },
-    // *−−−⊣  Color.convert.hexToRGB ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.hexToRGB ⊢−−− // <#69D204>
     // Source - https://stackoverflow.com/a/5624139
     hexToRGB(hex) {
       // Expand shorthand form (e.g. "03F") to full form (e.g. "0033FF")
@@ -845,7 +845,7 @@ let Color = {
         b: parseInt(result[3], 16)
       } : null;
     },
-    // *−−−⊣  Color.convert.HSLtoRGB ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.HSLtoRGB ⊢−−− // <#69D204>
     HSLtoRGB(h, s, l) {
       s /= 100;
       l /= 100;
@@ -865,7 +865,7 @@ let Color = {
       let { r, g, b } = this.HSLtoRGB(h, s, l);
       return this.RGBtoHex(r, g, b);
     },
-    // *−−−⊣  Color.convert.RGBtoHex ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.RGBtoHex ⊢−−− // <#69D204>
     RGBtoHex(r, g, b) {
       let toHex = (component) => {
         let hex = Math.max(0, Math.min(255, component)).toString(16);
@@ -873,7 +873,7 @@ let Color = {
       };
       return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
     },
-    // *−−−⊣  Color.convert.RGBtoHSL ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.RGBtoHSL ⊢−−− // <#69D204>
     RGBtoHSL(r, g, b) {
       r /= 255;
       g /= 255;
