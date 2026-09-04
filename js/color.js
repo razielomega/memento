@@ -142,7 +142,7 @@ let Color = {
 /**
  * Takes an input of a contrast ratio plus any number of colors, and returns all the colors that match at least that contrast ratio
  */
-function getContrasting(ratio, ...colors)
+function getContrasting(ratio,...colors)
 {
   ratio = dp(ratio, 7);
   
