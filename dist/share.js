@@ -997,13 +997,11 @@ function getContrasting(ratio, ...colors)
     let pass = false;
     
     if (lum > lum_max) {
-      console.log(lum + " " + Color.cv.CRtoLumLight(ratio, lum))
       if (lum >= Color.cv.CRtoLumLight(ratio, lum)) pass = true;
     }
     else if (lum < lum_min) {
       if (lum <= Color.cv.CRtoLumDark(ratio, lum)) pass = true;
     }
-    console.log(pass)
     if (pass) hls.push([h, l, s, Color.cv.RGBtoHex(r, g, b), lum]);
     return hls;
   }
