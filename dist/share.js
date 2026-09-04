@@ -962,6 +962,7 @@ function getContrasting(ratio, ...colors)
     let { r, g, b } = Color.cv.hexToRGB(color);
     set_lums.push(Color.contrast.getLuminance(r, g, b));
   });
+
   
   Color.loop.hsl("hls", compare)
 
