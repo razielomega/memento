@@ -932,7 +932,7 @@ let Color = {
   // note ────￫ loop <#C678FF>
   loop: {
     // *−−−⊣  Color.loop.hsl ⊢−−− // <#69D204>
-    hsl(order, func, ...args)
+    hsl(order, func, output_array, ...args)
     {
       if (!HSL_TYPES.has(order)) return nb.err(`Incorrect order ${order}`, line());
       
@@ -953,7 +953,7 @@ let Color = {
       for (let x = x_min; x <= x_max; x += x_step) {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
-            func(x, y, z);
+            func(x, y, z, output_array);
           }
         }
       }
