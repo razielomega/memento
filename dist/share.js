@@ -919,8 +919,8 @@ let Color = {
     {
       
     },
-    // *−−−⊣  Color.contrast.LumToCR ⊢−−− // <#69D204>
-    LumToCR(l1, l2) {
+    // *−−−⊣  Color.contrast.lumToCR ⊢−−− // <#69D204>
+    lumToCR(l1, l2) {
       let lighter = Math.max(l1, l2);
       let darker = Math.min(l1, l2);
       return (lighter + 0.05) / (darker + 0.05);
@@ -1010,8 +1010,8 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
         
         if (lum < lum_min || lum > lum_max) continue;
         else {
-          let cr_light = Color.contrast.LumToCR(lum, lum_light);
-          let cr_dark = Color.contrast.LumToCR(lum, lum_dark);
+          let cr_light = Color.contrast.lumToCR(lum, lum_light);
+          let cr_dark = Color.contrast.lumToCR(lum, lum_dark);
 
           shl = toMap(s, h, l, shl);
         }
