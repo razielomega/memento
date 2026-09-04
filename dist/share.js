@@ -960,7 +960,7 @@ let Color = {
  */
 function getContrasting(ratio, ...colors)
 {
-  ratio = ratio = dp(ratio, default_value);
+  ratio = dp(ratio, 7);
   let set_lums = [];
 
   // loop thru input colors and get the luminance for each
