@@ -29,6 +29,7 @@ let POSITIONAL = Symbol("pos");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+/** included types:  */
 let HSL_TYPES = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
 
 // note ────￫ Colors <#C678FF>
