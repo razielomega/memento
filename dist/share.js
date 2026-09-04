@@ -1004,7 +1004,7 @@ function getContrasting(ratio, ...colors)
       if (lum >= Color.cv.CRtoLumLight(ratio, lum)) pass = true;
     }
     else if (lum < lum_min) {
-      if (lum <= Color.cv.CRtoLumDark(ratio, lum))
+      if (lum <= Color.cv.CRtoLumDark(ratio, lum)) pass = true;
     }
 
 
