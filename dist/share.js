@@ -14,7 +14,7 @@ let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
 
 let ARRAY_TYPES = new Set(["array","scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
-
+/** included types:  */
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 /** included types: string, array, scriptablelist */
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
