@@ -95,9 +95,9 @@ let Color = {
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
     // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
-    CRtoLumLight(cr, lum_dark)
+    CRtoLumMin(cr, lum_dark)
     {
-      
+       = (lum_light - 0.175) / cr;
     },
     // *−−−⊣  Color.cv.lumToCR ⊢−−− // <#69D204>
     lumToCR(l1, l2) {
