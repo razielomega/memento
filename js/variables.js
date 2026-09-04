@@ -8,16 +8,19 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0; // undefined
+/** included types:  */
 let UDN_TYPES = new Set(["undefined", "null"]);
-
+/** included types:  */
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
-
+/** included types:  */
 let ARRAY_TYPES = new Set(["array","scriptablelist"]);
+/** included types:  */
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 /** included types:  */
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
 /** included types: string, array, scriptablelist */
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
+/** included types:  */
 let SIZE_TYPES = new Set(["map", "set"]);
 
 
