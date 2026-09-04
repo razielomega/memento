@@ -986,8 +986,8 @@ function getContrasting(ratio, ...colors)
   let lum_dark = Math.min(...set_lums);
 
   // find the min and max required luminance to match the input contrast ratio with the input colors
-  let lum_min = Color.cv.CRtoLumMin(ratio, lum_dark);
-  let lum_max = Color.cv.CRtoLumMax(ratio, lum_light);
+  let lum_max = Color.cv.CRtoLumMin(ratio, lum_dark);
+  let lum_min = Color.cv.CRtoLumMax(ratio, lum_light);
 
   if (lum_min < 0) lum_min = lum_max;
   console.log(lum_min + " " + (lum_min<0))
