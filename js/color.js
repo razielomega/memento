@@ -149,8 +149,8 @@ function getContrasting(ratio, ...colors)
   Color.loop.hsl("hls", compare)
 
   function compare(...args) {
-    let [h, l, s] = args;
-    
+    let [h, l, s] = argss
+    let { r, g, b } = Color.cv.hexToRGB(color);
   }
 }
 
