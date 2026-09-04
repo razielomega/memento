@@ -966,7 +966,7 @@ function getContrasting(ratio, ...colors)
   Colors.loop.hsl("hls", compare)
 
   function compare(...args) {
-    let 
+    let [h, l, s] = args;
   }
 }
 
