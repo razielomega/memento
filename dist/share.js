@@ -3,9 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-// hi,fhuz,siejs
-let t = [hi,fhuz,siejs
-    
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
