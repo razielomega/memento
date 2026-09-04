@@ -149,8 +149,9 @@ function getContrasting(ratio, ...colors)
   Color.loop.hsl("hls", compare)
 
   function compare(...args) {
-    let [h, l, s] = args;
+    let [ h, l, s ] = args;
     let { r, g, b } = Color.cv.HSLToRGB(h, s, l);
+    let lum = Color.contrast.getLuminance(r, g, b);
   }
 }
 
