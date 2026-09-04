@@ -981,10 +981,6 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.cv.RGBtoLum(r, g, b));
   });
 
-  
-
-  
-
   // get the min and max input luminance
   let lum_max = Math.max(...set_lums);
   let lum_min = Math.min(...set_lums);
