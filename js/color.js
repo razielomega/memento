@@ -146,7 +146,7 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.contrast.getLuminance(r, g, b));
   });
 
-  Colors.loop.hsl("hls", compare)
+  Color.loop.hsl("hls", compare)
 
   function compare(...args) {
     let [h, l, s] = args;
