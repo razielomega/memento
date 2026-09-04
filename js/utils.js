@@ -45,8 +45,6 @@ let Params = {
     }
     return results;
   },
-
-  
   // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
   /**
    * every NAMED parameter before ...args must be 
@@ -57,7 +55,7 @@ let Params = {
             let params = pna(args, ['b', 'c']);
             let b = params.b !== undefined ? params.b : 1;
             let c = params.c !== undefined ? params.c : 2;
-   */
+   
   parseNamedArgsOLD(args_arr, param_names) {
     let result = {};
     let last_arg = args_arr[args_arr.length - 1];
@@ -80,7 +78,7 @@ let Params = {
         result[name] = undefined;
     }
     return result;
-  },
+  },*/
   // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
   /**
    * func(...args)  {
