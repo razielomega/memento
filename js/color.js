@@ -150,7 +150,7 @@ function getContrasting(ratio, ...colors)
 
   // loop thru input colors and get the luminance for each
   colors.forEach(color => {
-    color = c.getHex(color);
+    color = Colors.getHex(color);
     
     let { r, g, b } = Color.cv.hexToRGB(color);
     set_lums.push(Color.cv.RGBtoLum(r, g, b));
