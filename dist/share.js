@@ -988,6 +988,8 @@ function getContrasting(ratio, ...colors)
   // find the min and max required luminance to match the input contrast ratio with the input colors
   let lum_min = Color.cv.CRtoLumMin(ratio, lum_dark);
   let lum_max = Color.cv.CRtoLumMax(ratio, lum_light);
+
+  if (lum_min < 0)
   console.log(ratio + " " + lum_light + " "+ lum_dark)
   // loop thru all hsl values and compare each to lum mon/max
   contrast_colors = Color.loop.hsl("hls", compare, contrast_colors)
