@@ -968,7 +968,9 @@ function getContrasting(ratio, ...colors)
 
   let lum_light = Math.max(...set_lums);
   let lum_dark = Math.min(...set_lums);
-  let lum_min = Color.cv.CRtoLumMin(ratio, )
+  
+  let lum_min = Color.cv.CRtoLumMin(ratio, lum_dark);
+  let lum_max = Color.cv.CRtoLumMin(ratio, lum_dark);
   
   Color.loop.hsl("hls", compare)
 
