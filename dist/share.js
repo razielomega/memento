@@ -1004,7 +1004,7 @@ function getContrasting(ratio, ...colors)
       if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass = true;
     }
     if (pass) hls.push([Color.cv.RGBtoHex(r, g, b)]);
-    return hls;
+    return new Set([...hls]);
   }
 }
 
