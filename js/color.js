@@ -133,6 +133,7 @@ let Color = {
           }
         }
       }
+      return output_array;
     }
   }
 };
