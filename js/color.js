@@ -174,9 +174,10 @@ function getContrasting(ratio, ...colors)
     let [ h, l, s, hls ] = params;
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
+    let pass = false;
 
     if (lum > lum_max) {
-      if (lum >= CRtoLumLight) 
+      if (lum >= CRtoLumLight) pass = true;
     }
 
 
