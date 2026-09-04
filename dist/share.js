@@ -964,6 +964,8 @@ function getContrasting(ratio, ...colors)
   });
 
   Colors.loop.hsl("hls", )
+
+  function 
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
