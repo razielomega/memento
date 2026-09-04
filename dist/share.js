@@ -999,7 +999,8 @@ function getContrasting(ratio, ...colors)
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
 
-    if (lum < lum_min || lum > lum_max) return hls;
+    
+
 
     hls.push([h, l, s, Color.cv.RGBtoHex(r, g, b), lum]);
     return hls;
