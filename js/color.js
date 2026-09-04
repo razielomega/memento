@@ -176,7 +176,7 @@ function getContrasting(ratio, ...colors)
     let [ h, l, s, hls ] = params;
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
-    console.log(hls)
+    console.log(hls+h+l+s)
     if (lum < lum_min || lum > lum_max) return hls;
 
     hls.push([h, l, s, Color.cv.RGBtoHex(r, g, b), lum]);
