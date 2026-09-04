@@ -990,6 +990,7 @@ function getContrasting(ratio, ...colors)
   let lum_max = Color.cv.CRtoLumMax(ratio, lum_light);
 
   if (lum_min < 0) lum_min = lum_max;
+  
   if (lum_max > 1) lum_max = lum_min;
   
   console.log(ratio + " " + lum_min + " "+ lum_max)
