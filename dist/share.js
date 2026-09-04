@@ -958,7 +958,7 @@ let Color = {
 /**
  * Takes an input of a contrast ratio plus any number of colors, and returns all the colors that match at least that contrast ratio
  */
-function getContrasting(ratio, ...colors)
+function getContrasting(ratio=7, ...colors)
 {
   let set_lums = [];
 
@@ -970,6 +970,7 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.cv.RGBtoLum(r, g, b));
   });
 
+  // get the lightest and darkest input luminance
   let lum_light = Math.max(...set_lums);
   let lum_dark = Math.min(...set_lums);
   
