@@ -3,9 +3,9 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-// {1:nest}
-let t = [nest];
-
+// hi,fhuz,siejs
+let t = [hi,fhuz,siejs
+    
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
