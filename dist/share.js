@@ -949,7 +949,7 @@ let Color = {
       let { x_step, y_step, z_step,
             x_min, y_min, z_min,
             x_max, y_max, z_max } = pna(args, defaults);
-      console.log()
+      console.log(x_max)
       for (let x = x_min; x <= x_max; x += x_step) {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
@@ -991,7 +991,6 @@ function getContrasting(ratio, ...colors)
 
   // loop thru all hsl values and compare each to lum mon/max
   Color.loop.hsl("hls", compare, contrast_colors)
-  console.log(contrast_colors)
 
   return(contrast_colors.join("\n"));
   
