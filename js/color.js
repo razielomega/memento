@@ -179,6 +179,9 @@ function getContrasting(ratio, ...colors)
     if (lum > lum_max) {
       if (lum >= CRtoLumLight) pass = true;
     }
+    else if (lum < lum_min) {
+      if (lum <= CRtoLumDark())
+    }
 
 
     hls.push([h, l, s, Color.cv.RGBtoHex(r, g, b), lum]);
