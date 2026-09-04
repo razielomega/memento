@@ -966,7 +966,7 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.cv.RGBtoLum(r, g, b));
   });
 
-  
+  lum_min = Color.cv.CRtoLumMin()
   
   Color.loop.hsl("hls", compare)
 
