@@ -167,7 +167,7 @@ function getContrasting(ratio, ...colors)
   let lum_max = Color.cv.CRtoLumMax(ratio, lum_light);
 
   // loop thru all hsl values and compare each to lum mon/max
-  Color.loop.hsl("hls", compare, contrast_colors)
+  contrast_colors = Color.loop.hsl("hls", compare, contrast_colors)
 
   return(contrast_colors.join("\n"));
   
