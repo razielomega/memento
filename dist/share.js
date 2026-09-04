@@ -967,6 +967,7 @@ function getContrasting(ratio, ...colors)
 
   function compare(...args) {
     let [h, l, s] = args;
+    
   }
 }
 
