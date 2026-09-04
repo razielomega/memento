@@ -998,7 +998,7 @@ function getContrasting(ratio, ...colors)
 
     if (lum < lum_min || lum > lum_max) return 0;
 
-    
+    hls.push()
   }
 }
 
