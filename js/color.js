@@ -96,6 +96,12 @@ let Color = {
       });
       return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
     },
+    // *−−−⊣  getLumFromRatio ⊢−−− // <#69D204>
+    getLumFromRatio()
+    {
+      
+    },
+    // *−−−⊣  Color.contrast.getRatioFromLum ⊢−−− // <#69D204>
     getRatioFromLum(l1, l2) {
       let lighter = Math.max(l1, l2);
       let darker = Math.min(l1, l2);
