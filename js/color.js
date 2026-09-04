@@ -183,6 +183,8 @@ function getContrasting(ratio, ...colors)
       if (lum <= Color.cv.CRtoLumDark(ratio, lum)) pass = true;
     }
 
+    
+
 
     hls.push([h, l, s, Color.cv.RGBtoHex(r, g, b), lum]);
     return hls;
