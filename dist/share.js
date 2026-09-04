@@ -16,7 +16,7 @@ let ARRAY_TYPES = new Set(["array","scriptablelist"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
-/** included types: string, array*/
+/** included types: string, array, scriptablelist */
 let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
