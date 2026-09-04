@@ -130,7 +130,6 @@ let Color = {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
             output_array = func(x, y, z, output_array);
-            console.log(output_array)
           }
         }
       }
