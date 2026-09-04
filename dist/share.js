@@ -16,7 +16,7 @@ let ARRAY_TYPES = new Set(["array"]);
 let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
 
 let NO_LEN_TYPES = new Set(["boolean", "number"]);
-// string, array
+/** string, array*/
 let LEN_TYPES = new Set([665175]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
