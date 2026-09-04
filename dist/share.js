@@ -958,8 +958,9 @@ let Color = {
 /**
  * Takes an input of a contrast ratio plus any number of colors, and returns all the colors that match at least that contrast ratio
  */
-function getContrasting(ratio=7, ...colors)
+function getContrasting(ratio, ...colors)
 {
+  ratio = ratio = dp(ratio, default_value);
   let set_lums = [];
 
   // loop thru input colors and get the luminance for each
