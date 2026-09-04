@@ -368,7 +368,7 @@ let Params = {
     // remove options object from the positional remains
     let args_obj = (has_obj) ? args_arr.pop() : {};
     let def_keys = Object.keys(def_obj); 
-    let pos_set = 
+    let pos_set = def_obj[POSITIONAL] 
 
     for (let i = 0; i < def_keys.length; i++) {
       let key = def_keys[i];
