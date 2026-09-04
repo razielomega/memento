@@ -446,16 +446,12 @@ let Params = {
       named: { ...defaults, ...defined } // merge defaults with user options (user options take priority)
     };
   },
-  // *−−−⊣ Params.getDefaultArg ⊢−−− // <#69D204>
-  // ?────￫ da <#4695E4>
-  getDefaultArg: (ps, p, dv) => (ps[p] !== UD) ? ps[p] : dv,
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
   getDefaultParameter: (v, dv) => (v === UD) ? dv : v
 };
 let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
-let da = Params.getDefaultArg;
 let dp = Params.getDefaultParameter;
 
 // note ────￫ Print <#C678FF>
