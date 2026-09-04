@@ -145,7 +145,7 @@ let Color = {
 function getContrasting(ratio, ...colors)
 {
   ratio = dp(ratio, 7);
-  console.log(ratio)
+  
   let set_lums = [];
   let contrast_colors = [];
 
