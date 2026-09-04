@@ -943,7 +943,7 @@ let Color = {
       for (let x = x_min; x <= x_max; x += x_step) {
         for (let y = y_min; y <= y_max; y += y_step) {
           for (let z = z_min; z <= z_max; z += z_step) {
-            func();
+            func(...args);
           }
         }
       }
@@ -963,9 +963,11 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.contrast.getLuminance(r, g, b));
   });
 
-  Colors.loop.hsl("hls", )
+  Colors.loop.hsl("hls", compare)
 
-  function compare()
+  function compare() {
+    
+  }
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
