@@ -967,7 +967,7 @@ function getContrasting(ratio, ...colors)
 
   function compare(...args) {
     let [h, l, s] = args;
-    let { r, g, b } = Color.cv.hexToRGB(color);
+    let { r, g, b } = Color.cv.HSLToRGB(h, s, l);
   }
 }
 
