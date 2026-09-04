@@ -177,10 +177,10 @@ function getContrasting(ratio, ...colors)
     let pass = false;
 
     if (lum > lum_max) {
-      if (lum >= CRtoLumLight) pass = true;
+      if (lum >= Color.cv.CRtoLumLight(ratio, lum)) pass = true;
     }
     else if (lum < lum_min) {
-      if (lum <= Color.cv.CRtoLumDark())
+      if (lum <= Color.cv.CRtoLumDark(ratio, lum))
     }
 
 
