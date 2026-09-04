@@ -86,7 +86,7 @@ let Color = {
         l: Math.round(l * 100)
       }
     },
-    // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
+    // *−−−⊣  Color.cv.RGBtoLum ⊢−−− // <#69D204>
     RGBtoLum(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
