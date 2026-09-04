@@ -991,7 +991,7 @@ function getContrasting(ratio, ...colors)
 
   if (lum_min < 0) lum_min = lum_max;
   
-  if (lum_max > 1) lum_max = lum_min;
+  //if (lum_max > 1) lum_max = lum_min;
   
   console.log(ratio + " " + lum_min + " "+ lum_max)
   // loop thru all hsl values and compare each to lum mon/max
