@@ -139,7 +139,7 @@ let Color = {
 
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
 /**
- * 
+ * Takes an input of any number of colors
  */
 function getContrasting(ratio, ...colors)
 {
