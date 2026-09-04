@@ -3,7 +3,9 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-
+function functionName() {
+  
+}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
