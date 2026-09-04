@@ -907,7 +907,7 @@ let Color = {
   // note ────￫ contrast <#C678FF>
   contrast:  {
     // *−−−⊣  Color.contrast.getLumFromRatio ⊢−−− // <#69D204>
-    getLumFromRGB(r, g, b) {
+    RGBtoLum(r, g, b) {
       let a = [r, g, b].map(val => {
         val /= 255;
         return val <= 0.03928 ? val / 12.92 : Math.pow((val + 0.055) / 1.055, 2.4);
@@ -967,7 +967,7 @@ function getContrasting(ratio, ...colors)
     color = c.getHex(color);
     
     let { r, g, b } = Color.cv.hexToRGB(color);
-    set_lums.push(Color.contrast.getLumFromRGB(r, g, b));
+    set_lums.push(Color.contrast.RGBtoLum(r, g, b));
   });
 
   
@@ -976,7 +976,7 @@ function getContrasting(ratio, ...colors)
   function compare(...args) {
     let [ h, l, s ] = args;
     let { r, g, b } = Color.cv.HSLToRGB(h, s, l);
-    let lum = Color.contrast.getLumFromRGB(r, g, b);
+    let lum = Color.contrast.RGBtoLum(r, g, b);
   }
 }
 
@@ -993,8 +993,8 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let { r:rl, g:gl, b:bl } = Color.cv.hexToRGB(light);
   let { r:rd, g:gd, b:bd } = Color.cv.hexToRGB(dark);
   
-  let lum_light = Color.contrast.getLumFromRGB(rl, gl, bl);
-  let lum_dark = Color.contrast.getLumFromRGB(rd, gd, bd);
+  let lum_light = Color.contrast.RGBtoLum(rl, gl, bl);
+  let lum_dark = Color.contrast.RGBtoLum(rd, gd, bd);
 
   let lum_max = (lum_light - 0.175) / cr;
   let lum_min = cr * lum_dark + 0.175;
@@ -1006,7 +1006,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
       for (let l = 0; l <= 100; l++) {
         // get rgbs
         let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
-        let lum = Color.contrast.getLumFromRGB(r, g, b);
+        let lum = Color.contrast.RGBtoLum(r, g, b);
         
         if (lum < lum_min || lum > lum_max) continue;
         else {
