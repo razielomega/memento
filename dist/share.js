@@ -917,9 +917,7 @@ let Color = {
       
     },
     // *−−−⊣  Color.cv.CRtoLum ⊢−−− // <#69D204>
-    CRtoLumMax(cr, lum_light)
-    {
-       = (lum_light + 0.05) / cr - 0.05
+    CRtoLumMax: (cr, lum_light) => (lum_light + 0.05) / cr - 0.05
     },
     // *−−−⊣  Color.cv.lumToCR ⊢−−− // <#69D204>
     lumToCR(l1, l2) {
