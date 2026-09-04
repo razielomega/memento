@@ -146,9 +146,12 @@ function getContrasting(ratio, ...colors)
     set_lums.push(Color.contrast.getLuminance(r, g, b));
   });
 
+  let compare = () => {
+    
+  }
   Colors.loop.hsl("hls", )
 
-  function compare()
+  
 }
 
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
