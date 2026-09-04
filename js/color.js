@@ -85,10 +85,7 @@ let Color = {
         s: Math.round(s * 100),
         l: Math.round(l * 100)
       }
-    }
-  },
-  // note ────￫ contrast <#C678FF>
-  contrast:  {
+    },
     // *−−−⊣  Color.contrast.CRtoLum ⊢−−− // <#69D204>
     RGBtoLum(r, g, b) {
       let a = [r, g, b].map(val => {
