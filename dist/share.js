@@ -7,7 +7,7 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let UD = void 0;
+let UD = void 0; // undefined
 let UDN_TYPES = new Set(["undefined", "null"]);
 
 let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
