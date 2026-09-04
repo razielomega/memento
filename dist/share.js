@@ -3,6 +3,10 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+// {1:nest}
+let t = [nest];
+
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0; // undefined
