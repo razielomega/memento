@@ -277,7 +277,11 @@ let Colors = {
     cyans: [170, 200],
     cyan_blues: [201, 220],
     blues: [221, 240],
-    blue_magentas: [241, 240],
+    blue_magentas: [241, 280],
+    magentas: [281, 320],
+    magenta_pinks: [321, 330],
+    pinks: [331, 345],
+    pink_reds: [346, 355],
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
