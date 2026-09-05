@@ -1129,11 +1129,6 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let SL = "scriptablelist";
-
-LEN_TYPES.add(SL);
-ARRAY_TYPES.add(SL);
-
 let libr = lib();
 let ent = entry();
 let uie = ui();

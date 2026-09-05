@@ -7,11 +7,6 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let SL = "scriptablelist";
-
-LEN_TYPES.add(SL);
-ARRAY_TYPES.add(SL);
-
 let libr = lib();
 let ent = entry();
 let uie = ui();
