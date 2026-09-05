@@ -181,7 +181,9 @@ function getContrasting(ratio, ...colors)
       if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass = true;
     }
     if (pass) {
-      
+      hls.forEach(hex => {
+        
+      });
     }
       
       hls.push(Color.cv.RGBtoHex(r, g, b));
