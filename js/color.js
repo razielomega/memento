@@ -190,11 +190,11 @@ function getContrasting(ratio, ...colors)
       hls.forEach(hex => {
         let lum_test = Color.cv.hexToLum(hex);
         let cr_test = Color.cv.lumToCR(lum, lum_test);
-        if (cr_test >= ratio) 
+        if (cr_test >= ratio) hls.push(Color.cv.RGBtoHex(r, g, b));
       });
     }
       
-      hls.push(Color.cv.RGBtoHex(r, g, b));
+      
     return hls;
   }
 }
