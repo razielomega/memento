@@ -281,7 +281,7 @@ let Colors = {
     magentas: [281, 320],
     magenta_pinks: [321, 330],
     pinks: [331, 345],
-    pink_reds: [346, 355],
+    pink_reds: [346, 355]
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
