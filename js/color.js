@@ -194,8 +194,6 @@ function getContrasting(ratio, ...colors)
           hls.push(Color.cv.RGBtoHex(r, g, b));
       });
     }
-      
-      
     return hls;
   }
 }
