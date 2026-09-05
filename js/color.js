@@ -181,7 +181,7 @@ function getContrasting(ratio, ...colors)
     let cr_max = Color.cv.lumToCR(lum_max, lum);
     let cr_min = Color.cv.lumToCR(lum_min, lum);
     
-    if (lum > lum_max) {
+    /*if (lum > lum_max) {
       //console.log(ratio + " "+ Color.cv.CRtoLumLight(ratio, lum))
       if (ratio >= cr_max) pass_base = true;
     }
@@ -190,7 +190,7 @@ function getContrasting(ratio, ...colors)
     }
     else if (lum < lum_max && lum > lum_min) {
       if (ratio >= cr_max && ratio >= cr_min) pass_base = true;
-    }
+    }*/
     
     if (pass_base) {
       if (hls.length === 0) hls.push([Color.cv.RGBtoHex(r, g, b), cr_max, cr_min]);
