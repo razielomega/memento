@@ -1011,6 +1011,7 @@ function getContrasting(ratio, ...colors)
     }
     
     if (pass_base) {
+      console.log(hls[0])
       hls.forEach(hex => {
         let lum_test = Color.cv.hexToLum(hex);
         console.log(hex)
