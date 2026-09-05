@@ -1003,14 +1003,14 @@ function getContrasting(ratio, ...colors)
     let pass_base = false;
 
     let cr_max = Color.cv.lumToCR(lum_max, lum);
-    let cr_min = 
+    let cr_min = Color.cv.lumToCR(lum_min, lum);
     
     if (lum > lum_max) {
       //console.log(ratio + " "+ Color.cv.CRtoLumLight(ratio, lum))
       if (ratio >= cr_max) pass_base = true;
     }
     else if (lum < lum_min) {
-      if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
+      if (ratio >= cr_min) pass_base = true;
     }
     else if (lum < lum_max && lum > lum_min) {
       if (ratio >= Color.cv.lumToCR(lum_max, lum) && ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
