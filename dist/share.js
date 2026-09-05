@@ -1009,6 +1009,7 @@ function getContrasting(ratio, ...colors)
     else if (lum < lum_min) {
       if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
     }
+    console.log(pass_base)
     
     if (pass_base) {
       hls.forEach(hex => {
