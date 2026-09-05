@@ -28,10 +28,11 @@ let Color = {
         b: parseInt(result[3], 16)
       } : null;
     },
-    // *−−−⊣ hexToLum ⊢−−− // <#69D204>
-    hexToLum() {
-      
-    }
+    // *−−−⊣ Color.cv.hexToLum ⊢−−− // <#69D204>
+    hexToLum(hex) {
+      this.hexToRGB(hex);
+      return this.RGBtoLum()
+    },
     // *−−−⊣  Color.cv.HSLtoRGB ⊢−−− // <#69D204>
     HSLtoRGB(h, s, l) {
       s /= 100;
