@@ -186,7 +186,7 @@ function getContrasting(ratio, ...colors)
       if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
     }
     else if (lum < lum_max && lum > lum_min) {
-      if (ratio Color.cv.lumToCR(lum_max, lum) && Color.cv.lumToCR(lum_min, lum)) pass_base = true;
+      if (ratio >= Color.cv.lumToCR(lum_max, lum) && ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
     }
     
     if (pass_base) {
