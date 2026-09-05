@@ -213,7 +213,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let hls = new Map();
   let lhs = new Map();
   let lsh = new Map();
-  let hls = new Map();
+  let slh = new Map();
   let shl = new Map();
 
   // get min and max lums for the input colors
