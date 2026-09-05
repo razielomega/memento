@@ -197,7 +197,7 @@ function getContrasting(ratio, ...colors)
           
           if (cr_test >= 4.5) {
             let new_hex = Color.cv.RGBtoHex(r, g, b);
-            if (!hls.includehls.push(new_hex);
+            hls.push(new_hex);
           }
         }
       }
