@@ -266,7 +266,8 @@ let Colors = {
   },
   // note ────￫ ranges <#C678FF>
   ranges = {
-    
+    reds: [355, 10],
+    red-oranges: [11, 20]
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
