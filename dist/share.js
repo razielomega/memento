@@ -1006,7 +1006,7 @@ function getContrasting(ratio, ...colors)
     }
     if (pass) {
       hls.forEach(hex => {
-        let lum_test = 
+        let lum_test = Color.cv.RGBtoLum(Color.cv.hexToRGB)
       });
     }
       
