@@ -1009,7 +1009,9 @@ function getContrasting(ratio, ...colors)
     else if (lum < lum_min) {
       if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
     }
-    else if (lum < lum_max && lum > lum_min)
+    else if (lum < lum_max && lum > lum_min) {
+      
+    }
     
     if (pass_base) {
       if (slh.length === 0) slh.push(Color.cv.RGBtoHex(r, g, b));
