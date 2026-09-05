@@ -207,7 +207,7 @@ function getContrasting(ratio, ...colors)
 function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   // declare maps for each hsl config
   let hsl = new Map();
-  let slh = new Map();
+  let hls = new Map();
   let lhs = new Map();
   let lsh = new Map();
   let slh = new Map();
