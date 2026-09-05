@@ -1021,6 +1021,7 @@ function getContrasting(ratio, ...colors)
           
           if (cr_test >= 2) {
             let new_hex = Color.cv.RGBtoHex(r, g, b);
+            console.log(new_hex);
             hls.push(new_hex);
           }
         }
