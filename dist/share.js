@@ -1011,14 +1011,16 @@ function getContrasting(ratio, ...colors)
     }
     
     if (pass_base) {
-      if (hls.length === 0)
-      for (let i = 0; i < hls.length; i++) {
-        let hex = hls[i];
-        let lum_test = Color.cv.hexToLum(hex);
-        console.log(hex)
-        let cr_test = Color.cv.lumToCR(lum, lum_test);
-        if (cr_test >= 1) 
-          hls.push(Color.cv.RGBtoHex(r, g, b));
+      if (hls.length === 0) hls.push(Color.cv.RGBtoHex(r, g, b));
+      else {
+        for (let i = 0; i < hls.length; i++) {
+          let hex = hls[i];
+          let lum_test = Color.cv.hexToLum(hex);
+          console.log(hex)
+          let cr_test = Color.cv.lumToCR(lum, lum_test);
+          if (cr_test >= 1) 
+            hls.push(Color.cv.RGBtoHex(r, g, b));
+        }
       }
     }
     return hls;
