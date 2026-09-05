@@ -1018,8 +1018,8 @@ function getContrasting(ratio, ...colors)
           
           let lum_test = Color.cv.hexToLum(hex);
           let cr_test = Color.cv.lumToCR(lum, lum_test);
+          console.log(cr>=0)
           if (cr_test >= 0) 
-            "hi"
             hls.push(Color.cv.RGBtoHex(r, g, b));
         }
       }
