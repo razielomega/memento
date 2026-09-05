@@ -191,7 +191,7 @@ function getContrasting(ratio, ...colors)
       else {
         for (let i = 0; i < hls.length; i++) {
           let hex = hls[i];
-          
+          let fail = false;
           let lum_test = Color.cv.hexToLum(hex);
           let cr_test = Color.cv.lumToCR(lum, lum_test);
           
