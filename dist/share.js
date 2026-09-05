@@ -1000,16 +1000,16 @@ function getContrasting(ratio, ...colors)
     let [ h, l, s, hls ] = params;
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
-    let pass = false;
+    let pass_base = false;
     
     if (lum > lum_max) {
       //console.log(ratio + " "+ Color.cv.CRtoLumLight(ratio, lum))
-      if (ratio >= Color.cv.lumToCR(lum_max, lum)) pass = true;
+      if (ratio >= Color.cv.lumToCR(lum_max, lum)) pass_base = true;
     }
     else if (lum < lum_min) {
-      if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass = true;
+      if (ratio >= Color.cv.lumToCR(lum_min, lum)) pass_base = true;
     }
-    if (pass) {
+    if (pass_base) {
       hls.forEach(hex => {
         let lum_test = Color.cv.hexToLum(hex);
       });
