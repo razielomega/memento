@@ -854,8 +854,8 @@ let Color = {
     },
     // *−−−⊣ Color.cv.hexToLum ⊢−−− // <#69D204>
     hexToLum(hex) {
-      let rgb = this.hexToRGB(hex);
-      return this.RGBtoLum(rgb);
+      let { r, g, b } = this.hexToRGB(hex);
+      return this.RGBtoLum(r, g, b);
     },
     // *−−−⊣  Color.cv.HSLtoRGB ⊢−−− // <#69D204>
     HSLtoRGB(h, s, l) {
