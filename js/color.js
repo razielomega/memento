@@ -206,7 +206,7 @@ function getContrasting(ratio, ...colors)
         hls.push([new_hex, h, s, l]);
       }
     }
-    return hls;
+    return hsl;
   }
 }
 
