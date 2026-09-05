@@ -173,7 +173,7 @@ function getContrasting(ratio, ...colors)
   //return(output.join("\n"));
   
   function compare(...params) {
-    let [ s, l, h, hls ] = params;
+    let [ h, l, s, hls ] = params;
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
     let pass_base = false;
