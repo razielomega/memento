@@ -273,7 +273,7 @@ let Colors = {
     yellows: [51, 60],
     yellow_greens: [61, 80],
     greens: [81, 140],
-    greens: [81, 140],
+    green_cyans: [141, 169],
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   getHex(input) {
