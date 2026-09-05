@@ -167,13 +167,13 @@ function getContrasting(ratio, ...colors)
   let lum_min = Math.min(...set_lums);
   
   // loop thru all hsl values and compare each to lum mon/max
-  contrast_colors = Color.loop.hsl("slh", compare, contrast_colors, {x_min:35,y_min:55,y_step:10,z_step:25})
+  contrast_colors = Color.loop.hsl("hls", compare, contrast_colors, {x_min:35,y_min:55,y_step:10,z_step:25})
 
   return new Set([...contrast_colors])
   //return(output.join("\n"));
   
   function compare(...params) {
-    let [ s, l, h, slh ] = params;
+    let [ s, l, h, hls ] = params;
     let { r, g, b } = Color.cv.HSLtoRGB(h, s, l);
     let lum = Color.cv.RGBtoLum(r, g, b);
     let pass_base = false;
@@ -190,20 +190,20 @@ function getContrasting(ratio, ...colors)
     }
     
     if (pass_base) {
-      if (slh.length === 0) slh.push(Color.cv.RGBtoHex(r, g, b));
+      if (hls.length === 0) hls.push(Color.cv.RGBtoHex(r, g, b));
       else {        
-        /*for (let i = 0; i < slh.length; i++) {
-          let hex = slh[i];
+        /*for (let i = 0; i < hls.length; i++) {
+          let hex = hls[i];
           let lum_test = Color.cv.hexToLum(hex);
           let cr_test = Color.cv.lumToCR(lum, lum_test);
           
-          if (cr_test < 1.1) return slh;
+          if (cr_test < 1.1) return hls;
         }*/
         let new_hex = Color.cv.RGBtoHex(r, g, b);
-        slh.push(new_hex);
+        hls.push(new_hex);
       }
     }
-    return slh;
+    return hls;
   }
 }
 
@@ -213,7 +213,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   let hls = new Map();
   let lhs = new Map();
   let lsh = new Map();
-  let slh = new Map();
+  let hls = new Map();
   let shl = new Map();
 
   // get min and max lums for the input colors
