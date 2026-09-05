@@ -1016,7 +1016,7 @@ function getContrasting(ratio, ...colors)
       if (ratio >= cr_max && ratio >= cr_min) pass_base = true;
     }*/
     
-    if (pass_base) {
+    if (cr_max >= ratio && cr_min >= ratio) {
       if (hls.length === 0) hls.push([Color.cv.RGBtoHex(r, g, b), cr_max, cr_min]);
       else {        
         /*for (let i = 0; i < hls.length; i++) {
