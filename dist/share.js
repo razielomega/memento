@@ -31,7 +31,6 @@ let POSITIONAL = Symbol("pos");
 
 /** included types: rgb, rbg */
 let RGB_TYPES = new Set(["rgb", "rbg"]);
-
 /** included types:  */
 let HSL_TYPES = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
 
