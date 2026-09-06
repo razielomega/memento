@@ -182,7 +182,7 @@ let TypeMd = {
     let cfo = {};
     let old_fields = f.get("fields_types", f_control);
     let changelog = f.get("changelog", f_control);
-    let updates = [];
+    let field_updates = [];
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
@@ -204,12 +204,12 @@ let TypeMd = {
         if (old_field.type !== cfo[n].type) {
           old_field.type = cfo[n].type;
           old_field.sub = cfo[n].sub;
-          updates.push(old_field);
+          field_updates.push(old_field);
           print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
         }
         else if (old_field.sub !== cfo[n].sub){
           old_field.sub = cfo[n].sub;
-          updates.push(old_field);
+          field_updates.push(old_field);
           print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
         }
       }
