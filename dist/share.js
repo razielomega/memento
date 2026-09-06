@@ -26,12 +26,12 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
-let MISSING =
-let UPDATED: { color: c.contrastlimegreen, msg: ""},
-let ADDED: { color: c.contrastlimegreen, msg: ""},
-let LINKED: { color: c.contrastgreen, msg: ""},
-let DELETED: { color: c.contrastpink, msg: ""},
-let UNLINKED:
+let MISSING = "MISSING";
+let UPDATED = "UPDATED";
+let ADDED = "ADDED";
+let LINKED = "LINKED";
+let DELETED = "DELETED";
+let UNLINKED = "UNLINKED";
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
