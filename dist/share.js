@@ -1316,6 +1316,7 @@ let TypeMd = {
     let old_fields = f.get("fields_types", f_control);
     let changelog = f.get("changelog", f_control);
     let field_updates = [];
+    let changelog_updates = "";
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
