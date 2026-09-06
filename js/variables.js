@@ -40,13 +40,13 @@ let Colors = {
   names: {
     // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
     contrastred: "#FFCCC2",
-    "#FFD580",
-    "#FFFF80",
-    "#A6FF66",
-    "#3CF67A",
-    "#66FFFF",
-    "#A3E0FF",
-    "#DAD2FE",
+    contrastorange: "#FFD580",
+    contrastyellow: "#FFFF80",
+    contrastlimegreen: "#A6FF66",
+    contrastgreen"#3CF67A",
+    contrastcyan: "#66FFFF",
+    contrastblue: "#A3E0FF",
+    contrastpurple: "#DAD2FE",
     "#FDC9E3"
     
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
