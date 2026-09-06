@@ -24,8 +24,8 @@ let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
 
-let ERROR = "ERROR"
-let INVALID: { color: c.contrastorange, msg: ""},
+let ERROR = "ERROR";
+let INVALID = "INVALID";
 let MISSING: { color: c.contrastyellow, msg: ""},
 let UPDATED: { color: c.contrastlimegreen, msg: ""},
 let ADDED: { color: c.contrastlimegreen, msg: ""},
