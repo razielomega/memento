@@ -355,27 +355,8 @@ let nb = {
   update(entry, type) {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
-      ERROR:
-			format_change_type = `<font color="#F4320B">${error_type}</font>`;
-			error_color = "#F4320B";
-			break;
-    case "KEY":
-      format_change_type = `<font color="#0bf417">${error_type}</font>`;
-			error_color = "#0bf417";
-			break;
-		case "MISSING":
-			format_error_type = `<font color="#F0E68C">${error_type}</font>`;
-			error_color = "#F0E68C";
-			break;
-		case "MISMATCH":
-			format_error_type = `<font color="#FFA07A">${error_type}</font>`;
-			error_color = "#FFA07A";
-			break;
-		case "OVERWRITE":
-			format_error_type = `<font color="Orange">${error_type}</font>`;
-			error_color = "#FFA500";
-			break;
-    case "UNLINK":
+      ERROR: c.contrastred,
+			
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
