@@ -316,8 +316,8 @@ let Ent = {
           .title("confirm clear field")
           .view()
           .positiveButton("confirm", () => {
-              return true;
-            })
+            return true;
+          })
           .negativeButton("cancel", () => { showMainDialog() })
           .show();
       }
