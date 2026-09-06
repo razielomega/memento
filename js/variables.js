@@ -47,7 +47,7 @@ let Colors = {
     contrastcyan: "#66FFFF",
     contrastblue: "#A3E0FF",
     contrastpurple: "#DAD2FE",
-    contrastpink: "#FDC9E3"
+    contrastpink: "#FDC9E3",
     
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
