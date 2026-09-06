@@ -358,6 +358,9 @@ let nb = {
       ERROR: c.contrastred,
       INVALID: c.contrastorange,
 			MISSING: c.contrastyellow,
+      UPDATED: c.contrastlimegreen,
+      ADDED: c.contrastlimegreen,
+      LINKED: c.contrastgreen,
       DELETED: c.contrastpink,
       UNLINKED: c.contrastpink,
     }
