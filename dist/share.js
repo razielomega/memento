@@ -24,14 +24,14 @@ let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
 let SIZE_TYPES = new Set(["map", "set"]);
 
 
-let ERROR: { color: c.contrastred, msg: ""},
-      INVALID: { color: c.contrastorange, msg: ""},
-			MISSING: { color: c.contrastyellow, msg: ""},
-      UPDATED: { color: c.contrastlimegreen, msg: ""},
-      ADDED: { color: c.contrastlimegreen, msg: ""},
-      LINKED: { color: c.contrastgreen, msg: ""},
-      DELETED: { color: c.contrastpink, msg: ""},
-      UNLINKED:
+let ERROR = "ERROR"
+let INVALID: { color: c.contrastorange, msg: ""},
+let MISSING: { color: c.contrastyellow, msg: ""},
+let UPDATED: { color: c.contrastlimegreen, msg: ""},
+let ADDED: { color: c.contrastlimegreen, msg: ""},
+let LINKED: { color: c.contrastgreen, msg: ""},
+let DELETED: { color: c.contrastpink, msg: ""},
+let UNLINKED:
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
