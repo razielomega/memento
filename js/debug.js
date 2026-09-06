@@ -37,7 +37,7 @@ let nb = {
   change(entry=ent) {
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
-  update(entry=ent) {
+  update(entry, type) {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
