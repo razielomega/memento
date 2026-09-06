@@ -216,6 +216,7 @@ let TypeMd = {
       }
       else {
         delete old_field[n];
+        
       }
     });
   }
