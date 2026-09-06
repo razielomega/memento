@@ -327,8 +327,7 @@ let nb = {
   tracing: false,
   // always prints error message
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  err(msg, lineno, ...args)
-  {
+  err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
@@ -336,8 +335,7 @@ let nb = {
   },
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
   // only prints when tracing set to true
-  trace(msg, lineno, ...args)
-  {
+  trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
     let { return_val, error, toggle } = pna(args, defaults);
   
@@ -347,8 +345,7 @@ let nb = {
       return return_val;
   },
   // *−−−⊣ nb.wtf ⊢−−− // <#69D204>
-  wtf(lineno, return_val)
-  {
+  wtf(lineno, return_val) {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
