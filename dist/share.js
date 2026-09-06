@@ -352,6 +352,10 @@ let nb = {
   change(entry=ent) {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
   },
+  // *−−−⊣ nb.update ⊢−−− // <#69D204>
+  update(entry=ent) {
+    let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
+  },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   printFull(msg, lineno, error) {
     msg = dp(msg, "");
