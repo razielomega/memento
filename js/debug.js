@@ -43,6 +43,8 @@ let nb = {
       ERROR: c.contrastred,
       INVALID: c.contrastorange,
 			MISSING: c.contrastyellow,
+      DELETED: c.contrastpink,
+      UNLINKED: c.contrastpink,
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
