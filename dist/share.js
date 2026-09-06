@@ -38,6 +38,9 @@ let HSL_TYPES = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
 let Colors = {
   // note ────￫ Colors.names <#C678FF>
   names: {
+    // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
+    
+    
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
     mdmainicon: '#2cb0a5', // 𝄘𝄘𝄘 mdmainicon 𝄘𝄘𝄘 // <#2cb0a5>
