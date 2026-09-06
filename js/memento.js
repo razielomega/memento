@@ -290,16 +290,16 @@ let Ent = {
           .title("confirm")
           .view(layout)
           .positiveButton("confirm", () => {
-              // get choice box selection
-              let selected_fieldname = field_names[choice_box.selected];
-      
-              // get the field corresponding to the selection
-              selected_field = f.get(selected_fieldname);
-      
-              // confirmation
-              showNestedDialog(selected_field);
-              return true;
-            })
+            // get choice box selection
+            let selected_fieldname = field_names[choice_box.selected];
+    
+            // get the field corresponding to the selection
+            selected_field = f.get(selected_fieldname);
+    
+            // confirmation
+            showNestedDialog(selected_field);
+            return true;
+          })
           .negativeButton("cancel", () => { return true; })
           .show();
       }
