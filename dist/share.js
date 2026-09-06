@@ -1306,7 +1306,7 @@ let TypeMd = {
     let updates = [];
 
     // parse current existing fields
-    field_names.filter(fn => !fn.includes("header") && !fn.includes("control"))
+    field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
           let fld = f.get(fn, f_control);
           
