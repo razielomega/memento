@@ -43,11 +43,11 @@ let Colors = {
     contrastorange: "#FFD580",
     contrastyellow: "#FFFF80",
     contrastlimegreen: "#A6FF66",
-    contrastgreen"#3CF67A",
+    contrastgreen: "#3CF67A",
     contrastcyan: "#66FFFF",
     contrastblue: "#A3E0FF",
     contrastpurple: "#DAD2FE",
-    "#FDC9E3"
+    contrastpink: "#FDC9E3"
     
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
