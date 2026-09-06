@@ -356,13 +356,13 @@ let nb = {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.contrastred,
-      INVALID: c.contrastorange,
-			MISSING: c.contrastyellow,
-      UPDATED: c.contrastlimegreen,
-      ADDED: c.contrastlimegreen,
-      LINKED: c.contrastgreen,
-      DELETED: c.contrastpink,
-      UNLINKED: c.contrastpink,
+      INVALID: { color: c.contrastorange,
+			MISSING: { color: c.contrastyellow,
+      UPDATED: { color: c.contrastlimegreen,
+      ADDED: { color: c.contrastlimegreen,
+      LINKED: { color: c.contrastgreen,
+      DELETED: { color: c.contrastpink,
+      UNLINKED: { color: c.contrastpink,
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
