@@ -35,7 +35,7 @@ let nb = {
   },
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
   change(entry=ent) {
-    let f_date = now()
+    let f_date = `<font color=${c.contrastblue}${now()}`;
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   printFull(msg, lineno, error) {
