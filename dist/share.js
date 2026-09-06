@@ -355,7 +355,7 @@ let nb = {
   update(entry, type) {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
-      ERROR: c.contrastred,
+      ERROR: { color: c.contrastred,
       INVALID: c.contrastorange,
 			MISSING: c.contrastyellow,
       UPDATED: c.contrastlimegreen,
