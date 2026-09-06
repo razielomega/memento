@@ -26,7 +26,7 @@ let SIZE_TYPES = new Set(["map", "set"]);
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
-let MISSING: { color: c.contrastyellow, msg: ""},
+let MISSING =
 let UPDATED: { color: c.contrastlimegreen, msg: ""},
 let ADDED: { color: c.contrastlimegreen, msg: ""},
 let LINKED: { color: c.contrastgreen, msg: ""},
