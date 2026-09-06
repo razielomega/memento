@@ -39,7 +39,7 @@ let Colors = {
   // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
-    
+    contrastred
     
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
