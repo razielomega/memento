@@ -35,7 +35,6 @@ let nb = {
   },
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
   change(entry=ent) {
-    let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
   update(entry=ent) {
