@@ -41,7 +41,8 @@ let nb = {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
       ERROR: c.contrastred,
-			
+      INVALID: c.contrastorange,
+			MISSING: c.contrastyellow,
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
