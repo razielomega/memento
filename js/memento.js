@@ -186,13 +186,13 @@ let TypeMd = {
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
-          let fld = f.get(fn, f_control);
-          
-          if (val(fld))
-            cfo[fld] = {
-              type: Type.get(fld),
-              sub: Type.sub(fld)
-            };
+        let fld = f.get(fn, f_control);
+        
+        if (val(fld))
+          cfo[fld] = {
+            type: Type.get(fld),
+            sub: Type.sub(fld)
+          };
         });
 
     // loop thru all old field eos and check if the field still exists and the type is the same
