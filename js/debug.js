@@ -36,9 +36,12 @@ let nb = {
   {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
+  // *−−−⊣ nb.change ⊢−−− // <#69D204>
+  change() {
+    
+  },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
-  printFull(msg, lineno, error)
-  {
+  printFull(msg, lineno, error) {
     msg = dp(msg, "");
     lineno = dp(lineno, "");
     error = dp(error, "");
@@ -51,8 +54,7 @@ let nb = {
       .join(""));
   },
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
-  parse(msg, lineno, return_val, error, toggle)
-  {
+  parse(msg, lineno, return_val, error, toggle) {
     if(toggle === 1) 
       this.printFull(msg, lineno, error);
     return return_val;
