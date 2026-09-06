@@ -34,7 +34,7 @@ let nb = {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
-  change() {
+  change(entry=ent) {
     
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
