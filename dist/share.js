@@ -1319,25 +1319,25 @@ let TypeMd = {
 
     // loop thru all old field eos and check if the field still exists and the type is the same
     old_fields.forEach(old_field => {
-        let n = old_field.name;
-        
-        if (Object.hasOwn(cfo, n)) {
-          if (old_field.type !== cfo[n].type) {
-            old_field.type = cfo[n].type;
-            old_field.sub = cfo[n].sub;
-            updates.push(old_field);
-            print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
-          }
-          else if (old_field.sub !== cfo[n].sub){
-            old_field.sub = cfo[n].sub;
-            updates.push(old_field);
-            print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
-          }
+      let n = old_field.name;
+      
+      if (Object.hasOwn(cfo, n)) {
+        if (old_field.type !== cfo[n].type) {
+          old_field.type = cfo[n].type;
+          old_field.sub = cfo[n].sub;
+          updates.push(old_field);
+          print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
         }
-        else {
-          delete old_field[n];
+        else if (old_field.sub !== cfo[n].sub){
+          old_field.sub = cfo[n].sub;
+          updates.push(old_field);
+          print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
         }
-      });
+      }
+      else {
+        delete old_field[n];
+      }
+    });
   }
 }
 
