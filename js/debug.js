@@ -40,7 +40,7 @@ let nb = {
   update(entry, type) {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
-      ERROR":
+      ERROR:
 			format_change_type = `<font color="#F4320B">${error_type}</font>`;
 			error_color = "#F4320B";
 			break;
