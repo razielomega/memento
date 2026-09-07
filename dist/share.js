@@ -30,11 +30,6 @@ var TYPES = {
   /** included types: hsl, hls, shl, slh, lsh, lhs */
   HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
 }
-/** 
- * @param {number} a - var
- * @param {string} b - next var
- */
-export function testing(a=8, b="a") {}
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
