@@ -332,8 +332,8 @@ export { c, Colors };
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-/** NOTA BENE - collector for logs */
 // note ────￫ nb <#C678FF>
+/** NOTA BENE - collector for logs */
 var nb = {
   /** default is false, set true for debug */
   tracing: false,
