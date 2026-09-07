@@ -72,4 +72,4 @@ let nb = {
   }
 }
   
-export { nb };
+window.nb = nb;
