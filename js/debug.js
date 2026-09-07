@@ -2,7 +2,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-
+testing()
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
 /** NOTA BENE - collector for logs */
