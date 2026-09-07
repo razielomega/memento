@@ -3,7 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-import { nb } from "./memento/js/debug.js"
+import { nb } from "debug.js"
 
 nb.err()
 
