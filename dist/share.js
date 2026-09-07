@@ -343,7 +343,11 @@ var nb = {
    * @param [return_val=undefined] - , 
    */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  err(msg, lineno, ...args) {
+  err: {
+    
+  },
+  // *−−−⊣ nb.errold ⊢−−− // <#69D204>
+  errold(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
