@@ -51,15 +51,15 @@ let Colors = {
     // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
     // note ────￫ contrast <#C678FF>
     contrast = {
-      contrastred: "#FFCCC2",
-      contrastorange: "#FFD580",
-      contrastyellow: "#FFFF80",
-      contrastlimegreen: "#A6FF66",
-      contrastgreen: "#3CF67A",
-      contrastcyan: "#66FFFF",
-      contrastblue: "#A3E0FF",
-      contrastpurple: "#DAD2FE",
-      contrastpink: "#FDC9E3",
+      red: "#FFCCC2",
+      orange: "#FFD580",
+      yellow: "#FFFF80",
+      limegreen: "#A6FF66",
+      green: "#3CF67A",
+      cyan: "#66FFFF",
+      blue: "#A3E0FF",
+      purple: "#DAD2FE",
+      pink: "#FDC9E3",
     },
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
