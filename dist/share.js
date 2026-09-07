@@ -59,7 +59,7 @@ let Colors = {
       cyan: "#66FFFF",
       blue: "#A3E0FF",
       purple: "#DAD2FE",
-      pink: "#FDC9E3",
+      pink: "#FDC9E3"
     },
     // 𝄙𝄙𝄙 MEMENTO 𝄙𝄙𝄙 //
     mdmain: '#2DAFA7', // 𝄘𝄘𝄘 mdmain 𝄘𝄘𝄘 // <#2DAFA7>
