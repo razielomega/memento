@@ -1,10 +1,10 @@
-/// <reference path="./js/debug.js" />
-/* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-import {nb} from "./debug.js"
-nb.err()
+
+nb.err
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
@@ -161,7 +161,7 @@ function getLineNumber() {
   if (obj.stack) {
     let stck = obj.stack.split("\n");
 
-    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN_TYPES" is not defined.⟧𖭱
+    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN" is not defined.⟧𖭱
     stck.forEach(s => {
       let line = s.replace("at ", "")
         .replace(".js", "")
@@ -197,11 +197,11 @@ let Type = {
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub: (input) => (Array.isArray(input)) ? this.get(input.find(sub => val(sub))) : null,
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
-  isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
+  isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
-  isUDN: (type) => UDN_TYPES.has(type),  
+  isUDN: (type) => TYPES.UDN.has(type),  
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
-  isArray: (type) => ARRAY_TYPES.has(type)
+  isArray: (type) => TYPES.ARRAY.has(type)
 };
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
@@ -223,13 +223,13 @@ function validate(variable, ...args) {
     }
     
     switch (true) {
-      case NO_LEN_TYPES.has(type):
+      case TYPES.NO_LEN.has(type):
         return true;
-      case MD_TYPES.has(type):
+      case TYPES.MD.has(type):
         return true;
-      case LEN_TYPES.has(type):
+      case TYPES.LEN.has(type):
         return compare(variable.length);
-      case SIZE_TYPES.has(type):
+      case TYPES.SIZE.has(type):
         return compare(variable.size);
       case type === "object":
         return compare(variable.keys().length);

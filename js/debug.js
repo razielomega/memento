@@ -3,14 +3,17 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+/** NOTA BENE - collector for logs */
 // note ────￫ nb <#C678FF>
-let nb = {
+var nb = {
+  /** default is false, set true for debug */
   tracing: false,
-  // always prints error message
+  /**
+   * @param lineno - call as line()
+   * @param args - optional parameters, call {param:val}
+   * @param [return_val=undefined] - , 
+   */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
@@ -43,7 +46,7 @@ let nb = {
       ERROR: { color: c.contrastred, msg: `General error: `},
       ACCESS: { color: c.contrastred, msg: `Error accessing ${fld} "${value}"`},
       INVALID: { color: c.contrastorange, msg: `Invalid `},
-			MISSING: { color: c.contrastyellow, msg: "Could not find"},
+      MISSING: { color: c.contrastyellow, msg: "Could not find"},
       UPDATED: { color: c.contrastlimegreen, msg: ""},
       ADDED: { color: c.contrastlimegreen, msg: ""},
       LINKED: { color: c.contrastgreen, msg: ""},
@@ -70,6 +73,6 @@ let nb = {
       this.printFull(msg, lineno, error);
     return return_val;
   }
-}
-  
-export {nb}
+}   
+
+export {nb};

@@ -7,41 +7,42 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let UD = void 0; // undefined
-/** included types:  */
-let UDN_TYPES = new Set(["undefined", "null"]);
-/** included types:  */
-let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
-/** included types:  */
-let ARRAY_TYPES = new Set(["array","scriptablelist"]);
-/** included types:  */
-let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
-/** included types:  */
-let NO_LEN_TYPES = new Set(["boolean", "number"]);
-/** included types: string, array, scriptablelist */
-let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
-/** included types:  */
-let SIZE_TYPES = new Set(["map", "set"]);
+var TYPES = {
+  /** included types: undefined, null */
+  UDN: new Set(["undefined", "null"]),
+  /** included types: boolean, number, string, symbol */
+  PRIMITIVE: newSet(["boolean", "number", "string", "symbol"]),
+  /** included types: entry, library, scriptablelist, jsdialog */
+  MD: newSet(["entry", "library", "scriptablelist", "jsdialog"]),
+  /** included types: array */
+  ARRAY: newSet(["array", "scriptablelist"]),
+  /** included types: string, array, scriptablelist */
+  LEN: newSet(["string", "array", "scriptablelist"]),
+  /** included types:  */
+  NO_LEN: newSet(["boolean", "number", "symbol"]),
+  /** included types: map, set */
+  SIZE: newSet(["map", "set"]),
 
+        
+  // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+  /** included types: rgb, rbg */
+  RGB: new Set(["rgb", "rbg"]),
+  /** included types: hsl, hls, shl, slh, lsh, lhs */
+  HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
+}
+    
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
 let MISSING = "MISSING";
-let UPDATED = "UPDATED";
-let ADDED = "ADDED";
-let LINKED = "LINKED";
-let DELETED = "DELETED";
-let UNLINKED = "UNLINKED";
+let UPDATE = "UPDATE";
+let ADD = "ADD";
+let LINK = "LINK";
+let DELETE = "DELETE";
+let UNLINK = "UNLINK";
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
-
-// !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
-/** included types: rgb, rbg */
-let RGB_TYPES = new Set(["rgb", "rbg"]);
-/** included types:  */
-let HSL_TYPES = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
 
 // note ────￫ Colors <#C678FF>
 let Colors = {

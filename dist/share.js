@@ -7,41 +7,42 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-let UD = void 0; // undefined
-/** included types:  */
-let UDN_TYPES = new Set(["undefined", "null"]);
-/** included types:  */
-let MD_TYPES = new Set(["entry", "library", "jsdialog"]);
-/** included types:  */
-let ARRAY_TYPES = new Set(["array","scriptablelist"]);
-/** included types:  */
-let PRIMITIVE_TYPES = new Set(["boolean", "number", "string"]);
-/** included types:  */
-let NO_LEN_TYPES = new Set(["boolean", "number"]);
-/** included types: string, array, scriptablelist */
-let LEN_TYPES = new Set(["string", "array", "scriptablelist"]);
-/** included types:  */
-let SIZE_TYPES = new Set(["map", "set"]);
+var TYPES = {
+  /** included types: undefined, null */
+  UDN: new Set(["undefined", "null"]),
+  /** included types: boolean, number, string, symbol */
+  PRIMITIVE: newSet(["boolean", "number", "string", "symbol"]),
+  /** included types: entry, library, scriptablelist, jsdialog */
+  MD: newSet(["entry", "library", "scriptablelist", "jsdialog"]),
+  /** included types: array */
+  ARRAY: newSet(["array", "scriptablelist"]),
+  /** included types: string, array, scriptablelist */
+  LEN: newSet(["string", "array", "scriptablelist"]),
+  /** included types:  */
+  NO_LEN: newSet(["boolean", "number", "symbol"]),
+  /** included types: map, set */
+  SIZE: newSet(["map", "set"]),
 
+        
+  // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+  /** included types: rgb, rbg */
+  RGB: new Set(["rgb", "rbg"]),
+  /** included types: hsl, hls, shl, slh, lsh, lhs */
+  HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
+}
+    
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
 let MISSING = "MISSING";
-let UPDATED = "UPDATED";
-let ADDED = "ADDED";
-let LINKED = "LINKED";
-let DELETED = "DELETED";
-let UNLINKED = "UNLINKED";
+let UPDATE = "UPDATE";
+let ADD = "ADD";
+let LINK = "LINK";
+let DELETE = "DELETE";
+let UNLINK = "UNLINK";
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
-
-// !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
-/** included types: rgb, rbg */
-let RGB_TYPES = new Set(["rgb", "rbg"]);
-/** included types:  */
-let HSL_TYPES = new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"]);
 
 // note ────￫ Colors <#C678FF>
 let Colors = {
@@ -327,14 +328,17 @@ let c = Colors.names;
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+/** NOTA BENE - collector for logs */
 // note ────￫ nb <#C678FF>
-let nb = {
+var nb = {
+  /** default is false, set true for debug */
   tracing: false,
-  // always prints error message
+  /**
+   * @param lineno - call as line()
+   * @param args - optional parameters, call {param:val}
+   * @param [return_val=undefined] - , 
+   */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
@@ -367,7 +371,7 @@ let nb = {
       ERROR: { color: c.contrastred, msg: `General error: `},
       ACCESS: { color: c.contrastred, msg: `Error accessing ${fld} "${value}"`},
       INVALID: { color: c.contrastorange, msg: `Invalid `},
-			MISSING: { color: c.contrastyellow, msg: "Could not find"},
+      MISSING: { color: c.contrastyellow, msg: "Could not find"},
       UPDATED: { color: c.contrastlimegreen, msg: ""},
       ADDED: { color: c.contrastlimegreen, msg: ""},
       LINKED: { color: c.contrastgreen, msg: ""},
@@ -394,16 +398,16 @@ let nb = {
       this.printFull(msg, lineno, error);
     return return_val;
   }
-}
-  
-export {nb}
-/// <reference path="./js/debug.js" />
-/* global dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+}   
+
+export {nb};
+
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-import {nb} from "./debug.js"
-nb.err()
+
+nb.err
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
@@ -560,7 +564,7 @@ function getLineNumber() {
   if (obj.stack) {
     let stck = obj.stack.split("\n");
 
-    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN_TYPES" is not defined.⟧𖭱
+    //𖭰˻Error accessing entry "[object Entry]" field "parameter".˺𖭱𖭰[set name - update:1] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:633 «differentiateNames»] → [https://raw.githubusercontent.com/razielomega/memento/main/shared1.03:525 «get»]𖭱𖭰⟦ReferenceError: "UDN" is not defined.⟧𖭱
     stck.forEach(s => {
       let line = s.replace("at ", "")
         .replace(".js", "")
@@ -596,11 +600,11 @@ let Type = {
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub: (input) => (Array.isArray(input)) ? this.get(input.find(sub => val(sub))) : null,
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
-  isPrimitive: (type) => PRIMITIVE_TYPES.has(type),
+  isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
-  isUDN: (type) => UDN_TYPES.has(type),  
+  isUDN: (type) => TYPES.UDN.has(type),  
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
-  isArray: (type) => ARRAY_TYPES.has(type)
+  isArray: (type) => TYPES.ARRAY.has(type)
 };
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
@@ -622,13 +626,13 @@ function validate(variable, ...args) {
     }
     
     switch (true) {
-      case NO_LEN_TYPES.has(type):
+      case TYPES.NO_LEN.has(type):
         return true;
-      case MD_TYPES.has(type):
+      case TYPES.MD.has(type):
         return true;
-      case LEN_TYPES.has(type):
+      case TYPES.LEN.has(type):
         return compare(variable.length);
-      case SIZE_TYPES.has(type):
+      case TYPES.SIZE.has(type):
         return compare(variable.size);
       case type === "object":
         return compare(variable.keys().length);
@@ -1157,14 +1161,12 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
     return abc;
   }
 }
-/// <reference path="./js/debug.js" />
 
-/* global now, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.err()
+
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
@@ -1622,11 +1624,11 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-/// <reference path="./debug.js" />
 /* global f_control, f, dt, TypeMd, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
+
 nb.err()
 
 // note ────￫ run <#C678FF>
