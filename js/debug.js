@@ -43,7 +43,7 @@ let nb = {
       ERROR: { color: c.contrastred, msg: `General error: `},
       ACCESS: { color: c.contrastred, msg: `Error accessing ${fld} "${value}"`,
       INVALID: { color: c.contrastorange, msg: `Invalid `},
-			MISSING: { color: c.contrastyellow, msg: ""},
+			MISSING: { color: c.contrastyellow, msg: "Could not find"},
       UPDATED: { color: c.contrastlimegreen, msg: ""},
       ADDED: { color: c.contrastlimegreen, msg: ""},
       LINKED: { color: c.contrastgreen, msg: ""},
