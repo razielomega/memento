@@ -41,7 +41,7 @@ let nb = {
     let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.contrastred, msg: "General error: "},
-      ACCESS: { color: c.contrastred, msg: "Error accessing"},
+      ACCESS: { color: c.contrastred, msg: "Error accessing ${fld}"},
       INVALID: { color: c.contrastorange, msg: ""},
 			MISSING: { color: c.contrastyellow, msg: ""},
       UPDATED: { color: c.contrastlimegreen, msg: ""},
