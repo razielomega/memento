@@ -330,9 +330,9 @@ export { c, Colors };
 /* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
-/// <reference path="./debug.js" />
+/// <reference path="./variablesjs" />
 
-import {testing} from "./debug.js"
+import {testing} from "./variables.js"
 testing()
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
