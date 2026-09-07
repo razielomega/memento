@@ -3,7 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-let nb = require("debug")
+let nb = require("./debug")
 
 nb.err()
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
