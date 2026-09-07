@@ -3,7 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-import { nb } from "debug.js"
+let nb = require("debug")
 
 nb.err()
 
