@@ -3,7 +3,6 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-//import { nb } from "./js/debug.js"
 nb.err()
 
 // note ────￫ math <#C678FF>
