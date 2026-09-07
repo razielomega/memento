@@ -72,4 +72,4 @@ let nb = {
   }
 }
   
-export { nb };
+module.exports = { nb };
