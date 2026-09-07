@@ -164,7 +164,7 @@ let Colors = {
   	palegoldenrod: '#EEE8AA',	// 𝄘𝄘𝄘 palegoldenrod 𝄘𝄘𝄘 // <#EEE8AA>
   	khaki: '#F0E68C',	// 𝄘𝄘𝄘 khaki 𝄘𝄘𝄘 // <#F0E68C>
   	darkkhaki: '#BDB76B',	// 𝄘𝄘𝄘 darkkhaki 𝄘𝄘𝄘 // <#BDB76B>
-  	
+  
   	// 𝄘𝄘𝄘 GREENS 𝄘𝄘𝄘 // <#00FF7F>
   	greenyellow: '#ADFF2F',
   	chartreuse: '#7FFF00',
