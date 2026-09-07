@@ -1,4 +1,4 @@
-/* global dp, c, pna, HSL_TYPES, Arr, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/* global nb, dp, c, pna, HSL_TYPES, Arr, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
