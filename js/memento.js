@@ -5,8 +5,6 @@
 
 let nb = require("debug")
 
-nb.err()
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
