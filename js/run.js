@@ -3,7 +3,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-
+nb.err()
 
 // note ────￫ run <#C678FF>
 let run = {
