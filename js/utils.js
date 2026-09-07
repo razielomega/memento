@@ -3,8 +3,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-
-nb.err()
+import {nb} from "debug.js"
 
 // note ────￫ math <#C678FF>
 let m = {
