@@ -334,7 +334,7 @@ export { c, Colors };
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-Colors
+testing()
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
