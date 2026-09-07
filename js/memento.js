@@ -3,7 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-import db from 
+import { db } from "./debug.js"
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
