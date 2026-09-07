@@ -41,17 +41,17 @@ var nb = {
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
   update(entry, type) {
-    let f_date = `<font color=${c.contrastblue}>${now()}</font>`;
+    let f_date = `<font color=${c.contrast.blue}>${now()}</font>`;
     let types = {
-      ERROR: { color: c.contrastred, msg: `General error: `},
-      ACCESS: { color: c.contrastred, msg: `Error accessing ${fld} "${value}"`},
-      INVALID: { color: c.contrastorange, msg: `Invalid `},
-      MISSING: { color: c.contrastyellow, msg: "Could not find"},
-      UPDATED: { color: c.contrastlimegreen, msg: ""},
-      ADDED: { color: c.contrastlimegreen, msg: ""},
-      LINKED: { color: c.contrastgreen, msg: ""},
-      DELETED: { color: c.contrastpink, msg: ""},
-      UNLINKED: { color: c.contrastpink, msg: ""}
+      ERROR: { color: c.contrast.red, msg: `General error: `},
+      ACCESS: { color: c.contrast.red, msg: `Error accessing ${fld} "${value}"`},
+      INVALID: { color: c.contrast.orange, msg: `Invalid `},
+      MISSING: { color: c.contrast.yellow, msg: "Could not find"},
+      UPDATED: { color: c.contrast.limegreen, msg: ""},
+      ADDED: { color: c.contrast.limegreen, msg: ""},
+      LINKED: { color: c.contrast.green, msg: ""},
+      DELETED: { color: c.contrast.pink, msg: ""},
+      UNLINKED: { color: c.contrast.pink, msg: ""}
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
