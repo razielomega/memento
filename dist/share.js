@@ -1162,6 +1162,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 
 let nb = require("debug")
 
+nb.err()
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
