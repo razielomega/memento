@@ -401,6 +401,8 @@ module.exports = { nb };
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
+nb.err()
+
 
 // note ────￫ math <#C678FF>
 let m = {
