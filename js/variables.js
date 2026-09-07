@@ -34,7 +34,7 @@ var TYPES = {
  * @param {number} a - var
  * @param {string} b - next var
  */
-function testing(a, b) {}
+function testing(a=8, b) {}
 
 let ERROR = "ERROR";
 let INVALID = "INVALID";
