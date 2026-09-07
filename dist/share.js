@@ -1160,8 +1160,9 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-import { db } from "./debug.js"
+import { nb } from "./debug.js"
 
+nb.err()
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
