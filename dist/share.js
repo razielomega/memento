@@ -49,7 +49,10 @@ let Colors = {
   // note ────￫ Colors.names <#C678FF>
   names: {
     // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
-    hea
+    // note ────￫ name <#C678FF>
+    name = {
+      
+    }
     contrastred: "#FFCCC2",
     contrastorange: "#FFD580",
     contrastyellow: "#FFFF80",
