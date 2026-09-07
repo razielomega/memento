@@ -331,9 +331,9 @@ export { c, Colors };
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 /// <reference path="./variablesjs" />
-
 import {testing} from "./variables.js"
 testing()
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
 /** NOTA BENE - collector for logs */
