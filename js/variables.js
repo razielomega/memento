@@ -32,6 +32,7 @@ var TYPES = {
 }
 /** 
  * @param {number} a - var
+ *
  */
 function testing(a, b) {}
 
