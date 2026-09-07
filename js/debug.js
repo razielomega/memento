@@ -20,7 +20,7 @@ var nb = {
     invalid()
   },
   // *−−−⊣ nb.errold ⊢−−− // <#69D204>
-  errold(msg, lineno=9, ...args) {
+  errold(msg, lineno=[8,9], ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
