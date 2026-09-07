@@ -1158,14 +1158,16 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
     return abc;
   }
 }
+/// <reference path="./debug.js" />
+
 /* global now, ARRAY_TYPES, LEN_TYPES, UDN_TYPES, Type, json, Func, Arr, pua, pna, da, val, nb, line, dp, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-let nb = require("debug")
-
 nb.err()
+
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
