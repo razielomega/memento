@@ -17,7 +17,7 @@ var nb = {
    */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err: {
-    
+    invalid()
   },
   // *−−−⊣ nb.errold ⊢−−− // <#69D204>
   errold(msg, lineno, ...args) {
