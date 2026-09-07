@@ -30,7 +30,9 @@ var TYPES = {
   /** included types: hsl, hls, shl, slh, lsh, lhs */
   HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
 }
-/** testinf stuff */
+/** 
+ * @param a - var
+ */
 function testing(a, b) {}
 
 let ERROR = "ERROR";
