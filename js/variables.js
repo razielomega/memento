@@ -324,3 +324,4 @@ let Colors = {
 }
 let c = Colors.names;
 
+export { c, Colors };
