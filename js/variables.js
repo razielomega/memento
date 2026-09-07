@@ -6,7 +6,7 @@
 /**
  * @param b - sienna
  */
-function testing(b) {}
+export function testing(b) {}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
