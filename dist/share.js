@@ -31,7 +31,7 @@ var TYPES = {
   HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
 }
 /** 
- * @param a - var
+ * @param {number} a - var
  */
 function testing(a, b) {}
 
