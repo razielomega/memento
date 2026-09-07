@@ -402,7 +402,7 @@ export {nb}
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-import {nb} from "./js/debug.js"
+import {nb} from "./debug.js"
 nb.err()
 // note ────￫ math <#C678FF>
 let m = {
