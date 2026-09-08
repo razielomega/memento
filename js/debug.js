@@ -13,7 +13,7 @@ var nb = {
   /**
    * @param lineno - call as line()
    * @param args - optional parameters, call {param:val}
-   *    - 'return_val'=undefined - 
+   * <br>- 'return_val'=undefined - 
    */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args) {
