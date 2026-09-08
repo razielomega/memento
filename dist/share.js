@@ -334,10 +334,10 @@ var nb = {
   /** default is false, set true for debug */
   tracing: false,
   /**
-   * @param lineno - call as line()
-   * @param args - optional parameters, call {param:val}
-   * <br> 'return_val'=undefined - 
-   */
+ * @param lineno - call as line()
+ * @param args - optional parameters, call {param:val}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>'return_val'=undefined</code>
+ */
+
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
