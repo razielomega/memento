@@ -334,8 +334,8 @@ var nb = {
   /** default is false, set true for debug */
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  /**
-  * @param {string} <font size=1>lineno</font> - call as line()
+  /** <font size=1>
+  * @param {string} lineno</font> - call as line()
   * @param [[[args] - optional parameters, call as { param:val }
   * <br>&emsp;&nbsp;- return_val [[<i>undefined</i>]]</code>
   */
