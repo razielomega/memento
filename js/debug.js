@@ -36,6 +36,10 @@ var nb = {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
+  /**
+   * @param {entry} [entry=ent] 
+   *
+   */
   change(entry=ent, type=CHANGE) {
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
