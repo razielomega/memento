@@ -2,7 +2,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.change(ent, ERROR,)
+nb.change(ent, UPDATE,)
 /**
  * @enum {string}
  */
