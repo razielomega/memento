@@ -336,7 +336,7 @@ var nb = {
   /**
  * @param lineno - call as line()
  * @param args - optional parameters, call {param:val}
- * <br>&emsp;&nbsp;-'return_val'=undefined</code>
+ * <br>&emsp;&nbsp;-@param return_val=undefined</code>
  */
 
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
