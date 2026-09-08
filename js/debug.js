@@ -12,10 +12,10 @@ var nb = {
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
-  * @param {string} lineno</font> - call as line()
+  * @param {string} lineno - call as line()
   * @param [[[args] - optional parameters, call as { param:val }
   * <br>&emsp;&nbsp;- return_val [[<i>undefined</i>]]</code>
-  */
+  </font> */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
