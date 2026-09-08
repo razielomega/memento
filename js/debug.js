@@ -40,6 +40,7 @@ var nb = {
   /**
    * @param {entry} [entry=ent] 
    * @param {string} [type=CHANGE] 
+   * @enum 
    */
   change(entry=ent, type=CHANGE) {
   },
