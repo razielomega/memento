@@ -3,8 +3,6 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.err
-
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>

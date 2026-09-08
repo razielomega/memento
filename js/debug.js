@@ -1,10 +1,6 @@
-/* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
-/// <reference path="./variablesjs" />
-import {testing} from "./variables.js"
-/** @type {import('./variables.js').testing} */
-testing()
+// @ts-nocheck
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
@@ -18,11 +14,7 @@ var nb = {
    * @param [return_val=undefined] - , 
    */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  err: {
-    invalid()
-  },
-  // *−−−⊣ nb.errold ⊢−−− // <#69D204>
-  errold(msg, lineno, ...args) {
+  err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
@@ -81,5 +73,3 @@ var nb = {
     return return_val;
   }
 }   
-
-export {nb};

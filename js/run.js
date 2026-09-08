@@ -3,7 +3,6 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.err()
 
 // note ────￫ run <#C678FF>
 let run = {

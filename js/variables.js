@@ -3,10 +3,6 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-/**
- * @param b - sienna
- */
-export function testing(b) {}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
@@ -325,5 +321,3 @@ let Colors = {
   }
 }
 let c = Colors.names;
-
-export { c, Colors };

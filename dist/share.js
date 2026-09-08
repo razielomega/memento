@@ -3,10 +3,6 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-/**
- * @param b - sienna
- */
-export function testing(b) {}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
@@ -325,15 +321,9 @@ let Colors = {
   }
 }
 let c = Colors.names;
-
-export { c, Colors };
-/* global pna, pua, da, dp, pr, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
-/// <reference path="./variablesjs" />
-import {testing} from "./variables.js"
-/** @type {import('./variables.js').testing} */
-testing()
+// @ts-nocheck
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
@@ -347,11 +337,7 @@ var nb = {
    * @param [return_val=undefined] - , 
    */
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  err: {
-    invalid()
-  },
-  // *−−−⊣ nb.errold ⊢−−− // <#69D204>
-  errold(msg, lineno, ...args) {
+  err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
@@ -411,13 +397,9 @@ var nb = {
   }
 }   
 
-export {nb};
-
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
-
-nb.err
 
 // note ────￫ math <#C678FF>
 let m = {
@@ -1643,7 +1625,6 @@ let changelog = {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.err()
 
 // note ────￫ run <#C678FF>
 let run = {
