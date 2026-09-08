@@ -2,16 +2,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.change(ent, UPDATE,)
-/**
- * @enum {string}
- */
-let types = {
-  /** generic error */
-  ERROR: ERROR,
-  /** updated */
-  UPDATE: UPDATE
-}
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
