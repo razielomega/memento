@@ -47,7 +47,6 @@ var nb = {
   /**
    * @param {entry} [entry=ent] 
    * @param {types} [type=CHANGE] 
-   * @returns {any} optional return value
    */
   change(entry=ent, type=CHANGE) {
   },
