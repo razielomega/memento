@@ -46,7 +46,7 @@ var nb = {
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
   /**
    * @param {entry} [entry=ent] 
-   * @param {string} [type=CHANGE] 
+   * @param {types} [type=CHANGE] 
    * @enum 
    */
   change(entry=ent, type=CHANGE) {
