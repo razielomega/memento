@@ -335,7 +335,7 @@ var nb = {
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
-  * @param {string}   msg ー     input message
+  * @param {string}   msg –    input message
   * @param {string}   lineno -   <i>call as </i><font color="#75F4FF"><b>line()</b></font>
   * @param {any[]}   [args] -    optional additional parameters, call as <i>{ param:val }</i>
   * <br>&emsp;- return_val [[<i>undefined</i>]]
