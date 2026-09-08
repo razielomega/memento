@@ -361,7 +361,7 @@ var nb = {
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
   /**
    * @param {entry} [entry=ent] 
-   *
+   * @param {string} [type=CHANGE] 
    */
   change(entry=ent, type=CHANGE) {
   },
