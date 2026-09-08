@@ -2,6 +2,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+let lineno = ""
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
