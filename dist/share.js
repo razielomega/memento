@@ -325,7 +325,7 @@ let c = Colors.names;
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-nb.change(ent, )
+nb.change(ent, ERROR,)
 /**
  * @enum {string}
  */
