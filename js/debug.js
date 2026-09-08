@@ -2,6 +2,13 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+/**
+ * @enum {string}
+ */
+let types = {
+  ERROR: ERROR,
+  UPDATE: UPDATE
+}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
