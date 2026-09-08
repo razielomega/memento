@@ -12,7 +12,7 @@ var nb = {
   tracing: false,
   /**
  * @param lineno - call as line()
- * @param args - optional parameters, call {param:val}
+ * @param [[args]] - optional parameters, call {param:val}
  * <br>&emsp;&nbsp;-return_val=undefined</code>
  */
 
