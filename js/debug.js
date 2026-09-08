@@ -25,7 +25,7 @@ var nb = {
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
   // only prints when tracing set to true
   /**
-   * @param {${1:*}} msg ${2}
+   * param {string} msg message
    *
    */
   trace(msg, lineno, ...args) {
