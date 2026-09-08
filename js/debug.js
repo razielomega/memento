@@ -44,7 +44,7 @@ var nb = {
   change(entry=ent, type=CHANGE) {
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
-  update(entry, type=types) {
+  update(entry, type) {
     let f_date = `<font color=${c.contrast.blue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.contrast.red, msg: `General error: `},
