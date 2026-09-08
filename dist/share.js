@@ -347,6 +347,10 @@ var nb = {
   },
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
   // only prints when tracing set to true
+  /**
+   * @pa
+   *
+   */
   trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
     let { return_val, error, toggle } = pna(args, defaults);
