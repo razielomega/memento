@@ -14,7 +14,7 @@ var nb = {
   /**
   * @param {string} lineno - call as line()
   * @param [[[args] - optional parameters, call as { param:val }
-  * <br>&emsp;&nbsp;- return_val undefined]]</code>
+  * <br>&emsp;&nbsp;- return_val ⟦undefined⟧</code>
   */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
