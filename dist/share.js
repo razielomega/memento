@@ -338,7 +338,7 @@ var nb = {
   * @param {string} msg - input message
   * @param {string} lineno - call as line()
   * @param {any[]} [args] - optional additional parameters, call as { param:val }
-  * <br>&emsp;- return_val [[<i>undefined</i>]]</code>
+  * <br>&emsp;- return_val [[<i>undefined</i>]]
   </font> */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
