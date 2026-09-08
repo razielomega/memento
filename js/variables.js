@@ -48,7 +48,7 @@ let Colors = {
   names: {
     // 𝄙𝄙𝄙 MINE 𝄙𝄙𝄙 //
     // note ────￫ contrast <#C678FF>
-    contrast: {
+    ct: {
       red: "#FFCCC2",
       orange: "#FFD580",
       yellow: "#FFFF80",
