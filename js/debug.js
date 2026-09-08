@@ -40,7 +40,7 @@ var nb = {
   // *−−−⊣ nb.change ⊢−−− // <#69D204>
   /**
    * @param {entry} [entry=ent] 
-   * @param {} [type=CHANGE] 
+   * @param {CHANGE | DELETE} [type=CHANGE] 
    */
   change(entry=ent, type=CHANGE) {
   },
