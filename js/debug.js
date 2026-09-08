@@ -13,7 +13,7 @@ var nb = {
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
   * @param {string}   msg -      input message
-  * @param {string}   lineno -   call as <font color="#75F4FF"><b><i>line()</i></b></font>
+  * @param {string}   lineno -   call as <font size=2 color="#75F4FF"><b>line()</b></font>
   * @param {any[]}   [args] -    optional additional parameters, call as <i>{ param:val }</i>
   * <br>&emsp;- return_val [[<i>undefined</i>]]
   </font> */
