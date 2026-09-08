@@ -14,7 +14,7 @@ var nb = {
   /** <font size=1>
   * @param {string} msg - input message
   * @param {string} lineno - call as line()
-  * @param {any[]} [args] - optional parameters, call as { param:val }
+  * @param {array<any>} [args] - optional parameters, call as { param:val }
   * <br>&emsp;&nbsp;- return_val [[<i>undefined</i>]]</code>
   </font> */
   err(msg, lineno, ...args) {
