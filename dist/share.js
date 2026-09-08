@@ -329,7 +329,9 @@ let c = Colors.names;
  * @enum {string}
  */
 let types = {
+  /** generic error */
   ERROR: ERROR,
+  /** updated */
   UPDATE: UPDATE
 }
 
