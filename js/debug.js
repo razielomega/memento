@@ -72,7 +72,7 @@ var nb = {
   printFull(msg, lineno, error) {
     msg = dp(msg, "");
     lineno = dp(lineno, "");
-    error = dp(error, ui"");
+    error = dp(error, "");
 
     if (msg !== "") msg = `𖭰${msg}𖭱`;
     if (error !== "") error = `⟦${error}⟧`;
