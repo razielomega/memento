@@ -147,7 +147,7 @@ let Color = {
 // *−−−⊣  getContrasting ⊢−−− // <#69D204>
 /**
  * Takes an input of a contrast ratio plus any number of colors, and returns all the colors that match at least that contrast ratio
- */
+ 
 function getContrasting(ratio, ...colors)
 {
   ratio = dp(ratio, 7);
@@ -191,7 +191,7 @@ function getContrasting(ratio, ...colors)
     }
     else if (lum < lum_max && lum > lum_min) {
       if (ratio >= cr_max && ratio >= cr_min) pass_base = true;
-    }*/
+    }
     
     if (cr_max >= ratio && cr_min >= ratio) {
       if (hsl.length === 0) hsl.push([Color.cv.RGBtoHex(r, g, b), cr_max, cr_min]);
@@ -202,7 +202,7 @@ function getContrasting(ratio, ...colors)
           let cr_test = Color.cv.lumToCR(lum, lum_test);
           
           if (cr_test < 1.1) return hsl;
-        }*/
+        }
         let new_hex = Color.cv.RGBtoHex(r, g, b);
         hsl.push([new_hex, h, s, l]);
       }
@@ -279,5 +279,4 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
     return abc;
   }
 }
-
-export { Color };
+*/
