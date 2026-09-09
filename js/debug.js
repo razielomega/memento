@@ -18,7 +18,7 @@ var nb = {
   * @param  {string}   msg       —    <i>input message</i>
   * @param  {string}   lineno    —    <i>call as </i><font color="#9ED2FF"><b>line()</b></font>
   * @param  {any[]}    [args]    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
-  * <br>&emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string} <font color="#FFDB29">[</font><font color="#9ED2FF"><b>undefined</b></font>]
+  * <br>&emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string} <font color="#FFDB29">[</font><font color="#75F4FF"><b>undefined</b></font>]
   </font> */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
