@@ -14,7 +14,8 @@ var nb = {
   para
   /** <font size=1>
   * <font color="#E4A7AE"><b>msg</b></font> 
-      &nbsp;&nbsp;&nbsp;&nbsp;{<font color="#FFDE70">string</font>}&nbsp;   <i>input message</i><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;{<font color="#FFDE70">string</font>}
+      &nbsp;   <i>input message</i><br>
   * <font color="#E4A7AE"><b>lineno</b></font> &nbsp;{string}&nbsp;   <i>call as </i><font color="#9ED2FF"><b>line()</b></font><br>
   * <font color="#c8767f">[</font><font color="#E4A7AE"><b>args</b></font><font color="#c8767f">]</font> &nbsp;{any[]}&nbsp;&nbsp;    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b><br>
   * @param  {string}   msg       —    <i>input message</i>
