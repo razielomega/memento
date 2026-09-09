@@ -335,7 +335,7 @@ var nb = {
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
-  * <font color=\"#E4A7AE\"><b>name<\/b><\/font> \{} <font color=\"#FFDB29\">[<\/font><font color=\"#DAFF8F\">default<\/font><font color=\"#FFDB29\">]<\/font>
+  * <font color=\"#E4A7AE\"><b>name<\/b><\/font> \{typs} <font color=\"#FFDB29\">[<\/font><font color=\"#DAFF8F\">default<\/font><font color=\"#FFDB29\">]<\/font>
   @param \{${${2:type}}} nname— <i>default</i>
   * <font color="#E4A7AE"><b>msg</b></font> &nbsp;&nbsp;&nbsp;&nbsp;{string}&nbsp;   <i>input message</i><br>
   * <font color="#E4A7AE"><b>lineno</b></font> &nbsp;{string}&nbsp;   <i>call as </i><font color="#9ED2FF"><b>line()</b></font><br>
