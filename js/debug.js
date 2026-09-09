@@ -11,6 +11,7 @@ var nb = {
   /** default is false, set true for debug */
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
+  para
   /** <font size=1>
   * param
   * <font color="#E4A7AE"><b>msg</b></font> &nbsp;&nbsp;&nbsp;&nbsp;{string}&nbsp;   <i>input message</i><br>
