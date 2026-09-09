@@ -12,7 +12,7 @@ var nb = {
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
-  * @param {${${2:type}}} [nt7  ] — <i>description</i>
+  * @param {${${2:type}}} [name=default_value] — <i>description</i>
   * <font color="#E4A7AE"><b>msg</b></font> &nbsp;&nbsp;&nbsp;&nbsp;{string}&nbsp;   <i>input message</i><br>
   * <font color="#E4A7AE"><b>lineno</b></font> &nbsp;{string}&nbsp;   <i>call as </i><font color="#9ED2FF"><b>line()</b></font><br>
   * <font color="#c8767f">[</font><font color="#E4A7AE"><b>args</b></font><font color="#c8767f">]</font> &nbsp;{any[]}&nbsp;&nbsp;    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b><br>
