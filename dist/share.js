@@ -10,17 +10,17 @@ var TYPES = {
   /** included types: undefined, null */
   UDN: new Set(["undefined", "null"]),
   /** included types: boolean, number, string, symbol */
-  PRIMITIVE: newSet(["boolean", "number", "string", "symbol"]),
+  PRIMITIVE: new Set(["boolean", "number", "string", "symbol"]),
   /** included types: entry, library, scriptablelist, jsdialog */
-  MD: newSet(["entry", "library", "scriptablelist", "jsdialog"]),
+  MD: new Set(["entry", "library", "scriptablelist", "jsdialog"]),
   /** included types: array */
-  ARRAY: newSet(["array", "scriptablelist"]),
+  ARRAY: new Set(["array", "scriptablelist"]),
   /** included types: string, array, scriptablelist */
-  LEN: newSet(["string", "array", "scriptablelist"]),
+  LEN: new Set(["string", "array", "scriptablelist"]),
   /** included types:  */
-  NO_LEN: newSet(["boolean", "number", "symbol"]),
+  NO_LEN: new Set(["boolean", "number", "symbol"]),
   /** included types: map, set */
-  SIZE: newSet(["map", "set"]),
+  SIZE: new Set(["map", "set"]),
 
         
   // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
