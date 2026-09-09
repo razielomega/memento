@@ -343,7 +343,8 @@ var nb = {
   * @param  {any[]}    [args]    —    <i>optional additional parameters, call as </i><b><font color="#75F4FF">{ param:val }</font></b>
   * <br>&emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string} <font color="#FFDB29">[</font><font color="#DAFF8F">undefined</font>]
   </font> */
-  err(msg, lineno, ...args) {
+  e
+    rr(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
