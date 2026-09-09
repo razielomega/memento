@@ -12,9 +12,9 @@ var nb = {
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
   /** <font size=1>
-  * msg &nbsp;&nbsp;&nbsp;{string}&nbsp;—    <i>input message</i><br>
-  * lineno {string}&nbsp;—    <i>call as </i><font color="#75F4FF"><b>line()</b></font><br>
-  * [args] {any[]}&nbsp;&nbsp;—    <i>optional additional parameters, call as </i><b><font color="#75F4FF">{ param:val }</font></b><br>
+  * <font color="#E4A7AE"><b>msg &nbsp;&nbsp;&nbsp;{string}&nbsp;—    <i>input message</i><br>
+  * <font color="#E4A7AE"><b>lineno {string}&nbsp;—    <i>call as </i><font color="#75F4FF"><b>line()</b></font><br>
+  * [<font color="#E4A7AE"><b>args] {any[]}&nbsp;&nbsp;—    <i>optional additional parameters, call as </i><b><font color="#75F4FF">{ param:val }</font></b><br>
   * @param  {string}   msg       —    <i>input message</i>
   * @param  {string}   lineno    —    <i>call as </i><font color="#75F4FF"><b>line()</b></font>
   * @param  {any[]}    [args]    —    <i>optional additional parameters, call as </i><b><font color="#75F4FF">{ param:val }</font></b>
