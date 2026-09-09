@@ -6,6 +6,8 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
+let UD = void 0;
+
 var TYPES = {
   /** included types: undefined, null */
   UDN: new Set(["undefined", "null"]),
