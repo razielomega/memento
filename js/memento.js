@@ -164,7 +164,7 @@ Type.md = {
    */
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   get(value, field_name) {
-    if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), undefined);
+    if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     let type = val(value) && Type.get(value);
 
     // return based on value type
