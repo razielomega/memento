@@ -1363,19 +1363,7 @@ Type.md = {
     let type = val(input) && Type.get(input);
 
     if (TYPES.ARRAY.has(type)) {
-      // get type of first item in the list that is valid
-      let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
-      if (subtype === "string") {
-        if (val(field_name) && field_name.includes("tag")) return "tags"
-        else return "string_array";
-      }
-      else if (subtype === "entry") return "linked_entries";
-      else if (subtype === "object") return "embedded_object";
-      else if (subtype === "jslistitem") return "list";
-      else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
-      }
-      else return type;
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
