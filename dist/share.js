@@ -1375,7 +1375,7 @@ Type.md = {
       else if (subtype === "tag") return "tags";
       else if return "string_array";
       else if (subtype === "entry") return "linked_entries";
-      else if (subtype === "object") return "embedded_object";
+      else if (subtype === "embedded_object") return "embedded_objects";
       else if (subtype === "jslistitem") return "list";
     }
     else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
