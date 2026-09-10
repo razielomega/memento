@@ -238,8 +238,8 @@ let TypeMd = {
     Object.keys(cfo).forEach(cf => {
       if (!field_updates.hasOwn(cf))
         field_updates[cf] = {
-            type: cfo[cf].type
-            sub: Type.sub(fld)
+            type: cfo[cf].type,
+            sub: cfo[cf].sub
           };
     })
   }
