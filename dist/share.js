@@ -1330,7 +1330,10 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 // note ────￫ TypeMd <#C678FF>
 let TypeMd = {
   /** <font size=1>
-   param
+   * <font color="#E4A7AE"><b>/* name */</b></font>&emsp;
+       {TYPE}&emsp;
+       description<br>
+   * @param {type} /* name */ — <i>description</i>
    </font> */
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
   value(input) {
