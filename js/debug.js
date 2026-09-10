@@ -79,7 +79,7 @@ var nb = {
     lineno = dp(lineno, "");
     error = dp(error, "");
 
-    if (msg !== "") msg = `𖭰${msg}𖭱`;
+    if (msg !== "") msg = `｟${msg}𖭱`;
     if (error !== "") error = `⟦${error}⟧`;
     
     print([msg, lineno, error]
