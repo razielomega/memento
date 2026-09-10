@@ -1540,9 +1540,8 @@ let Ent = {
     /** <font size=1>
      * <font color="#E4A7AE"><b>equ</b></font>&emsp;
          {TYPE}&emsp;
-         description<br>
-     * @param {string} equ — <i>description</i>
-     * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
+         name of <br>
+     * @param {string} equ — <i>descriptioame of * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
      * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
