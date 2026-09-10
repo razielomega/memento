@@ -169,13 +169,13 @@ Type.md = {
     
     let type = Type.get(value);
 
-    
+        // return based on value type
+    if (TYPES.ARRAY.has(type)) {
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   getSub(value, field_name) {
-    // return based on value type
-    if (TYPES.ARRAY.has(type)) {
+
       // get type of first item in the list that is valid
       let subval = value.find(sub_value => val(sub_value));
       let subtype = Type.get(subval);
