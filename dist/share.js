@@ -1354,6 +1354,7 @@ Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
+    
     let type = val(value) && Type.get(value);
 
     // return based on value type
@@ -1362,7 +1363,8 @@ Type.md = {
       let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
       if (subtype === "string") {
-        if (val(field_name) && field_name.includes("tag")) return "tags";
+        if ()
+        else if (field_name.includes("tag")) return "tags";
         else return "string_array";
       }
       else if (subtype === "entry") return "linked_entries";
