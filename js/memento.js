@@ -163,7 +163,7 @@ Type.md = {
    * @return {string} type as string</font>
    */
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
-  get(input, field_name) {
+  get(value, field_name) {
     let type = val(input) && Type.get(input);
 
     
