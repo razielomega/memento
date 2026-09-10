@@ -195,7 +195,8 @@ let Type = {
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub(input) {
     if (TYPES.ARRAY.has(this.get(input))) 
-      this.get(input.find(sub => val(sub))) : ""
+      return this.get(input.find(sub => val(sub)));
+    else return ""
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
