@@ -1369,6 +1369,7 @@ Type.md = {
     let subtype = this.getSub(value, field_name);
 
     // return based on value type
+    if (Type.isPrimitive(type)) return type;
     if (subtype === "string") {
       if (subval.includes("file:///")) return "file";
         else if (field_name.includes("tag")) return "tags";
