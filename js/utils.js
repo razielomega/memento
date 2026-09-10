@@ -197,7 +197,7 @@ let Type = {
   sub(main) {
     // get subtype based on main type
     if (TYPES.ARRAY.has(this.get(main))) 
-      return this.get(main.find(sub => val(sub)));
+      
     else return ""
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
