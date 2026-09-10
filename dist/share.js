@@ -14,7 +14,7 @@ var TYPES = {
   /** included types: boolean, number, string, symbol */
   PRIMITIVE: new Set(["boolean", "number", "string", "symbol"]),
   /** included types: entry, library, scriptablelist, jsdialog */
-  MD: new Set(["entry", "library", "scriptablelist", "jsdialog", "jslistitem", "jsusers", "jsgeolocation"]),
+  MD: new Set(["entry", "library", "scriptablelist", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
   /** included types: array */
   ARRAY: new Set(["array", "scriptablelist"]),
   /** included types: string, array, scriptablelist */
