@@ -358,7 +358,7 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    sync() {
+    sync(equiv_field_name, entry=ent) {
       
     }
   },
