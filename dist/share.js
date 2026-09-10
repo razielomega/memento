@@ -1388,7 +1388,7 @@ Type.md = {
 
     if (subtype === "string") {
       if (subval.includes("file:///")) return "file";
-      else if (field_name.includes("tag")) return "tags";
+      else if (field_name.includes("tag")) return "tag";
       else return "string_array";
     }
     else if (subtype === "entry") return "linked_entries";
