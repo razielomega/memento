@@ -172,6 +172,10 @@ Type.md = {
     
     else return type;
   },
+  // *−−−⊣ sub ⊢−−− // <#69D204>
+  sub() {
+    
+  }
 
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
