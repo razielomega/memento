@@ -172,7 +172,7 @@ Type.md = {
 
     // return based on value type
     if (subtype === "string") {
-        if (subval.includes("file:///")) return "file";
+      if (subval.includes("file:///")) return "file";
         else if (field_name.includes("tag")) return "tags";
         else return "string_array";
       }
