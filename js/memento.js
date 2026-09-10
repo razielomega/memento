@@ -184,7 +184,7 @@ let TypeMd = {
     let st = Type.get(fld.find(sub => val(sub)));
   
     if (st === "string") {
-      if (val())
+      if (val(field_name) && )
       return "string_array";
     }
     else if (st === "entry") return "linked_entries";
