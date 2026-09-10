@@ -235,7 +235,9 @@ let TypeMd = {
     });
 
     // check if all current fields exist in old
-    
+    cfo.forEach(cf => {
+      
+    })
   }
 }
 
