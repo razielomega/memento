@@ -409,7 +409,7 @@ var nb = {
     
     print([msg, lineno, error]
       .filter(Boolean)
-      .join(""));
+      .join("\n"));
   },
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
   parse(msg, lineno, return_val, error, toggle) {
