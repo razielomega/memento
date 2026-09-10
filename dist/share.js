@@ -1427,6 +1427,8 @@ let TypeMd = {
         };
       }
     });
+
+    val(field_updates) && Ent.set("")
   }
 }
 
