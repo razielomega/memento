@@ -1186,7 +1186,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   }
 }
 */
-
+/// <reference path="./utils.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
