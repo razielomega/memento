@@ -231,7 +231,7 @@ Type.md = {
             old_field[eof] = cfo[n][eof];
           }
         });
-        field_updates.push(old_field);
+        val(old_field) && field_updates.push(old_field);
       }
       else print(`mfer updated types and field ${n} no longer exists`);
     });
