@@ -615,6 +615,7 @@ let Type = {
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub(input) {
+    // get subtype based on main type
     if (TYPES.ARRAY.has(this.get(input))) 
       return this.get(input.find(sub => val(sub)));
     else return ""
