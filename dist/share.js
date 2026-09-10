@@ -1403,6 +1403,7 @@ let TypeMd = {
     // loop thru all old field eos and check if the field still exists and the type is the same
     old_fields.forEach(old_field => {
       let n = old_field.name;
+      let 
    
       if (Object.hasOwn(cfo, n)) {
         if (old_field.type !== cfo[n].type) {
