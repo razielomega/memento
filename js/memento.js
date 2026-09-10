@@ -227,7 +227,7 @@ Type.md = {
       .forEach(fn => {
         let fld = f.get(fn, f_control);
         let sub = this.getSub(fld, fn);
-        sub = (sub === null) ? null : sub;
+        sub = (sub === null) ? "" : sub;
       
         if (val(fld)) {
           cfo[fn] = {
