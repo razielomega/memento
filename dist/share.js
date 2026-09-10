@@ -1421,6 +1421,7 @@ Type.md = {
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
         let fld = f.get(fn, f_control);
+        let sub = 
       
         if (val(fld)) {
           cfo[fn] = {
