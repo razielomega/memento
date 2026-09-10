@@ -227,7 +227,9 @@ let TypeMd = {
         }
         
         if (old_field.type_md !== cfo[n].type_md) {
-          
+          old_field.type_md = cfo[n].type_md;
+          old_field.sub = cfo[n].sub;
+          field_updates.push(old_field);
         }
         if (old_field.sub !== cfo[n].sub) {
           
