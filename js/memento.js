@@ -175,7 +175,7 @@ Type.md = {
     else if (Type.isArray(type)) {
       if (subtype === "file") return "file";
       else if (subtype === "tag") return "tags";
-      else if return "string_array";
+      else if (subtype === "string" return "string_array";
       else if (subtype === "entry") return "linked_entries";
       else if (subtype === "embedded_object") return "embedded_objects";
       else if (subtype === "list_item") return "list";
