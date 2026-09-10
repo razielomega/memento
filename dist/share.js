@@ -1363,20 +1363,19 @@ Type.md = {
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   getSub(value, field_name) {
-      // get type of first item in the list that is valid
-      let subval = value.find(sub_value => val(sub_value));
-      let subtype = Type.get(subval);
+    // get type of first item in the list that is valid
+    let subval = value.find(sub_value => val(sub_value));
+    let subtype = Type.get(subval);
 
-      if (subtype === "string") {
-        if (subval.includes("file:///")) return 
-        else if (field_name.includes("tag")) return "tags";
-        else return "string_array";
-      }
-      else if (subtype === "entry") return "linked_entries";
-      else if (subtype === "object") return "embedded_object";
-      else if (subtype === "jslistitem") return "list";
-      else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
+    if (subtype === "string") {
+      if (subval.includes("file:///")) return 
+      else if (field_name.includes("tag")) return "tags";
+      else return "string_array";
     }
+    else if (subtype === "entry") return "linked_entries";
+    else if (subtype === "object") return "embedded_object";
+    else if (subtype === "jslistitem") return "list";
+    else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
