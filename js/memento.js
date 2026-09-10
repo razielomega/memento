@@ -358,7 +358,10 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },
     /** <font size=1>
-     * para
+     * * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
+         {TYPE}&emsp;
+         description<br>
+     * @param {type} fields_to_sync — <i>description</i>
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync entry=ent) {
