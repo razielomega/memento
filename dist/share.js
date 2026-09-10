@@ -1404,7 +1404,6 @@ let TypeMd = {
     old_fields.forEach(old_field => {
       let n = old_field.name;
       let eofs = { "type", "type_md", "sub" };
-
    
       if (Object.hasOwn(cfo, n)) {
         eofs.forEach(eof => {
