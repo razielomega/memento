@@ -358,6 +358,10 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },
     /** <font size=1>
+     * <font color="#E4A7AE"><b>equiv_field_name</b></font>&emsp;
+         {TYPE}&emsp;
+         description<br>
+     * @param {type} namqu<i>description</i>
      * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
