@@ -377,7 +377,10 @@ let Ent = {
         let current = f.get(fld, entry);
 
         equvs.forEach(equv => {
+          let sync = []
           let equv_field = f.get(fld, equv);
+
+          
         })
       })
     }
