@@ -1361,7 +1361,7 @@ Type.md = {
     if (TYPES.ARRAY.has(type)) {
       // get type of first item in the list that is valid
       let subval = value.find(sub_value => val(sub_value));
-      let subtype = Type.get(subval));
+      let subtype = Type.get(subval);
 
       if (subtype === "string") {
         if (subval.includes("file:///"))
