@@ -3,7 +3,7 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-print("v1.1")
+print("v1.2")
 
 // note ────￫ run <#C678FF>
 let run = {
