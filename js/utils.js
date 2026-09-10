@@ -193,7 +193,9 @@ let Type = {
       .toLowerCase();
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
-  sub: (input) => (Array.isArray(input)) ? this.get(input.find(sub => val(sub))) : null,
+  sub(input) {
+    (Array.isArray(input)) ? this.get(input.find(sub => val(sub))) : null
+  },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
@@ -234,6 +236,8 @@ function validate(variable, ...args) {
       case type === "regex":
         let source = variable.source.length;
         return compare(source);
+      case type === "date":
+        return true;
       default:
         return nb.err(`Unknown type "${type}."`, line(), false);
     }
