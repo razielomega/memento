@@ -1512,7 +1512,7 @@ let Ent = {
       // filter out query entry by id
       // filter in only the entry where the desired field value is identical
       let match = val(value) && library.find(value).filter(m => 
-        m.id !== entry.id && this.field.get(field_name, m) === value);
+        m.id !== entry.id && Ent.field.get(field_name, m) === value);
     
       return val(match) ? true : false;
     }
