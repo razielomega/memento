@@ -366,6 +366,7 @@ let Ent = {
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
       let equv = f.get(equiv_field_name, entry);
+      
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
