@@ -189,21 +189,20 @@ Type.md = {
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
-
-    // get type of first item in the list that is valid
-    let subval = value.find(sub_value => val(sub_value));
-    let subtype = Type.get(subval);
-
-    if (subtype === "string") {
-      if (subval.includes("file:///")) return "file";
-      else if (field_name.includes("tag")) return "tag";
-      else if (field_name.includes("tree")) return "hierarchy";
-      else return subtype;
-    }
-    else if (subtype === "object") return "embedded_object";
-    else if (subtype === "jslistitem") return "list_item";
-    else if (subtype === "entry") return subtype;
-    else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
+      // get type of first item in the list that is valid
+      let subval = value.find(sub_value => val(sub_value));
+      let subtype = Type.get(subval);
+  
+      if (subtype === "string") {
+        if (subval.includes("file:///")) return "file";
+        else if (field_name.includes("tag")) return "tag";
+        else if (field_name.includes("tree")) return "hierarchy";
+        else return subtype;
+      }
+      else if (subtype === "object") return "embedded_object";
+      else if (subtype === "jslistitem") return "list_item";
+      else if (subtype === "entry") return subtype;
+      else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
