@@ -150,10 +150,10 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 // note ────￫ TypeMd <#C678FF>
 let TypeMd = {
   /** <font size=1>
-   * <font color="#E4A7AE"><b>input</b></font>&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;
+   * <font color="#E4A7AE"><b>input</b></font>&emsp;&emsp;&emsp;&emsp;&nbsp;
        {<font color="#F9A76C">any</font>}&emsp;
        field value to type<br>
-   * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&thinsp;&ensp;&ensp;
+   * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&thinsp;&ensp;
        {<font color="#FFDE70">string</font>}&emsp;
        optional field name of input value for specific typing<br>
    * @param {any} input — <i>field value to type</i>
