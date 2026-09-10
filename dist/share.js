@@ -1352,7 +1352,7 @@ Type.md = {
    */
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   get(value, field_name) {
-    let type = val(input) && Type.get(input);
+    let type = val(value) && Type.get(value);
 
     
   },
