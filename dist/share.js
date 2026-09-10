@@ -1334,7 +1334,7 @@ let TypeMd = {
        {<font color="#F9A76C">any</font>}&emsp;
        field value to type<br>
    * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&#8198;
-       {<font color="#FFDE70">string</font>}&emsp;
+       {<font color="#FFDE70">string</font>}&ensp;
        optional field name of input value for specific typing<br>
    * @param {any} input — <i>field value to type</i>
    * @param {string} [field_name] — <i>optional field name of input value for specific typing</i>
