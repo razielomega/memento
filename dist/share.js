@@ -1379,7 +1379,7 @@ let TypeMd = {
   // *−−−⊣  TypeMd.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
-    let old_fields = f.get("fields_types", f_control);
+    let old_fields = f.get("fields_types_control", f_control);
     let changelog = f.get("changelog", f_control);
     let field_updates = [];
     let changelog_updates = "";
