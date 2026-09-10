@@ -1405,14 +1405,14 @@ let TypeMd = {
       let n = old_field.name;
       let eofs = { "type", "type_md", "sub" };
 
-      eofs.forEach(eof => {
-        
-      })
    
       if (Object.hasOwn(cfo, n)) {
         if (old_field.type !== cfo[n].type) {
           old_field.type = cfo[n].type;
           print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
+      eofs.forEach(eof => {
+        
+      })
         }
         
         if (old_field.type_md !== cfo[n].type_md) {
