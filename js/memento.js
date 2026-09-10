@@ -176,7 +176,7 @@ Type.md = {
 
     if (TYPES.ARRAY.has(type)) {
       // get type of first item in the list that is valid
-      let st = Type.get(value.find(sub_value => val(sub_value)));
+      let subtype = Type.get(value.find(sub_value => val(sub_value)));
     }
     else return type;
   },
