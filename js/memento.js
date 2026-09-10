@@ -174,7 +174,7 @@ let TypeMd = {
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
 
-    if (TYPES.ARRAY.has(Type.get(fld))) return this.sub(fld)
+    if (TYPES.ARRAY.has(Type.get(fld))) return this.sub(fld, field_name);
     else return Type.get(fld);
   },
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
