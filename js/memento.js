@@ -238,6 +238,7 @@ let TypeMd = {
     Object.keys(cfo).forEach(cf => {
       if (val(field_updates) && !val(field_updates.find(fld => fld.name === cf))) {
         field_updates.push({
+          name: cfo
           type: cfo[cf].type,
           sub: cfo[cf].sub
         });
