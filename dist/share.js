@@ -1549,7 +1549,8 @@ let Ent = {
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
-      let equv = f.get(equiv_field_name, entry);
+      /** list of equiv entries */
+      let equvs = f.get(equiv_field_name, entry);
 
       fields_to_sync.forEach(fld => {
         let current = f.get(fld, entry)
