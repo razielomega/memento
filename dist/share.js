@@ -1540,8 +1540,8 @@ let Ent = {
     /** <font size=1>
      * * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
          {TYPE}&emsp;
-         description<br>
-     * @param {string[]} fields_to_sync — <i>description</i>
+         list of field names to keep synced between equivalent entries<br>
+     * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync entry=ent) {
