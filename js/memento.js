@@ -197,7 +197,7 @@ let TypeMd = {
     let cfo = {};
     let old_fields = f.get("fields_types_control", f_control);
     let changelog = f.get("changelog", f_control);
-    let field_updates = [];
+    let field_updates = []
     let changelog_updates = "";
 
     // parse current existing fields
