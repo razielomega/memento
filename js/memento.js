@@ -148,7 +148,7 @@ let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ TypeMd <#C678FF>
-let TypeMd = {
+Type.md = {
   /** <font size=1>
    * <font color="#E4A7AE"><b>input</b></font>&emsp;&emsp;&emsp;&emsp;
        {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
