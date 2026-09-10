@@ -1373,13 +1373,7 @@ Type.md = {
     }
     else return type;
   },
-  // *−−−⊣ Type.md.value ⊢−−− // <#69D204>
-  value(input, field_name) {
-    let type = val(input) && Type.get(input);
 
-    if (TYPES.ARRAY.has(type)) {
-
-  },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
     // get first entry with a valid value for the input field
