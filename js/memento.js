@@ -153,7 +153,7 @@ let TypeMd = {
    * <font color="#E4A7AE"><b>input</b></font>&emsp;
        {TYPE}&emsp;
        description<br>
-   * @param {type} input — <i>description</i>
+   * @param {any} input — <i>description</i>
    </font> */
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
   value(input) {
