@@ -240,7 +240,7 @@ let TypeMd = {
         field_updates.push({
           type: cfo[cf].type,
           sub: cfo[cf].sub
-        };
+        });
       }
     });
 
