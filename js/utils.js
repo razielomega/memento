@@ -193,14 +193,18 @@ let Type = {
       .split("]")[0]
       .toLowerCase();
   },
-  // *−−−⊣  Type.sub ⊢−−− // <#69D204>
+  // *−−−⊣  Type.getSub ⊢−−− // <#69D204>
   getSub(main_value) {
+    let type = this.get(main_value);
+    let subs = [];
     // get subtype based on main type
-    if (this.isArray(this.get(main_value))) {
+    if (this.isArray(type)) {
       // get type of each item
+      main_value.forEach(item => subs.push(this.get(item)));
+      return new Set([...subs]);
     }
-      
-    else return ""
+    else if (this.isUDN(type) || this.isPrimitive(type)) return null;
+    else return nb.err(`update Type.getSub for type ${type}`, line(), null);
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),

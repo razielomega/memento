@@ -13,8 +13,6 @@ var TYPES = {
   UDN: new Set(["undefined", "null"]),
   /** included types: boolean, number, string, symbol */
   PRIMITIVE: new Set(["boolean", "number", "string", "symbol"]),
-  /** included types: entry, library, scriptablelist, jsdialog */
-  MD: new Set(["entry", "library", "scriptablelist", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
   /** included types: array */
   ARRAY: new Set(["array", "scriptablelist"]),
   /** included types: string, array, scriptablelist */
@@ -24,6 +22,11 @@ var TYPES = {
   /** included types: map, set */
   SIZE: new Set(["map", "set"]),
 
+  /** included types: entry, library, scriptablelist, jsdialog, jslistitem, jsusers, jsgeolocation, jscontact*/
+  MD: new Set(["entry", "library", "scriptablelist", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
+  /** included TYPES: file, image, drawing */
+  MD_FILES: new Set(["file", "image", "drawing"]),
+  
         
   // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
   /** included types: rgb, rbg */
@@ -613,14 +616,18 @@ let Type = {
       .split("]")[0]
       .toLowerCase();
   },
-  // *−−−⊣  Type.sub ⊢−−− // <#69D204>
+  // *−−−⊣  Type.getSub ⊢−−− // <#69D204>
   getSub(main_value) {
+    let type = this.get(main_value);
+    let subs = [];
     // get subtype based on main type
-    if (this.isArray(this.get(main_value))) {
+    if (this.isArray(type)) {
       // get type of each item
+      main_value.forEach(item => subs.push(this.get(item)));
+      return new Set([...subs]);
     }
-      
-    else return ""
+    else if (this.isUDN(type) || this.isPrimitive(type)) return null;
+    else return nb.err(`update Type.getSub for type ${type}`, line(), null);
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
@@ -1359,9 +1366,11 @@ Type.md = {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
     let type = Type.get(value);
+    let sub = this.getSub(value, field_name);
 
     // return based on value type
-    if (TYPES.ARRAY.has(type)) return this.getSub(value, field_name);
+    if (TYPES.ARRAY.has(type)) {
+    }
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
@@ -1371,7 +1380,7 @@ Type.md = {
     let subtype = Type.get(subval);
 
     if (subtype === "string") {
-      if (subval.includes("file:///")) return 
+      if (subval.includes("file:///")) return "file";
       else if (field_name.includes("tag")) return "tags";
       else return "string_array";
     }

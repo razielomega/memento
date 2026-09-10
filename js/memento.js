@@ -168,9 +168,11 @@ Type.md = {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
     let type = Type.get(value);
+    let sub = this.getSub(value, field_name);
 
     // return based on value type
-    if (TYPES.ARRAY.has(type)) return this.getSub(value, field_name);
+    if (TYPES.ARRAY.has(type)) {
+    }
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
@@ -180,7 +182,7 @@ Type.md = {
     let subtype = Type.get(subval);
 
     if (subtype === "string") {
-      if (subval.includes("file:///")) return 
+      if (subval.includes("file:///")) return "file";
       else if (field_name.includes("tag")) return "tags";
       else return "string_array";
     }
