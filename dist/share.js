@@ -1415,7 +1415,7 @@ Type.md = {
       if (Object.hasOwn(cfo, n)) {
         eofs.forEach(eof => {
           if (old_field[eof] !== cfo[n][eof]) {
-            (print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
+            (eof !== "value") && print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
             old_field[eof] = cfo[n][eof];
           }
         });
