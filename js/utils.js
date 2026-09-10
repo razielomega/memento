@@ -168,11 +168,11 @@ function getLineNumber() {
         .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
         .trim();
       
-      if (s !== "") full.push(`「${line}」`);
+      if (s !== "") full.push(`[${line}]`);
     });
 
     full = full.reverse().join(" →\n");
-    full = `[${full}]`;
+    full = `「${full}」`;
     
     if (full) return full;
     else return nb.err(`Full "${full}" is invalid.`, line());
