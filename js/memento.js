@@ -244,7 +244,7 @@ Type.md = {
           type: cfo[cf].type,
           type_md: cfo[cf].type_md,
           sub: cfo[cf].sub,
-          value; 
+          value: cfo[cf].value
         });
       }
     });
