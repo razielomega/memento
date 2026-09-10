@@ -222,7 +222,6 @@ Type.md = {
         }
       });
 
-
     // loop thru all old field eos and check if the field still exists and the type is the same
     old_fields.forEach(old_field => {
       let n = old_field.name;
