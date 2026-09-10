@@ -1371,7 +1371,7 @@ Type.md = {
     // return based on value type
     if (Type.isPrimitive(type)) return type;
     else if (Type.isArray(type)) {
-      if (subtype === "string") {
+      if (subtype === "file") {
         if (subval.includes("file:///")) return "file";
         else if (field_name.includes("tag")) return "tags";
         else return "string_array";
