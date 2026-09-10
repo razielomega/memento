@@ -1386,7 +1386,7 @@ Type.md = {
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   getSub(value, field_name) {
-    if (Type.isArray(type)) {
+    if (Type.isArray(f.get)) {
 
     // get type of first item in the list that is valid
     let subval = value.find(sub_value => val(sub_value));
