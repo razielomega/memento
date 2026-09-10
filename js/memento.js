@@ -344,10 +344,10 @@ let Ent = {
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     // get a linked entry list's subfield
     sub(link_field_name, sub_field_name, entry=ent) {      
-      let link_field = this.get(link_field_name, entry);
+      let link_field = f.get(link_field_name, entry);
     
       if (val(link_field))
-        return link_field.map(link => this.get(sub_field_name, link));
+        return link_field.map(link => f.get(sub_field_name, link));
       else
         return nb.err(`invalid linked field ${link_field_name}`, line());
     },
