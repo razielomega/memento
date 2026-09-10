@@ -1410,8 +1410,9 @@ let TypeMd = {
           if (old_field[eof] !== cfo[n].[eof]) {
             print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
             old_field[eof] = cfo[n][eof];
-        })
-        }
+          }
+        });
+      }
         
         if (old_field.type_md !== cfo[n].type_md) {
           old_field.type_md = cfo[n].type_md;
