@@ -361,7 +361,7 @@ let Ent = {
      * <font color="#E4A7AE"><b>equ</b></font>&emsp;
          {TYPE}&emsp;
          description<br>
-     * @param {type} equ — <i>description</i>
+     * @param {string} equ — <i>description</i>
      * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
