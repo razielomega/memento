@@ -204,6 +204,7 @@ Type.md = {
       else if (subtype === "entry") return subtype;
       else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
     }
+    else return null;
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
