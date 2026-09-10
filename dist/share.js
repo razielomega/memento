@@ -1413,7 +1413,7 @@ Type.md = {
         {
           cfo[fn] = {
             type: Type.get(fld),
-            type_md: Type.md.value(fld),
+            type_md: Type.md.get(fld),
             sub: Type.sub(fld),
             value: fld
           };
@@ -1476,7 +1476,7 @@ let Ent = {
       let full = [];
 
       if (val(fld)) {
-        let type = Type.md.value(fld);
+        let type = Type.md.get(fld);
   
         if (type === "string")
           full = [fld];
