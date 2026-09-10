@@ -231,7 +231,8 @@ let TypeMd = {
           print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
         }
       }
-      else delete old_field[n];
+      else print(`mfer updated types of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
+
     });
   }
 }
