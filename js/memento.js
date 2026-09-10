@@ -178,14 +178,14 @@ Type.md = {
       // get type of first item in the list that is valid
       let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
-      if (st === "string") {
+      if (subtype === "string") {
         if (val(field_name) && field_name.includes("tag")) return "tags"
         else return "string_array";
       }
-      else if (st === "entry") return "linked_entries";
-      else if (st === "object") return "embedded_object";
-      else if (st === "jslistitem") return "list";
-      else return nb.err(`update Type.md.field for type ${st}`, line(), st);
+      else if (subtype === "entry") return "linked_entries";
+      else if (subtype === "object") return "embedded_object";
+      else if (subtype === "jslistitem") return "list";
+      else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
       }
       else return type;
   },
