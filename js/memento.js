@@ -204,28 +204,32 @@ let TypeMd = {
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
         let fld = f.get(fn, f_control);
-        
+        log(Type.sub(fld))
         if (val(fld))
         {
-          cfo[fld] = {
+          cfo[fn] = {
             type: Type.get(fld),
+            type_md: TypeMd.value(fld),
             sub: Type.sub(fld)
           };
         }
       });
 
+
     // loop thru all old field eos and check if the field still exists and the type is the same
     old_fields.forEach(old_field => {
       let n = old_field.name;
-      
+   
       if (Object.hasOwn(cfo, n)) {
         if (old_field.type !== cfo[n].type) {
           old_field.type = cfo[n].type;
+          old_field.type_md = cfo[n].type_md;
           old_field.sub = cfo[n].sub;
           field_updates.push(old_field);
           print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
         }
-        else if (old_field.sub !== cfo[n].sub){
+        else if (old_field.sub !== cfo[n].sub) {
+          
           old_field.sub = cfo[n].sub;
           field_updates.push(old_field);
           print(`mfer updated subtype of field ${n} from ${old_field.sub} to ${cfo[n].sub}, good luck!`);
@@ -236,7 +240,7 @@ let TypeMd = {
 
     // check if all current fields exist in old
     Object.keys(cfo).forEach(cf => {
-      if (val(field_updates) && !val(field_updates.find(fld => fld.name === cf))) {
+      if (!val(field_updates.find(fld => fld.name === cf))) {
         field_updates.push({
           name: cf,
           type: cfo[cf].type,
@@ -247,6 +251,7 @@ let TypeMd = {
 
     val(field_updates) && Ent.set("fields_types_control", field_updates, f_control);
   }
+
 }
 
 // note ────￫ Ent <#C678FF>
