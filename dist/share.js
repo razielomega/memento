@@ -614,7 +614,7 @@ let Type = {
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
   sub(input) {
-    (TYPES.ARRAY.includes(input)) ? this.get(input.find(sub => val(sub))) : null
+    (TYPES.ARRAY.has(input)) ? this.get(input.find(sub => val(sub))) : null
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
