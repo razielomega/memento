@@ -192,7 +192,7 @@ let TypeMd = {
     else if (st === "jslistitem") return "list";
     else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
   },
-  // *−−−⊣  check ⊢−−− // <#69D204>
+  // *−−−⊣  TypeMd.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
     let old_fields = f.get("fields_types", f_control);
