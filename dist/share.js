@@ -621,6 +621,7 @@ let Type = {
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
   isArray: (type) => TYPES.ARRAY.has(type)
 };
+
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
 function validate(variable, ...args) {
