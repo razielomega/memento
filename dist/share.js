@@ -1390,7 +1390,7 @@ Type.md = {
     if (subtype === "string") {
       if (subval.includes("file:///")) return "file";
       else if (field_name.includes("tag")) return "tag";
-      else if (field_name.includes("tree")) return "tree";
+      else if (field_name.includes("tree")) return "hierarchy";
       else return subtype;
     }
     else if (subtype === "object") return "embedded_object";
