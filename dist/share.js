@@ -1544,7 +1544,7 @@ let Ent = {
      * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    sync(equiv_field_name, fields_to_sync entry=ent) {
+    sync(equiv_field_name, fields_to_sync, entry=ent) {
       
     }
   },
