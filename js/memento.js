@@ -235,7 +235,7 @@ let TypeMd = {
     });
 
     // check if all current fields exist in old
-    cfo.forEach(cf => {
+    Object.keys(cfo) (cf => {
       if (!field_updates.hasOwn(cf))
     })
   }
