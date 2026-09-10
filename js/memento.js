@@ -166,6 +166,7 @@ Type.md = {
   get(value, field_name) {
     let type = val(value) && Type.get(value);
 
+    // return based on value type
     if (TYPES.ARRAY.has(type)) return this.sub(input, field_name);
     else return type;
   },
