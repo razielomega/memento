@@ -194,6 +194,7 @@ Type.md = {
       else if (field_name.includes("tree")) return "tree";
       else return "string_array";
     }
+    else if (subtype === "object") return "embedded_object";
     else if (subtype === "jslistitem") return "list_item";
     else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
 
