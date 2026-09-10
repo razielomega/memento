@@ -226,7 +226,7 @@ let TypeMd = {
         eofs.forEach(eof => {
           if (old_field[eof] !== cfo[n].[eof]) {
             old_field[eof] = cfo[n][eof];
-            print(`mfer updated ${} of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
+            print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
           
         })
         }
