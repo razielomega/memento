@@ -1364,7 +1364,7 @@ Type.md = {
 
     if (TYPES.ARRAY.has(type)) {
       // get type of first item in the list that is valid
-      let st = Type.get(fld.find(sub => val(sub)));
+      let st = Type.get(value.find(sub => val(sub)));
     }
     else return type;
   },
