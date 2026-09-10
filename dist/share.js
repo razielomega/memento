@@ -1334,7 +1334,7 @@ let last = Lib.lastEntry();
 let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
-// note ────￫ TypeMd <#C678FF>
+// note ────￫ Type.md <#C678FF>
 Type.md = {
   /** <font size=1>
    * <font color="#E4A7AE"><b>input</b></font>&emsp;&emsp;&emsp;&emsp;
@@ -1349,14 +1349,14 @@ Type.md = {
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} type as string</font>
    */
-  // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
+  // *−−−⊣ Type.md.value ⊢−−− // <#69D204>
   value(input, field_name) {
     let type = val(input) && Type.get(input);
 
     if (TYPES.ARRAY.has(type)) return this.sub(input, field_name);
     else return type;
   },
-  // *−−−⊣ TypeMd.field ⊢−−− // <#69D204>
+  // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
     // get first entry with a valid value for the input field
     let e = Lib.entries(library).find(entry => 
@@ -1366,7 +1366,7 @@ Type.md = {
     if (TYPES.ARRAY.has(Type.get(fld))) return this.sub(fld, field_name);
     else return Type.get(fld);
   },
-  // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
+  // *−−−⊣  Type.md.sub ⊢−−− // <#69D204>
   // helper function for this.value and this.field
   sub(fld, field_name) {
     // get type of first item in the list that is valid
@@ -1379,9 +1379,9 @@ Type.md = {
     else if (st === "entry") return "linked_entries";
     else if (st === "object") return "embedded_object";
     else if (st === "jslistitem") return "list";
-    else return nb.err(`update TypeMd.field for type ${st}`, line(), st);
+    else return nb.err(`update Type.md.field for type ${st}`, line(), st);
   },
-  // *−−−⊣  TypeMd.check ⊢−−− // <#69D204>
+  // *−−−⊣  Type.md.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
     let old_fields = f.get("fields_types_control", f_control);
@@ -1398,7 +1398,7 @@ Type.md = {
         {
           cfo[fn] = {
             type: Type.get(fld),
-            type_md: TypeMd.value(fld),
+            type_md: Type.md.value(fld),
             sub: Type.sub(fld)
           };
         }
@@ -1459,7 +1459,7 @@ let Ent = {
       let full = [];
 
       if (val(fld)) {
-        let type = TypeMd.value(fld);
+        let type = Type.md.value(fld);
   
         if (type === "string")
           full = [fld];
