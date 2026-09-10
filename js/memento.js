@@ -175,12 +175,8 @@ Type.md = {
       let subtype = this.getSub(value, field_name);
 
       switch (subtype) {
-        case 'case':
-          // code
-          break;
-        
+        case 'case':        
         default:
-          // code
       }
       
       if (subtype === "file") return "file";
