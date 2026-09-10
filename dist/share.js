@@ -1391,7 +1391,7 @@ Type.md = {
       if (subval.includes("file:///")) return "file";
       else if (field_name.includes("tag")) return "tag";
       else if (field_name.includes("tree")) return "tree";
-      else return "string_array";
+      else return subtype;
     }
     else if (subtype === "object") return "embedded_object";
     else if (subtype === "jslistitem") return "list_item";
