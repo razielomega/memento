@@ -404,7 +404,7 @@ var nb = {
     lineno = dp(lineno, "");
     error = dp(error, "");
 
-    if (msg !== "") msg = `｟${msg}｠`;
+    if (msg !== "") msg = `⸨${msg}⸩`;
     if (error !== "") error = `⟦${error}⟧`;
     
     print([msg, lineno, error]
