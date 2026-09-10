@@ -162,6 +162,10 @@ Type.md = {
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} type as string</font>
    */
+  // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
+  get() {
+    
+  }
   // *−−−⊣ Type.md.value ⊢−−− // <#69D204>
   value(input, field_name) {
     let type = val(input) && Type.get(input);
