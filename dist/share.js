@@ -583,8 +583,8 @@ function getLineNumber() {
     stck.forEach(s => {
       let line = s.replace("at ", "")
         .replace(".js", "")
-        .replace("(", "«")
-        .replace(")", "»")
+        .replace("(", "⟝")
+        .replace(")", "⟞")
         .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
         .trim();
       
