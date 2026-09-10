@@ -1538,13 +1538,13 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },
     /** <font size=1>
-     * <font color="#E4A7AE"><b>equ</b></font>&emsp;
+     * <font color="#E4A7AE"><b>equiv_field_name</b></font>&emsp;
          {TYPE}&emsp;
-         name of <br>
-     * @param {string} equ — <i>descriptioame of * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
+         name of field that contains link to equivalent entry - should be a self-linking library<br>
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
      * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
+     * @param {string} equiv_field_name — <i>descriptioame of field that contains link to equivalent entry - should be a self-linking library* <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
