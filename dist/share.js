@@ -1422,11 +1422,11 @@ let TypeMd = {
     Object.keys(cfo).forEach(cf => {
       if (!field_updates.hasOwn(cf)) {
         field_updates[cf] = {
-            type: cfo[cf].type,
-            sub: cfo[cf].sub
-          };
+          type: cfo[cf].type,
+          sub: cfo[cf].sub
+        };
       }
-    })
+    });
   }
 }
 
