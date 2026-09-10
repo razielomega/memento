@@ -236,8 +236,8 @@ let TypeMd = {
 
     // check if all current fields exist in old
     Object.keys(cfo).forEach(cf => {
-      if (val(field_updates) && !field_updates.hasOwn(cf)) {
-        field_updates[cf] = {
+      if (val(field_updates) && 
+          
           type: cfo[cf].type,
           sub: cfo[cf].sub
         };
