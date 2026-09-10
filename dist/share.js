@@ -1422,8 +1422,7 @@ Type.md = {
       .forEach(fn => {
         let fld = f.get(fn, f_control);
       
-        if (val(fld))
-        {
+        if (val(fld)) {
           cfo[fn] = {
             type: Type.get(fld),
             type_md: Type.md.get(fld),
