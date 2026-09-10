@@ -617,7 +617,7 @@ let Type = {
   getSub(main_value) {
     // get subtype based on main type
     if (this.isArray(this.get(main_value))) {
-      
+      // get type of each item
     }
       
     else return ""
