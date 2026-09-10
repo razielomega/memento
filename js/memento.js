@@ -174,7 +174,7 @@ Type.md = {
       let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
       if (subtype === "string") {
-        if (val(field_name) && field_name.includes("tag")) return "tags"
+        if (val(field_name) && field_name.includes("tag")) return "tags";
         else return "string_array";
       }
       else if (subtype === "entry") return "linked_entries";
