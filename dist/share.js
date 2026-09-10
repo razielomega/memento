@@ -1369,9 +1369,16 @@ Type.md = {
     let sub = this.getSub(value, field_name);
 
     // return based on value type
-    if (TYPES.ARRAY.has(type)) {
+if (subtype === "string") {
+      if (subval.includes("file:///")) return "file";
+      else if (field_name.includes("tag")) return "tags";
+      else return "string_array";
     }
-    else return type;
+    else if (subtype === "entry") return "linked_entries";
+    else if (subtype === "object") return "embedded_object";
+    else if (subtype === "jslistitem") return "list";
+    else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
+
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   getSub(value, field_name) {
