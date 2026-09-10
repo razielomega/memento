@@ -1357,7 +1357,7 @@ Type.md = {
     
     let type = Type.get(value);
 
-        // return based on value type
+    // return based on value type
     if (TYPES.ARRAY.has(type)) {
     else return type;
   },
