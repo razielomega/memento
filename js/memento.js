@@ -160,7 +160,7 @@ let TypeMd = {
    * @param {string} [field_name] — <i>optional field name of input value for specific typing</i>
    </font> */
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
-  value(input) {
+  value(input, field_name) {
     let type = val(input) && Type.get(input);
 
     if (TYPES.ARRAY.has(type)) return this.sub(input);
