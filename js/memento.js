@@ -244,7 +244,7 @@ let TypeMd = {
       }
     });
 
-    val(field_updates) && Ent.set("")
+    val(field_updates) && Ent.set("fields_types_control", field_updates)
   }
 }
 
