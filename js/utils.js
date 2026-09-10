@@ -172,7 +172,7 @@ function getLineNumber() {
       if (s !== "") full.push(`［${line}］`);
     });
 
-    full = full.reverse().join(" →\n");
+    full = full.reverse().join("→\n");
     full = `⟣\n${full}\n⟢`;
     
     if (full) return full;
