@@ -1539,7 +1539,7 @@ let Ent = {
     },
     /** <font size=1>
      * <font color="#E4A7AE"><b>equiv_field_name</b></font>&emsp;
-         {<font color="#FFDE70">string</font>}&emsp;
+         {<font color="#FFDE70">string</font>}&emsp;&emsp;
          name of field that contains link to equivalent entry - should be a self-linking library<br>
     * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
