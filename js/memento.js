@@ -188,6 +188,7 @@ Type.md = {
     let subval = value.find(sub_value => val(sub_value));
     let subtype = Type.get(subval);
 
+    if 
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
