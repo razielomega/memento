@@ -1367,15 +1367,15 @@ Type.md = {
       let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
       if (st === "string") {
-      if (val(field_name) && field_name.includes("tag")) return "tags"
-      else return "string_array";
-    }
-    else if (st === "entry") return "linked_entries";
-    else if (st === "object") return "embedded_object";
-    else if (st === "jslistitem") return "list";
-    else return nb.err(`update Type.md.field for type ${st}`, line(), st);
-    }
-    else return type;
+        if (val(field_name) && field_name.includes("tag")) return "tags"
+        else return "string_array";
+      }
+      else if (st === "entry") return "linked_entries";
+      else if (st === "object") return "embedded_object";
+      else if (st === "jslistitem") return "list";
+      else return nb.err(`update Type.md.field for type ${st}`, line(), st);
+      }
+      else return type;
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
