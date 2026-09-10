@@ -168,11 +168,12 @@ Type.md = {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
     let type = Type.get(value);
-    let subtype = this.getSub(value, field_name);
 
     // return based on value type
     if (Type.isPrimitive(type)) return type;
     else if (Type.isArray(type)) {
+      let subtype = this.getSub(value, field_name);
+      
       if (subtype === "file") return "file";
       else if (subtype === "tag") return "tags";
       else if (subtype === "string" return "string_array";
