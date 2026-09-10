@@ -1382,21 +1382,6 @@ Type.md = {
     if (TYPES.ARRAY.has(Type.get(fld))) return this.sub(fld, field_name);
     else return Type.get(fld);
   },
-  // *−−−⊣  Type.md.sub ⊢−−− // <#69D204>
-  // helper function for this.value and this.field
-  sub(fld, field_name) {
-    // get type of first item in the list that is valid
-    let st = Type.get(fld.find(sub => val(sub)));
-  
-    if (st === "string") {
-      if (val(field_name) && field_name.includes("tag")) return "tags"
-      else return "string_array";
-    }
-    else if (st === "entry") return "linked_entries";
-    else if (st === "object") return "embedded_object";
-    else if (st === "jslistitem") return "list";
-    else return nb.err(`update Type.md.field for type ${st}`, line(), st);
-  },
   // *−−−⊣  Type.md.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
