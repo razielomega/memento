@@ -159,7 +159,9 @@ let TypeMd = {
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} input <i>field value to type</i>
-   * @param {any} [field_name] <i>field name of input value</i>   
+   * @param {any} [field_name] <i>field name of input value</i>
+   * @param [field_name]field name of input value
+   
    </font> */
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
   value(input, field_name) {
