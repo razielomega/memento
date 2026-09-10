@@ -164,6 +164,7 @@ Type.md = {
    */
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   get(value, field_name) {
+    if (!val(field_name)) return 
     let type = val(value) && Type.get(value);
 
     // return based on value type
