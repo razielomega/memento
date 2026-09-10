@@ -1400,7 +1400,8 @@ Type.md = {
           cfo[fn] = {
             type: Type.get(fld),
             type_md: Type.md.value(fld),
-            sub: Type.sub(fld)
+            sub: Type.sub(fld),
+            value: fld
           };
         }
       });
