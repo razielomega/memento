@@ -1419,6 +1419,7 @@ Type.md = {
             old_field[eof] = cfo[n][eof];
           }
         });
+        
       }
       else print(`mfer updated types and field ${n} no longer exists`);
     });
