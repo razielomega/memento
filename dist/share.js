@@ -1394,7 +1394,7 @@ Type.md = {
     }
     else if (subtype === "entry") return "linked_entries";
     else if (subtype === "object") return "embedded_object";
-    else if (subtype === "jslistitem") return "list";
+    else if (subtype === "jslistitem") return "list_item";
     else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
 
   },
