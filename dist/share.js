@@ -1705,6 +1705,7 @@ let changelog = {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+print("v1")
 
 // note ────￫ run <#C678FF>
 let run = {
