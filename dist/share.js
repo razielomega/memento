@@ -1354,7 +1354,8 @@ Type.md = {
   get(value, field_name) {
     let type = val(value) && Type.get(value);
 
-    
+    if (TYPES.ARRAY.has(type)) return this.sub(input, field_name);
+    else return type;
   },
   // *−−−⊣ Type.md.value ⊢−−− // <#69D204>
   value(input, field_name) {
