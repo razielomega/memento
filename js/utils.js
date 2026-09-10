@@ -193,7 +193,7 @@ let Type = {
       .toLowerCase();
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
-  sub: (input) => (TYPES.ARRAY.has(Type.get(input))) ? input.find(sub => val(sub)) : "",
+  sub: (input) => (TYPES.ARRAY.has(this.get(input))) ? this.get(input.find(sub => val(sub))) : "",
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
