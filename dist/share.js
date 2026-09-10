@@ -585,14 +585,15 @@ function getLineNumber() {
         .replace(".js", "")
         .replace("(", "⟝")
         .replace(")", "⟞")
+        .replace(":", "⬩")
         .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
         .trim();
       
-      if (s !== "") full.push(`[${line}]`);
+      if (s !== "") full.push(`［${line}］`);
     });
 
     full = full.reverse().join(" →\n");
-    full = `「${full}」`;
+    full = `⟣\n${full}\n⟢`;
     
     if (full) return full;
     else return nb.err(`Full "${full}" is invalid.`, line());
@@ -1707,7 +1708,7 @@ let changelog = {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-print("v1.31")
+print("v1.32")
 
 // note ────￫ run <#C678FF>
 let run = {
