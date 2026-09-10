@@ -173,6 +173,15 @@ Type.md = {
     if (Type.isPrimitive(type)) return type;
     else if (Type.isArray(type)) {
       let subtype = this.getSub(value, field_name);
+
+      switch (subtype) {
+        case 'case':
+          // code
+          break;
+        
+        default:
+          // code
+      }
       
       if (subtype === "file") return "file";
       else if (subtype === "tag") return "tags";
