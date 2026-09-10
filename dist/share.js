@@ -1555,7 +1555,9 @@ let Ent = {
       fields_to_sync.forEach(fld => {
         let current = f.get(fld, entry);
 
-        equvs.forEach()
+        equvs.forEach(equv => {
+          
+        })
       })
     }
   },
