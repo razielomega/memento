@@ -1426,7 +1426,7 @@ Type.md = {
           cfo[fn] = {
             type: Type.get(fld),
             type_md: this.get(fld, fn),
-            sub: Type.getSub(fld),
+            sub: this.getSub(fld),
             value: fld
           };
         }
