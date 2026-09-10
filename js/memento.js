@@ -156,7 +156,7 @@ let TypeMd = {
    * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&#8198;
        {<font color="#FFDE70">string</font>}&ensp;
        optional field name of input value
-       <br>&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
+       <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    * @param {any} input — <i>field value to type</i>
    * @param {string} [field_name] — <i>optional field name of input value for specific typing</i>
    </font> */
