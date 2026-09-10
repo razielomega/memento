@@ -176,7 +176,7 @@ Type.md = {
       let subtype = Type.get(subval);
 
       if (subtype === "string") {
-        if (subval.includes("file:///"))
+        if (subval.includes("file:///")) return 
         else if (field_name.includes("tag")) return "tags";
         else return "string_array";
       }
