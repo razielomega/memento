@@ -1421,13 +1421,13 @@ Type.md = {
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
         let fld = f.get(fn, f_control);
-        let sub = 
+        let sub = (this.getSub(fld, fn) === null) ? null 
       
         if (val(fld)) {
           cfo[fn] = {
             type: Type.get(fld),
             type_md: this.get(fld, fn),
-            sub: (this.getSub(fld, fn) === null) ? "",
+            sub: ( === null) ? "",
             value: fld
           };
         }
