@@ -1417,6 +1417,9 @@ let TypeMd = {
       }
       else print(`mfer updated types and field ${n} no longer exists`);
     });
+
+    // check if all current fields exist in old
+    
   }
 }
 
