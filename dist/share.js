@@ -1362,7 +1362,10 @@ Type.md = {
   value(input, field_name) {
     let type = val(input) && Type.get(input);
 
-    if (TYPES.ARRAY.has(type)) return this.sub(input, field_name);
+    if (TYPES.ARRAY.has(type)) {
+      // get type of first item in the list that is valid
+      let st = Type.get(fld.find(sub => val(sub)));
+    }
     else return type;
   },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
