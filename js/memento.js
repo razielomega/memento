@@ -160,8 +160,7 @@ let TypeMd = {
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} input <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
-   * @return [field_name]field name of input value
-   
+   * @return {string}
    </font> */
   // *−−−⊣ TypeMd.value ⊢−−− // <#69D204>
   value(input, field_name) {
