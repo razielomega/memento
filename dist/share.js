@@ -1359,7 +1359,7 @@ let TypeMd = {
   },
   // *−−−⊣  TypeMd.sub ⊢−−− // <#69D204>
   // helper function for this.value and this.field
-  sub(fld) {
+  sub(fld, field_name) {
     // get type of first item in the list that is valid
     let st = Type.get(fld.find(sub => val(sub)));
   
