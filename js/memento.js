@@ -223,7 +223,7 @@ let TypeMd = {
       if (Object.hasOwn(cfo, n)) {
         if (old_field.type !== cfo[n].type) {
           old_field.type = cfo[n].type;
-          nb.(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
+          nb.err(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
         }
         else if (old_field.sub !== cfo[n].sub) {
           
