@@ -361,6 +361,7 @@ let Ent = {
      * <font color="#E4A7AE"><b>equiv_field_name</b></font>&emsp;
          {TYPE}&emsp;
          name of field that contains link to equivalent entry - should be a self-linking library<br>
+    * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
      * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
