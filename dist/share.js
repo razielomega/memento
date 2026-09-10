@@ -1375,6 +1375,7 @@ Type.md = {
       switch (subtype) {
         case "file": return "files";
         case "tag": return "tags";
+        case "hierarchy": return "hierarchies";
         case "string": return "string_array";
         case "entry": return "linked_entries";
         case "embedded_object": return "embedded_objects";
