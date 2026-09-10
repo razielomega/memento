@@ -614,7 +614,7 @@ let Type = {
       .toLowerCase();
   },
   // *−−−⊣  Type.sub ⊢−−− // <#69D204>
-  getSub(main) {
+  getSub(main_value) {
     // get subtype based on main type
     if (TYPES.ARRAY.has(this.get(main))) 
       
