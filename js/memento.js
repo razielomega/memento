@@ -370,7 +370,10 @@ let Ent = {
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
       let equv = f.get(equiv_field_name, entry);
-      let 
+
+      fields_to_sync.forEach(fld => {
+        let current = f.get(fld, entry)
+      })
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
