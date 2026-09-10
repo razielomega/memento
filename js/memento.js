@@ -365,7 +365,7 @@ let Ent = {
      </font> */
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
-      
+      let equv = this.get()
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
