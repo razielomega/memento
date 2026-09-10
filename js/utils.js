@@ -232,7 +232,7 @@ function validate(variable, ...args) {
       case TYPES.SIZE.has(type):
         return compare(variable.size);
       case type === "object":
-        return compare(variable.keys().length);
+        return compare(Object.keys(variable).length);
       case type === "regex":
         let source = variable.source.length;
         return compare(source);
