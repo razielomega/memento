@@ -225,7 +225,8 @@ let TypeMd = {
           old_field.type = cfo[n].type;
           print(`mfer updated type of field ${n} from ${old_field.type} to ${cfo[n].type}, good luck!`);
         }
-        else if (old_field.sub !== cfo[n].sub) {
+        
+        if (old_field.sub !== cfo[n].sub) {
           
           old_field.sub = cfo[n].sub;
           field_updates.push(old_field);
