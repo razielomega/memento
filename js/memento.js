@@ -173,7 +173,7 @@ Type.md = {
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
-  getSub() {
+  getSub(value, field_name) {
     // return based on value type
     if (TYPES.ARRAY.has(type)) {
       // get type of first item in the list that is valid
