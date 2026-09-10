@@ -373,6 +373,7 @@ let Ent = {
       let equvs = f.get(equiv_field_name, entry);
 
       fields_to_sync.forEach(fld => {
+        /** desc */
         let current = f.get(fld, entry);
 
         equvs.forEach(equv => {
