@@ -1363,7 +1363,7 @@ Type.md = {
       let subtype = Type.get(value.find(sub_value => val(sub_value)));
 
       if (subtype === "string") {
-        if ()
+        if (field_name.includes())
         else if (field_name.includes("tag")) return "tags";
         else return "string_array";
       }
