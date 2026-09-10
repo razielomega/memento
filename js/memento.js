@@ -168,7 +168,7 @@ Type.md = {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
     let type = Type.get(value);
-    let sub = this.getSub(value, field_name);
+    let subtype = this.getSub(value, field_name);
 
     // return based on value type
     if (subtype === "string") {
