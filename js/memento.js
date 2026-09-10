@@ -167,7 +167,7 @@ Type.md = {
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
-    let type = val(value) && Type.get(value);
+    let type = Type.get(value);
 
     // return based on value type
     if (TYPES.ARRAY.has(type)) {
