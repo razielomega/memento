@@ -1364,8 +1364,8 @@ let TypeMd = {
     let st = Type.get(fld.find(sub => val(sub)));
   
     if (st === "string") {
-      if (val(field_name) && field_name.includes("tag"))
-      return "string_array";
+      if (val(field_name) && field_name.includes("tag")) return "tags"
+      else return "string_array";
     }
     else if (st === "entry") return "linked_entries";
     else if (st === "object") return "embedded_object";
