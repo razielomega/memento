@@ -197,9 +197,7 @@ Type.md = {
     let e = Lib.entries(library).find(entry => 
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
-
-    if (TYPES.ARRAY.has(Type.get(fld))) return this.sub(fld, field_name);
-    else return Type.get(fld);
+    
   },
   // *−−−⊣  Type.md.check ⊢−−− // <#69D204>
   check() {
