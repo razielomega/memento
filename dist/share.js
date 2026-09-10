@@ -1422,6 +1422,7 @@ let TypeMd = {
         field_updates.push({
           name: cf,
           type: cfo[cf].type,
+          type_md: cfo[cf].type_md,
           sub: cfo[cf].sub
         });
       }
