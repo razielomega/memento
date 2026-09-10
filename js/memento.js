@@ -188,7 +188,7 @@ Type.md = {
     let subval = value.find(sub_value => val(sub_value));
     let subtype = Type.get(subval);
 
-      },
+  },
   // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
     // get first entry with a valid value for the input field
