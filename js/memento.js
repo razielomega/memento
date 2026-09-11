@@ -210,10 +210,7 @@ Type.md = {
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   /** <style> 
     .jsdoc { font-size: 10px; } 
-    .jsdoc tr td { padding-top: 12px;
-  padding-bottom: 12px;
-}
-    .jsdoc td { padding: 3px 6px; }
+    .jsdoc td { padding: 6px 6px; }
     .jsdoc td:first-child { color: #E4A7AE; padding: 0px 0px; }
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
