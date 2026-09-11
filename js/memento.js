@@ -199,6 +199,7 @@ Type.md = {
         default: return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
       }  
     }
+    else if 
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
