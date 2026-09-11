@@ -252,7 +252,7 @@ Type.md = {
             type: Type.get(fld),
             type_md: this.get(fld, fn),
             sub: sub,
-            value: fld
+            value: fld,
           };
         }
       });
