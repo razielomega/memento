@@ -199,7 +199,8 @@ Type.md = {
         default: return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
       }  
     }
-    else if (type === jsu)
+    else if (type === jsusers) return "user";
+    else if (type === jsusers) return "user";
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
