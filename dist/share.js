@@ -1436,9 +1436,11 @@ Type.md = {
     .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
    * <table class="jsdoc" style="border-collapse: collapse;">
      <colgroup>
-      <col class="col-fit">     <!-- Column 1: Fits content -->
-    <col class="col-scale">   <!-- Column 2: Scales/Grows -->
-    <col class="col-fit">     <!-- Column 3: Fits content -->
+      <col class="col-fit">
+      <col class="col-fit">
+      <col class="col-fit">
+      <col class="col-fit">
+      <col class="col-scale">
   </colgroup>
      <tr><td></td><td>value</td><td>{<font color="#FFDE70">any</font>}</td></tr>
      <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>jsjsj</td></tr>
