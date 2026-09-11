@@ -16,3 +16,5 @@ let run = {
       Type.md.check();
   }
 }
+
+run.checks();
