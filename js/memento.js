@@ -208,8 +208,12 @@ Type.md = {
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
-  /** <font size=1>
-   * <table><tr><td>hi</td><td>hello</td></tr>
+  /** <style> 
+    .jsdoc { font-size: 10px; } 
+    .jsdoc td { padding: 0px 4px; }
+    .jsdoc td:first-child { color: #E4A7AE; font-weight: bold; }</style>
+   * <table class="jsdoc">
+    <tr><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
    * <tr><td>hijsj</td><td>hellnno</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {TYPE} </font> */
