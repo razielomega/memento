@@ -1380,6 +1380,7 @@ Type.md = {
         else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) return "link";
         else if (field_name.includes("password")) return "password";
         else if (field_name.includes("email" && value.includes("@")) return "email";
+        else if (field_name.includes("phone" && value.includes("@")) return "email";
         
       }
       else return type;
