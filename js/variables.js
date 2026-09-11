@@ -48,7 +48,9 @@ let UNLINK = "UNLINK";
 let POSITIONAL = Symbol("pos");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 REGEX 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-let 
+let REGEX = {
+  hex: 
+};
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ Colors <#C678FF>
