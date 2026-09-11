@@ -925,7 +925,12 @@ let Date_Time = {
 var now = Date_Time.now;
 /** Date_Time */
 let dt = Date_Time;
-/* global nb, dp, c, pna, HSL_TYPES, Arr, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
+/// <reference path="./js/variables.js" />
+/// <reference path="./js/debug.js" />
+/// <reference path="./js/utils.js" />
+/// <reference path="./js/memento.js" />
+/// <reference path="./js/color.js" />
+/// <reference path="./js/run.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
