@@ -253,7 +253,7 @@ Type.md = {
             type_md: this.get(fld, fn),
             sub: sub,
             value: fld,
-            jsval: Str.json(fld)
+            json_val: Str.json(fld)
           };
         }
       });
@@ -283,7 +283,8 @@ Type.md = {
           type: cfo[cf].type,
           type_md: cfo[cf].type_md,
           sub: cfo[cf].sub,
-          value: cfo[cf].value
+          value: cfo[cf].value,
+          json_val: cfo[cf].json_val
         });
       }
     });
