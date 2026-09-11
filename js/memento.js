@@ -170,7 +170,10 @@ Type.md = {
     let type = Type.get(value);
 
     // return based on value type
-    if (Type.isPrimitive(type)) return type;
+    if (Type.isPrimitive(type)) {
+      if (type === "string")
+      return type;
+    }
     else if (Type.isArray(type)) {
       let subtype = this.getSub(value, field_name);
 
