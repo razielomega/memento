@@ -1432,7 +1432,7 @@ Type.md = {
     .jsdoc td:first-child { color: #E4A7AE; font-weight: bold; }</style>
     .jsdoc td:nth-child(3) { color: #75F4FF; }</style>
    * <table class="jsdoc">
-    <tr><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
+    <tr><td>hi</td><td><font color="#FFDE70">string</font></td><td></td></tr>
    * <tr><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {TYPE} </font> */
