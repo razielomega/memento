@@ -253,6 +253,7 @@ Type.md = {
             type_md: this.get(fld, fn),
             sub: sub,
             value: fld,
+            jsval: json
           };
         }
       });
