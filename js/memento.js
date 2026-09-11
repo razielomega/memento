@@ -216,11 +216,12 @@ Type.md = {
     .jsdoc td:first-child { color: #E4A7AE; padding: 0px 0px; }
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }
+    .col-min { width: 6px; }
     .col-fit { width: auto; white-space: nowrap; }
     .col-scale {  }</style>
    * <table class="jsdoc">
      <colgroup>
-      <col class="col-fit">
+      <col class="col-min">
       <col class="col-fit">
       <col class="col-fit">
       <col class="col-fit">
