@@ -1776,7 +1776,7 @@ let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
   checks()  {
     // compare current time to last edit time
-    let edit_time = f.get("edit_time", f_control);
+    let edit_time = f.get("edit_time_control", f_control);
     let compare = dt.compare(edit_time);
 
     // if its been more than an hour, run checks
@@ -1785,7 +1785,7 @@ let run = {
       Type.md.check(); // types check
 
     // set new edit time
-    Ent.set("edit_time", now(), f_control);
+    Ent.set("edit_time_control", now(), f_control);
   }
 }
 
