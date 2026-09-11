@@ -217,7 +217,7 @@ Type.md = {
    * <table class="jsdoc" style="border-collapse: collapse;">
      <tr><td></td><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
      <tr><td>*</td><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
-     <tr><td>*</td><td><font color="white">└</font> hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
+     <tr><td>*</td><td><font color="#ffffff33">└</font> hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
      <tr style="border-top: 1px dashed white"><td></td><td><font color="#E2A8FF">return ≻</font></td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {string} </font> */
