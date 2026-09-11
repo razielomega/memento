@@ -1,3 +1,5 @@
+/// <reference path="./js/variables.js" />
+/// <reference path="./js/utils.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 // @ts-nocheck
