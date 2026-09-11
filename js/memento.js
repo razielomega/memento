@@ -175,6 +175,7 @@ Type.md = {
         if (field_name.includes("color") && REGEX.hex6.test(value)) return "color";
         else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) return "link";
         else if (field_name.includes("password")) return "password";
+        
       }
       else return type;
     }
