@@ -151,15 +151,15 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 // note ────￫ Type.md <#C678FF>
 Type.md = {
   /** <font size=1>
-   * <font color="#E4A7AE"><b>input</b></font>&emsp;&emsp;&emsp;&emsp;
+   * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
        {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
        field value to type<br>
    * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&#8198;
        {<font color="#FFDE70">string</font>}&ensp;
-       optional field name of input value
+       optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-   * @param {any} input <i>field value to type</i>
+   * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} type as string</font>
    */
