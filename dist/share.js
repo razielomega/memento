@@ -1385,6 +1385,7 @@ Type.md = {
       }
       else if (type === number) {
         if (field_name.includes("rating") || field_name.includes("scale")) return rating;
+        else return type;
       }
       else return type;
     }
