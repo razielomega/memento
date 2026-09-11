@@ -920,6 +920,7 @@ let Date_Time = {
 };
 /** Date_Time.now */
 var now = Date_Time.now;
+/** Date_Time */
 let dt = Date_Time;
 /* global nb, dp, c, pna, HSL_TYPES, Arr, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
 /*jslint maxerr: 50000, white: true, browser: true */
