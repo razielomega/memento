@@ -1436,7 +1436,7 @@ Type.md = {
    * <tr><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
    * <tr style="background-color: #363c4d;"><td>-- hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-   * @return {TYPE} </font> */
+   * @return {string} </font> */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
       // get type of first item in the list that is valid
