@@ -180,7 +180,7 @@ Type.md = {
         else return type;
       }
       else if (type === number) {
-        if (field_name.includes("rating"))
+        if (field_name.includes("rating") || field_name.includes("scale")) return rating;
       }
       else return type;
     }
