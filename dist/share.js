@@ -1363,7 +1363,7 @@ Type.md = {
        optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-   * @param {any} value <i>field value to type</i>
+   * @param {string} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} type as string</font>
    */
