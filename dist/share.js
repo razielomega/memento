@@ -1437,7 +1437,7 @@ Type.md = {
      <tr><td>*</td><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
      <tr><td>*</td><td><font color="white">└</font> hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
      <tr style="padding: 4px 0px; border-top: 1px solid #ffffff44"><td></td><td><font color="#E2A8FF">return ≻</font></td><td>hellnno</td><td>jsjsj</td></tr></table>
-   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {string} </font> */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
