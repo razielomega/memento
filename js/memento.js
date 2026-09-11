@@ -172,7 +172,7 @@ Type.md = {
     // return based on value type
     if (Type.isPrimitive(type)) {
       if (type === "string") {
-        if ()
+        if (field_name.includes("color") && value)
       }
       else return type;
     }
