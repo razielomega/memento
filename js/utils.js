@@ -268,7 +268,7 @@ let Str = {
    * <font color="#E4A7AE"><b>input</b></font>&ensp;
       {<font color="#F9A76C">any</font>}&ensp;
       input value to be stringified<br>
-   * @param {any} input — <i>input value to be stringified</i>
+   * @param {any} input <i>input value to be stringified</i>
    * @return {<font color="#FFDE70">string</font>} </font> */
   json(input, indent=2) {
     try
