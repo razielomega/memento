@@ -200,7 +200,7 @@ Type.md = {
       }  
     }
     else if (type === jsusers) return "user";
-    else if (type === jsusers) return "user";
+    else if (type === jsgeolocation) return "location";
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
