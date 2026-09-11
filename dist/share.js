@@ -1778,6 +1778,7 @@ let run = {
     let compare = dt.compare(edit_time);
 
     // if its been more than an hour, run checks
+    message()
     if (dt.toHrs(compare) > 1)
       Type.md.check(); // types check
 
