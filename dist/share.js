@@ -1377,7 +1377,7 @@ Type.md = {
     if (Type.isPrimitive(type)) {
       if (type === "string") {
         if (field_name.includes("color") && REGEX.hex6.test(value)) return "color";
-        else if (field_name.includes("link") && REGEX.hex6.test(value)) return "color";
+        else if (field_name.includes("link") && value.includes("http")) return "color";
         
       }
       else return type;
