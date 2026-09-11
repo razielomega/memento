@@ -1372,7 +1372,7 @@ Type.md = {
    * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
        {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
        field value to type<br>
-   * <font color="#c8767f">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#c8767f">]</font>&#8198;
+   * <font color="#cb5563">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#cb5563">]</font>&#8198;
        {<font color="#FFDE70">string</font>}&ensp;
        optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
