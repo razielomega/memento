@@ -12,9 +12,10 @@ let run = {
     // compare current time to last edit time
     let edit_time = f.get("edit_time", f_control);
     let compare = dt.compare(edit_time);
-        
+
+    // if its been more than an hour, run checks
     if (dt.toHrs(compare) > 1)
-      Type.md.check();
+      Type.md.check(); // types check
 
     Ent.set("edit_time", now(), f_control);
   }
