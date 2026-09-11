@@ -49,7 +49,7 @@ let POSITIONAL = Symbol("pos");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 REGEX 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let REGEX = {
-  hex: ^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$
+  hex: /^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$/
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
