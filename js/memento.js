@@ -215,8 +215,8 @@ Type.md = {
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
    * <table class="jsdoc" style="border-collapse: collapse;">
-     <tr><td></td><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
-     <tr><td>*</td><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
+     <tr><td></td><td>value</td><td><font color="#FFDE70">string</font></td></tr>
+     <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>jsjsj</td></tr>
      <tr><td>*</td><td><font color="white">└</font> hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
      <tr style="padding: 4px 0px; border-top: 1px dashed #ffffff22; width: 100%; "><td style="border-top: hidden"></td><td><font color="#E2A8FF">return ≻</font></td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
