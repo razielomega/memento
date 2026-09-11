@@ -215,9 +215,9 @@ Type.md = {
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }</style>
     .jsdoc td:nth-child(3) { color: #75F4FF; }</style>
    * <table class="jsdoc" style="border-collapse: collapse;">
-    <tr><td>*</td><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
-   * <tr><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
-   * <tr><td>├ hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
+    <tr><td></td><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
+   * <tr><td>*</td><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
+   * <tr><td>*</td><td>├ hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {string} </font> */
   getSub(value, field_name) {
