@@ -216,7 +216,7 @@ Type.md = {
    * <table class="jsdoc">
     <tr><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
    * <tr><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
-   * <tr><td>-- hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
+   * <tr style="background-color: #363c4d"><td>-- hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {TYPE} </font> */
   getSub(value, field_name) {
