@@ -1435,7 +1435,7 @@ Type.md = {
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }
     .col-fit { width: auto; white-space: nowrap; }
-    .col-scale { width: 100%; }</style>
+    .col-scale {  }</style>
    * <table class="jsdoc">
      <colgroup>
       <col class="col-fit">
