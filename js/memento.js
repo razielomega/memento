@@ -209,7 +209,7 @@ Type.md = {
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   /** <font size=1>
-   * <table><tr><td>hi</td></tr></table>
+   * <table><tr><td>hi</td><td>hello</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {TYPE} </font> */
   getSub(value, field_name) {
