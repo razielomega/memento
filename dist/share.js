@@ -1372,7 +1372,7 @@ Type.md = {
       if (type === "string") {
         
       }
-      return type;
+      else return type;
     }
     else if (Type.isArray(type)) {
       let subtype = this.getSub(value, field_name);
