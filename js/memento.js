@@ -213,7 +213,7 @@ Type.md = {
     .jsdoc td { padding: 0px 4px; }
     .jsdoc td:first-child { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(3) { color: #75F4FF; }</style>
-   * <table class="jsdoc" style="border-collapse: collapse; width: 100%;">
+   * <table class="jsdoc" style="border-collapse: collapse;">
     <tr><td>hi</td><td><font color="#FFDE70">string</font></td></tr>
    * <tr><td>hijsj</td><td>hellnno</td><td>jsjsj</td></tr>
    * <tr style="background-color: #363c4d;"><td>-- hijsj</td><td>hellnno</td><td>jsjsj</td></tr></table>
