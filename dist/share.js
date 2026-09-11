@@ -929,8 +929,6 @@ let dt = Date_Time;
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
 /// <reference path="./js/memento.js" />
-/// <reference path="./js/color.js" />
-/// <reference path="./js/run.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
