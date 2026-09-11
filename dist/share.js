@@ -696,7 +696,10 @@ let val = validate;
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
-  par
+  * <font color="#E4A7AE"><b>/* name */</b></font>&ensp;
+      {TYPE}&ensp;
+      /* description */<br>
+  * @param {type} /* name */ — <i>/* description */</i>
    * @return {<font color="#FFDE70">string</font>} </font> */
   json(input, indent=2) {
     try
