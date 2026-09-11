@@ -918,6 +918,7 @@ let Date_Time = {
   // *−−−⊣  compare ⊢−−− // <#69D204>
   compare: (start, end=now()) => Math.abs(start - end)
 };
+/** Date_Time.now */
 var now = Date_Time.now;
 let dt = Date_Time;
 /* global nb, dp, c, pna, HSL_TYPES, Arr, line, dialog, ui, message, log, entry, lib, libByName, libById, findByKey, findById, file, entryDefault*/
