@@ -202,7 +202,7 @@ Type.md = {
       }
       else if (subtype === "object") return "embedded_object";
       else if (subtype === "jslistitem") return "list_item";
-      else if (subtype === "entry") return subtype;
+      else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
       else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
     }
     else return null;
