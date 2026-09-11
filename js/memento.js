@@ -177,7 +177,7 @@ Type.md = {
         else if (field_name.includes("password")) return "password";
         else if (field_name.includes("email") && value.includes("@")) return "email";
         else if (field_name.includes("phone")) return "phone";
-        
+        else return type;
       }
       else return type;
     }
