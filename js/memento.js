@@ -208,6 +208,10 @@ Type.md = {
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
+  /** <font size=1>
+   * <table>
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+   * @return {TYPE} </font> */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
       // get type of first item in the list that is valid
