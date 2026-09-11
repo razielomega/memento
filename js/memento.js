@@ -171,7 +171,9 @@ Type.md = {
 
     // return based on value type
     if (Type.isPrimitive(type)) {
-      if (type === "string")
+      if (type === "string") {
+        
+      }
       return type;
     }
     else if (Type.isArray(type)) {
