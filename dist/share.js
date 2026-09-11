@@ -1376,7 +1376,7 @@ Type.md = {
     // return based on value type
     if (Type.isPrimitive(type)) {
       if (type === "string") {
-        if (field_name.includes("color") && value)
+        if (field_name.includes("color") && REGEX.hex6.test(value))
       }
       else return type;
     }
