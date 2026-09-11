@@ -1383,7 +1383,7 @@ Type.md = {
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
-   * @return {string} type as string</font>
+   * @return {string} type of input value as a string</font>
    */
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
