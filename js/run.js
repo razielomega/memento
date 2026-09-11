@@ -17,6 +17,7 @@ let run = {
     if (dt.toHrs(compare) > 1)
       Type.md.check(); // types check
 
+    // set new edit time
     Ent.set("edit_time", now(), f_control);
   }
 }
