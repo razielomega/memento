@@ -217,6 +217,11 @@ Type.md = {
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
    * <table class="jsdoc" style="border-collapse: collapse;">
+     <colgroup>
+      <col class="col-fit">     <!-- Column 1: Fits content -->
+    <col class="col-scale">   <!-- Column 2: Scales/Grows -->
+    <col class="col-fit">     <!-- Column 3: Fits content -->
+  </colgroup>
      <tr><td></td><td>value</td><td>{<font color="#FFDE70">any</font>}</td></tr>
      <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>jsjsj</td></tr>
      <tr style="padding: 4px 0px; border-top: 1px dashed #ffffff22; width: 100%; "><td style="border-top: hidden"></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>type of the input subvalue</td></tr></table>
