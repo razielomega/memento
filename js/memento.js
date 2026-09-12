@@ -153,8 +153,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
-  /** @override 
-  * <font size=1>
+  /** <font size=1>
    * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
        {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
        field value to type<br>
@@ -170,6 +169,7 @@ Type.md = {
    * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} <i>type of input value as a string</i></font>
+   * @override
    */
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
