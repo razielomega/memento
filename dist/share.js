@@ -573,8 +573,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * @typedef {Object} 
- * @param {string} Type.md
+ * @typedef {Object} Type
  *
  */
 let Type = {
