@@ -1432,7 +1432,7 @@ Type.md = {
     .jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}
     .jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }
     .jsdoc td { padding: 2px 6px; }
-    .jsdoc td:first-child { border-top: hidden; color: #E4A7AE; padding: 0px 0px; }
+    .jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 22%; }
     .jsdoc td:nth-child(3) { width: 18%; }
     .jsdoc td:nth-child(4) { color: #75F4FF; width: 20% }</style>
