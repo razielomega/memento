@@ -12,8 +12,7 @@
  * @property {(type: string) => boolean} isPrimitive - Description for isPrimitive
  */
 /**
- * Tell vtsls that the global Type variable now includes the 'md' property
- * @type {typeof Type & { md: MdSubmodule }}
+ * @type {typeof Type }
  */
 var Type; 
 
