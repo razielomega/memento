@@ -151,11 +151,14 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 
 // note ────￫ Type.md <#C678FF>
 /**
- * @namespace Type
+ * @fileoverview Adding cross-file methods to Type
  */
+
+/* eslint-disable no-undef */
 /**
- * @type {any}
- * @memberof Type
+ * Description for your new cross-file method.
+ * @param {any} input
+ * @returns {any}
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
