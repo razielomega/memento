@@ -1432,7 +1432,7 @@ Type.md = {
     .jsdoc tr:nth-last-child(2) td { padding-bottom: 8px }
     .jsdoc td { padding: 2px 6px; }
     .jsdoc td:first-child { color: #E4A7AE; padding: 0px 0px; }
-    .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; }
+    .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 10%; }
     .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
    * <table class="jsdoc">
      <tr><td></td><td>value</td><td>{<font color="#FFDE70">any</font>}</td></tr>
