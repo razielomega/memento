@@ -1345,7 +1345,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  * @namespace Type
  */
 /**
- * @type {Object}
+ * @type {any}
  * @memberof Type
  */
 Type.md = {
