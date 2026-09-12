@@ -155,7 +155,7 @@ let line = getLineNumber;
 /**
  * @type {{
  *   get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean ,
- *   md: Object // Tell it it's an object, but don't lock down its keys yet
+ *   md: {get: any} // Tell it it's an object, but don't lock down its keys yet
  * }}
  */
 var Type = {
