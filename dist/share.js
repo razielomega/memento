@@ -1513,6 +1513,8 @@ let md = {
   }
 }
 
+Type.md = md;
+
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
