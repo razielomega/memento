@@ -1202,7 +1202,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // @ts-nocheck
 
 /** 
- * @typedef {import('./types.js').User} User 
+ * @typedef {import('./js/utils.js').Type} Type
  */
 
 

@@ -6,7 +6,7 @@
 // @ts-nocheck
 
 /** 
- * @typedef {import('./types.js').User} User 
+ * @typedef {import('./js/utils.js').Type} Type
  */
 
 
