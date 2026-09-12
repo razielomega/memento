@@ -225,8 +225,7 @@ Type.md = {
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value 
    * @param {string} field_name 
-   * @return {string} 
-   */
+   * @return {string} </font>   */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
       // get type of first item in the list that is valid
