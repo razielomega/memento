@@ -1513,7 +1513,7 @@ let md = {
   }
 }
 
-
+/** @inheritdoc */
 Type.md = md;
 
 // note ────￫ Ent <#C678FF>
