@@ -1349,7 +1349,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 
 // note ────￫ Type.md <#C678FF>
 /**
- * @param {import('./js/utils.js').User} user
+ * @param {import('./js/utils.js').Type} Type
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
