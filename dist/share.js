@@ -1817,3 +1817,5 @@ let run = {
 }
 
 run.checks();
+
+Type.md.get()
