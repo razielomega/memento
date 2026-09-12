@@ -142,7 +142,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * type functions
+ * type function collec
  * @namespace Type
  */
 let Type = {
