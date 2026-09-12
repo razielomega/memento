@@ -142,7 +142,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * collection of functions related to variable type
+ * type functions
  * @module Type
  */
 let Type = {
