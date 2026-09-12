@@ -221,7 +221,7 @@ Type.md = {
    * <table class="jsdoc">
      <tr><td></td><td>value</td><td>{<font color="#FFDE70">any</font>}</td></tr>
      <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>jsjsj</td></tr>
-     <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: 1px inset #ffffff22; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>type of the input subvalue</td></tr></table>
+     <tr style="background-color: #FFDE7011; border-bottom: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>type of the input subvalue</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {string} </font> */
   getSub(value, field_name) {
