@@ -1348,7 +1348,8 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
-  /** @override <font size=1>
+  /** @override 
+  * <font size=1>
    * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
        {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
        field value to type<br>
