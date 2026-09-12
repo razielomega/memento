@@ -436,10 +436,10 @@ var nb = {
 // @ts-nocheck
 
 /**
- * Type function collection utility.
- * @typedef {Object} TypeCollection
- * @property {function(any): any} get Description for get
- * @property {function(any): any} getSub Description for getSub
+ * @type {{
+ *   existingProp: string,
+ *   newObject: Object // Tell it it's an object, but don't lock down its keys yet
+ * }}
  */
 
 
