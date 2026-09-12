@@ -577,6 +577,7 @@ let line = getLineNumber;
  * @module Type
  */
 let Type = {
+  
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   get(input) {
     return {}.toString
