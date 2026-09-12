@@ -1345,9 +1345,15 @@ let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ Type.md <#C678FF>
+
 /**
- * @param {import('./js/utils.js').Type} Type
+ * @typedef {Object} ExtensionMethods
+ * @property {(data: string) => boolean} myNewMethod Description of the method
+ * 
+ * @typedef {ParentObject & ExtensionMethods} ExtendedParent
  */
+
+/** @type {ExtendedParent} */ */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   /** <font size=1>
