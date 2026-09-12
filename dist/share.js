@@ -1428,7 +1428,7 @@ Type.md = {
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
   /** <style> 
     .jsdoc { font-size: 10px; width: 105%; border-collapse: collapse; }
-    .jsdoc tr { }
+    .jsdoc tr { border-bottom: 1px solid #ffffff11; }
     .jsdoc tr:last-child td { padding-top: 6px }
     .jsdoc tr:nth-last-child(2) td { padding-bottom: 7px }
     .jsdoc td { padding: 2px 6px; }
