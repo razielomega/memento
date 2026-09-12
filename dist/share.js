@@ -575,7 +575,7 @@ let line = getLineNumber;
 
 /**
  * @typedef {Object} Type
- * @property {function()}
+ * @property {function(string)} get
  */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
