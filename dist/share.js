@@ -587,6 +587,7 @@ let line = getLineNumber;
 /**
  * A collection of functions related to variable type
  * @namespace Type
+ * @module Type
  * @type {{ get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean }} */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
