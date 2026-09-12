@@ -585,7 +585,6 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * collecf
  * @typedef {TypeCollection} Type
  */
 let Type = {
