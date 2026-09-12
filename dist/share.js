@@ -589,7 +589,7 @@ let line = getLineNumber;
  * @namespace Type
  * @module Type
  * @type {{ get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean }} */
-var Type = {
+window.Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   get(input) {
     return {}.toString
