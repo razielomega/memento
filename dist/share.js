@@ -600,7 +600,7 @@ var Type = {
   },
   // *−−−⊣  Type.getSub ⊢−−− // <#69D204>
   /**
-   * @param {*} main_value 
+   * @param {*} main_value any input
    *
    */
   getSub(main_value) {
