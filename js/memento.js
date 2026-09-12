@@ -11,7 +11,11 @@
  * @property {(main_value: any) => string} getSub - Description for getSub
  * @property {(type: string) => boolean} isPrimitive - Description for isPrimitive
  */
-
+/**
+ * Tell vtsls that the global Type variable now includes the 'md' property
+ * @type {typeof Type & { md: MdSubmodule }}
+ */
+var Type; 
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
