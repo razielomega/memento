@@ -1346,7 +1346,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 /**
  * A collection of markdown utility functions.
  */
-Type.md = {
+md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   /** <font size=1>
    * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
