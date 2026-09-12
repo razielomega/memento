@@ -591,7 +591,7 @@ var Type = {
   // *−−−⊣  Type.getSub ⊢−−− // <#69D204>
   /**
    * @param {*} main_value any input
-   *
+   * heklo
    */
   getSub(main_value) {
     let type = this.get(main_value);
