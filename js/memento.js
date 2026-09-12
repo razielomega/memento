@@ -220,7 +220,7 @@ Type.md = {
     .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
    * <table class="jsdoc">
      <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
-     <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended foe more accurate typing</td></tr>
+     <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended for more accurate typing</td></tr>
      <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @return {string} </font> */
