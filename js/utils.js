@@ -185,6 +185,11 @@ function getLineNumber() {
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
+/**
+ * @typedef {Object} 
+ * @param {string} Type.md
+ *
+ */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   get(input) {
