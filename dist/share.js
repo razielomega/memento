@@ -1361,10 +1361,10 @@ Type.md = {
        optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-   * @override
    * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} <i>type of input value as a string</i></font>
+   * @override
    */
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
