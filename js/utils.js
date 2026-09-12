@@ -141,7 +141,7 @@ function getLineNumber() {
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
-/**
+/** 
  * @module Type
  */
 /**
