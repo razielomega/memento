@@ -149,11 +149,10 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 
 // note ────￫ Type.md <#C678FF>
 /**
- * @typedef {Object} 
+ * @type {Object} 
  * @param {string} Type.md
  *
  */
-
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   /** <font size=1>
