@@ -589,4 +589,4 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-Type.md
+Type.md.get()
