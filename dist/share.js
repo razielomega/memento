@@ -815,6 +815,7 @@ let Obj = {
     return obj;
   },
   // note ────￫ trie <#C678FF>
+  /** collection of trie functions */
   trie: {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
     getHierarchy(trie, duplicate) {
