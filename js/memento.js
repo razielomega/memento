@@ -324,6 +324,10 @@ Type.md = {
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
+  /**
+   * testing
+   *
+   */
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent) {      
