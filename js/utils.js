@@ -142,9 +142,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * @module Type 
- * @get
- *
+ * @module Type
  */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
