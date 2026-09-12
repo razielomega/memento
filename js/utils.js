@@ -168,6 +168,10 @@ var Type = {
       .toLowerCase();
   },
   // *−−−⊣  Type.getSub ⊢−−− // <#69D204>
+  /**
+   * @param {*} main_value 
+   *
+   */
   getSub(main_value) {
     let type = this.get(main_value);
     let subs = [];
