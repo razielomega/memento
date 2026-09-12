@@ -1357,7 +1357,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 /** @type {ExtendedParent} */
 const extendedParent = ParentObject;
 
-extendedParent.myNewMethod = function(data) {
+extendedParent.md = function(data) {
   return true;
 };
 Type.md = {
