@@ -5,6 +5,10 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+/** 
+ * @typedef {import('./types.js').User} User 
+ */
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 

@@ -1201,6 +1201,10 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+/** 
+ * @typedef {import('./types.js').User} User 
+ */
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
