@@ -155,6 +155,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  */
 // note ────￫ Type.md <#C678FF>
 /**
+ * @namespace Type
  * @memberof Type
  * @param {string} get
  *
