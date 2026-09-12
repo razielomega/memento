@@ -1426,8 +1426,8 @@ Type.md = {
     else return type;
   },
   // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
-  /** <style> 
-    .jsdoc { font-size: 10px; width: 105%; border-collapse: collapse; }
+  /** <font size=1><style> 
+    .jsdoc { width: 105%; border-collapse: collapse; }
     .jsdoc tr { border-bottom: 1px solid #ffffff11; }
     .jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}
     .jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }
@@ -1440,7 +1440,7 @@ Type.md = {
      <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
      <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended for more accurate typing</td></tr>
      <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>|null}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
-   * <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {*} value any field value
    * @param {string} field_name optional field name, recommended for more accurate typing
    * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
