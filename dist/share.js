@@ -1207,7 +1207,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
  */
 /**
  * Tell vtsls that the global Type variable now includes the 'md' property
- * @type {typeof Type & { md: MdSubmodule }}
+ * @type {typeof Type & typeof { md: MdSubmodule }}
  */
 var Type; 
 
