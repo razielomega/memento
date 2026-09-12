@@ -13,7 +13,7 @@
  */
 /**
  * Tell vtsls that the global Type variable now includes the 'md' property
- * @type {typeof Type & typeof { md: MdSubmodule }}
+ * @type { { md: MdSubmodule }}
  */
 var Type; 
 
