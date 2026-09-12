@@ -1340,16 +1340,13 @@ let last = Lib.lastEntry();
 let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
+// note ────￫ Type.md <#C678FF>
 /**
  * @namespace Type
- *
  */
-// note ────￫ Type.md <#C678FF>
 /**
  * @type {Object}
  * @memberof Type
- * @param Type {Object}
- * @param Type.md {Object}
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
