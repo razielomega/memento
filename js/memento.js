@@ -5,6 +5,12 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
+/**
+ * @typedef {Object} MdSubmodule
+ * @property {(input: any) => string} get - Description for get
+ * @property {(main_value: any) => string} getSub - Description for getSub
+ * @property {(type: string) => boolean} isPrimitive - Description for isPrimitive
+ */
 
 
 
