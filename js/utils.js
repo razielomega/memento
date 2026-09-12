@@ -153,6 +153,7 @@ function getLineNumber() {
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
+
 /**
  * A collection of functions related to variable type
  * @type {{ get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean }} 
