@@ -5,9 +5,6 @@
 /*jshint laxbreak:true */
 // @ts-nocheck
 
-/** 
- * @import {Type } from './js/utils.js'
- */
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
