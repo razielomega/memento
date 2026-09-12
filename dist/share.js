@@ -1443,7 +1443,7 @@ Type.md = {
    * <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {*} value any field value
    * @param {?string} field_name optional field name, recommended for more accurate typing
-   * @returns {?string} type of the input field value's subvalue, if it exists </font>*/
+   * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
       // get type of first item in the list that is valid
