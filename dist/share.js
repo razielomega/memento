@@ -1342,7 +1342,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 
 // note ────￫ Type.md <#C678FF>
 /**
- * @type {{ get: }}
+ * @type {{ get: (input: any)}}
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
