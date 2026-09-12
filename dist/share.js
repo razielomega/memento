@@ -1442,7 +1442,7 @@ Type.md = {
      <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>|null}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value any field value
-   * @param {string} field_name 
+   * @param {string} field_name optional field name, recommended for more accurate typing
    * @return {string} </font>   */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
