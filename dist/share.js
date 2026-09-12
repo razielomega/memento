@@ -1344,10 +1344,6 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 // note ────￫ Type.md <#C678FF>
 /**
  * A collection of markdown utility functions.
- * @type {{
- *   get: (text: string) => string,
- *   parse: (tokens: any[]) => string
- * }}
  */
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
