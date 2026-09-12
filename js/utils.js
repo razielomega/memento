@@ -152,6 +152,12 @@ let line = getLineNumber;
  * A collection of functions related to variable type
  * @type {{ get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean, md: Object }} 
  */
+/**
+ * @type {{
+ *   get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean 
+ *   md: Object // Tell it it's an object, but don't lock down its keys yet
+ * }}
+ */
 var Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   get(input) {
