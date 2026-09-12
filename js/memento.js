@@ -226,6 +226,7 @@ Type.md = {
    * @param {any} value any field value
    * @param {string} field_name optional field name, recommended for more accurate typing
    * @return {string|null} type of the input field value's subvalue, if it exists 
+   
    </font>*/
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
