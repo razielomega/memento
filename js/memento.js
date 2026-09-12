@@ -217,7 +217,7 @@ Type.md = {
     .jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
     .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 22%; }
     .jsdoc td:nth-child(3) { width: 18%; }
-    .jsdoc td:nth-child(4) { color: #75F4FF; width: 20% }</style>
+    .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
    * <table class="jsdoc">
      <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
      <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended foe more accurate typing</td></tr>
