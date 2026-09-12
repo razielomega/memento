@@ -1348,7 +1348,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 
 /**
  * @typedef {Object} ExtensionMethods
- * @property {(data: string) => boolean} myNewMethod Description of the method
+ * @property {(data: string) => boolean} md Description of the method
  * 
  * @typedef {ParentObject & ExtensionMethods} ExtendedParent
  */
