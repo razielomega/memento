@@ -585,7 +585,8 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * @type {{lefs trey desxribibg fbis bere in }}
+ * jsjsjwhhwhwh
+ * @type {TypeCollection}
  */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
