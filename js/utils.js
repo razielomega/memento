@@ -144,6 +144,7 @@ let line = getLineNumber;
 /**
  * type functions
  * @module Type
+ * colle
  */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
