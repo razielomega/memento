@@ -157,7 +157,6 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  * @typedef {ParentObject & ExtensionMethods} ExtendedParent
  */
 
-/** @type {ExtendedParent} */ 
 
 /** @type {ExtendedParent} */
 const extendedParent = ParentObject;
