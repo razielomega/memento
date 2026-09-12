@@ -157,7 +157,7 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
  * @typedef {ParentObject & ExtensionMethods} ExtendedParent
  */
 
-/** @type {ExtendedParent} */ */
+/** @type {ExtendedParent} */ 
 Type.md = {
   // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
   /** <font size=1>
