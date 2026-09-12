@@ -503,6 +503,10 @@ let pna = Params.parseNamedArgs;
 let pua = Params.parseUnnamedArgs;
 let dp = Params.getDefaultParameter;
 
+/**
+ * Collection of print functions
+ *
+ */
 // note ────￫ Print <#C678FF>
 let Print = {
   // *−−−⊣ Print.message ⊢−−− // <#69D204>
