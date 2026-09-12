@@ -154,8 +154,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 /**
- * jsjsjwhhwhhhshshhe - Put your full description here safely.
- * It can be as long as you need without triggering the truncation bug.
+ * 
  * @type {{ get(input: any): string, getSub(main_value: any): string|null, isPrimitive(type: string): boolean, isUDN(type: string): boolean, isArray(type: string): boolean }} */
 let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
