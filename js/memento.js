@@ -225,7 +225,7 @@ Type.md = {
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value any field value
    * @param {string} field_name optional field name, recommended for more accurate typing
-   * @return {string} type of the input field value's subvalue, if it exists< */
+   * @return {string} type of the input field value's subvalue, if it exists */
   getSub(value, field_name) {
     if (Type.isArray(Type.get(value))) {
       // get type of first item in the list that is valid
