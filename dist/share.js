@@ -477,49 +477,6 @@ let Params = {
     }
     return results;
   },
-  // *−−−⊣ Params.parseNamedArgsOLD ⊢−−− // <#69D204>
-  /**
-   * every NAMED parameter before ...args must be 
-     included in the call
-     → adding a default in the function definitoon
-       does not w9ork
-   * call:  function n(param, ...args) 
-            let params = pna(args, ['b', 'c']);
-            let b = params.b !== undefined ? params.b : 1;
-            let c = params.c !== undefined ? params.c : 2;
-   
-  parseNamedArgsOLD(args_arr, param_names) {
-    let result = {};
-    let last_arg = args_arr[args_arr.length - 1];
-    
-    // check if args contains an options object at the end
-    let has_options_obj = last_arg && typeof last_arg === 'object' && last_arg.constructor === Object;
-  
-    // remove options object from the positional remains
-    if (has_options_obj) args_arr.pop(); 
-    
-    // map parameters based on position or object key fallback
-    for (let i = 0; i < param_names.length; i++) {
-      let name = param_names[i];
-      
-      if (i < args_arr.length)
-        result[name] = args_arr[i];
-      else if (has_options_obj && last_arg[name] !== undefined) 
-        result[name] = last_arg[name];
-      else
-        result[name] = undefined;
-    }
-    return result;
-  },*/
-  // *−−−⊣ Params.parseUnnamedArgs ⊢−−− // <#69D204>
-  /**
-   * func(...args)  {
-    let defaults = { variable: default_val };
-    let { unnamed, named } = pua(args, defaults);
-    let variablr = named.variable;
-
-    if (unnamed
-   */
   // ?────￫ pua <#4695E4>
   parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
