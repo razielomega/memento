@@ -1638,7 +1638,7 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td>*</td><td rowspan=2 style="width: 33%; color: #E4A7AE; font-weight: bold;">entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td></tr>
      * <tr><td></td><td colspan=2>entry to initiate sync</td></tr>
-      * @param {--type--} entry entry to initiate sync
+      * @param {ent} entry entry to initiate sync
      * <tr><td></td><td rowspan=2 style="width: 33%; color: #E4A7AE; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
      * <tr><td></td><td colspan=2>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
      * <tr><td></td><td rowspan=2 style="color: #E4A7AE; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
