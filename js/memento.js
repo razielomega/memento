@@ -8,7 +8,6 @@
  */
  
 /** 
- * A pseudo library object to mimick memento database's for the purpose of autocompletion etc
  * @type libraryType
  * @param {string} name - name of the library
  * @param {string} title - name of the library (alias for name)
@@ -22,7 +21,7 @@
  */
 class Library {
   /**
-   * Create a user.
+   * A pseudo library object to mimick memento database's for the purpose of autocompletion etc
    * @param {string} name - The user's full name.
    * @param {string} email - The user's email address.
    */
