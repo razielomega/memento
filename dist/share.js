@@ -1796,4 +1796,4 @@ run.checks();
  * .jsdoc td:nth-child(3) { width: 26%; }
  * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
  * <table class="jsdoc">
-  * <tr><td>--optional?--</td><td>/*field name*/</td><td>{--choose type--}</td><td></td><td>any field value</td></tr>
+  * <tr><td>*</td><td>test</td><td>{--choose type--}</td><td></td><td>any field value</td></tr>
