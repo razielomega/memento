@@ -40,7 +40,7 @@ class Library {
      */
     this.id = id;
     /**
-     * Unique library identifier
+     * library notes (as specified in the library structure)
      * @type {string}
      */
     this.id = id;
