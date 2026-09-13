@@ -457,7 +457,7 @@ let Ent = {
      * .jsdoc td:nth-child(3) { width: 26%; }
      * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
      * <table class="jsdoc">
-      * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{--choose type--}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
+      * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
       * @param {--type--} equiv_field_name /*description*/
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * </font>*/
