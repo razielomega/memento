@@ -1797,6 +1797,7 @@ run.checks();
  * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
  * <table class="jsdoc">
   * <tr><td>*</td><td>test</td><td>{<font color="#2BEEA3">function</font>}</td><td></td><td>any field value</td></tr>
-para
+ * <tr><td>--optional?--</td><td>/*field name*/</td><td>{--choose type--}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
+ * @param {--type--} /*field name*/ /*description*/
 
   
