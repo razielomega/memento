@@ -16,6 +16,10 @@
  * @param {string} notes - Library notes (as specified in the library structure)
  */
 let libraryObject = {
+  /**
+   * @param values {array}
+   *
+   */
   create: (values) => {}
 }
 

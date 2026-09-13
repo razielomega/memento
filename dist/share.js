@@ -1196,6 +1196,10 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
  * @param {string} notes - Library notes (as specified in the library structure)
  */
 let libraryObject = {
+  /**
+   * @param values {array}
+   *
+   */
   create: (values) => {}
 }
 
