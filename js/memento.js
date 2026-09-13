@@ -460,12 +460,13 @@ let Ent = {
      * <tr><td></td><td colspan=2>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
      * <tr><td></td><td rowspan=2>fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
      * <tr><td></td><td colspan=2>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr style="background-color: #<!--null-->F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td></td><td>no return</td></tr></table>
+     *  * <tr style="background-color: #<!--null-->F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td></td><td>null</td></tr></table>
+      * @return {null} null
      * </table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
-     * @return {null} no return</font>*/
+     * </font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
       /** list of equiv entries */
