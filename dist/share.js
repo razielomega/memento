@@ -1195,10 +1195,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
  * @param {string} id - unique identifier
  * @param {string} notes - Library notes (as specified in the library structure)
  */
-let library = {
-}
 
-library.
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let libr = lib();
