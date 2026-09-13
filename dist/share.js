@@ -1637,7 +1637,7 @@ let Ent = {
      * .jsdoc td:nth-child(3) { width: 26%; }
      * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
      * <table class="jsdoc">
-     * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
+     * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>/*default_value*/</td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
      * @param {string} equiv_field_name >name of field that contains link to equivalent entry - should be a self-linking library
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * </font>*/
