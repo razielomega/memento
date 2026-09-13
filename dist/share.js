@@ -1644,7 +1644,7 @@ let Ent = {
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
-      * @return {null} no return</font>*/
+     * @return {null} no return</font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
       /** list of equiv entries */
