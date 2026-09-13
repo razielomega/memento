@@ -1195,6 +1195,57 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
  * @param {string} id - unique identifier
  * @param {string} notes - Library notes (as specified in the library structure)
  */
+
+/**
+ * Represents a online shopping user.
+ * @class
+ */
+class User {
+  /**
+   * Create a user.
+   * @param {string} name - The user's full name.
+   * @param {string} email - The user's email address.
+   */
+  constructor(name, email) {
+    /**
+     * The user's name.
+     * @type {string}
+     */
+    this.name = name;
+
+    /**
+     * The user's email.
+     * @type {string}
+     */
+    this.email = email;
+
+    /**
+     * Check if the user is active.
+     * @type {boolean}
+     */
+    this.isActive = true;
+  }
+
+  /**
+   * Log a greeting message from the user.
+   * @returns {string} The greeting string.
+   */
+  greet() {
+    return `Hello, my name is ${this.name}.`;
+  }
+
+  /**
+   * Update the user's email address.
+   * @param {string} newEmail - The new email address.
+   * @throws {Error} If the email is empty.
+   * @returns {void}
+   */
+  updateEmail(newEmail) {
+    if (!newEmail) throw new Error('Email cannot be empty');
+    this.email = newEmail;
+  }
+}
+
 let libraryObject = {
   /**
    * @param values {array}
