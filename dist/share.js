@@ -1244,6 +1244,55 @@ class Library {
     this.email = newEmail;
   }
 }
+class Entry {
+  /**
+   * @param {string} name - name of the library
+   * @param {string} title - name of the library (alias for name)
+   * @param {string} id - unique identifier
+   * @param {string} notes - l8brary notes (as specified in the library structure)
+   */
+  constructor(name, title, id, notes) {
+    /**
+     * The library name.
+     * @type {string}
+     */
+    this.name = name;
+    /**
+     * Alias for name
+     * @type {string}
+     */
+    this.title = title;
+    /**
+     * Unique library identifier
+     * @type {string}
+     */
+    this.id = id;
+    /**
+     * library notes (as specified in the library structure)
+     * @type {string}
+     */
+    this.notes = notes;
+  }
+
+  /**
+   * Log a greeting message from the user.
+   * @returns {string} The greeting string.
+   */
+  create(values) {
+    return `Hello, my name is ${this.name}.`;
+  }
+
+  /**
+   * Update the user's email address.
+   * @param {string} newEmail - The new email address.
+   * @throws {Error} If the email is empty.
+   * @returns {void}
+   */
+  updateEmail(newEmail) {
+    if (!newEmail) throw new Error('Email cannot be empty');
+    this.email = newEmail;
+  }
+}
 
 
 
