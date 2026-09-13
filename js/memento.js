@@ -206,14 +206,16 @@ let TypeMD = {
     else return type;
   },
   // *−−−⊣ TypeMD.getSub ⊢−−− // <#69D204>
-  /** <font size=1><style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 2px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 22%; }
-   * .jsdoc td:nth-child(3) { width: 26%; }
-   * .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
-   *  <table class="jsdoc">
-   *  <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
-   *  <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended for more accurate typing</td></tr>
-   *  <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>|null}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
+  /** <font size=1><style> .jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }
+    .jsdoc td { padding: 2px 6px; }
+    .jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
+    .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 22%; }
+    .jsdoc td:nth-child(3) { width: 26%; }
+    .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
+   * <table class="jsdoc">
+     <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
+     <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended for more accurate typing</td></tr>
+     <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>|null}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {*} value any field value
    * @param {string} field_name optional field name, recommended for more accurate typing
