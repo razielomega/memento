@@ -49,7 +49,7 @@ class Library {
    * Log a greeting message from the user.
    * @returns {string} The greeting string.
    */
-  greet() {
+  create() {
     return `Hello, my name is ${this.name}.`;
   }
 
