@@ -21,7 +21,7 @@ class Library {
    * @param {string} name - name of the library
    * @param {string} title - name of the library (alias for name)
    * @param {string} id - unique identifier
-   * @param {string} notes - Library notes (as specified in the library structure)
+   * @param {string} notes - l8brary notes (as specified in the library structure)
    */
   constructor(name, title, id, notes) {
     /**
