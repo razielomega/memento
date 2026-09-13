@@ -1205,16 +1205,16 @@ class Library {
    */
   constructor(name, title, id, notes) {
     /**
-     * The user's name.
+     * The library name.
      * @type {string}
      */
     this.name = name;
 
     /**
-     * The user's email.
+     * Alias for name
      * @type {string}
      */
-    this.email = email;
+    this.title = title;
 
     /**
      * Check if the user is active.
