@@ -1,6 +1,7 @@
 /** 
  * A library object in Memento Database
  * @typedef {object} library
+ * @property
  */
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
