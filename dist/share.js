@@ -1209,13 +1209,16 @@ class Library {
      * @type {string}
      */
     this.name = name;
-
     /**
      * Alias for name
      * @type {string}
      */
     this.title = title;
-
+    /**
+     * Unique library identifier
+     * @type {string}
+     */
+    this.id = id;
     /**
      * Unique library identifier
      * @type {string}
