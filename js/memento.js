@@ -6,7 +6,7 @@
 let libr = lib();
 let ent = entry();
 let uie = ui();
-libr.title
+libr.notes
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
