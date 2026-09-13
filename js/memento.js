@@ -142,10 +142,6 @@ let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ TypeMD <#C678FF>
-/** 
- * @type {}
- * @param {function} get description
- */
 let TypeMD = {
   // *−−−⊣ TypeMD.get ⊢−−− // <#69D204>
   /** <font size=1>
