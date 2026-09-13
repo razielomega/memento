@@ -1178,18 +1178,38 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   }
 }
 */
+/**
+ * @namespace mementoNS
+ * A holder for all Memento Database specific types
+ * @typedef {array} memento
+ */
 /** 
+ * @namespace libraryNS
+ * @memberof mementoNS
  * A library object in Memento Database
  * @typedef {object} library
- * @property
+ * @property {string} name - name of the library
+ * @property {string} title - name of the library (alias for name)
+ * @property {string} id - unique identifier
+ * @property {string} notes - Library notes (as specified in the library structure)
+ * @property {(values: creationValues) => entry} create - Key-value pairs where keys are field names and values are field values. <br>Call as <font color="#9ED2FF"><b>{ "field_name":field_value, etc }</b></font>
  */
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+ /**
+  * @memeberof mementoNS
+  * @memberof libraryNS
+  * An object containing key-value pairs for the creation of a new library entry 
+  * @typedef {object} creationValues
+  * @property {string|number|memento} field_name - field_value
+  */
 
+
+// !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+/** @type {library} */
 let libr = lib();
 let ent = entry();
 let uie = ui();
-
+libr.create()
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
