@@ -1205,7 +1205,7 @@ let libraryObject = {
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-/** @type 
+/** @type libraryType */
 let libr = lib();
 let ent = entry();
 let uie = ui();
