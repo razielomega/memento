@@ -1203,7 +1203,7 @@ class Library {
    * @param {string} id - unique identifier
    * @param {string} notes - Library notes (as specified in the library structure)
    */
-  constructor(name, email) {
+  constructor(name, title, id, notes) {
     /**
      * The user's name.
      * @type {string}
