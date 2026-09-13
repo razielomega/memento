@@ -29,7 +29,7 @@ let libraryObject = {
 let libr = lib();
 let ent = entry();
 let uie = ui();
-libr.
+libr.title
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
