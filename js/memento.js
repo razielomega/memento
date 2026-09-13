@@ -64,6 +64,7 @@ class Library {
     this.email = newEmail;
   }
 }
+
 class Entry {
   /**
    * @param {string} name - name of the library
