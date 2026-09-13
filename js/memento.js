@@ -146,10 +146,10 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 let TypeMD = {
   // *−−−⊣ TypeMD.get ⊢−−− // <#69D204>
   /** <font size=1>
-   * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
+   * <font color="#47B9FF"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
    *   {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
    *   field value to type<br>
-   * <font color="#cb5563">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#cb5563">]</font>&#8198;
+   * <font color="#cb5563">[</font><font color="#47B9FF"><b>field_name</b></font><font color="#cb5563">]</font>&#8198;
    *   {<font color="#FFDE70">string</font>}&ensp;
    *   optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
@@ -204,7 +204,7 @@ let TypeMD = {
   },
   // *−−−⊣ TypeMD.getSub ⊢−−− // <#69D204>
   /** <font size=1><style> .jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 2px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * .jsdoc td:nth-child(2) { color: #E4A7AE; font-weight: bold; width: 22%; }
+   * .jsdoc td:nth-child(2) { color: #47B9FF; font-weight: bold; width: 22%; }
    * .jsdoc td:nth-child(3) { width: 26%; }
    * .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
    * <table class="jsdoc">
@@ -444,10 +444,10 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },
     /** <font size=1>
-     * <font color="#E4A7AE"><b>equiv_field_name</b></font>&emsp;
+     * <font color="#47B9FF"><b>equiv_field_name</b></font>&emsp;
          {<font color="#FFDE70">string</font>}&emsp;&emsp;
          name of field that contains link to equivalent entry - should be a self-linking library<br>
-    * <font color="#E4A7AE"><b>fields_to_sync</b></font>&emsp;&emsp;
+    * <font color="#47B9FF"><b>fields_to_sync</b></font>&emsp;&emsp;
          {<font color="#FFDE70">string</font><font color="#8BEB47">[]</font>}&emsp;
          list of field names to keep synced between equivalent entries<br>
      * @param {string[]} fields_to_sync — <i>list of field names to keep synced between equivalent entries</i>
@@ -457,11 +457,11 @@ let Ent = {
     /** <font size=1><style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
      * .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
      * <table class="jsdoc">
-     * <tr><td></td><td rowspan=2 style="width: 33%; color: #E4A7AE; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
      * <tr><td></td><td colspan=2>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
-     * <tr><td></td><td rowspan=2 style="color: #E4A7AE; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="color: #47B9FF; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
      * <tr><td></td><td colspan=2>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td>*</td><td rowspan=2 style="width: 33%; color: #E4A7AE; font-weight: bold;">entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td></tr>
+     * <tr><td>*</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td></tr>
      * <tr><td></td><td colspan=2>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=2>no return</td></tr></table>
