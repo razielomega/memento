@@ -1,5 +1,5 @@
 /** 
- * A library object in memento database
+ * A library object in Memento Database
  * @typedef {Object} library
  */
 

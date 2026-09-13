@@ -1179,7 +1179,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 }
 */
 /** 
- * A library object in memento database
+ * A library object in Memento Database
  * @typedef {Object} library
  */
 
