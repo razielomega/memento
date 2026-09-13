@@ -1245,13 +1245,6 @@ class Library {
   }
 }
 
-let libraryObject = {
-  /**
-   * @param values {array}
-   *
-   */
-  create: (values) => {}
-}
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
