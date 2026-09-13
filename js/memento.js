@@ -460,10 +460,10 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td><!--blank--></td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
       * <tr><td></td><td>fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
-      * @param {--type--} fields_to_sync list of field names to keep synced between equivalent entries
      * </table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name >name of field that contains link to equivalent entry - should be a self-linking library
+      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
      * </font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
