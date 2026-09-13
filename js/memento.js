@@ -1,6 +1,6 @@
 /** 
  * A pseudo library type to mimick memento database's for the purpose of autocompletion etc
- * @typedef libraryType
+ * @typedef library
  * @property {string} name - name of the library
  * @property {string} title - name of the library (alias for name)
  * @property {string} id - unique identifier
