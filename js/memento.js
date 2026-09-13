@@ -43,7 +43,7 @@ class Library {
      * library notes (as specified in the library structure)
      * @type {string}
      */
-    this.id = id;
+    this.notes = notes;
   }
 
   /**
