@@ -1638,7 +1638,7 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td></td><td rowspan=2 style="width: 33%; color: #E4A7AE; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>d3fa</td></tr>
      * <tr><td></td><td colspan=2>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
-     * <tr><td></td><td rowspan=2>fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="color: #E4A7AE; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
      * <tr><td></td><td colspan=2>list of field names to keep synced between equivalent entries</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=2>no return</td></tr></table>
