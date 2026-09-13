@@ -1637,8 +1637,8 @@ let Ent = {
      * .jsdoc td:nth-child(3) { width: 26%; }
      * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
      * <table class="jsdoc">
-      * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
-      * @param {string} equiv_field_name /*description*/
+     * <tr><td><!--blank-->*/ </td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td>/*default_value*/</td><td>/*description*/</td></tr>
+     * @param {string} equiv_field_name /*description*/
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * </font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
