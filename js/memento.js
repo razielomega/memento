@@ -18,8 +18,10 @@
 class Library {
   /**
    * A pseudo library object to mimick memento database's for the purpose of autocompletion etc
-   * @param {string} name - The user's full name.
-   * @param {string} email - The user's email address.
+   * @param {string} name - name of the library
+   * @param {string} title - name of the library (alias for name)
+   * @param {string} id - unique identifier
+   * @param {string} notes - Library notes (as specified in the library structure)
    */
   constructor(name, email) {
     /**
