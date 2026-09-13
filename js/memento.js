@@ -1,7 +1,7 @@
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-/** @type libraryType */
+/** @type Library */
 let libr = lib();
 let ent = entry();
 let uie = ui();
