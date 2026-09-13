@@ -1178,13 +1178,29 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
   }
 }
 */
+/** 
+ * A pseudo library type to mimick memento database's for the purpose of autocompletion etc
+ * @typedef libraryType
+ * @property {string} name - name of the library
+ * @property {string} title - name of the library (alias for name)
+ * @property {string} id - unique identifier
+ * @property {string} notes - Library notes (as specified in the library structure)
+ */
+ 
+/** 
+ * A pseudo library object to mimick memento database's for the purpose of autocompletion etc
+ * @type libraryType
+ * @param {string} name - name of the library
+ * @param {string} title - name of the library (alias for name)
+ * @param {string} id - unique identifier
+ * @param {string} notes - Library notes (as specified in the library structure)
+ */
+let library = {
+}
 
-
+library.
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-/** 
- * @type libraryType 
- */
 let libr = lib();
 let ent = entry();
 let uie = ui();
