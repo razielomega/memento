@@ -1,11 +1,5 @@
-/// <reference path="./js/variables.js" />
-/// <reference path="./js/debug.js" />
-/*jslint maxerr: 50000, white: true, browser: true */
-/*jshint laxbreak:true */
-// @ts-nocheck
 
-
-
+/** @module utils */
 
 // note ────￫ math <#C678FF>
 let m = {
@@ -148,6 +142,7 @@ function getLineNumber() {
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
+
 var Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   get(input) {

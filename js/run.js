@@ -5,7 +5,6 @@
 /// <reference path="./js/color.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
-// @ts-nocheck
 
 print("v1.36")
 
@@ -20,7 +19,7 @@ let run = {
     // if its been more than an hour, run checks
     print(`Running checks...`)
     if (dt.toHrs(compare) > 1)
-      Type.md.check(); // types check
+      TypeMD.check(); // types check
 
     // set new edit time
     Ent.set("edit_time_control", now(), f_control);
@@ -29,4 +28,4 @@ let run = {
 
 run.checks();
 
-Type.md.get()
+TypeMD.get()

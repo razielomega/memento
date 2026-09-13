@@ -1,10 +1,3 @@
-/// <reference path="./js/variables.js" />
-/// <reference path="./js/utils.js" />
-/// <reference path="./js/debug.js" />
-/*jslint maxerr: 50000, white: true, browser: true */
-/*jshint laxbreak:true */
-// @ts-nocheck
-
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
@@ -148,16 +141,20 @@ let last = Lib.lastEntry();
 let field_names = Lib.fields();
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
-// note ────￫ Type.md <#C678FF>
-Type.md = {
-  // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
+// note ────￫ TypeMD <#C678FF>
+/** 
+ * @type {}
+ * @param {function} get description
+ */
+let TypeMD = {
+  // *−−−⊣ TypeMD.get ⊢−−− // <#69D204>
   /** <font size=1>
    * <font color="#E4A7AE"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
-       {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
-       field value to type<br>
+   *   {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
+   *   field value to type<br>
    * <font color="#cb5563">[</font><font color="#E4A7AE"><b>field_name</b></font><font color="#cb5563">]</font>&#8198;
-       {<font color="#FFDE70">string</font>}&ensp;
-       optional field name of value value
+   *   {<font color="#FFDE70">string</font>}&ensp;
+   *   optional field name of value value
        <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    * <font color="#E2A8FF"><b>return ≻</b></font>&emsp;&emsp;&emsp14;&hairsp;
        {<font color="#FFDE70">string</font>}&ensp;
@@ -167,7 +164,6 @@ Type.md = {
    * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
    * @return {string} <i>type of input value as a string</i></font>
-   * @override
    */
   get(value, field_name) {
     if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
@@ -201,7 +197,7 @@ Type.md = {
         case "entry": return "linked_entries";
         case "embedded_object": return "embedded_objects";
         case "list_item": return "list";
-        default: return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
+        default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), subtype);
       }  
     }
     else if (type === jsusers) return "user";
@@ -209,8 +205,10 @@ Type.md = {
     else if (type === jscontact) return "contact";
     else return type;
   },
-  // *−−−⊣ Type.md.getSub ⊢−−− // <#69D204>
-  /** <font size=1> 
+  // *−−−⊣ TypeMD.getSub ⊢−−− // <#69D204>
+  /** TypeMD
+  <font size=1> 
+   * 
     <style> 
     .jsdoc { width: 105%; border-collapse: collapse; }
     .jsdoc tr { border-bottom: 1px solid #ffffff11; }
@@ -244,11 +242,11 @@ Type.md = {
       else if (subtype === "object") return "embedded_object";
       else if (subtype === "jslistitem") return "list_item";
       else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
-      else return nb.err(`update Type.md.field for type ${subtype}`, line(), subtype);
+      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), subtype);
     }
     else return null;
   },
-  // *−−−⊣ Type.md.field ⊢−−− // <#69D204>
+  // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   field(field_name, library=libr) {
     // get first entry with a valid value for the input field
     let e = Lib.entries(library).find(entry => 
@@ -256,7 +254,7 @@ Type.md = {
     let fld = f.get(field_name, e);
     return this.get(fld);
   },
-  // *−−−⊣  Type.md.check ⊢−−− // <#69D204>
+  // *−−−⊣  TypeMD.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
     let old_fields = f.get("fields_types_control", f_control);
@@ -331,7 +329,7 @@ let Ent = {
     get(field_name, entry=ent) {      
       try {
         let fld = entry.field(field_name);
-    
+  
         if (Type.get(fld) === "scriptablelist")
           if (Type.get(fld[0]) === "entry")
             return fld;
@@ -345,7 +343,7 @@ let Ent = {
       let full = [];
 
       if (val(fld)) {
-        let type = Type.md.get(fld);
+        let type = TypeMD.get(fld);
   
         if (type === "string")
           full = [fld];
