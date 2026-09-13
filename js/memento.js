@@ -463,7 +463,7 @@ let Ent = {
      * </table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name >name of field that contains link to equivalent entry - should be a self-linking library
-      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
+     * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
      * </font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     sync(equiv_field_name, fields_to_sync, entry=ent) {
