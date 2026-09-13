@@ -37,8 +37,8 @@ class Library {
     this.title = title;
 
     /**
-     * Check if the user is active.
-     * @type {boolean}
+     * Unique library identifier
+     * @type {string}
      */
     this.id = id;
   }
