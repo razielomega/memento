@@ -20,7 +20,7 @@
  * Represents a online shopping user.
  * @class
  */
-class User {
+class Library {
   /**
    * Create a user.
    * @param {string} name - The user's full name.
