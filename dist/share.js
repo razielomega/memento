@@ -1203,6 +1203,7 @@ let libraryObject = {
   create: (values) => {}
 }
 
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let libr = lib();
 let ent = entry();
