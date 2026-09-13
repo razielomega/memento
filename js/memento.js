@@ -17,7 +17,7 @@
  */
 class Library {
   /**
-   * A pseudo library object to mimick memento database's for the purpose of autocompletion etc
+   * A pseudo library class object to mimick memento database's for the purpose of autocompletion etc
    * @param {string} name - name of the library
    * @param {string} title - name of the library (alias for name)
    * @param {string} id - unique identifier
