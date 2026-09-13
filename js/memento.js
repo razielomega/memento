@@ -15,7 +15,9 @@
  * @param {string} id - unique identifier
  * @param {string} notes - Library notes (as specified in the library structure)
  */
-
+let libraryObject = {
+  
+}
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let libr = lib();
