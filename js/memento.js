@@ -40,7 +40,7 @@ class Library {
      * Check if the user is active.
      * @type {boolean}
      */
-    this.id = true;
+    this.id = id;
   }
 
   /**
