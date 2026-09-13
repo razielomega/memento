@@ -16,7 +16,7 @@
  * @param {string} notes - Library notes (as specified in the library structure)
  */
 let libraryObject = {
-  create: (values) => 
+  create: (values) => {}
 }
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
