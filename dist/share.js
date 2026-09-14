@@ -1810,3 +1810,6 @@ run.checks();
  * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
  * <table class="jsdoc">
 
+* <tr><td>1|--optional?--,*|</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">name</td><td>{ typ }</td><td><font color="#75F4FF">default_value</font></td><td></td></tr>
+    * <tr><td></td><td colspan=3>description</td></tr>
+    * @param {type} name description
