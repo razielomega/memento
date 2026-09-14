@@ -1810,4 +1810,11 @@ run.checks();
  * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
  * <table class="jsdoc">
 
-header1hm
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      $2
+    }
+  });
+}, { threshold: 0.1 });
+obs.observe(element);hm
