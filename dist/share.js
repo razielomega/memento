@@ -1186,7 +1186,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 let libr = lib();
 let ent = entry();
 let uie = ui();
-
+libr.
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
