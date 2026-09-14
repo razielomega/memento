@@ -657,7 +657,7 @@ let val = validate;
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
-   * <font color="#E4A7AE"><b>input</b></font>&ensp;
+   * <font color="#47B9FF"><b>input</b></font>&ensp;
       {<font color="#F9A76C">any</font>}&ensp;
       input value to be stringified<br>
    * @param {any} input <i>input value to be stringified</i>
