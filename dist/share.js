@@ -1810,3 +1810,4 @@ run.checks();
  * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
  * <table class="jsdoc">
 
+    1|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00FFD5">Entry</font>,<font color="#00FFD5">Library</font>,<font color="#92ACF6">any</font>|
