@@ -1652,7 +1652,7 @@ let Ent = {
      * @param {("UNION"|"LEFT"|"RIGHT")} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
-    sync(equiv_field_name, fields_to_sync=[], sync_type="UNION", entry=ent) {
+    sync(equiv_field_name, fields_to_sync=[], sync_type, entry=ent) {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 
