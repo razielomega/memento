@@ -1181,12 +1181,14 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 //@ts-check
 /**
- * @enum {string}
+ * @class
  */
-const sync_types = {
-    UNION: 'union',
-    LEFT: 'left',
-    RIGHT: 'right
+class sync_types = {
+  constructor(){
+    this.UNION = 'union';
+    this.LEFT='left';
+    this.RIGHT = 'right';
+  }
 };
 
 /** @type Library */
