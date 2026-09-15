@@ -1181,14 +1181,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 //@ts-check
 
-/** @enum {string} */
-let sync_types ={
-  UNION: 'union',
-  LEFT: 'left',
-  RIGHT: 'right'
-};
 
-/** @typedef {"UNION" | "LEFT" | "RIGHT"} type_keys */
 
 /** @type Library */
 let libr = lib();
@@ -1653,7 +1646,7 @@ let Ent = {
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
-     * @param {type_keys} sync_type The method of syncing to use
+     * @param {sync_types} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     sync(equiv_field_name, fields_to_sync=[], sync_type, entry=ent) {
@@ -1777,7 +1770,7 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-Ent.link.sync("k",[j],)
+
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
