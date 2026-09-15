@@ -27,13 +27,3 @@ let run = {
 }
 
 run.checks();
-
-
-/** <font size=1><style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 2px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
- * .jsdoc td:nth-child(2) { width: 22%; color: #E4A7AE; font-weight: bold; }
- * .jsdoc td:nth-child(3) { width: 26%; }
- * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
- * <table class="jsdoc">
-
-1|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|
-

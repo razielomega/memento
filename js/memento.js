@@ -1,10 +1,9 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 
-/**
- * @type Library
- */
+/** @type Library */
 let libr = lib();
+/** @type Entry */
 let ent = entry();
 let uie = ui();
 
@@ -317,10 +316,7 @@ let TypeMD = {
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
-  /**
-   * testing
-   *
-   */
+  /** Entry functions that work with a specific field(s) */
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent) {      
@@ -433,6 +429,7 @@ let Ent = {
     }
   },
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
+  /** Entry functions for working with linked entry fields */
   link: {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
@@ -459,7 +456,7 @@ let Ent = {
      * .jsdoc td:nth-child(5) { width:800px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
-     * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
+     * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td>⊹</td><td>entry</td><td>{ <font color="#00C7B0">Entry</font> }</td><td>[ <font color="#75FAFF">ent</font> ]</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
@@ -468,7 +465,7 @@ let Ent = {
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    sync(equiv_field_name, fields_to_sync, entry=ent) {
+    sync(equiv_field_name, fields_to_sync=[], entry=ent) {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 

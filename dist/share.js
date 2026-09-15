@@ -1181,10 +1181,9 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 
-/**
- * @type Library
- */
+/** @type Library */
 let libr = lib();
+/** @type Entry */
 let ent = entry();
 let uie = ui();
 
@@ -1497,10 +1496,7 @@ let TypeMD = {
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
-  /**
-   * testing
-   *
-   */
+  /** Entry functions that work with a specific field(s) */
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     get(field_name, entry=ent) {      
@@ -1613,6 +1609,7 @@ let Ent = {
     }
   },
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
+  /** Entry functions for working with linked entry fields */
   link: {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
@@ -1639,7 +1636,7 @@ let Ent = {
      * .jsdoc td:nth-child(5) { width:800px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
-     * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
+     * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td>⊹</td><td>entry</td><td>{ <font color="#00C7B0">Entry</font> }</td><td>[ <font color="#75FAFF">ent</font> ]</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
@@ -1648,7 +1645,7 @@ let Ent = {
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    sync(equiv_field_name, fields_to_sync, entry=ent) {
+    sync(equiv_field_name, fields_to_sync=[], entry=ent) {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 
@@ -1798,13 +1795,3 @@ let run = {
 }
 
 run.checks();
-
-
-/** <font size=1><style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 2px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
- * .jsdoc td:nth-child(2) { width: 22%; color: #E4A7AE; font-weight: bold; }
- * .jsdoc td:nth-child(3) { width: 26%; }
- * .jsdoc td:nth-child(4) { width: 8% ; color: #75F4FF; }</style>
- * <table class="jsdoc">
-
-1|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|
-
