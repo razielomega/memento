@@ -1188,6 +1188,8 @@ let sync_types ={
   RIGHT: 'right'
 };
 
+/** @typedef {"UNION" | "LEFT" | "RIGHT"}
+
 /** @type Library */
 let libr = lib();
 /** @type Entry */
