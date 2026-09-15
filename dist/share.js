@@ -1778,7 +1778,7 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-Ent.link.sync("d",[],)
+Ent.link.sync("d",[],l)
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
