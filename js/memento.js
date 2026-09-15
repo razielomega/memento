@@ -1,8 +1,5 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 //@ts-check
-/**
- * @class
- */
 let sync_types = Object.freeze({
   UNION: 'union',
   LEFT: 'left',
