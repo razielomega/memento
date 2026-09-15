@@ -1,5 +1,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 //@ts-check
+
+/** @enum {string} */
 let sync_types ={
   UNION: 'union',
   LEFT: 'left',
