@@ -1187,7 +1187,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 let libr = lib();
 let ent = entry();
 let uie = ui();
-libr.
+
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
@@ -1245,6 +1245,14 @@ let  Ui = {
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
+  /** <font size=1>get a library by name or id
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
+   * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 20% ; }.jsdoc td:nth-child(3) { width: 25% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
+   * <table class="jsdoc">
+   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF">return ≻</font></td><td> { <font color="#00FFD5">Library</font> }</td><td><font color="#75F4FF"></font><td></td></td></td></tr>
+   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>returns a library object</td></tr>
+   * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
+   * @return {Library} returns a library object</i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
@@ -1811,3 +1819,4 @@ run.checks();
  * <table class="jsdoc">
 
 1|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00FFD5">Entry</font>,<font color="#00FFD5">Library</font>,<font color="#92ACF6">any</font>|
+
