@@ -464,10 +464,11 @@ let Ent = {
      </font> */
      
     /** <font size=1><style>.jsdoc { width: 125%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-     * .jsdoc td:nth-child(3) { width;25% }
+     * .jsdoc td:nth-child(2) { width:25% }
+     * .jsdoc td:nth-child(3) { width:25% }
      * .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
      * <table class="jsdoc">
-     * <tr><td></td><td style="width: 30%; color: #47B9FF; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
+     * <tr><td></td><td style="color: #47B9FF; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
      * <tr><td></td><td style="color: #47B9FF; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td>*</td><td style="width: 33%; color: #47B9FF; font-weight: bold;">entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td><td>no return</td></tr></table>
