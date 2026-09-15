@@ -1657,7 +1657,7 @@ let Ent = {
           let sync = []
           let equv_field = f.get(fld, equv);
 
-          
+          // sync based on type and
         })
       })
     }
