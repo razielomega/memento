@@ -69,7 +69,7 @@ let Lib = {
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
    * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 20% ; }.jsdoc td:nth-child(3) { width: 25% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
    * <table class="jsdoc">
-   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF">return ≻</font></td><td> { <font color="#00FFD5">Library</font> }</td><td><font color="#75F4FF"></font><td></td></td></td></tr>
+   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF">return ≻</font></td><td> { <font color="#00C7B0">Library</font> }</td><td><font color="#75F4FF"></font><td></td></td></td></tr>
    * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>returns a library object</td></tr>
    * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
    * @return {Library} returns a library object</i></font>*/
@@ -460,7 +460,7 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry<br>should be a self-linking library</td></tr>
      * <tr><td></td><td>fields_to_sync</td><td>{<font color="#FFDE70">string<font color="#8BEB47">[]</font></font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td>*</td><td>entry</td><td>{<font color="#00FFD5">Entry</font>}</td><td>[<font color="#75F4FF">ent</font>]</td><td>entry to initiate sync</td></tr>
+     * <tr><td>*</td><td>entry</td><td>{<font color="#00C7B0">Entry</font>}</td><td>[<font color="#75F4FF">ent</font>]</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{<font color="#F69879">null</font>}</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
