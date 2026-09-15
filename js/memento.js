@@ -3,13 +3,11 @@
 /**
  * @class
  */
-class sync_types = {
-  constructor(){
-    this.UNION = 'union';
-    this.LEFT='left';
-    this.RIGHT = 'right';
-  }
-};
+let sync_types = Object.freeze({
+  UNION: 'union',
+  LEFT: 'left',
+  RIGHT: 'right'
+});
 
 /** @type Library */
 let libr = lib();
@@ -598,4 +596,4 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-Ent.link.sync("d",[],)
+Ent.link.sync.
