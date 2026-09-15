@@ -1,4 +1,5 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
+//@ts-check
 /**
  * @enum {string}
  */
