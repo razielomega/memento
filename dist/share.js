@@ -1651,7 +1651,7 @@ let Ent = {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 
-      fields_to_sync.forEach(fld => {
+      fields_to_sync.forEach(fld => {3
         /** current fld to sync in ent */
         let current = f.get(fld, entry);
 
