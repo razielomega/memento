@@ -1636,7 +1636,7 @@ let Ent = {
      * .jsdoc td:nth-child(2) { width:26%; color: #47B9FF; font-weight: bold; }
      * .jsdoc td:nth-child(3) { width:15% }
      * .jsdoc td:nth-child(4) { width:15%; color: #75F4FF; }
-     * .jsdoc td:nth-child(4) { width:60%; color: #75F4FF; }</style>
+     * .jsdoc td:nth-child(5) { width:60%; color: #75F4FF; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
      * <tr><td></td><td>fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
