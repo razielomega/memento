@@ -1647,8 +1647,7 @@ let Ent = {
      * .jsdoc td:nth-child(4) { color: #75F4FF; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td style="width: 330; color: #47B9FF; font-weight: bold;">equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
-     * <tr><td></td><td style="color: #47B9FF; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td></tr>
-     * <tr><td></td><td colspan=2>list of field names to keep synced between equivalent entries</td></tr>
+     * <tr><td></td><td style="color: #47B9FF; font-weight: bold;">fields_to_sync</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td>*</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td></tr>
      * <tr><td></td><td colspan=2>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td></tr>
