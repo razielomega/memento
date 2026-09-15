@@ -463,7 +463,7 @@ let Ent = {
      * <tr><td>*</td><td>entry</td><td>{<font color="#00FFD5">entry</font>}</td><td>ent</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{{<font color="#F69879">null</font>}}</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-     * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
+     * @param {string} equiv_field_name name of field that contains link to equivalent entry<br>should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
