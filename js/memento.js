@@ -453,9 +453,9 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },     
     /** <font size=1><style>.jsdoc { border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-     * .jsdoc td:nth-child(2) { width: 350px; color: #47B9FF; font-weight: bold; }
-     * .jsdoc td:nth-child(3) { width:150px }
-     * .jsdoc td:nth-child(4) { width:150px; color: #75F4FF; }
+     * .jsdoc td:nth-child(2) { width: 400px; color: #47B9FF; font-weight: bold; }
+     * .jsdoc td:nth-child(3) { width:330px }
+     * .jsdoc td:nth-child(4) { width:300px; color: #75F4FF; }
      * .jsdoc td:nth-child(5) { width:500px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry - should be a self-linking library</td></tr>
