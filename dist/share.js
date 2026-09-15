@@ -1640,7 +1640,7 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>name of field that contains link to equivalent entry<br>should be a self-linking library</td></tr>
      * <tr><td></td><td>fields_to_sync</td><td>{<font color="#FFDE70">string<font color="#8BEB47">[]</font></font>}</td><td></td><td>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td>*</td><td>entry</td><td>{<font color="#00C7B0"><tt>Entry</font>}</td><td>[<font color="#75FAFF">ent</font>]</td><td>entry to initiate sync</td></tr>
+     * <tr><td>*</td><td>entry</td><td>{<font color="#00C7B0"><tt>Entry</tt></font>}</td><td>[<font color="#75FAFF">ent</font>]</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{<font color="#F69879">null</font>}</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
