@@ -1644,14 +1644,14 @@ let Ent = {
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
-     * @param {|"UNION" | "LEFT" | "RIGHT"|} sync_type The method of syncing to use
+     * @param {"UNION" | "LEFT" | "RIGHT"} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     sync(equiv_field_name, fields_to_sync=[], sync_type="UNION", entry=ent) {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 
-      fields_to_sync.forEach(fld => {3
+      fields_to_sync.forEach(fld => {
         /** current fld to sync in ent */
         let current = f.get(fld, entry);
 
@@ -1768,7 +1768,7 @@ let changelog = {
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-Ent.link.sync("jsj",[],)
+
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
