@@ -465,7 +465,7 @@ let Ent = {
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    sync(equiv_field_name, fields_to_sync=[], entry=ent) {
+    sync(equiv_field_name, fields_to_sync=[], sync_type, entry=ent) {
       /** list of equiv entries */
       let equvs = f.get(equiv_field_name, entry);
 
