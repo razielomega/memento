@@ -1637,6 +1637,8 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td></td><td>equiv_field_name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
      * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td>list of field names to keep synced between equivalent entries</td></tr>
+     * <tr><td>--optional?--</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">field_name</td><td>{ --choose type-- }</td><td><font color="#75F4FF">default_value</font></td><td>description</td></tr>
+     * @param {type} field_name description
      * <tr><td>⊹</td><td>entry</td><td>{ <font color="#00C7B0">Entry</font> }</td><td>[ <font color="#75FAFF">ent</font> ]</td><td>entry to initiate sync</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
