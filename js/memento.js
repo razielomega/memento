@@ -8,7 +8,7 @@ let sync_types ={
   RIGHT: 'right'
 };
 
-/** @typedef {"UNION" | "LEFT" | "RIGHT"}
+/** @typedef {"UNION" | "LEFT" | "RIGHT"} type_keys */
 
 /** @type Library */
 let libr = lib();
