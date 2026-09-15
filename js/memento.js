@@ -7,7 +7,7 @@ const sync_types = {
     LEFT: 'left',
     RIGHT: 'right
 };
-
+sync_types.
 /** @type Library */
 let libr = lib();
 /** @type Entry */
