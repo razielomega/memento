@@ -1653,7 +1653,7 @@ let Ent = {
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_field_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
-     * @param {("UNION"|"LEFT"|"RIGHT")} sync_type The method of syncing to use
+     * @param {type_keys} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     sync(equiv_field_name, fields_to_sync=[], sync_type, entry=ent) {
