@@ -1,5 +1,12 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+/**
+ * @enum {string}
+ */
+const sync_types = {
+    UNION: 'union',
+    LEFT: 'left',
+    RIGHT: 'right
+};
 
 /** @type Library */
 let libr = lib();

@@ -1179,7 +1179,14 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 }
 */
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+/**
+ * @enum {string}
+ */
+const sync_types = {
+    UNION: 'union',
+    LEFT: 'left',
+    RIGHT: 'right
+};
 
 /** @type Library */
 let libr = lib();
