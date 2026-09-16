@@ -222,7 +222,7 @@ function validate(variable, ...args) {
 let val = validate;
 
 // fixme−−−⊣	clean ⊢−−− // <orangered>
-function clean() {
+function clean(input) {
   
 }
 
