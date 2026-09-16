@@ -488,6 +488,7 @@ let Ent = {
           switch (sync_type) {
             case "LEFT": 
               sync = ent_sync_val; 
+              // update changelog
               break;
             case "RIGHT": sync = new Set (equv_fld_val); break;
             default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
