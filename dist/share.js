@@ -52,8 +52,8 @@ let REGEX = {
   ws: /\s+/,
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
-  // *−−−⊣ name ⊢−−− // <#69D204>
-  name() {
+  // *−−−⊣ get ⊢−−− // <#69D204>
+  get() {
     
   }
 };
