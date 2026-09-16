@@ -467,7 +467,7 @@ let Ent = {
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param {sync_types} sync_type The method of syncing to use
-     * @param {any[]} args optional parameters
+     * @param {any | object[]} args optional parameters
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { entry: ent, unique: true, clean: true, str_delim: "," };
