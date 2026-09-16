@@ -454,7 +454,7 @@ let Ent = {
     /** <font size=1><style>.jsdoc { width:150%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
      * .jsdoc td:nth-child(2) { width: 300px; }
      * .jsdoc td:nth-child(3) { width:300px; font-size: 8.5px; font-style:italic; }
-     * .jsdoc td:nth-child(4) { width:170px; }
+     * .jsdoc td:nth-child(4) { width:300px; }
      * .jsdoc td:nth-child(5) { width:800px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
