@@ -468,7 +468,7 @@ let Ent = {
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td></td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-     * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
+     * @param <b> {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param <b> {enum} sync_type The method of syncing to use
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ⊹ optional parameters
