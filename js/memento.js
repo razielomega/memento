@@ -485,7 +485,7 @@ let Ent = {
           // sync based on type 
           if (Type.isArray(type) {
             switch (sync_type) {
-              case "UNION") sync = new Set ([...ent_sync_val, ...equv_fld_val]).filter(Boolean);
+              case "UNION": sync = new Set ([...ent_sync_val, ...equv_fld_val]).filter(Boolean);
               else if (sync_type === "LEFT") sync = new Set (ent_sync_val);
             }
           }
