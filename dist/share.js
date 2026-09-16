@@ -1720,7 +1720,8 @@ let Ent = {
         equv_ents.forEach(equv => {
           let equv_fld_val = f.get(fld, equv);
           let sync;
-
+⊹
+          
           switch (sync_type) {
             case "JOIN": 
               if (Type.isArray(type_sync_fld)) {
