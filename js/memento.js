@@ -457,7 +457,7 @@ let Ent = {
      * .jsdoc td:nth-child(4) { width:170px; }
      * .jsdoc td:nth-child(5) { width:800px; }</style>
      * <table class="jsdoc">
-     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_fld_name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_fld_<br>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
      * <tr><td></td><td colspan=3>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>list of field names to keep synced between equivalent entries</td></tr>
@@ -467,7 +467,7 @@ let Ent = {
      * <tr><td></td><td colspan=2>optional parameters</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
-     * @param {string} equiv_fld_<br>name name of field that contains link to equivalent entry - should be a self-linking library
+     * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param {sync_types} sync_type The method of syncing to use
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args optional parameters
