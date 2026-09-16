@@ -47,7 +47,13 @@ let POSITIONAL = Symbol("pos");
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 REGEX 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let REGEX = {
-  hex6: /^#([A-Fa-f0-9]{6})$/
+  hex6: /^#([A-Fa-f0-9]{6})$/,
+  // Source - https://stackoverflow.com/a/45046733
+// Posted by Steven Vachon
+// Retrieved 2026-09-16, License - CC BY-SA 3.0
+
+[^\S\r\n]+
+
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
