@@ -1650,6 +1650,7 @@ let Ent = {
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ⊹ optional parameters
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
+    sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
