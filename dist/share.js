@@ -1671,8 +1671,8 @@ let Ent = {
               default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
             }
           }
-        })
-      })
+        });
+      });
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
