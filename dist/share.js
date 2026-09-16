@@ -677,7 +677,8 @@ let val = validate;
  * @param {any} input the input value to clean
  * </i></font>*/
 function clean(input) {
-  if (!val(input)) return nb.trace("invalid input")
+  if (!val(input)) return nb.trace("invalid input", line(), input);
+  
   let type = Type.get(input);
   
 }
