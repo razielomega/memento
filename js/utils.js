@@ -232,6 +232,7 @@ let val = validate;
  * </i></font>*/
 function clean(input) {
   let type = Type.get(input);
+  
 }
 
 // note ────￫ Str <#C678FF>
