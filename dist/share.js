@@ -1666,6 +1666,7 @@ let Ent = {
           let sync;
 
           switch (sync_type) {
+            case "UNION":
             case "LEFT": 
               sync = ent_sync_val; 
               // update changelog
