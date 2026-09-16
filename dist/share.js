@@ -58,7 +58,14 @@ let REGEX = {
    * @param {string} input - the string to be transformed
    * @return {regex} returns a regex character class with escaped characters
    */
-  get
+  get (input, flags) => const escapedInput = userInput.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  
+  // 2. Inject it into your target pattern dynamically
+  // Example: Match the user input word exactly at the start of a line
+  const pattern = `^${escapedInput}`; 
+  
+  return new RegExp(pattern, flags);
+
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&'),
   }
 };
