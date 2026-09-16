@@ -451,7 +451,7 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    /** <font size=1><style>.jsdoc { width:105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
+    /** <font size=1><style>.jsdoc { width:105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 2px; padding-bottom: 2px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 2px }.jsdoc td { padding: 3px 4px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; width: 20px}
      * .jsdoc td:nth-child(2) { width: 360px; }
      * .jsdoc td:nth-child(3) { width:360px; font-style:italic; }
      * .jsdoc td:nth-child(4) { width:360px; }</style>
@@ -465,7 +465,9 @@ let Ent = {
      * <tr><td></td><td colspan=3 >The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
-     * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
+     * <tr><td>⌎</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">str_delim</td><td>{ <font color="#92ACF6">string</font> }</td><td><font color="#75F4FF">","</font></td></tr>
+     * <tr><td></td><td colspan=3>optional parameters</td></tr>
+     * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF; font-weight: bold; font-size:12px; ">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b>
      * @param {string} equiv_fld_name </b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i><b>
