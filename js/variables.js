@@ -56,7 +56,7 @@ let REGEX = {
   /**
    * takes a string input and returns the regex safe form
    * @param {string} input - the string to be transformed
-   * @return {regex} returns a regex character class with escaped characters
+   * @return {regex} returns a regex with escaped characters
    */
   get: (input, flags) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
   /**
