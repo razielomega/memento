@@ -429,8 +429,6 @@ var nb = {
   }
 }   
 
-/** @module utils */
-
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
