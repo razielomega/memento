@@ -465,7 +465,7 @@ let Ent = {
      * <tr><td></td><td colspan=3 >The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
-     * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></tr>
+     * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=4>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry to sync with - should be a self-linking library
