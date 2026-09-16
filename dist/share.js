@@ -1665,7 +1665,7 @@ let Ent = {
           // sync based on type 
           if (Type.isArray(type) {
             if (sync_type === "UNION") {
-              
+              sync = [...current, ...equv_field]
             }
           }
         })
