@@ -1650,13 +1650,8 @@ let Ent = {
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="UNION", ...args) {
-      // *−−−⊣ name ⊢−−− // <#69D204>
-      name(required_params, ...args) {
-        let defaults = { entry: ent, str_delim: "," };
-        let { entry, str_delim } = pna(...args, defaults);
-      
-        
-      }
+      let defaults = { entry: ent, str_delim: "," };
+      let { entry, str_delim } = pna(...args, defaults);
       
       /** list of equiv entries */
       let equv_ents = f.get(equiv_fld_name, entry);
