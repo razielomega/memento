@@ -1639,7 +1639,7 @@ let Ent = {
      * <tr><td></td><td rowspan=3 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_<wbr>type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>| <font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font> |</td></tr>
      * <tr><td></td><td colspan=3 >The method of syncing to use</td></tr>
-     * <tr><td>⊹</td><td rowspan=2 style=" color: #47B9FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td><td></td></tr>
+     * <tr><td>⊹</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td><td></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td></td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>no return</td></tr></table>
