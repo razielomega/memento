@@ -51,8 +51,8 @@ let REGEX = {
   /** whitespace many */
   ws: /\s+/,
   /** whitespace excluding newline*/
-  ws_x_nl: /[^\S\r\n]+/
-
+  ws_x_nl: /[^\S\r\n]+/,
+  h
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
