@@ -236,7 +236,7 @@ function clean(input, ) {
   let type = Type.get(input);
 
   switch (type) {
-    
+    case 
   }
   
 }
