@@ -1790,6 +1790,7 @@ let changelog = {
   }
 };
 
+Ent.link.sync()
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
