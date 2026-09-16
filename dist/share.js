@@ -53,7 +53,10 @@ let REGEX = {
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ getChar ⊢−−− // <#69D204>
-  
+  /**
+   * description
+   *
+   */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&'),
 
   }
