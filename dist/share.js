@@ -1664,7 +1664,7 @@ let Ent = {
           // sync based on type 
           if (Type.isArray(type) {
             if (sync_type === "UNION") {
-              let sync = new Set ([...current, ...equv_fld]);
+              let sync = new Set ([...current, ...equv_fld]).filter(Boolean);
             }
           }
         })
