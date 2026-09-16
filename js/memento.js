@@ -479,13 +479,12 @@ let Ent = {
         let sync_fld_type = Type.get(ent_sync_fld_val));
 
         equv_ents.forEach(equv => {
-          let sync = []
           let equv_fld = f.get(fld, equv);
 
           // sync based on type 
           if (Type.isArray(type) {
             if (sync_type === "UNION") {
-              sync = [...current, ...equv_fld]
+              let sync = new Set ([...current, ...equv_fld]);
             }
           }
         })
