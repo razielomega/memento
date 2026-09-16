@@ -8,8 +8,8 @@
  * @class
  */
 class chars {
-  constructor(){
-    this. = ;
+  constructor(tab){
+    this.tab = tab;
   }
 }
 
