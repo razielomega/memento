@@ -452,8 +452,8 @@ let Ent = {
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     /** <font size=1><style>.jsdoc { width:100%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-     * .jsdoc td:nth-child(2) { width: 300px; }
-     * .jsdoc td:nth-child(3) { width:300px; font-size: 8.5px; font-style:italic; }
+     * .jsdoc td:nth-child(2) { width: 330px; }
+     * .jsdoc td:nth-child(3) { width:330px; font-size: 8.5px; font-style:italic; }
      * .jsdoc td:nth-child(4) { width:300px; }
      * .jsdoc td:nth-child(5) { width:500px; }</style>
      * <table class="jsdoc">
