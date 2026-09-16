@@ -9,7 +9,7 @@
  */
 class chars {
   /**
-   * <tr><td>--optional?--</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">field_name</td><td>{ --choose type-- }</td><td><font color="#75F4FF">default_value</font></td><td>description</td></tr>
+   * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">field_name</td><td>{ --choose type-- }</td><td><font color="#75F4FF">default_value</font></td><td>description</td></tr>
    * @param {type} field_name description
    *
    */
