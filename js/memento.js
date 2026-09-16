@@ -471,8 +471,8 @@ let Ent = {
      * @param {string} equiv_fld_name </b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i><b>
      * @param {string[]} flds_to_sync </b><i>list of field names to keep synced between equivalent entries</i> [ <font color="#75F4FF">[]</font> ]<b>
      * @param {string} sync_type </b><i>the method of syncing to use</i> [ <font color="#75F4FF">"JOIN"</font> ]<b>
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b><i>⊹ optional parameters<b>
-     * @return {null} </b><i>no return</font>*/
+     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b><i>⊹ optional parameters</i><b>
+     * @return {null} </b><i>no return</i></font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
