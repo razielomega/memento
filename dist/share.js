@@ -649,6 +649,8 @@ function validate(variable, ...args) {
 }
 let val = validate;
 
+
+
 // note ────￫ Str <#C678FF>
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
