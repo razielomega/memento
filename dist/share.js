@@ -12,7 +12,7 @@ class chars {
     this.tab = tab;
   }
 }
-
+chars.
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
