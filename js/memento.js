@@ -482,7 +482,9 @@ let Ent = {
           let equv_field = f.get(fld, equv);
 
           // sync based on type 
-          if (Type.isArray(Type.get(current)))
+          if (Type.isArray(Type.get(current))) {
+            
+          }
         })
       })
     }
