@@ -476,13 +476,14 @@ let Ent = {
       fields_to_sync.forEach(fld => {
         /** current fld to sync in ent */
         let current = f.get(fld, entry);
+        let type = Type.get(current))
 
         equvs.forEach(equv => {
           let sync = []
           let equv_field = f.get(fld, equv);
 
           // sync based on type 
-          if (Type.isArray(Type.get(current))) {
+          if (Type.isArray(type) {
             
           }
         })
