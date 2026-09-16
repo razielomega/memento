@@ -53,6 +53,11 @@ let REGEX = {
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ getChar ⊢−−− // <#69D204>
+  /**
+   * takes a string input and returns the regex safe form for a character class
+   * @param {string} input - the string to be transformed
+   * @return {regex} returns a regex character class with escaped characters
+   */
   get: (input, flags) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
   /**
    * takes a string input and returns the regex safe form for a character class
