@@ -488,7 +488,7 @@ let Ent = {
               case "UNION": sync = new Set ([...ent_sync_val, ...equv_fld_val]).filter(Boolean); break;
               case "LEFT": sync = new Set (ent_sync_val); break;
               case "RIGHT": sync = new Set (equv_fld_val); break;
-              default: nb.err(`unknown sync_type ${sync_type}`)
+              default: nb.err(`unknown sync_type ${sync_type}`, line(), {ret})
             }
           }
         })
