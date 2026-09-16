@@ -676,7 +676,7 @@ let val = validate;
  * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
  * @param {any} input the input value to clean
  * </i></font>*/
-function clean(input) {
+function clean(input, ) {
   if (!val(input)) return nb.trace("invalid input", line(), input);
   
   let type = Type.get(input);
