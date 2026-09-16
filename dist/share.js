@@ -1651,14 +1651,14 @@ let Ent = {
      * @return {null} no return</font>*/
     sync(equiv_field_name, fields_to_sync=[], sync_type, entry=ent) {
       /** list of equiv entries */
-      let equvs = f.get(equiv_field_name, entry);
+      let equv_ents = f.get(equiv_field_name, entry);
 
       fields_to_sync.forEach(fld => {
         /** current fld to sync in ent */
         let current = f.get(fld, entry);
         let type = Type.get(current));
 
-        equvs.forEach(equv => {
+        equv_ents.forEach(equv => {
           let sync = []
           let equv_field = f.get(fld, equv);
 
