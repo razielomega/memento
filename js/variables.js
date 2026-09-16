@@ -7,7 +7,11 @@
  * class to hold special char forms
  * @class
  */
-class chars = {}
+class chars {
+  constructor(){
+    this. = ;
+  }
+}
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
