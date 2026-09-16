@@ -465,15 +465,15 @@ let Ent = {
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
-     * @param {string[]} fields_to_sync list of field names to keep synced between equivalent entries
+     * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param {sync_types} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
-    sync(equiv_fld_name, fields_to_sync=[], sync_type, entry=ent) {
+    sync(equiv_fld_name, flds_to_sync=[], sync_type, entry=ent) {
       /** list of equiv entries */
       let equv_ents = f.get(equiv_fld_name, entry);
 
-      fields_to_sync.forEach(sync_fld => {
+      flds_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
         let ent_sync_fld_val = f.get(sync_fld, entry);
         let sync_fld_type = Type.get(ent_sync_fld_val));
