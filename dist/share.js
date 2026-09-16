@@ -677,7 +677,7 @@ let val = validate;
  * @param {any} input the input value to clean
  * </i></font>*/
 function clean(input) {
-  
+  let type = Type.get(inout)
 }
 
 // note ────￫ Str <#C678FF>
