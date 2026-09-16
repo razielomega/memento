@@ -1652,7 +1652,7 @@ let Ent = {
     sync(equiv_fld_name, flds_to_sync=[], sync_type="UNION", ...args) {
       // *−−−⊣ name ⊢−−− // <#69D204>
       name(required_params, /*...args*/) {
-        let defaults = { entry: ent, str_delim: default_val2 };
+        let defaults = { entry: ent, str_delim: "," };
         let { entry, str_delim } = pna(/*...args*/, defaults);
       
         
