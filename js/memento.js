@@ -457,12 +457,12 @@ let Ent = {
      * .jsdoc td:nth-child(4) { width:360px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_<wbr>fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
-     * <tr><td></td><td colspan=3>name of field that contains link to equivalent entry to sync with<br>→ should be a self-linking library</td></tr>
+     * <tr><td></td><td colspan=3 style="width:500px">name of field that contains link to equivalent entry to sync with<br>→ should be a self-linking library</td></tr>
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_<wbr>to_<wbr>sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td></td><td rowspan=3 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_<wbr>type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>| "JOIN" | "LEFT" | "RIGHT" |</td></tr>
-     * <tr><td></td><td colspan=3 style="width:500px">The method of syncing to use</td></tr>
+     * <tr><td></td><td colspan=3>The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style=" color: #47B9FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td><td></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td></td><td></td></tr>
