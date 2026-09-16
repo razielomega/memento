@@ -487,7 +487,7 @@ let Ent = {
             if (sync_type === "UNION") {
               sync = new Set ([...current, ...equv_fld]).filter(Boolean);
             }
-            else if (sync_type === "LEFT") 
+            else if (sync_type === "LEFT") sync = 
           }
         })
       })
