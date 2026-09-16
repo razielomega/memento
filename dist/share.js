@@ -48,8 +48,10 @@ let POSITIONAL = Symbol("pos");
 // !𝄛𝄛𝄛𝄛𝄛𝄛 REGEX 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let REGEX = {
   hex6: /^#([A-Fa-f0-9]{6})$/,
+  /** whitespace many */
   ws: \s+,
-  ws_no[^\S\r\n]+
+  /** whitespace excluding newline*/
+  ws_x_nl: [^\S\r\n]+
 
 };
 
