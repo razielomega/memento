@@ -7,7 +7,7 @@
  * class to hold special char forms
  * @class
  */
-
+class chars
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
