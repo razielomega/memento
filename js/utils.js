@@ -227,8 +227,8 @@ let val = validate;
  * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 15% ; }.jsdoc td:nth-child(3) { width: 20% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
  * <table class="jsdoc">
  * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">input</td><td>{ <font color="#92ACF6">any</font> }</td><td><font color="#75F4FF"></font></td><td>the input value to clean</td></tr>
- * @param {any} input the input value to clean
  * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
+ * @param {any} input the input value to clean
  * </i></font>*/
 function clean(input) {
   
