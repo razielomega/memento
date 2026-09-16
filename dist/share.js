@@ -1645,7 +1645,7 @@ let Ent = {
      * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry to sync with - should be a self-linking library
-     * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
+     * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries [ <font color="#75F4FF">[]</font> ]
      * @param {string} sync_type The method of syncing to use [ <font color="#75F4FF">"JOIN"</font> ]
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ⊹ optional parameters
      * @return {null} no return</font>*/
