@@ -1653,9 +1653,9 @@ let Ent = {
       /** list of equiv entries */
       let equv_ents = f.get(equiv_field_name, entry);
 
-      fields_to_sync.forEach(sync_field => {
+      fields_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
-        let main_sync_field_val = f.get(sync_field, entry);
+        let main_sync_field_val = f.get(sync_fld, entry);
         let sync_field_type = Type.get(main_sync_field_val));
 
         equv_ents.forEach(equv => {
