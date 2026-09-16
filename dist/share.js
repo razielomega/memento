@@ -682,7 +682,7 @@ function clean(input) {
   let type = Type.get(input);
 
   switch (true) {
-    case type === "string":
+    case type === "string": input.
   }
   
 }
