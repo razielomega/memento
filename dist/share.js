@@ -1649,7 +1649,7 @@ let Ent = {
      * @param {sync_types} sync_type The method of syncing to use
      * @param {Entry} entry entry to initiate sync
      * @return {null} no return</font>*/
-    sync(equiv_fld_name, flds_to_sync=[], sync_type="UNION", ...args) {
+    sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { entry: ent, str_delim: "," };
       let { entry, str_delim } = pna(...args, defaults);
       
@@ -1666,7 +1666,7 @@ let Ent = {
           let sync;
 
           switch (sync_type) {
-            case "UNION":
+            case "JOIN": 
             case "LEFT": 
               sync = ent_sync_val; 
               // update changelog
