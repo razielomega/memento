@@ -222,6 +222,12 @@ function validate(variable, ...args) {
 let val = validate;
 
 // fixme−−−⊣	clean ⊢−−− // <orangered>
+/** <font size=1>cleans an input
+ * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
+ * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 15% ; }.jsdoc td:nth-child(3) { width: 20% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
+ * <table class="jsdoc">
+ * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
+ * </i></font>*/
 function clean(input) {
   
 }
