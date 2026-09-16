@@ -234,6 +234,10 @@ function clean(input, ) {
   if (!val(input)) return nb.trace("invalid input", line(), input);
   
   let type = Type.get(input);
+
+  switch (type) {
+    
+  }
   
 }
 
