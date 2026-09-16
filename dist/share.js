@@ -1647,11 +1647,11 @@ let Ent = {
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param {sync_types} sync_type The method of syncing to use
-     * @param {Array<({id: string, value: *} | *)>} args optional parameters
+     * @param {Array<({entry: Ent, unique: boolean, clean: boolean})>} args optional parameters
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
-      let defaults = { entry: ent, unique: true, clean: true, str_delim: "," };
-      let { entry, unique, clean, str_delim } = pna(...args, defaults);
+      let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
+      let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
       /** list of equiv entries */
       let equv_ents = f.get(equiv_fld_name, entry);
