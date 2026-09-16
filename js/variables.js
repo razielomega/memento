@@ -58,7 +58,7 @@ let REGEX = {
    * @param {string} input - the string to be transformed
    * @return {regex} returns a regex character class with escaped characters
    */
-  get (input, flags) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+  get: (input, flags) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
   }
 };
