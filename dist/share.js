@@ -649,7 +649,10 @@ function validate(variable, ...args) {
 }
 let val = validate;
 
-he
+fixme−−−⊣	function_name ⊢−−− // <orangered>
+function function_name() {
+  
+}
 
 // note ────￫ Str <#C678FF>
 let Str = {
