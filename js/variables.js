@@ -55,7 +55,8 @@ let REGEX = {
   // *−−−⊣ getChar ⊢−−− // <#69D204>
   /**
    * takes a string input and returns the regex safe form for a character class
-   *
+   * @param {string} input - the string to be transformed
+   * @return {}
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&'),
 
