@@ -9,8 +9,8 @@
  */
 class chars {
   /**
-   * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">tab</td><td>{ <font color="#FFDE70">string</font> }</td><td><font color="#75F4FF"></font></td><td>description</td></tr>
-   * @param {type} tab description
+   * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">tab</td><td>{ <font color="#FFDE70">string</font> }</td><td><font color="#75F4FF"></font></td><td></td></tr>
+   * @param {string} tab 
    *
    */
   constructor(tab){
