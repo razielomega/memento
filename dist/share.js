@@ -1660,12 +1660,12 @@ let Ent = {
 
         equv_ents.forEach(equv => {
           let sync = []
-          let equv_field = f.get(fld, equv);
+          let equv_fld = f.get(fld, equv);
 
           // sync based on type 
           if (Type.isArray(type) {
             if (sync_type === "UNION") {
-              sync = [...current, ...equv_field]
+              sync = [...current, ...equv_fld]
             }
           }
         })
