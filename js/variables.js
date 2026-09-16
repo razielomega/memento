@@ -52,7 +52,10 @@ let REGEX = {
   ws: /\s+/,
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
-  h
+  // *−−−⊣ name ⊢−−− // <#69D204>
+  name() {
+    
+  }
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
