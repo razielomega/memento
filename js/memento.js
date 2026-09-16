@@ -465,7 +465,7 @@ let Ent = {
      * <tr><td></td><td colspan=3 >The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
-     * <tr><td></td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">str_delim</td><td>{ <font color="#92ACF6">string</font> }</td><td><font color="#75F4FF">","</font></td></tr>
+     * <tr><td>└</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">str_delim</td><td>{ <font color="#92ACF6">string</font> }</td><td><font color="#75F4FF">","</font></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
      * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF; font-weight: bold; font-size:12px; ">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
