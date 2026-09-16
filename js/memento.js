@@ -487,7 +487,7 @@ let Ent = {
 
           switch (sync_type) {
             case "JOIN": 
-              if (Type.isArray(type_sync_fld))
+              if (Type.isArray(type_sync_fld)) sync = 
             case "LEFT": 
               sync = ent_sync_val; 
               // update changelog
