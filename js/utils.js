@@ -221,8 +221,8 @@ function validate(variable, ...args) {
 }
 let val = validate;
 
-fixme−−−⊣	function_name ⊢−−− // <orangered>
-function function_name() {
+fixme−−−⊣	clean ⊢−−− // <orangered>
+function clean() {
   
 }
 
