@@ -1642,12 +1642,12 @@ let Ent = {
      * <tr><td></td><td>fields_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td>list of field names to keep synced between equivalent entries</td></tr>
      * <tr><td></td><td>sync_type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td><td>The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">args</td><td>{ <font color="#92ACF6">any</font> }</td><td><font color="#75F4FF"></font></td><td>optional parameters</td></tr>
-     * @param {any[]} args optional parameters
      * <tr style="background-color: #F6987911; border-bottom: hidden; border-top: hidden; "><td></td><td style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td><td>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
      * @param {string} equiv_fld_name name of field that contains link to equivalent entry - should be a self-linking library
      * @param {string[]} flds_to_sync list of field names to keep synced between equivalent entries
      * @param {sync_types} sync_type The method of syncing to use
+     * @param {any[]} args optional parameters
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { entry: ent, unique: true, clean: true, str_delim: "," };
