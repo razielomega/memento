@@ -53,8 +53,7 @@ let REGEX = {
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ getChar ⊢−−− // <#69D204>
-  getChar() {
-    const escapedInput = userInput.replace(/[\\\]\-^]/g, '\\$&');
+  getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&'),
 
   }
 };
