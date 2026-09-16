@@ -1651,7 +1651,7 @@ let Ent = {
      * @param {string} args.str_delim if fields to sync are strings, the delimiter when joining
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
-      str_delim;
+      args[str_delim;
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
