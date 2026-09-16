@@ -54,7 +54,7 @@ let REGEX = {
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ getChar ⊢−−− // <#69D204>
   /**
-   * description
+   * takes a string input and returns the regex safe form for a character
    *
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&'),
