@@ -49,7 +49,7 @@ let POSITIONAL = Symbol("pos");
 let REGEX = {
   hex6: /^#([A-Fa-f0-9]{6})$/,
   ws: \s+,
-  [^\S\r\n]+
+  ws_no[^\S\r\n]+
 
 };
 
