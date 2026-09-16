@@ -614,5 +614,5 @@ let changelog = {
 };
 Ent.link.sync("",[],"")
 {
-  
+  equiv_fld_name
 }

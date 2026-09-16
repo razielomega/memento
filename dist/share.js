@@ -1790,7 +1790,7 @@ let changelog = {
 };
 Ent.link.sync("",[],"")
 {
-  
+  equiv_fld_name
 }
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
