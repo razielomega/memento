@@ -1654,7 +1654,7 @@ let Ent = {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
-      /** list of equiv entries */
+      /** array of equiv entries */
       let equv_ents = f.get(equiv_fld_name, entry);
 
       flds_to_sync.forEach(sync_fld => {
