@@ -221,7 +221,7 @@ function validate(variable, ...args) {
 }
 let val = validate;
 
-
+he
 
 // note ────￫ Str <#C678FF>
 let Str = {
