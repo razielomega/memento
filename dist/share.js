@@ -1635,9 +1635,9 @@ let Ent = {
      * <table class="jsdoc">
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_fld_name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
      * <tr><td></td><td colspan=3>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
-     * <tr><td></td><td rowspan=2>flds_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_to_sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td></td><td rowspan=2>sync_type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td><td></td></tr>
+     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td><td></td></tr>
      * <tr><td></td><td colspan=3>The method of syncing to use</td></tr>
      * <tr><td>⊹</td><td rowspan=2 style=" color: #47B9FF; font-weight: bold;">args</td><td>{ <font color="#92ACF6">any</font> }</td><td><font color="#75F4FF"></font></td><td></td></tr>
      * <tr><td></td><td colspan=2>optional parameters</td></tr>
