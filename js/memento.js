@@ -613,3 +613,6 @@ let changelog = {
   }
 };
 Ent.link.sync(,,"")
+{
+  sync_type
+}

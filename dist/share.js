@@ -1789,6 +1789,9 @@ let changelog = {
   }
 };
 Ent.link.sync(,,"")
+{
+  sync_type
+}
 /// <reference path="./js/variables.js" />
 /// <reference path="./js/debug.js" />
 /// <reference path="./js/utils.js" />
