@@ -1644,11 +1644,11 @@ let Ent = {
      * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF;">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
      * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b>
-     * @param {string} equiv_fld_name </b>name of field that contains link to equivalent entry to sync with - should be a self-linking library
-     * @param {string[]} flds_to_sync </b>list of field names to keep synced between equivalent entries [ <font color="#75F4FF">[]</font> ]
-     * @param {string} sync_type </b>the method of syncing to use [ <font color="#75F4FF">"JOIN"</font> ]
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b>⊹ optional parameters
-     * @return {null} no return</font>*/
+     * @param {string} equiv_fld_name </b>name of field that contains link to equivalent entry to sync with - should be a self-linking library<b>
+     * @param {string[]} flds_to_sync </b>list of field names to keep synced between equivalent entries [ <font color="#75F4FF">[]</font> ]<b>
+     * @param {string} sync_type </b>the method of syncing to use [ <font color="#75F4FF">"JOIN"</font> ]<b>
+     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b>⊹ optional parameters<b>
+     * @return {null} </b>no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
