@@ -1631,7 +1631,7 @@ let Ent = {
      * .jsdoc td:nth-child(2) { width: 300px; }
      * .jsdoc td:nth-child(3) { width:300px; font-size: 8.5px; font-style:italic; }
      * .jsdoc td:nth-child(4) { width:300px; }
-     * .jsdoc td:nth-child(5) { width:800px; }</style>
+     * .jsdoc td:nth-child(5) { width:500px; }</style>
      * <table class="jsdoc">
      * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td><td></td></tr>
      * <tr><td></td><td colspan=3>name of field that contains link to equivalent entry<br>→ should be a self-linking library</td></tr>
