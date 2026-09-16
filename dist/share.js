@@ -1647,7 +1647,7 @@ let Ent = {
      * @param {string} equiv_fld_name </b>name of field that contains link to equivalent entry to sync with - should be a self-linking library
      * @param {string[]} flds_to_sync </b>list of field names to keep synced between equivalent entries [ <font color="#75F4FF">[]</font> ]
      * @param {string} sync_type </b>the method of syncing to use [ <font color="#75F4FF">"JOIN"</font> ]
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ⊹ optional parameters
+     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b>⊹ optional parameters
      * @return {null} no return</font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
