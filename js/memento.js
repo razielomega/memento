@@ -476,7 +476,7 @@ let Ent = {
       fields_to_sync.forEach(fld => {
         /** current fld to sync in ent */
         let current = f.get(fld, entry);
-        let type = Type.get(current))
+        let type = Type.get(current));
 
         equvs.forEach(equv => {
           let sync = []
