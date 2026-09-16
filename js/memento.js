@@ -472,8 +472,8 @@ let Ent = {
     sync(equiv_fld_name, flds_to_sync=[], sync_type="UNION", ...args) {
       // *−−−⊣ name ⊢−−− // <#69D204>
       name(required_params, /*...args*/) {
-        let defaults = { param1: default_val1, param2: default_val2 };
-        let { param1, param2 } = pna(/*...args*/, defaults);
+        let defaults = { entry: ent, param2: default_val2 };
+        let { entry, param2 } = pna(/*...args*/, defaults);
       
         
       }
