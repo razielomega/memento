@@ -6,7 +6,7 @@
 /**
  * object to hold special char forms
  */
-let chars {
+let Chars {
   
 }
 /**
