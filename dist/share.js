@@ -4,7 +4,7 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
- * object to hold special char forms
+ * object to hold special char forms. key on 
  * @property {string} esc - common escape sequence
  * @property {string} uc - unicode decimal value<br>also used in SHEETS and EXCEL formulas as CHAR(uc)
  * @property {string} html - common escape sequence
