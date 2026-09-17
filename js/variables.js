@@ -4,10 +4,9 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
- * class to hold special char forms
- * @class
+ * object to hold special char forms
  */
-class chars {
+let chars {
   /**
    * @param {string} tab 
    *
