@@ -5,6 +5,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
  * object to hold special char forms
+ * 
  */
 let CHARS {
   
