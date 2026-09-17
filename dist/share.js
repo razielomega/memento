@@ -11,8 +11,7 @@ let chars {
    * @param {string} tab 
    *
    */
-  constructor(esc, xls, html){
-    this.this.edcs.tab = tab;
+  
   }
 }
 
