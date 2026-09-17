@@ -4,10 +4,13 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
- * object to hold special char forms
+ * class to hold special char forms
+ * @class
  */
-let Chars {
-  
+let charClass {
+  constructor(esc, xls, html) {
+    
+  }
 }
 /**
  * object to hold special char forms
