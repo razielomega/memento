@@ -6,7 +6,7 @@
 /**
  * object to hold special char forms
  * @property {string} esc - common escape sequence
- * @property {string} xls - 
+ * @property {string}  - 
  */
 let CHARS {
   
