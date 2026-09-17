@@ -12,8 +12,8 @@ class chars {
    * @param {string} tab 
    *
    */
-  constructor(tab){
-    this.tab = tab;
+  constructor(esc, xls, html){
+    this.this.edcs.tab = tab;
   }
 }
 
