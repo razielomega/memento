@@ -5,7 +5,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
  * object to hold special char forms
- * @property 
+ * @property {string} esc - common escape sequence
  */
 let CHARS {
   
