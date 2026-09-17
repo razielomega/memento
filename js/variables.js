@@ -9,7 +9,9 @@
  */
 let charClass {
   constructor(esc, xls, html) {
-    
+    this.esc = esc;
+    this.this.xls = xls;
+    this.html = html;
   }
 }
 /**
