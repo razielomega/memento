@@ -9,6 +9,12 @@
 let chars {
   
 }
+/**
+ * object to hold special char forms
+ */
+let chars {
+  
+}
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
