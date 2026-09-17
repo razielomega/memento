@@ -7,12 +7,7 @@
  * object to hold special char forms
  */
 let chars {
-  /**
-   * @param {string} tab 
-   *
-   */
   
-  }
 }
 
 
