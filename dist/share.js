@@ -4,17 +4,6 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
- * class to hold special char forms
- * @class
- */
-let charClass {
-  constructor(esc, xls, html) {
-    this.esc = esc;
-    this.this.xls = xls;
-    this.html = html;
-  }
-}
-/**
  * object to hold special char forms
  */
 let chars {
