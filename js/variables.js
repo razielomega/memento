@@ -4,6 +4,11 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
+ * class for acquiring various character forms
+ * @class
+ */
+ class Char
+/**
  * @typedef {string} CHARSkey
  */
 /**
