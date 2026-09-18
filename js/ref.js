@@ -1,4 +1,4 @@
-  
+let htmlNamedRef = {
   "&Tab;": "\t",
   "&NewLine;": "\n",
   "&excl;": "!",
@@ -2124,3 +2124,4 @@
   "&gesl;": "⋛︀",
   "&notindot;": "⋵̸",
   "&notinE;": "⋹̸",
+    }
