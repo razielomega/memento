@@ -8,7 +8,7 @@
  * @class
  */
  class getChar {
-   constructor() {
+   constructor(dec) {
      
    }
  }
