@@ -9,7 +9,7 @@
  */
  class getChar {
    constructor(dec) {
-     this.
+     this.html_dec = 
    }
  }
 /**
