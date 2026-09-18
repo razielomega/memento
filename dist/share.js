@@ -1,3 +1,4 @@
+
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
@@ -8,11 +9,39 @@
  * @class
  */
  class getChar {
-   constructor(dec) {
-     this.html_dec = `&#${dec};`;
-     this.html_hex = `&#x${dec};`;
-   }
- }
+  /**
+   * @param {string} char - a single character (use escape values for controls)
+   */
+  constructor(char) {
+    if (!char || [...char].length !== 1) {
+      throw new Error("input must be exactly one character");
+    }
+    this.char = char;
+    // get full unicode code point (supports emojis/surrogate pairs)
+    this.codePoint = char.codePointAt(0);
+  }
+  /** decimal */
+  get dec() { return this.codePoint; }
+
+  /** hexadecimal */
+  get hex() { return this.codePoint.toString(16).toUpperCase(); }
+
+     // 3. HTML Named Entity (Fallback to numeric if no named representation exists)
+  get htmlNamed() {
+    const namedMap = {
+      '"': '&quot;', '&': '&amp;', "'": '&apos;', '<': '&lt;', '>': '&gt;',
+      ' ': '&nbsp;', '¢': '&cent;', '£': '&pound;', '¤': '&currency;',
+      '¥': '&yen;', '¦': '&brvbar;', '§': '&sect;', '¨': '&uml;',
+      '©': '&copy;', 'ª': '&ordf;', '«': '&laquo;', '¬': '&not;',
+      '®': '&reg;', '¯': '&macr;', '°': '&deg;', '±': '&plusmn;',
+      '²': '&sup2;', '³': '&sup3;', '´': '&acute;', 'µ': '&micro;',
+      '¶': '&para;', '·': '&middot;', '¸': '&cedil;', '¹': '&sup1;',
+      'º': '&ordm;', '»': '&raquo;', '¼': '&frac14;', '½': '&frac12;',
+      '¾': '&frac34;', '¿': '&iquest;', '×': '&times;', '÷': '&divide;'
+    };
+    return namedMap[this.char] || this.htmlDec;
+  }
+}
 /**
  * @typedef {string} CHARSkey
  */
