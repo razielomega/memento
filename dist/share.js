@@ -4,13 +4,20 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
- * object to hold special char forms. key on unicode name
- * @property {string} esc - common escape sequence
- * @property {string} uc - unicode decimal value<br>also used in SHEETS and EXCEL formulas as CHAR(uc)
- * @property {string} html - common escape sequence
+ * @typedef {string} CHARSkey
  */
-let CHARS {
-  
+/**
+ * @typedef {Object} CHARStype
+ * @property {string} esc - common escape sequence
+ * @property {number} dec - decimal value. used in SHEETS and EXCEL formulas as CHAR(dec)
+ * @property {string} html - 
+ */
+/**
+ * object to hold special char forms. key on unicode name
+ */
+let Chars = {
+  /** @type CHARStype */
+  tab: { esc: "\t", dec: 9, html: { named: ["&Tab;"], dec: undefined, hex: undefined } }
 }
 
 
@@ -688,7 +695,10 @@ let val = validate;
  * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
  * @param {any} input the input value to clean
  * </i></font>*/
-function clean(input) {
+function clean(input, ...args) {
+  let defaults = { include: ws, exclude: [] };
+  let { include, exclude } = pna(args, defaults);
+  
   if (!val(input)) return nb.trace("invalid input", line(), input);
   
   let type = Type.get(input);
