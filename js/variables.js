@@ -8,7 +8,9 @@
  * @class
  */
  class getChar {
-   
+   constructor() {
+     
+   }
  }
 /**
  * @typedef {string} CHARSkey
