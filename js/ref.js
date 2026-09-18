@@ -1,5 +1,5 @@
 "entity": "character",
-"&Tab;":  " ",
+"&Tab;": ",
 "&NewLine;": "\n",
 "&excl;": "!",
 "&QUOT;": ",
