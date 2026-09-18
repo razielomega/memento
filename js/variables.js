@@ -9,7 +9,7 @@
  */
  class getChar {
    constructor(dec) {
-     
+     this.
    }
  }
 /**
