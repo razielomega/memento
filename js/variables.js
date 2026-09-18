@@ -7,7 +7,9 @@
  * class for acquiring various character forms
  * @class
  */
- class Char
+ class getChar {
+   
+ }
 /**
  * @typedef {string} CHARSkey
  */
