@@ -8,11 +8,11 @@
  * class for acquiring various character forms
  * @class
  */
- class getChar {
+/** class getChar {
   /**
    * @param {string} char - a single character (use escape values for controls)
    */
-  constructor(char) {
+/**  constructor(char) {
     if (!char || [...char].length !== 1) {
       throw new Error("input must be exactly one character");
     }
@@ -21,10 +21,10 @@
     this.codePoint = char.codePointAt(0);
   }
   /** decimal */
-  get dec() { return this.codePoint; }
+ /** get dec() { return this.codePoint; }
 
   /** hexadecimal */
-  get hex() { return this.codePoint.toString(16).toUpperCase(); }
+/**  get hex() { return this.codePoint.toString(16).toUpperCase(); }
 
      // 3. HTML Named Entity (Fallback to numeric if no named representation exists)
   get htmlNamed() {
@@ -54,12 +54,12 @@
 /**
  * object to hold special char forms. key on unicode name
  */
-let Chars = {
+/**let Chars = {
   /** @type CHARStype */
-  tab: { esc: "\t", dec: 9, html: { named: ["&Tab;"], dec: undefined, hex: undefined } }
+/**  tab: { esc: "\t", dec: 9, html: { named: ["&Tab;"], dec: undefined, hex: undefined } }
 }
 
-
+*/
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let UD = void 0;
