@@ -1589,7 +1589,7 @@ let Ent = {
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ") {
-      if (!val(fld)) { return nb.err(`invalid `,line());
+      if (!val(fld)) { return nb.err(`invalid field ${}`,line(),);
       let full = [];
 
         let type = TypeMD.get(fld);
