@@ -1794,7 +1794,7 @@ let Ent = {
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
-  /** <font size=1>description
+  /** <font size=1>(re)names an entry based on uniqueness and related values
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    
    * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
