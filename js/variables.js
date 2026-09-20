@@ -122,7 +122,6 @@ let REGEX = {
    * @return {regex} returns a regex character class with escaped characters
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
-  }
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>

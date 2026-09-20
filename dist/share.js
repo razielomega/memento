@@ -123,7 +123,6 @@ let REGEX = {
    * @return {regex} returns a regex character class with escaped characters
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
-  }
 };
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
@@ -1710,7 +1709,9 @@ let Ent = {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
-    // get a linked entry list's subfield
+    /** get a linked entry list's subfield
+     * @param {string} link_field_name the name of the linked field that contains a subfield
+    */
     sub(link_field_name, sub_field_name, entry=ent) {      
       let link_field = f.get(link_field_name, entry);
     
@@ -1731,35 +1732,35 @@ let Ent = {
      * .jsdoc td:nth-child(3) { width:360px; font-style:italic; }
      * .jsdoc td:nth-child(4) { width:360px; }</style>
      * <table class="jsdoc">
-     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_<wbr>fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td></tr>
-     * <tr><td></td><td colspan=3 style="width:500px">name of field that contains link to equivalent entry to sync with<br>→ should be a self-linking library</td></tr>
-     * <tr><td></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_<wbr>to_<wbr>sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td></tr>
-     * <tr><td></td><td colspan=3>list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td></td><td rowspan=3 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_<wbr>type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td></tr>
-     * <tr><td></td><td colspan=3>| <font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font> |</td></tr>
-     * <tr><td></td><td colspan=3 >The method of syncing to use</td></tr>
+     * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px"></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_<wbr>fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td></tr>
+     * <tr><td colspan=3 style="width:500px border-top: 1px solid #ffffff11">name of field that contains link to equivalent entry to sync with<br>→ should be a self-linking library</td></tr>
+     * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px"></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_<wbr>to_<wbr>sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td></tr>
+     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">list of field names to keep synced between equivalent entries</td></tr>
+     * <tr><td rowspan=3 style="padding-top: 5px; font-size: 20px"></td><td rowspan=3 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_<wbr>type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td></tr>
+     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">| <font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font> |</td></tr>
+     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">The method of syncing to use</td></tr>
      * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px">ᛃ</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td></tr>
-     * <tr><td colspan=3>optional parameters</td></tr>
+     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">optional parameters</td></tr>
      * <tr><td></td><td rowspan=2 style=" font-weight: bold; font-size:12px">└≻ <font color="#6BC6FF">str_delim</font></td><td>{ <font color="#92ACF6">string</font> }</td><td><font color="#75F4FF">","</font></td></tr>
      * <tr><td></td><td colspan=3>optional parameters</td></tr>
      * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF; font-weight: bold; font-size:12px; ">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
      * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
-     * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b>
-     * @param {string} equiv_fld_name </b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i><b>
-     * @param {string[]} flds_to_sync </b><i>list of field names to keep synced between equivalent entries</i> <wbr>[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
-     * @param {string} sync_type </b><i>the method of syncing to use</i> <wbr>[&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <wbr>《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args </b><i>⊹ optional parameters</i><b>
+     * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
+     * @param {string} equiv_fld_name ✦</font></b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i>✦<b>
+     * @param {string[]} flds_to_sync ✦</b><i>list of field names to keep synced between equivalent entries</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
+     * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
+     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
      * @return {null} </b><i>no return</i></font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
-      let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
+     /** let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
       /** array of equiv entries */
-      let equv_ents = f.get(equiv_fld_name, entry);
+   /**   let equv_ents = f.get(equiv_fld_name, entry);
 
       flds_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
-        let ent_sync_val = f.get(sync_fld, entry);
+   /**     let ent_sync_val = f.get(sync_fld, entry);
         let type_sync_fld = Type.get(ent_sync_val));
 
         equv_ents.forEach(equv => {
@@ -1783,7 +1784,7 @@ let Ent = {
           }
         });
       });
-    }
+    }*/
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   set(field_name, value, entry=ent) {    
@@ -1793,6 +1794,13 @@ let Ent = {
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
+  /** <font size=1> (re)names an entry based on uniqueness and related values
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
+   * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 15% ; }.jsdoc td:nth-child(3) { width: 20% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
+   * <table class="jsdoc">
+   * <tr><td></td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">main_field</td><td>{ <font color="#FFDE70">string</font> }</td><td><font color="#75F4FF">"name"</font></td><td>the name of the main entry field to base name update on</td></tr>
+   * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
+   * @param {string} main_field the name of the main entry field to base name update on</i></font>*/
   differentiateNames(main_field, diff_field, name_field, ...args) {
     let defaults = {
       entry: ent,
