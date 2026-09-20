@@ -1327,7 +1327,7 @@ let  Ui = {
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text="", font) {
     let output = uie.edit(text);
-    return (val(font)) ? output.font(font) : output;  
+    return (val(font)) ? output.font(font) : output;
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], change=null) {
@@ -1341,11 +1341,6 @@ let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>get a library by name or id
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * .jsdoc td:first-child { width: 3% ; }.jsdoc td:nth-child(2) { width: 20% ; }.jsdoc td:nth-child(3) { width: 25% ; }.jsdoc td:nth-child(4) { width: 25% ; }</style>
-   * <table class="jsdoc">
-   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF">return ≻</font></td><td> { <font color="#00C7B0">Library</font> }</td><td><font color="#75F4FF"></font><td></td></td></td></tr>
-   * <tr style="background-color: #00FFD511; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>returns a library object</td></tr>
-   * </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
    * @return {Library} returns a library object</i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
@@ -1389,7 +1384,7 @@ let Lib = {
       try { return library.findByKey(name); }
       catch (error) { return nb.err(`Error getting entry name ${name} from library "${library.name}"`, line(), { error:error }); }
     }
-    else return nb.err("No parameters entered.", line())
+    else { return nb.err("No parameters entered.", line()) }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   find(query, ...args) {
@@ -1399,8 +1394,8 @@ let Lib = {
     try {
       let q = library.find(query).filter(Boolean);
       
-      if (exclude_id) return q.filter(match => match.id !== exclude_id);
-      else return q;
+      if (exclude_id) { return q.filter(match => match.id !== exclude_id); }
+      else { return q; } 
     }
     catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
   },
@@ -1429,17 +1424,6 @@ let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get(
 let TypeMD = {
   // *−−−⊣ TypeMD.get ⊢−−− // <#69D204>
   /** <font size=1>
-   * <font color="#47B9FF"><b>value</b></font>&emsp;&emsp;&emsp;&emsp;
-   *   {<font color="#F9A76C">any</font>}&emsp;&emsp;&#8198;
-   *   field value to type<br>
-   * <font color="#cb5563">[</font><font color="#47B9FF"><b>field_name</b></font><font color="#cb5563">]</font>&#8198;
-   *   {<font color="#FFDE70">string</font>}&ensp;
-   *   optional field name of value value
-       <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
-   * <font color="#E2A8FF"><b>return ≻</b></font>&emsp;&emsp;&emsp14;&hairsp;
-       {<font color="#FFDE70">string</font>}&ensp;
-       optional field name of value value
-       <br>&#8198;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;for specific typing<br>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value <i>field value to type</i>
    * @param {any} [field_name] <i>field name of input value</i>
@@ -1453,11 +1437,11 @@ let TypeMD = {
     // return based on value type
     if (Type.isPrimitive(type)) {
       if (type === "string") {
-        if (field_name.includes("color") && REGEX.hex6.test(value)) return "color";
-        else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) return "link";
-        else if (field_name.includes("password")) return "password";
-        else if (field_name.includes("email") && value.includes("@")) return "email";
-        else if (field_name.includes("phone")) return "phone";
+        if (field_name.includes("color") && REGEX.hex6.test(value)) { return "color"; }
+        else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) { return "link"; }
+        else if (field_name.includes("password")) { return "password"; }
+        else if (field_name.includes("email") && value.includes("@")) { return "email"; }
+        else if (field_name.includes("phone")) { return "phone"; }
         else return type;
       }
       else if (type === number) {
@@ -1486,15 +1470,7 @@ let TypeMD = {
     else return type;
   },
   // *−−−⊣ TypeMD.getSub ⊢−−− // <#69D204>
-  /** <font size=1><style> .jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 2px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * .jsdoc td:nth-child(2) { color: #47B9FF; font-weight: bold; width: 22%; }
-   * .jsdoc td:nth-child(3) { width: 26%; }
-   * .jsdoc td:nth-child(4) { color: #75F4FF; width: 8% }</style>
-   * <table class="jsdoc">
-   * <tr><td></td><td>value</td><td>{<font color="#F9A76C">any</font>}</td><td></td><td>any field value</td></tr>
-   * <tr><td>*</td><td>field_name</td><td>{<font color="#FFDE70">string</font>}</td><td></td><td>optional field name, recommended for more accurate typing</td></tr>
-   * <tr style="background-color: #FFDE7011; border-bottom: hidden; border-top: hidden; "><td></td><td><font color="#E2A8FF">return ≻</font></td><td>{<font color="#FFDE70">string</font>|null}</td><td></td><td>type of the input field value's subvalue, if it exists</td></tr></table>
-   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+  /** <font size=1>   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {*} value any field value
    * @param {string} field_name optional field name, recommended for more accurate typing
    * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
@@ -1650,7 +1626,7 @@ let Ent = {
     },
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
     clear() {
-      let choice_box = Ui.choice(0, field_names, );
+      let choice_box = Ui.choice(0, field_names );
       let selected_field;
       
       showMainDialog();
@@ -1727,41 +1703,23 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    /** <font size=1><style>.jsdoc { width:105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 2px; padding-bottom: 2px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 2px }.jsdoc td { padding: 3px 4px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; width: 20px}
-     * .jsdoc td:nth-child(2) { width: 360px; }
-     * .jsdoc td:nth-child(3) { width:360px; font-style:italic; }
-     * .jsdoc td:nth-child(4) { width:360px; }</style>
-     * <table class="jsdoc">
-     * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px"></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">equiv_<wbr>fld_<wbr>name</td><td>{ <font color="#FFDE70">string</font> }</td><td></td></tr>
-     * <tr><td colspan=3 style="width:500px border-top: 1px solid #ffffff11">name of field that contains link to equivalent entry to sync with<br>→ should be a self-linking library</td></tr>
-     * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px"></td><td rowspan=2 style="color: #6BC6FF; font-weight: bold; font-size:12px">flds_<wbr>to_<wbr>sync</td><td>{ <font color="#FFDE70">string</font><font color="#8BEB47">[]</font> }</td><td>[ <font color="#75FAFF">[]</font> ]</td></tr>
-     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">list of field names to keep synced between equivalent entries</td></tr>
-     * <tr><td rowspan=3 style="padding-top: 5px; font-size: 20px"></td><td rowspan=3 style="color: #6BC6FF; font-weight: bold; font-size:12px">sync_<wbr>type</td><td>{ <font color="#FFDE70">string</font> }</td><td>[ <font color="#75F4FF">"JOIN"</font> ]</td></tr>
-     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">| <font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font> |</td></tr>
-     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">The method of syncing to use</td></tr>
-     * <tr><td rowspan=2 style="padding-top: 5px; font-size: 20px">ᛃ</td><td rowspan=2 style=" color: #6BC6FF; font-weight: bold; font-size:12px">args</td><td>{ <font color="#92ACF6">any</font><font color="#8BEB47">[]</font> }</td><td><font color="#75F4FF"></font></td></tr>
-     * <tr><td colspan=3 style="border-top: 1px solid #ffffff11">optional parameters</td></tr>
-     * <tr><td></td><td rowspan=2 style=" font-weight: bold; font-size:12px">└≻ <font color="#6BC6FF">str_delim</font></td><td>{ <font color="#92ACF6">string</font> }</td><td><font color="#75F4FF">","</font></td></tr>
-     * <tr><td></td><td colspan=3>optional parameters</td></tr>
-     * <tr style="background-color: #F6987911; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF; font-weight: bold; font-size:12px; ">return ≻</font></td><td>{ <font color="#F69879">null</font> }</td><td></td></tr>
-     * <tr style="background-color: #F6987911; border-bottom: hidden; "><td></td><td colspan=3>no return</td></tr></table>
-     * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
+    /** <font size=1>     * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
      * @param {string} equiv_fld_name ✦</font></b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i>✦<b>
      * @param {string[]} flds_to_sync ✦</b><i>list of field names to keep synced between equivalent entries</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
      * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
      * @return {null} </b><i>no return</i></font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
-     /** let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
+      let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(...args, defaults);
       
       /** array of equiv entries */
-   /**   let equv_ents = f.get(equiv_fld_name, entry);
+      let equv_ents = f.get(equiv_fld_name, entry);
 
       flds_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
-   /**     let ent_sync_val = f.get(sync_fld, entry);
-        let type_sync_fld = Type.get(ent_sync_val));
+        let ent_sync_val = f.get(sync_fld, entry);
+        let type_sync_fld = Type.get(ent_sync_val);
 
         equv_ents.forEach(equv => {
           let equv_fld_val = f.get(fld, equv);
@@ -1784,7 +1742,7 @@ let Ent = {
           }
         });
       });
-    }*/
+    }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   set(field_name, value, entry=ent) {    
@@ -1889,10 +1847,6 @@ function readFile(file_name) {
 
 // note ────￫ changelog <#C678FF>
 let changelog = {
-  /* <div style="text-align: center;">
-  <b><i><u><strike>
-  <font size="6" style="color: rgb(63, 81, 181); background-color: rgb(233, 30, 99);">
-  Test</font></strike></u></i></b></div> */
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
     let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
