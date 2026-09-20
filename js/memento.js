@@ -315,7 +315,7 @@ let Ent = {
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ") {
-      if (!val(fld)) { return fixme−−−⊣	function_name ⊢−−− // <orangered>
+      if (!val(fld)) { return nb
       let full = [];
 
         let type = TypeMD.get(fld);
