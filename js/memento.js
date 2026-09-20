@@ -329,8 +329,8 @@ let Ent = {
       else
         nb.err(`update Ent.field.join for type ${type}`, line());
 
-      if (val(full)) 
-      return val(full) && full.filter(Boolean).join(delim);
+      if (val(full)) full.filter(Boolean).join(delim);
+      return val(full) && 
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
     subJoin(main, sub) {
