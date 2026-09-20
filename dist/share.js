@@ -741,9 +741,9 @@ function clean(input, ...args) {
   
   let type = Type.get(input);
 
-  switch (true) {
-    𝄖 ────⟢	header6 𝄖 // <#FF69B4> case type === "string": input.
-  }
+//  switch (true) {
+   // case type === "string": input.
+ // }
   
 }
 
