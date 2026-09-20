@@ -316,19 +316,18 @@ let Ent = {
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     join(fld, delim=" ⎪ ") {
       if (!val(fld)) { return nb.err(`invalid field ${fld}`,line()); }
+      
       let full = [];
+      let type = TypeMD.get(fld);
 
-        let type = TypeMD.get(fld);
-  
-        if (type === "string")
-          full = [fld];
-        else if (type === "linked_entries")
-          fld.forEach(fd => full.push(fd.name))
-        else if (Type.isArray(type))
-          fld.forEach(fd => full.push(fd));
-        else
-          nb.err(`update Ent.field.join for type ${type}`, line());
-      }
+      if (type === "string")
+        full = [fld];
+      else if (type === "linked_entries")
+        fld.forEach(fd => full.push(fd.name))
+      else if (Type.isArray(type))
+        fld.forEach(fd => full.push(fd));
+      else
+        nb.err(`update Ent.field.join for type ${type}`, line());
       
       return val(full) && full.filter(Boolean).join(delim);
     },
