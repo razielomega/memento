@@ -501,7 +501,7 @@ let Ent = {
     let diff = f.get(diff_fieldname, entry);
     let old_n = f.get(name_fieldname, entry);
     let n = main;
-    let type = 
+    let type = type
   
     main = f.join(main, main_delim);
     diff = f.join(diff, main_delim);
