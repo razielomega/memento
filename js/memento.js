@@ -115,7 +115,7 @@ let Lib = {
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   /** <font size=1>search a Library for a string term
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
-   
+   par
    * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
    
    </i></font>*/
