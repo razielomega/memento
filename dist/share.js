@@ -1711,7 +1711,7 @@ let Ent = {
      * @return {null} </b><i>no return</i></font>*/
     sync(equiv_fld_name, flds_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
-      let { str_delim, entry, unique, clean } = pna(...args, defaults);
+      let { str_delim, entry, unique, clean } = pna(args, defaults);
       
       /** array of equiv entries */
       let equv_ents = f.get(equiv_fld_name, entry);
