@@ -1602,7 +1602,8 @@ let Ent = {
         fld.forEach(fd => full.push(fd));
       else
         nb.err(`update Ent.field.join for type ${type}`, line());
-      
+
+      if (!val(full)) { nb.err(`invalid full`,line());}
       return val(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
