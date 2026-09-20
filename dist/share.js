@@ -1797,6 +1797,7 @@ let Ent = {
   /** <font size=1>(re)names an entry based on uniqueness and related values
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    * @param {string} main_field </font></b><i>the name of the main entry field to base name update on</i> <font color="#EDDEAA">✦</font> <br>—≻ [&nbsp;<font color="#75F4FF">"main"</font>&nbsp;]<b><font color="#6BC6FF">
+   * @param {string} diff_field </font></b><i>field to use when adding to main name to differentiate between identical values</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
    * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
    
    </i></font>*/
