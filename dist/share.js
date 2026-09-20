@@ -1426,7 +1426,7 @@ let TypeMD = {
   /** <font size=1>
    *  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
    * @param {any} value <i>field value to type</i>
-   * @param {any} [field_name] <i>field name of input value</i>
+   * @param {string} [field_name] <i>field name of input value</i>
    * @return {string} <i>type of input value as a string</i></font>
    */
   get(value, field_name) {
