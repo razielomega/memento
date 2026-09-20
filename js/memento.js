@@ -113,6 +113,12 @@ let Lib = {
     else { return nb.err("No parameters entered.", line()) }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
+  /** <font size=1>description
+   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
+   
+   * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
+   
+   </i></font>*/
   find(query, ...args) {
     let defaults = { exclude_id: null, library: libr };
     let { exclude_id, library } = pna(args, defaults);
