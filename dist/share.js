@@ -1603,7 +1603,7 @@ let Ent = {
       else
         nb.err(`update Ent.field.join for type ${type}`, line());
 
-      if (val(full)) { nb.err(`invalid full`,line());}
+      if (val(full)) 
       return val(full) && full.filter(Boolean).join(delim);
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
