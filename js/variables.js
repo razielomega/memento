@@ -110,6 +110,13 @@ let REGEX = {
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ REGEX.flag ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * takes an input regex and adds additional flags
+   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   flag: (regex, new_flags) => new RegExp(regex.source, regex.flags + new_flags),
   // *−−−⊣ REGEX.get ⊢−−− // <#69D204>
   /**
