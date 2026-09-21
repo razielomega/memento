@@ -1754,7 +1754,7 @@ let Ent = {
           switch (sync_type) {
             case "JOIN": 
               if (Type.isArray(type_sync_fld)) {
-                if (unique) sync = new Set([...ent_sync_val, ...equv_fld_val],filter)
+                sync = [...ent_sync_val, ...equv_fld_val]
               }
             case "LEFT": 
               sync = ent_sync_val; 
