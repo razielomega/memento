@@ -125,6 +125,8 @@ let REGEX = {
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
 };
+let reg = REGEX;
+let flag = REGEX.flag;
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 COLORS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ Colors <#C678FF>
