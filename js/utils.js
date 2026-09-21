@@ -200,23 +200,14 @@ function validate(variable, ...args) {
     }
     
     switch (true) {
-      case TYPES.NO_LEN.has(type):
-        return true;
-      case TYPES.MD.has(type):
-        return true;
-      case TYPES.LEN.has(type):
-        return compare(variable.length);
-      case TYPES.SIZE.has(type):
-        return compare(variable.size);
-      case type === "object":
-        return compare(Object.keys(variable).length);
-      case type === "regex":
-        let source = variable.source.length;
-        return compare(source);
-      case type === "date":
-        return true;
-      default:
-        return nb.err(`Unknown type "${type}."`, line(), false);
+      case TYPES.NO_LEN.has(type): return true;
+      case TYPES.MD.has(type): return true;
+      case TYPES.LEN.has(type): return compare(variable.length);
+      case TYPES.SIZE.has(type): return compare(variable.size);
+      case type === "object": return compare(Object.keys(variable).length);
+      case type === "regex": return compare(variable.source.length);
+      case type === "date": return true;
+      default: return nb.err(`Unknown type "${type}."`, line(), false);
     }
   }
   else if (allow_udn && (type === undefined || type === null))
