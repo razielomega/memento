@@ -177,8 +177,8 @@ var Type = {
 
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
-/** ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
- * <font size=1>validate an input (exists and has length)
+/** <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+ * validate an input (exists and has length)
  * ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌<b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — <i>any input to test</i><b><font color="#5BAE98">
  * @param {Array<({req_len: number,allow_udn: boolean})>} [args]</font></b><font color="#EDDEAA">✧</font> — <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i<br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
