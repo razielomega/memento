@@ -117,6 +117,7 @@ let REGEX = {
    * @return {regex} returns a regex with escaped characters
    */
   get: (input) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+  // *−−etLREGEX.grt ⊢−−− // <#69D204> 
   /**
    * takes a string input and returns the regex safe form for a character class
    * @param {string} input - the string to be transformed
