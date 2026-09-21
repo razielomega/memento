@@ -1723,7 +1723,7 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    /** <font size=1>     * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
+    /** <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
      * @param {string} equiv_fld_name ✦</font></b><i>name of field that contains link to equivalent entry to sync with - should be a self-linking library</i>✦<b>
      * @param {string[]} flds_to_sync ✦</b><i>list of field names to keep synced between equivalent entries</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
      * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
