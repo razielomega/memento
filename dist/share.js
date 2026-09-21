@@ -683,7 +683,7 @@ var Type = {
 /** <font size=1>validate an input (exists and has length)
  * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
  * @param {any} variable — </font></b><font color="#EDDEAA">✦</font><i>any input to test</i><b><font color="#6BC6FF">
- * @param {Array<({req_len: number,allow_udn: boolean})>} args — </font></b><font color="#EDDEAA">✧</font><i>optional parameters</i><br>└≻ <b><font color="#6BC6FF">req_len — </font></b><font color="#EDDEAA">✧</font> — <i>value the length of the input kist be greater than to pass</i><br>└≻ <b><font color="#6BC6FF">allow_udn — </font></b><font color="#EDDEAA">✧</font> — <i>if true, null and undefined values will pass</i> ad
+ * @param {Array<({req_len: number,allow_udn: boolean})>} args — </font></b><font color="#EDDEAA">✧</font><i>optional parameters</i><br>└≻ <b><font color="#6BC6FF">req_len — </font></b><font color="#EDDEAA">✧</font> — <i>value the length of the input kist be greater than to pass</i><br>└≻ <b><font color="#6BC6FF">allow_udn — </font></b><font color="#EDDEAA">✧</font> — <i>if true, null and undefined values will pass</i>  | <font color="#FF99CC">new_option</font>
  * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
  
  </i></font>*/
