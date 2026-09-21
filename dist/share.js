@@ -680,7 +680,7 @@ var Type = {
 
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
-/** <font size=1>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * validate an input (exists and has length)
  * <br> ―――――――  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  —  — <b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — <i>any input to test</i><b><font color="#5BAE98">
