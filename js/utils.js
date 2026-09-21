@@ -212,8 +212,7 @@ function validate(variable, ...args) {
   }
   else if (allow_udn && (type === undefined || type === null))
     return true;
-  else 
-    return nb.trace(`Variable ${variable} does not exist`, line(), false);
+  else return nb.trace(`Variable ${variable} does not exist`, line(), false);
 }
 let val = validate;
 
