@@ -306,6 +306,14 @@ let Ent = {
   /** Entry functions that work with a specific field(s) */
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+     * gets an entry field with a given input fieldname
+     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
+     
+     * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     
+     </i></font>*/
     get(field_name, entry=ent) {      
       try {
         let fld = entry.field(field_name);
