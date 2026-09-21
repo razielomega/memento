@@ -699,7 +699,7 @@ function validate(variable, ...args) {
   if (variable) {
     let compare = (test) => {
       if (test > req_len) return true 
-      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`);
+      else return nb.trace(`variable "${variable}" exists but doesnt pass required length`, line());
     }
     
     switch (true) {
