@@ -680,6 +680,12 @@ var Type = {
 
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
+/** <font size=1>validate an input (exists and has length)
+ * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
+ * @param {any} variable — </font></b><font color="#EDDEAA">✦</font><i>description</i><b><font color="#6BC6FF">
+ * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
+ 
+ </i></font>*/
 function validate(variable, ...args) {
   // set default args
   let defaults = {
