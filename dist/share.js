@@ -110,6 +110,10 @@ let REGEX = {
   ws: /\s+/,
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
+  // *−−−⊣ REGEX.flag ⊢−−− // <#69D204>
+  flag(regex, flags) {
+    
+  }
   // *−−−⊣ REGEX.get ⊢−−− // <#69D204>
   /**
    * takes a string input and returns the regex safe form
