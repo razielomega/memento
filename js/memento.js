@@ -316,10 +316,10 @@ let Ent = {
       try {
         let fld = entry.field(field_name);
   
-        if (Type.get(fld) === "scriptablelist")
-          if (Type.get(fld[0]) === "entry")
-            return fld;
+        if (Type.get(fld) === "scriptablelist") {
+          if (Type.get(fld[0]) === "entry") return fld;
           else return Array.from(fld);
+        }
         else return fld;
       }
       catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error); }
