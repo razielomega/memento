@@ -1589,6 +1589,13 @@ let Ent = {
       catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error); }
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+     * description
+     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     
+     * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     
+     </i></font>*/
     join(fld, delim=" ⎪ ") {
       if (!val(fld)) { return nb.err(`invalid field ${fld}`,line()); }
       
