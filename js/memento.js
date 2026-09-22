@@ -471,7 +471,7 @@ let Ent = {
         let type_sync_fld = Type.get(main_sync_val);
 
         linked_ents.forEach(linked_e => {
-          let linked_sync_val = f.get(fld, linked_e);
+          let linked_sync_val = f.get(sync_fn, linked_e);
           let sync;
           
           switch (sync_type) {
