@@ -1739,8 +1739,7 @@ let Ent = {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(args, defaults);
       
-      /** array of equiv entries
-       * @type Entry[] */
+      /** @type Entry[] */
       let linked_ents = f.get(linked_fn, entry);
 
       fns_to_sync.forEach(sync_fn => {
