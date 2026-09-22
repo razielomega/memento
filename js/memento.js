@@ -471,16 +471,16 @@ let Ent = {
         let type_sync_fld = Type.get(main_sync_val);
 
         linked_ents.forEach(equv => {
-          let equv_fld_val = f.get(fld, equv);
+          let linked_sync_val = f.get(fld, equv);
           let sync;
           
           switch (sync_type) {
             case "JOIN": 
               if (Type.isArray(type_sync_fld)) {
-                sync = [...main_sync_val, ...equv_fld_val]
+                sync = [...main_sync_val, ...linked_sync_val]
               }
               else if (type_sync_fld === string) {
-                sync = main_sync_val + str_delim + equv_fld_val;
+                sync = main_sync_val + str_delim + linked_sync_val;
               }
               else if (type_sync_fld === )
             case "LEFT": 
@@ -488,7 +488,7 @@ let Ent = {
               // update changelog
               break;
             case "RIGHT": 
-              sync = equv_fld_val;
+              sync = linked_sync_val;
               // update changelog
               break;
             default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
