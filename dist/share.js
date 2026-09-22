@@ -1743,9 +1743,9 @@ let Ent = {
        * @type Entry[] */
       let linked_ents = f.get(linked_fn, entry);
 
-      fns_to_sync.forEach(sync_fld => {
+      fns_to_sync.forEach(sync_fn => {
         /** current fld to sync in ent */
-        let ent_sync_val = f.get(sync_fld, entry);
+        let ent_sync_val = f.get(sync_fn, entry);
         let type_sync_fld = Type.get(ent_sync_val);
 
         linked_ents.forEach(equv => {
