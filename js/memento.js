@@ -468,8 +468,8 @@ let Ent = {
 
       fns_to_sync.forEach(sync_fn => {
         /** current fld to sync in ent */
-        let ent_sync_val = f.get(sync_fn, entry);
-        let type_sync_fld = Type.get(ent_sync_val);
+        let main_sync_val = f.get(sync_fn, entry);
+        let type_sync_fld = Type.get(main_sync_val);
 
         linked_ents.forEach(equv => {
           let equv_fld_val = f.get(fld, equv);
@@ -478,14 +478,14 @@ let Ent = {
           switch (sync_type) {
             case "JOIN": 
               if (Type.isArray(type_sync_fld)) {
-                sync = [...ent_sync_val, ...equv_fld_val]
+                sync = [...main_sync_val, ...equv_fld_val]
               }
               else if (type_sync_fld === string) {
-                sync = ent_sync_val + str_delim + equv_fld_val;
+                sync = main_sync_val + str_delim + equv_fld_val;
               }
               else if (type_sync_fld === )
             case "LEFT": 
-              sync = ent_sync_val; 
+              sync = main_sync_val; 
               // update changelog
               break;
             case "RIGHT": 
