@@ -1759,7 +1759,7 @@ let Ent = {
               else if (type_sync_fld === string) {
                 sync = main_sync_val + str_delim + linked_sync_val;
               }
-              else if (type_sync_fld === )
+             // else if (type_sync_fld === )
             case "LEFT": 
               sync = main_sync_val; 
               // update changelog
