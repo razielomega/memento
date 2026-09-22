@@ -1758,7 +1758,7 @@ let Ent = {
                 sync = [...ent_sync_val, ...equv_fld_val]
               }
               else if (type_sync_fld === string) {
-                sync = 
+                sync = ent_sync_val 
               }
             case "LEFT": 
               sync = ent_sync_val; 
