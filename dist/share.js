@@ -1741,14 +1741,14 @@ let Ent = {
       
       /** array of equiv entries
        * @type Entry[] */
-      let equv_ents = f.get(linked_fn, entry);
+      let linked_ents = f.get(linked_fn, entry);
 
       fns_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
         let ent_sync_val = f.get(sync_fld, entry);
         let type_sync_fld = Type.get(ent_sync_val);
 
-        equv_ents.forEach(equv => {
+        linked_ents.forEach(equv => {
           let equv_fld_val = f.get(fld, equv);
           let sync;
           
