@@ -1730,18 +1730,18 @@ let Ent = {
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     /** <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
-     * @param {string} equv_fn ✦</font></b><i>name of field that contains link to equivalent entry to sync with</i>✦<b>
+     * @param {string} linked_fn ✦</font></b><i>name of field that contains link to equivalent entry to sync with</i>✦<b>
      * @param {string[]} fns_to_sync ✦</b><i>list of field names to keep synced between equivalent entries</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
      * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
      * @return {null} </b><i>no return</i></font>*/
-    sync(equv_fn, fns_to_sync=[], sync_type="JOIN", ...args) {
+    sync(linked_fn, fns_to_sync=[], sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
       let { str_delim, entry, unique, clean } = pna(args, defaults);
       
       /** array of equiv entries
        * @type Entry[] */
-      let equv_ents = f.get(equv_fn, entry);
+      let equv_ents = f.get(linked_fn, entry);
 
       fns_to_sync.forEach(sync_fld => {
         /** current fld to sync in ent */
