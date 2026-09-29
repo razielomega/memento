@@ -1447,7 +1447,7 @@ let Lib = {
   controlSync(fld, ctrl_fld_name) {
     if (!val(fld)) return nb.err(`error syncing with control: field "${fld}" is invalid`, line());
 
-    
+    let ctrl_fld = f.get(ctrl_fld_name, f_control);
   }
 }
 
