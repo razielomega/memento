@@ -156,8 +156,10 @@ let Lib = {
 }
 
 let ents = Lib.entries();
+/** @type Entry */
 let last = Lib.lastEntry();
 let field_names = Lib.fields();
+/** @type Entry */
 let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ TypeMD <#C678FF>
