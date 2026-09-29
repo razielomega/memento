@@ -334,6 +334,11 @@ let Arr = {
     return cleaned.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * for use with Obj.getTrie
+   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {any[]} arrays </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>an array(s) to be converted into a trie object</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>trie object</i></font>*/
   getTrie(arrays) {
     let root = {};
   
@@ -397,6 +402,13 @@ let Obj = {
       return this.parse(trie, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+     * input trie must be formatted as a nested object using is_item<br>→use Arr.getTrie to properly format input arrays
+     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     
+     * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     
+     </i></font>*/
     parse(trie, duplicate) {    
       let tree_lines = [];
       let h_lines = [];
