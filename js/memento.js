@@ -155,7 +155,7 @@ let Lib = {
     return Arr.getTrie(tree_arrays.filter(Boolean));
   },
   // *−−−⊣ Lib.controlSync ⊢−−− // <#69D204>
-  controlSync(field, control_field_name) {
+  controlSync(fld, ctrl_fld_name) {
     
   }
 }
