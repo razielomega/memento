@@ -1437,6 +1437,10 @@ let Lib = {
       ts.forEach(t => tree_arrays.push(t.split("/")));
     });
     return Arr.getTrie(tree_arrays.filter(Boolean));
+  },
+  // *−−−⊣ Lib.sync ⊢−−− // <#69D204>
+  sync() {
+    
   }
 }
 
