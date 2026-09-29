@@ -556,13 +556,15 @@ let Params = {
     return results;
   },
   // ?────￫ pua <#4695E4>
+  
   parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
     let defined = {};
+
+    // helper function
+    let isObj = (value) => value && typeof value === 'object' && value.constructor === Object;
     
-    let isObj = (val) => val && typeof val === 'object' && val.constructor === Object;
-    
-    // get defaults trie from end or start & remove from remains
+    // get defaults from end or start & remove from remains
     if (remains.length > 0 && isObj(remains[remains.length - 1]))
       defined = remains.pop();
     else if (remains.length > 0 && isObj(remains[0]))
@@ -1920,7 +1922,7 @@ let changelog = {
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("v1.38")
+print("v1.381")
 
 // note ────￫ run <#C678FF>
 let run = {
