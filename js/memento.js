@@ -156,7 +156,7 @@ let Lib = {
   },
   // *−−−⊣ Lib.controlSync ⊢−−− // <#69D204>
   controlSync(fld, ctrl_fld_name) {
-    
+    if (!val(fld)) return nb.err(`error syncing with control: field "${fld}" is invalid`, line(), )
   }
 }
 
