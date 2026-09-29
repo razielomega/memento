@@ -42,7 +42,13 @@ let Params = {
     return results;
   },
   // ?────￫ pua <#4695E4>
-  
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * parses an unspecified number of unnamed and optional named arguments
+   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
     let defined = {};
