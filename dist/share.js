@@ -1444,7 +1444,6 @@ let Lib = {
   }
 }
 
-/** @type Entry[] */
 let ents = Lib.entries();
 /** @type Entry */
 let last = Lib.lastEntry();
