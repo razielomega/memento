@@ -1915,8 +1915,8 @@ let run = {
     let compare = dt.compare(edit_time);
 
     // if its been more than an hour, run checks
-    print(`Running checks...`)
     if (dt.toHrs(compare) > 1)
+      print(`Running checks...`)
       TypeMD.check(); // types check
 
     // set new edit time
