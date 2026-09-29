@@ -150,7 +150,7 @@ let Lib = {
     return Arr.getTrie(tree_arrays.filter(Boolean));
   },
   // *−−−⊣ Lib.sync ⊢−−− // <#69D204>
-  sync() {
+  sync(field) {
     
   }
 }
