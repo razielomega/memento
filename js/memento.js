@@ -161,7 +161,6 @@ let Lib = {
 }
 
 let ents = Lib.entries();
-/** @type Entry */
 let last = Lib.lastEntry();
 /** @type string[] */
 let field_names = Lib.fields();
