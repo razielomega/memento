@@ -6,7 +6,7 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-print("v1.381")
+print("v1.382")
 
 // note ────￫ run <#C678FF>
 let run = {

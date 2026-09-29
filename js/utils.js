@@ -468,6 +468,20 @@ let Obj = {
   }
 };
 
+// note ────￫ Sync <#C678FF>
+let Sync = {
+  // *−−−⊣ Sync.array ⊢−−− // <#69D204>
+  array(arr1, arr2, sync_type="JOIN") {
+    let synced = [];
+    
+    if (sync_type === "LEFT") synced = arr1;
+    else if (sync_type === "RIGHT") synced = arr2;
+    else if (sync_type === "JOIN") synced = [...new Set([...arr1, ...arr2])];
+  
+    return synced;
+  }
+};
+
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
