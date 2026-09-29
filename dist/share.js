@@ -1443,8 +1443,8 @@ let Lib = {
     });
     return Arr.getTrie(tree_arrays.filter(Boolean));
   },
-  // *−−−⊣ Lib.sync ⊢−−− // <#69D204>
-  sync(field_name, entry=f_control) {
+  // *−−−⊣ Lib.controlSync ⊢−−− // <#69D204>
+  controlSync(field_name, entry=f_control) {
     
   }
 }
