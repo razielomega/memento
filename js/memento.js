@@ -249,7 +249,7 @@ let TypeMD = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get the type of a library field
    * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {any} fld </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any</i></font> } — <i>the</i><b><font color="#5BAE98">
+   * @param {any} fld </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any</i></font> } — <i>the field value</i><b><font color="#5BAE98">
    * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    </i></font>*/
