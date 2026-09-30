@@ -478,11 +478,11 @@ let Ent = {
      * @param {string} linked_fn ✦</font></b><i>name of field that contains link to entries to sync with</i>✦<b>
      * @param {string fn_to_sync ✦</b><i>field name in the target linked entries to sync</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
      * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean, clean: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
+     * @param {Array<({str_delim: string, entry: Entry, unique: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
      * @return {null} </b><i>no return</i></font>*/
     sync(linked_fn, fn_to_sync, sync_type="JOIN", ...args) {
-      let defaults = { str_delim: ",",  entry: ent, unique: true, clean: true };
-      let { str_delim, entry, unique, clean } = pna(args, defaults);
+      let defaults = { str_delim: ",",  entry: ent, unique: true };
+      let { str_delim, entry, unique } = pna(args, defaults);
       
       /** @type Entry[] */
       let linked_ents = f.get(linked_fn, entry);
