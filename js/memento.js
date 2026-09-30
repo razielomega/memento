@@ -246,7 +246,7 @@ let TypeMD = {
     else return null;
   },
   // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
-  field(field_name, library=libr) {
+  field(fld, field_name, library=libr) {
     // get first entry with a valid value for the input field
     let e = Lib.entries(library).find(entry => 
       val(f.get(field_name, entry)));
