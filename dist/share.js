@@ -1558,7 +1558,8 @@ let TypeMD = {
   },
   // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * get the type of a library field
+   * get the type of a library field (disregards empty values)
+   * must enter either the field value itself OR the field name 
    * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any} fld </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any</i></font> } — <i>the field value</i><b><font color="#5BAE98">
    * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
