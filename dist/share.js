@@ -1468,7 +1468,7 @@ let Lib = {
   controlSync(fld, ctrl_fld_name) {
     if (!val(fld)) return nb.err(`error syncing with control: field "${fld}" is invalid`, line());
 
-    let ctrl_fld = f.get(ctrl_fld_name, f_control);
+    let ctrl_fld = f.get(ctrl_fld_name, control);
     if (!val(ctrl_fld)) return nb.err(`error syncing with control: control field "${ctrl_fld_name}" is invalid`, line());
 
     
@@ -1480,7 +1480,7 @@ let last = Lib.lastEntry();
 /** @type string[] */
 let field_names = Lib.fields();
 /** @type Entry */
-let f_control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
+let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
@@ -1572,15 +1572,15 @@ let TypeMD = {
   // *−−−⊣  TypeMD.check ⊢−−− // <#69D204>
   check() {
     let cfo = {};
-    let old_fields = f.get("fields_types_control", f_control);
-    let changelog = f.get("changelog", f_control);
+    let old_fields = f.get("fields_types_control", control);
+    let changelog = f.get("changelog", control);
     let field_updates = []
     let changelog_updates = "";
 
     // parse current existing fields
     field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
       .forEach(fn => {
-        let fld = f.get(fn, f_control);
+        let fld = f.get(fn, control);
         let sub = this.getSub(fld, fn);
         sub = (sub === null) ? "" : sub;
       
@@ -1626,7 +1626,7 @@ let TypeMD = {
       }
     });
 
-    val(field_updates) && Ent.set("fields_types_control", field_updates, f_control);
+    val(field_updates) && Ent.set("fields_types_control", field_updates, control);
   }
 }
 
@@ -1960,7 +1960,7 @@ let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
   checks()  {
     // compare current time to last edit time
-    let edit_time = f.get("edit_time_control", f_control);
+    let edit_time = f.get("edit_time_control", control);
     let compare = dt.compare(edit_time);
 
     // if its been more than an hour, run checks
@@ -1969,7 +1969,7 @@ let run = {
       TypeMD.check(); // types check
 
     // set new edit time
-    Ent.set("edit_time_control", now(), f_control);
+    Ent.set("edit_time_control", now(), control);
   }
 }
 
