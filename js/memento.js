@@ -476,46 +476,49 @@ let Ent = {
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
     /** <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
      * @param {string} linked_fn ✦</font></b><i>name of field that contains link to entries to sync with</i>✦<b>
-     * @param {string fn_to_sync ✦</b><i>field name in the target linked entries to sync</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
+     * @param {string sync_fn ✦</b><i>field name in the target linked entries to sync</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
      * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
      * @param {Array<({str_delim: string, entry: Entry, unique: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
      * @return {null} </b><i>no return</i></font>*/
-    sync(linked_fn, fn_to_sync, sync_type="JOIN", ...args) {
-      let defaults = { str_delim: ",",  entry: ent, unique: true };
-      let { str_delim, entry, unique } = pna(args, defaults);
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+     * syncs a specified field in a given entry with entries in a specified linked entries field
+     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     
+     * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     
+     </i></font>*/
+    sync(linked_fn, sync_fn, sync_type="JOIN", ...args) {
+      let defaults = { str_delim: ",",  entry: ent };
+      let { str_delim, entry } = pna(args, defaults);
       
+      let type_sync_fld = TypeMD.field(sync_fn);
       /** @type Entry[] */
-      let linked_ents = f.get(linked_fn, entry);
+      let linked_es = f.get(linked_fn, entry);
+      let main_sync_val = f.get(sync_fn, entry);
 
-      fns_to_sync.forEach(sync_fn => {
-        /** current fld to sync in ent */
-        let main_sync_val = f.get(sync_fn, entry);
-        let type_sync_fld = Type.get(main_sync_val);
-
-        linked_ents.forEach(linked_e => {
-          let linked_sync_val = f.get(sync_fn, linked_e);
-          let sync;
-          
-          switch (sync_type) {
-            case "JOIN": 
-              if (Type.isArray(type_sync_fld)) {
-                sync = [...main_sync_val, ...linked_sync_val]
-              }
-              else if (type_sync_fld === string) {
-                sync = main_sync_val + str_delim + linked_sync_val;
-              }
-             // else if (type_sync_fld === )
-            case "LEFT": 
-              sync = main_sync_val; 
-              // update changelog
-              break;
-            case "RIGHT": 
-              sync = linked_sync_val;
-              // update changelog
-              break;
-            default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
-          }
-        });
+      linked_es.forEach(linked_e => {
+        let linked_sync_val = f.get(sync_fn, linked_e);
+        let sync;
+        
+        switch (sync_type) {
+          case "JOIN": 
+            if (Type.isArray(type_sync_fld)) {
+              sync = [...main_sync_val, ...linked_sync_val]
+            }
+            else if (type_sync_fld === string) {
+              sync = main_sync_val + str_delim + linked_sync_val;
+            }
+           // else if (type_sync_fld === )
+          case "LEFT": 
+            sync = main_sync_val; 
+            // update changelog
+            break;
+          case "RIGHT": 
+            sync = linked_sync_val;
+            // update changelog
+            break;
+          default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
+        }
       });
     }
   },
