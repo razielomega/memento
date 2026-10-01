@@ -615,6 +615,11 @@ let Ent = {
 /** testing */
 let f = Ent.field;
 
+// note ────￫ Control <#C678FF>
+let Control = {
+  
+};
+
 // *−−−⊣ readFile ⊢−−− // <#69D204>
 function readFile(file_name) {
   try { return file(file_name).readAll(); } 
