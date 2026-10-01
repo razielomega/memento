@@ -1929,7 +1929,10 @@ let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({i
 
 // note ────￫ Control <#C678FF>
 let Control = {
-  
+  // *−−−⊣ Control.sync ⊢−−− // <#69D204>
+  sync() {
+    
+  }
 };
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
