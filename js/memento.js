@@ -319,8 +319,6 @@ let TypeMD = {
   }
 }
 
-
-
 // note ────￫ Ent <#C678FF>
 let Ent = {
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
