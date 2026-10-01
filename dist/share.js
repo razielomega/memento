@@ -1480,7 +1480,6 @@ let last = Lib.lastEntry();
 /** @type string[] */
 let field_names = Lib.fields();
 /** @type Entry */
-let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
@@ -1925,6 +1924,8 @@ let Ent = {
 };
 /** testing */
 let f = Ent.field;
+
+let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 // note ────￫ Control <#C678FF>
 let Control = {
