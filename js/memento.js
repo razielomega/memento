@@ -619,6 +619,6 @@ function readFile(file_name) {
 let changelog = {
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
+    let time = `<font style=${ColgetHex("iconaquadark")}>${now()}</font>`;
   }
 };
