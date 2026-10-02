@@ -170,10 +170,10 @@ let TypeMD = {
    * @return {string} <i>type of input value as a string<br> —≻ string: color, link, password, email, phone<br>—≻ number: rating<br>—≻ array: file, tag, hierarchy, entry, string, embedded object, list</i></font>
    */
   get(value, field_name) {
+    if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     
     let type = Type.get(value);
 
-    if (!val(field_name)) return nb.err(`invalid field name ${field_name}`, line(), {return_val:undefined});
     // return based on value type
     if (Type.isPrimitive(type)) {
       if (type === "string") {
