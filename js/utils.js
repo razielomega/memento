@@ -95,7 +95,7 @@ let Print = {
     // set defaults
     let defaults = { delim: ", " };
     /** @type {{unnamed:any[], named: {delim: string}}} */
-    let { unnamed, named } = pua(args, defaults);
+    let { named, unnamed } = pua(args, defaults);
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
