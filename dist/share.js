@@ -1916,12 +1916,6 @@ let f = Ent.field;
 let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
 
-// *−−−⊣ readFile ⊢−−− // <#69D204>
-function readFile(file_name) {
-  try { return file(file_name).readAll(); } 
-  catch (error) { return nb.err(`error: failed to read file ${f}`, line(), "", error); }
-}
-
 // note ────￫ changelog <#C678FF>
 let changelog = {
   update(entry=ent) {
