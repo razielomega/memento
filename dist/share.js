@@ -1470,7 +1470,6 @@ let ents = Lib.entries();
 let last = Lib.lastEntry();
 /** @type string[] */
 let field_names = Lib.fields();
-/** @type Entry */
 
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
@@ -1503,7 +1502,7 @@ let TypeMD = {
       else return type;
     }
     else if (Type.isArray(type)) {
-      let subtype = TypeMD.getSub(value, field_name);
+      let subtype = this.getSub(value, field_name);
 
       switch (subtype) {
         case "file": return "files";
