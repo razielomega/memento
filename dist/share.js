@@ -572,8 +572,8 @@ let Params = {
       defined = remains.shift();
     
     return {
-      unnamed: remains,
-      named: { ...defaults, ...defined } // merge defaults with user options (user options take priority)
+      named: { ...defaults, ...defined }, // merge defaults with user options (user options take priority)
+      unnamed: remains
     };
   },
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
