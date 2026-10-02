@@ -1918,13 +1918,6 @@ let f = Ent.field;
 
 let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
 
-// note ────￫ Control <#C678FF>
-let Control = {
-  // *−−−⊣ Control.sync ⊢−−− // <#69D204>
-  sync(ctrl_fn, sync_fn, library=libr) {
-    
-  }
-};
 
 // *−−−⊣ readFile ⊢−−− // <#69D204>
 function readFile(file_name) {
