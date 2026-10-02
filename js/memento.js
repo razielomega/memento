@@ -1,4 +1,4 @@
-/* global lib() */
+/* global lib */
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
