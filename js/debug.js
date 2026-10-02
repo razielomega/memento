@@ -1,5 +1,3 @@
-/// <reference path="./js/variables.js" />
-/// <reference path="./js/utils.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
@@ -25,7 +23,7 @@ var nb = {
   * &emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string}<font color="#00cadb">[</font><font color="#75F4FF"><b>undefined</b></font>]
   * @param  {string}   msg       —    <i>input message</i>
   * @param  {string}   lineno    —    <i>call as </i><font color="#9ED2FF"><b>line()</b></font>
-  * @param  {any[]}    [args]    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
+  * @param  {any[]}    args    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
   </font> */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
@@ -52,19 +50,12 @@ var nb = {
   wtf(lineno, return_val) {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
-  // *−−−⊣ nb.change ⊢−−− // <#69D204>
-  /**
-   * @param {entry} [entry=ent] 
-   * @param {"CHANGE"|"DELETE"} [type=CHANGE] 
-   */
-  change(entry=ent, type=CHANGE) {
-  },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
   update(entry, type) {
     let f_date = `<font color=${c.ct.blue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.ct.red, msg: `General error: `},
-      ACCESS: { color: c.ct.red, msg: `Error accessing ${fld} "${value}"`},
+      ACCESS: { color: c.ct.red, msg: `Error accessing {fld} "{value}"`},
       INVALID: { color: c.ct.orange, msg: `Invalid `},
       MISSING: { color: c.ct.yellow, msg: "Could not find"},
       UPDATED: { color: c.ct.limegreen, msg: ""},

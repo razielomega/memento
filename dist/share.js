@@ -61,7 +61,7 @@
 
 */
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+// @ts-ignore
 let UD = void 0;
 
 var TYPES = {
@@ -122,14 +122,14 @@ let REGEX = {
   /**
    * takes a string input and returns the regex safe form
    * @param {string} input - the string to be transformed
-   * @return {regex} returns a regex with escaped characters
+   * @return {string} returns a regex formatted string with escaped characters
    */
   get: (input) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
   // *−−−⊣ REGEX.getChar ⊢−−− // <#69D204> 
   /**
    * takes a string input and returns the regex safe form for a character class
    * @param {string} input - the string to be transformed
-   * @return {regex} returns a regex character class with escaped characters
+   * @return {string} returns a regex formatted character class with escaped characters
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
 };
@@ -224,7 +224,6 @@ let Colors = {
   	lightcoral: '#F08080', // 𝄘𝄘𝄘 LIGHTCORAL 𝄘𝄘𝄘 // <#F08080>
   	salmon: '#FA8072',
   	darksalmon: '#E9967A',
-  	lightsalmon: '#FFA07A',
   	crimson: '#DC143C',
   	red: '#FF0000',
   	firebrick: '#B22222',
@@ -400,6 +399,11 @@ let Colors = {
     pink_reds: [346, 355]
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * get a hex formatted color from a hex number or named color
+   * <b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the hex or named color</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>hex formatted color</i></font>*/
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
   
@@ -410,14 +414,12 @@ let Colors = {
     else if (Object.keys(this.names).includes(input))
       return this.names[input];
     else {
-      log(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`);
+      nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
       return "#FFFFFF";
     }
   }
 }
 let c = Colors.names;
-/// <reference path="./js/variables.js" />
-/// <reference path="./js/utils.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
@@ -443,7 +445,7 @@ var nb = {
   * &emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string}<font color="#00cadb">[</font><font color="#75F4FF"><b>undefined</b></font>]
   * @param  {string}   msg       —    <i>input message</i>
   * @param  {string}   lineno    —    <i>call as </i><font color="#9ED2FF"><b>line()</b></font>
-  * @param  {any[]}    [args]    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
+  * @param  {any[]}    args    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
   </font> */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
@@ -470,19 +472,12 @@ var nb = {
   wtf(lineno, return_val) {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
-  // *−−−⊣ nb.change ⊢−−− // <#69D204>
-  /**
-   * @param {entry} [entry=ent] 
-   * @param {"CHANGE"|"DELETE"} [type=CHANGE] 
-   */
-  change(entry=ent, type=CHANGE) {
-  },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
   update(entry, type) {
     let f_date = `<font color=${c.ct.blue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.ct.red, msg: `General error: `},
-      ACCESS: { color: c.ct.red, msg: `Error accessing ${fld} "${value}"`},
+      ACCESS: { color: c.ct.red, msg: `Error accessing {fld} "{value}"`},
       INVALID: { color: c.ct.orange, msg: `Invalid `},
       MISSING: { color: c.ct.yellow, msg: "Could not find"},
       UPDATED: { color: c.ct.limegreen, msg: ""},
@@ -512,7 +507,7 @@ var nb = {
     return return_val;
   }
 }   
-
+/* global log, message */
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
@@ -608,7 +603,8 @@ let Print = {
   vars(...args) {
     // set defaults
     let defaults = { delim: ", " };
-    let { named, unnamed } = pua(args, defaults);
+    /** @type {{unnamed:any[], named: {delim: string}}} */
+    let { unnamed, named } = pua(args, defaults);
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
@@ -650,11 +646,13 @@ function getLineNumber() {
       if (s !== "") full.push(`［${line}］`);
     });
 
-    full = full.reverse().join("→\n");
-    full = `⟣\n${full}\n⟢`;
+    full = full.reverse();
     
-    if (full) return full;
-    else return nb.err(`Full "${full}" is invalid.`, line());
+    let output = full.join("→\n");
+    output = `⟣\n${output}\n⟢`;
+    
+    if (output) return output;
+    else return nb.err(`Output "${output}" is invalid.`, line());
   }
   else
     return nb.err(`Invalid stack.`, line());
@@ -703,7 +701,7 @@ var Type = {
  * validate an input (exists and has length)
  * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any</i></font> } <i>any input to test for validity</i><b><font color="#5BAE98">
- * @param {Array<({req_len?: number,allow_udn: boolean})>} [args]</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @param {Array<({req_len?: number,allow_udn: boolean})>} args</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {boolean} </font></b><i>whether the input passes or not</i></font>*/
 function validate(variable, ...args) {
   // set default args
@@ -777,8 +775,6 @@ let Str = {
     }
     catch (error) { return nb.err("JSON error", line(), "", error); }
   },
-  // *−−−⊣ Str.join ⊢−−− // <#69D204>
-  join: (delim) => Array.slice.call(arguments, 1).join(delim),
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
   getStrBetween(input, start_str, end_str) {
     let start_index = input.indexOf(start_str);
@@ -1380,7 +1376,7 @@ let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>get a library by name or id
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * @return {Library} returns a library object</i></font>*/
+   * @return {Library|null} returns a library object</i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
@@ -1391,7 +1387,7 @@ let Lib = {
     }
     else if (val(id)) {
       try { return libById(id); }
-      catch (error) { return nb.err(`error accessing library ${id}`, line(), { error:error }); }
+      catch (error) { return nb.err(`error accessing library ${id}`, line(), { return_val:null, error:error }); }
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
@@ -1409,10 +1405,10 @@ let Lib = {
    * gets the most recently created entry from a specified library
    * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
+   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
   lastEntry(library=libr) {
     try { return library.lastEntry(); }
-    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { error:error }); }
+    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { return_val:null, error:error }); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr) {    
@@ -1594,13 +1590,13 @@ let TypeMD = {
       if (Object.hasOwn(cfo, n)) {
         eofs.forEach(eof => {
           if (old_field[eof] !== cfo[n][eof]) {
-            (eof !== "value") && print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
+            (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
             old_field[eof] = cfo[n][eof];
           }
         });
         val(old_field) && field_updates.push(old_field);
       }
-      else print(`mfer updated types and field ${n} no longer exists`);
+      else nb.err(`mfer updated types and field ${n} no longer exists`, line());
     });
 
     // check if all current fields exist in old
@@ -1930,7 +1926,7 @@ function readFile(file_name) {
 let changelog = {
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
+    let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };
 

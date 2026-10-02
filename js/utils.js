@@ -1,4 +1,4 @@
-
+/* global log, message */
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
@@ -94,7 +94,8 @@ let Print = {
   vars(...args) {
     // set defaults
     let defaults = { delim: ", " };
-    let { named, unnamed } = pua(args, defaults);
+    /** @type {{unnamed:any[], named: {delim: string}}} */
+    let { unnamed, named } = pua(args, defaults);
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
@@ -136,11 +137,13 @@ function getLineNumber() {
       if (s !== "") full.push(`［${line}］`);
     });
 
-    full = full.reverse().join("→\n");
-    full = `⟣\n${full}\n⟢`;
+    full = full.reverse();
     
-    if (full) return full;
-    else return nb.err(`Full "${full}" is invalid.`, line());
+    let output = full.join("→\n");
+    output = `⟣\n${output}\n⟢`;
+    
+    if (output) return output;
+    else return nb.err(`Output "${output}" is invalid.`, line());
   }
   else
     return nb.err(`Invalid stack.`, line());
@@ -189,7 +192,7 @@ var Type = {
  * validate an input (exists and has length)
  * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any</i></font> } <i>any input to test for validity</i><b><font color="#5BAE98">
- * @param {Array<({req_len?: number,allow_udn: boolean})>} [args]</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @param {Array<({req_len?: number,allow_udn: boolean})>} args</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {boolean} </font></b><i>whether the input passes or not</i></font>*/
 function validate(variable, ...args) {
   // set default args
@@ -263,8 +266,6 @@ let Str = {
     }
     catch (error) { return nb.err("JSON error", line(), "", error); }
   },
-  // *−−−⊣ Str.join ⊢−−− // <#69D204>
-  join: (delim) => Array.slice.call(arguments, 1).join(delim),
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
   getStrBetween(input, start_str, end_str) {
     let start_index = input.indexOf(start_str);

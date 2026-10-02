@@ -69,7 +69,7 @@ let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>get a library by name or id
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * @return {Library} returns a library object</i></font>*/
+   * @return {Library|null} returns a library object</i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
@@ -80,7 +80,7 @@ let Lib = {
     }
     else if (val(id)) {
       try { return libById(id); }
-      catch (error) { return nb.err(`error accessing library ${id}`, line(), { error:error }); }
+      catch (error) { return nb.err(`error accessing library ${id}`, line(), { return_val:null, error:error }); }
     }
     else return nb.err(`no valid input given for Lib.get`, line())
   },
@@ -98,10 +98,10 @@ let Lib = {
    * gets the most recently created entry from a specified library
    * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
+   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
   lastEntry(library=libr) {
     try { return library.lastEntry(); }
-    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { error:error }); }
+    catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { return_val:null, error:error }); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
   fields(library=libr) {    
@@ -283,13 +283,13 @@ let TypeMD = {
       if (Object.hasOwn(cfo, n)) {
         eofs.forEach(eof => {
           if (old_field[eof] !== cfo[n][eof]) {
-            (eof !== "value") && print(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`);
+            (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
             old_field[eof] = cfo[n][eof];
           }
         });
         val(old_field) && field_updates.push(old_field);
       }
-      else print(`mfer updated types and field ${n} no longer exists`);
+      else nb.err(`mfer updated types and field ${n} no longer exists`, line());
     });
 
     // check if all current fields exist in old
@@ -619,6 +619,6 @@ function readFile(file_name) {
 let changelog = {
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = `<font style=${getHex("iconaquadark")}>${now()}</font>`;
+    let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };

@@ -60,7 +60,7 @@
 
 */
 // !𝄛𝄛𝄛𝄛𝄛𝄛 VARIABLES 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
-
+// @ts-ignore
 let UD = void 0;
 
 var TYPES = {
@@ -121,14 +121,14 @@ let REGEX = {
   /**
    * takes a string input and returns the regex safe form
    * @param {string} input - the string to be transformed
-   * @return {regex} returns a regex with escaped characters
+   * @return {string} returns a regex formatted string with escaped characters
    */
   get: (input) => input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
   // *−−−⊣ REGEX.getChar ⊢−−− // <#69D204> 
   /**
    * takes a string input and returns the regex safe form for a character class
    * @param {string} input - the string to be transformed
-   * @return {regex} returns a regex character class with escaped characters
+   * @return {string} returns a regex formatted character class with escaped characters
    */
   getChar: (input) => input.replace(/[\\\]\-^]/g, '\\$&')
 };
@@ -223,7 +223,6 @@ let Colors = {
   	lightcoral: '#F08080', // 𝄘𝄘𝄘 LIGHTCORAL 𝄘𝄘𝄘 // <#F08080>
   	salmon: '#FA8072',
   	darksalmon: '#E9967A',
-  	lightsalmon: '#FFA07A',
   	crimson: '#DC143C',
   	red: '#FF0000',
   	firebrick: '#B22222',
@@ -399,6 +398,11 @@ let Colors = {
     pink_reds: [346, 355]
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * get a hex formatted color from a hex number or named color
+   * <b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the hex or named color</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>hex formatted color</i></font>*/
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
   
@@ -409,7 +413,7 @@ let Colors = {
     else if (Object.keys(this.names).includes(input))
       return this.names[input];
     else {
-      log(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`);
+      nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), "#FFFFFF");
       return "#FFFFFF";
     }
   }
