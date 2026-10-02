@@ -1558,7 +1558,7 @@ let TypeMD = {
     let e = Lib.entries(library).find(entry => 
       val(f.get(field_name, entry)));
     let fld = f.get(field_name, e);
-    return this.get(fld);
+    return this.get(fld, );
   },
   // *−−−⊣  TypeMD.check ⊢−−− // <#69D204>
   check() {
