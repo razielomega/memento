@@ -1503,7 +1503,7 @@ let TypeMD = {
       else return type;
     }
     else if (Type.isArray(type)) {
-      let subtype = this.getSub(value, field_name);
+      let subtype = TypeMD.getSub(value, field_name);
 
       switch (subtype) {
         case "file": return "files";
