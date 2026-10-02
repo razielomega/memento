@@ -1920,7 +1920,7 @@ let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({i
 let changelog = {
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
-    let time = `<font style=${ColgetHex("iconaquadark")}>${now()}</font>`;
+    let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };
 
