@@ -1516,9 +1516,9 @@ let TypeMD = {
         default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), subtype);
       }  
     }
-    else if (type === jsusers) return "user";
-    else if (type === jsgeolocation) return "location";
-    else if (type === jscontact) return "contact";
+    else if (type === "jsusers") return "user";
+    else if (type === "jsgeolocation") return "location";
+    else if (type === "jscontact") return "contact";
     else return type;
   },
   // *−−−⊣ TypeMD.getSub ⊢−−− // <#69D204>
