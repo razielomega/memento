@@ -1924,11 +1924,6 @@ let changelog = {
   }
 };
 
-/// <reference path="./js/variables.js" />
-/// <reference path="./js/debug.js" />
-/// <reference path="./js/utils.js" />
-/// <reference path="./js/memento.js" />
-/// <reference path="./js/color.js" />
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
