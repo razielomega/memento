@@ -916,7 +916,7 @@ let Arr = {
   },
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   /**
-   * @param {*} array 
+   * @param {string[]} array 
    *
    */
   join(array, delim="", clean=true) {
