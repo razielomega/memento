@@ -346,7 +346,7 @@ let Arr = {
    * @param {number} end
    *
    */
-  getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
+  getRange: (start, end) => Array.from({ length: end - start + 1 }, (_, i) => start + i),
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   /**
    * @param {number[]} range 
@@ -596,8 +596,8 @@ let Date_Time = {
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /**
-  * @param {Date} start
-  * @param {Date|string} end
+  * @param {any} start
+  * @param {any} end
   */
   compare: (start, end=now()) => Math.abs(start - end)
 };

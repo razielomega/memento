@@ -879,7 +879,7 @@ let Arr = {
    * @param {number} end
    *
    */
-  getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
+  getRange: (start, end) => Array.from({ length: end - start + 1 }, (_, i) => start + i),
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   /**
    * @param {number[]} range 
@@ -1129,8 +1129,8 @@ let Date_Time = {
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /**
-  * @param {Date} start
-  * @param {Date|string} end
+  * @param {any} start
+  * @param {any} end
   */
   compare: (start, end=now()) => Math.abs(start - end)
 };
@@ -1436,7 +1436,7 @@ let ent = entry();
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
-let  Ui = {
+/*let  Ui = {
   // note ────￫ Ui.font <#C678FF>
   font: {
     color: "#ffffff",
@@ -1445,7 +1445,7 @@ let  Ui = {
   },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(...args) {
-    let defaults = {
+      let defaults = {
       title: "",
       txt: null,
       view: null,
@@ -1454,22 +1454,22 @@ let  Ui = {
       neg_txt: "cancel",
       neg: Func.true
     };
-    let { n, un } = pua(args, defaults);
+    let { named, unnamed } = pua(args, defaults);
     
-    let dlg = dialog().title(n.title);
+    let dlg = dialog().title(named.title);
     
-    dlg = (val(n.txt)) && dlg.text(n.text);
-    dlg = (val(n.view)) && dlg.view(n.view);
+    dlg = (val(named.txt)) && dlg.text(named.text);
+    dlg = (val(named.view)) && dlg.view(named.view);
     dlg = dlg
-      .positiveButton(n.pos_txt, n.pos)
-      .negativeButton(n.neg_txt, n.neg);
+      .positiveButton(named.pos_txt, named.pos)
+      .negativeButton(named.neg_txt, named.neg);
     
     return dlg.show();
   },
   // *−−−⊣  layout ⊢−−− // <#69D204>
   layout(...args) {
-    let { n, uns } = pua(args, {h: false});
-    let output = uie.layout([uns]);
+    let { named, unnamed } = pua(args, {h: false});
+    let output = uie.layout([unnamed]);
     return (h) ? output.horizontal() : output;
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
@@ -1487,7 +1487,7 @@ let  Ui = {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
   }
-};
+};*/
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
@@ -1809,7 +1809,7 @@ let Ent = {
       else return "";
     },
     // *−−−⊣  Ent.field.clear ⊢−−− // <#69D204>
-    clear() {
+   /* clear() {
       let choice_box = Ui.choice(0, field_names );
       let selected_field;
       
@@ -1851,7 +1851,7 @@ let Ent = {
           .negativeButton("cancel", () => { showMainDialog() })
           .show();
       }
-    },
+    },*/
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
     valIsUnique(value, field_name="name", allow_udn=false, entry=ent, library=libr) {
       // search library for entries with matching term
