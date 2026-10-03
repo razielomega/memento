@@ -594,6 +594,10 @@ let Date_Time = {
     return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
+  /**
+  * @param {Date} start
+  * @param {Date} end
+  */
   compare: (start, end=now()) => Math.abs(start - end)
 };
 /** Date_Time.now */
