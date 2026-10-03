@@ -464,10 +464,18 @@ let Obj = {
       return this.parse(trie, duplicate).h_lines;
     },
     // *−−−⊣  Obj.trie.getIndexes ⊢−−− // <#69D204>
+    /**
+     * @param {string[]} trie 
+     * @param {boolean} duplicate 
+     */
     getIndexes(trie, duplicate) {
       return this.parse(trie, duplicate).h_index_lines;
     },
     // *−−−⊣  Obj.trie.getTree ⊢−−− // <#69D204>
+    /**
+     * @param {string[]} trie 
+     * @param {boolean} duplicate 
+     */
     getTree(trie, duplicate) {
       return this.parse(trie, duplicate).tree_lines;
     },
