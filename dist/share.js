@@ -495,7 +495,8 @@ var nb = {
 
     if (msg !== "") msg = `⸨${msg}⸩`;
     if (error !== "") error = `⟦${error}⟧`;
-    
+
+    // @ts-ignore
     print([msg, lineno, error]
       .filter(Boolean)
       .join("\n"));
