@@ -630,6 +630,10 @@ let Print = {
     this.log(input);
   },
   // *−−−⊣  Print.vars ⊢−−− // <#69D204>
+  /**
+   * @param {any[]} args
+   * @return void
+   */
   vars(...args) {
     // set defaults
     let defaults = { delim: ", " };
