@@ -446,11 +446,11 @@ let Ent = {
     /** get a linked entry list's subfield
      * @param {string} link_fn the name of the linked field that contains a subfield
     */
-    sub(link_fn, sub_field_name, entry=ent) {      
+    sub(link_fn, sub_fn, entry=ent) {      
       let link_field = f.get(link_fn, entry);
     
       if (val(link_field))
-        return link_field.map(link => f.get(sub_field_name, link));
+        return link_field.map(link => f.get(sub_fn, link));
       else
         return nb.err(`invalid linked field ${link_fn}`, line());
     },
