@@ -1033,6 +1033,7 @@ let Obj = {
        * @param {boolean} [duplicate=false] 
        * @param {string} [h_line=""] 
        * @param {number[]} [h_index_line=[]] 
+       * @param {string} [prefix_t=""] 
        */
       function traverse(current_trie, duplicate=false, h_line="", h_index_line=[], prefix_t="") {        
         let keys = Object.keys(current_trie);
