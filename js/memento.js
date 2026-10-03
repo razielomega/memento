@@ -340,7 +340,7 @@ let Ent = {
      * @param {any} fld </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any</i></font> } — <i>the input field</i><b><font color="#5BAE98">
      * @param {string} delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the joined string</i></font>*/
-    join(fld, delim=" ⎪ ") {
+    join(fn, delim=" ⎪ ") {
       if (!val(fld)) { return nb.err(`invalid field ${fld}`,line()); }
       
       let full = [];
