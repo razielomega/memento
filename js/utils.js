@@ -483,7 +483,7 @@ let Obj = {
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * input trie must be formatted as a nested object using is_item<br>→use Arr.getTrie to properly format input arrays
      * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-     * @param {string} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>inout formatted trie</i><b><font color="#5BAE98">
+     * @param {string[]} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>inout formatted trie</i><b><font color="#5BAE98">
      * @param {boolean} duplicate </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle for whether to include items that are also folders as seperate items</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
