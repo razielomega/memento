@@ -220,7 +220,7 @@ var Type = {
       /** get type of each item 
        * @param {*} item
        */
-      main_value.forEach(item: any => subs.push(this.get(item)));
+      main_value.forEach(item => subs.push(this.get(item)));
       return new Set([...subs]);
     }
     else if (this.isUDN(type) || this.isPrimitive(type)) return null;
