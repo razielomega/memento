@@ -1944,13 +1944,13 @@ let Ent = {
   // called on a specific entry
   /** <font size=1>(re)names an entry based on uniqueness and related values
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
-   * @param {string} main_fieldname </font></b><i>the name of the main entry field to base name update on</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
+   * @param {string} main_fn </font></b><i>the name of the main entry field to base name update on</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
    * @param {string} diff_fieldname </font></b><i>field to use when adding to main name to differentiate between identical values</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
    * @param {string} name_fieldname </font></b><i>the name of the field to use whej setting the updated name</i> <font color="#EDDEAA">✦</font> <br>—≻ [&nbsp;<font color="#75F4FF">"name"</font>&nbsp;]<b><font color="#6BC6FF">
    * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
    
    </i></font>*/
-  differentiateNames(main_fieldname, diff_fieldname, name_fieldname, ...args) {
+  differentiateNames(main_fn, diff_fieldname, name_fieldname, ...args) {
     let defaults = {
       entry: ent,
       library: libr,
@@ -1962,7 +1962,7 @@ let Ent = {
     /** @type {{entry:Entry, library:Library, main_delim:string, diff_delims:string[], diff_only_delims:string[], generic_name:string }}*/
     let { entry, library, main_delim, diff_delims, diff_only_delims, generic_name } = pna(args, defaults);   
     
-    let main = f.get(main_fieldname, entry);
+    let main = f.get(main_fn, entry);
     let diff = f.get(diff_fieldname, entry);
     let old_n = f.get(name_fieldname, entry);
     let n = main;
