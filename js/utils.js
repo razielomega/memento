@@ -4,6 +4,7 @@ let m = {
   /** 
    * @param {number} input
    * @param {number} places
+   * @return {number}
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
 };
