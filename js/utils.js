@@ -100,6 +100,10 @@ let dp = Params.getDefaultParameter;
 // note ────￫ Print <#C678FF>
 let Print = {
   // *−−−⊣ Print.message ⊢−−− // <#69D204>
+  /**
+   * @param {string} input
+   * @return void
+   */
   message: (input) => message(input),
   // *−−−⊣ Print.log ⊢−−− // <#69D204>
   log: (input) => log(input),
