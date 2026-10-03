@@ -917,7 +917,7 @@ let Arr = {
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   /**
    * @param {string[]} array 
-   *
+   * @param {string} [delim=""] 
    */
   join(array, delim="", clean=true) {
     let cleaned = (clean) && array.filter(Boolean)
