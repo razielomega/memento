@@ -518,6 +518,12 @@ var nb = {
       .join("\n"));
   },
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
+  /**
+   * @param {string} msg 
+   * @param {string} lineno 
+   * @param {*} return_val 
+   * @param {string} error 
+   */
   parse(msg, lineno, return_val, error, toggle) {
     if(toggle === 1) 
       this.printFull(msg, lineno, error);
