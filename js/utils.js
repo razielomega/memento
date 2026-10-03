@@ -63,6 +63,10 @@ let Params = {
     let defined = {};
 
     // helper function
+    /**
+     * @param {any} value
+     *
+     */
     let isObj = (value) => value && typeof value === 'object' && value.constructor === Object;
     
     // get defaults from end or start & remove from remains
