@@ -507,8 +507,11 @@ var nb = {
     return return_val;
   }
 }   
-/* global log, message */
 // note ────￫ math <#C678FF>
+/**
+ * description
+ *
+ */
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
