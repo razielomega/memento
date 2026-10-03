@@ -915,6 +915,10 @@ let Arr = {
     return output.join(",");
   },
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
+  /**
+   * @param {*} array 
+   *
+   */
   join(array, delim="", clean=true) {
     let cleaned = (clean) && array.filter(Boolean)
     return cleaned.join(delim);
