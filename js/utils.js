@@ -568,7 +568,7 @@ let Sync = {
 let Date_Time = {
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
   /**
-   * @param {time}
+   * @param {number} time
    *
    */
   toMins: (time) => time / (1000 * 60),
