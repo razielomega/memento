@@ -79,7 +79,7 @@ var nb = {
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   /**
    * @param {string} msg 
-   *@param {string} lineno 
+   * @param {string} lineno 
    * @param {Error} error 
    */
   printFull(msg, lineno, error) {
