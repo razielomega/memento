@@ -1016,7 +1016,8 @@ let Obj = {
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * input trie must be formatted as a nested object using is_item<br>→use Arr.getTrie to properly format input arrays
      * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-     * @param {string} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+     * @param {string} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>inout formatted trie</i><b><font color="#5BAE98">
+     * @param {type} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#5BAE98">
      * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
