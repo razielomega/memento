@@ -218,7 +218,7 @@ var Type = {
     // get subtype based on main type
     if (this.isArray(type)) {
       /** get type of each item 
-       * @param item
+       * @param {*} item
        */
       main_value.forEach(item => subs.push(this.get(item)));
       return new Set([...subs]);
