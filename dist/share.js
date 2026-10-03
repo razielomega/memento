@@ -621,6 +621,10 @@ let Print = {
    */
   log: (input) => log(input),
   // *−−−⊣ Print.both ⊢−−− // <#69D204>
+  /**
+   * @param {string} input
+   * @return void
+   */
   both(input) {
     this.message(input);
     this.log(input);
