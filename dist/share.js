@@ -499,6 +499,11 @@ var nb = {
     }
   },
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
+  /**
+   * @param {string} msg 
+   *@param {string} lineno 
+   * @param {*} error 
+   */
   printFull(msg, lineno, error) {
     msg = dp(msg, "");
     lineno = dp(lineno, "");
