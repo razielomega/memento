@@ -881,6 +881,10 @@ let Arr = {
    */
   getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
+  /**
+   * @param {*} range 
+   *
+   */
   rangeToString(range) {
     if (!val(range)) return "";
   
