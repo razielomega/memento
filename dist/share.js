@@ -1113,7 +1113,6 @@ let Date_Time = {
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
-  /** @return {Date} */
   now() {
     let now = new Date();
 
