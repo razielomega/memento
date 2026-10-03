@@ -1869,15 +1869,15 @@ let Ent = {
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
-     * @param {string} link_field_name the name of the linked field that contains a subfield
+     * @param {string} link_fn the name of the linked field that contains a subfield
     */
-    sub(link_field_name, sub_field_name, entry=ent) {      
-      let link_field = f.get(link_field_name, entry);
+    sub(link_fn, sub_field_name, entry=ent) {      
+      let link_field = f.get(link_fn, entry);
     
       if (val(link_field))
         return link_field.map(link => f.get(sub_field_name, link));
       else
-        return nb.err(`invalid linked field ${link_field_name}`, line());
+        return nb.err(`invalid linked field ${link_fn}`, line());
     },
     // *−−−⊣ Ent.link.getAttr ⊢−−− // <#69D204>
     // get attrs of a linked entry
