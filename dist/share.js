@@ -472,7 +472,7 @@ var nb = {
   /**
    * @param {string} lineno 
    * @param {*} return_val 
-   *
+   * @return void
    */
   // *−−−⊣ nb.wtf ⊢−−− // <#69D204>
   wtf(lineno, return_val) {
