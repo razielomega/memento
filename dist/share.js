@@ -751,7 +751,7 @@ var Type = {
     if (this.isArray(type)) {
       // get type of each item 
       for (let i = 0; i < main_value.length; i++) {
-        subs.push(this.get(main_value[i])));
+        subs.push(this.get(main_value[i]));
       }
       return new Set([...subs]);
     }
