@@ -178,6 +178,13 @@ class Entry {
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>Name of the field to retrieve</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>The field value in its appropriate type</i></font>*/
   field(name) { return this.field(name) }
+  // *−−−⊣ Entry.set ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Set the value of a specified field.<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>Name of the field to update</i><b><font color="#5BAE98">
+   * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>Value to set (type must match field type)</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> }</font>*/
+  set(name, value) {}
 }
 
 
