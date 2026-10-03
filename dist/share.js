@@ -613,7 +613,7 @@ let Print = {
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
   json: (input, indent) => print(Str.json(input, indent))
 }
-var print = Print.both;
+let print = Print.both;
 let pj = Print.json;
 let pr = {};
 pr.m = Print.message;
