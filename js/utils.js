@@ -330,6 +330,10 @@ let Str = {
     return input.substring(start_pos, end_index);
   },
   // *−−−⊣ Str.stripHTML ⊢−−− // <#69D204>
+  /**
+   * @param {string} content
+   *
+   */
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
 
