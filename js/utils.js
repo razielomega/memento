@@ -265,6 +265,10 @@ function validate(variable, ...args) {
   let type = Type.get(variable);
 
   if (variable) {
+    /**
+     * @param 
+     *
+     */
     let compare = (test) => {
       if (test > req_len) return true 
       else return nb.trace(`variable "${variable}" exists but doesnt pass required length`, line());
