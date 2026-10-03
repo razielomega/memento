@@ -1769,6 +1769,7 @@ let Ent = {
       if (!val(fld)) { return nb.err(`invalid field ${fld}`,line()); }
       
       let full = [];
+      let fld = 
       let type = TypeMD.get(fld);
 
       if (type === "string")
