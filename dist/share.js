@@ -705,6 +705,10 @@ let line = getLineNumber;
 
 var Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
+  /**
+   * @param {*} input
+   * @return {string}
+   */
   get(input) {
     return {}.toString
       .call(input)
