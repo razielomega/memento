@@ -311,6 +311,10 @@ let Str = {
     catch (error) { return nb.err("JSON error", line(), "", error); }
   },
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
+  /**
+   * description
+   *
+   */
   getStrBetween(input, start_str, end_str) {
     let start_index = input.indexOf(start_str);
   
