@@ -608,6 +608,7 @@ let Print = {
     let delim = named.delim;
 
     if (unnamed && unnamed.length > 0)
+      // @ts-ignore
       print(unnamed.join(delim));
   },
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
