@@ -1130,7 +1130,7 @@ let Date_Time = {
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /**
   * @param {Date} start
-  * @param {Date} end
+  * @param {string} end
   */
   compare: (start, end=now()) => Math.abs(start - end)
 };
