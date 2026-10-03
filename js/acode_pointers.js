@@ -46,33 +46,29 @@ function ui() {}
 function dialog() {}
 
 // note ────￫ Library <#C678FF>
-/**
- * A pseudo class type Library object to mimick memento database's for the purpose of autocompletion etc
+/** A pseudo class type Library object to mimic memento database's for the purpose of autocompletion etc
  * @class
  */
 class Library {
-  /** <font size=1>
-   * @param {string} name - name of the library
-   * @param {string} title - name of the library (alias for name)
-   * @param {string} id - unique identifier; 
-   * @param {string} notes - library notes (as specified in the library structure)</font>
+  /**
+   * keep this or jsdoc will complain
+   * @param {string} name 
+   * @param {string} title 
+   * @param {string} id 
+   * @param {string} notes 
    */
   constructor(name, title, id, notes) {
-    /** <font size=1><table style="font-size: 10px; width:100%;">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">name</td><td style="width:28%"; ">{<font color="#FFDE70">string</font>}</td><td>the library name</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>the library name
+     * @type {string}</font> */
     this.name = name;
-    /** <font size=1><table style="font-size: 10px; width:100%;">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">title</td><td style="width:28%"; ">{<font color="#FFDE70">string</font>}</td><td>the library name (alias for title)</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>the library name (alias for title)
+     * @type {string}</font> */
     this.title = title;
-    /** <font size=1><table style="font-size: 10px; width:100%; ">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">id</td><td style="width:28%"; ">{<font color="#FFDE70">string</font>}</td><td>unique library identifier</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>unique library identifier
+     * @type {string}</font> */
     this.id = id;
-    /** <font size=1><table style="font-size: 10px; width:100%; ">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">notes</td><td style="width:28%"; ">{<font color="#FFDE70">string</font>}</td><td>library notes (as specified in the library structure)</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>library notes (as specified in the library structure)
+     * @type {string}</font> */
     this.notes = notes;
   }
 
@@ -94,11 +90,22 @@ class Library {
   fields() { return lib().fields() }
 }
 
-/**
- * A pseudo class type Entry object to mimick memento database's for the purpose of autocompletion etc
+// note ────￫ Entry <#C678FF>
+/** A pseudo class type Entry object to mimick memento database's for the purpose of autocompletion etc
  * @class
  */
 class Entry {
+    /** <font size=1>keep this or jsdoc will complain
+   * @param {string} author - ID of the user who created the entry
+   * @param {string} creationTime - Date and time when the entry was created
+   * @param {boolean} deleted - True if the entry is in the Recycle Bin
+   * @param {string} description - Entry description
+   * @param {boolean} favorites - True if the entry is in Favorites
+   * @param {string} id - Unique entry identifier
+   * @param {string} lastModifiedTime - Date and time of last modification
+   * @param {string} name - Entry name
+   * @param {string} title - Entry name (alias for name)
+   * </font> */
   constructor(author, creationTime, deleted, description, favorites, id, lastModifiedTime, name, title) {
     /** ID of the user who created the entry
      * @type {string} */
@@ -118,21 +125,19 @@ class Entry {
     /** Unique entry identifier
      * @type {string} */
     this.id = id;
-    /** <font size=1><table style="font-size: 10px; width:100%;">
-     * <tr><td style="width:39%; color:#47B9FF; font-size:12px; font-weight: bold; ">lastModifiedTime</td><td style="width:28%"; ">{ string }</td><td></td><td>Date and time of last modification</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>Date and time of last modification
+     * @type {string}</font> */
     this.lastModifiedTime = lastModifiedTime;
-    /** <font size=1><table style="font-size: 10px; width:100%;">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">name</td><td style="width:28%"; ">{ string }</td><td></td><td>Entry name</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>Entry name
+     * @type {string}</font> */
     this.name = name;
-    /** <font size=1><table style="font-size: 10px; width:100%;">
-     * <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">title</td><td style="width:28%"; ">{ string }</td><td></td><td>Entry name (alias for name)</td></table><i>
-     * @type {string}</i></font> */
+    /** <font size=1>Entry name (alias for name)
+     * @type {string}</font> */
     this.title = title;
   }
 // 𐄑𐄒𐄗𐄗𐄗 METHODS 𐄗𐄗𐄗𐄒𐄑
 }
+
 
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Global function that returns an Http object for making HTTP requests.
