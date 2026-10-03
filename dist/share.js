@@ -1918,7 +1918,7 @@ let Ent = {
             if (Type.isArray(type_sync_fld)) {
               sync = [...main_sync_val, ...linked_sync_val]
             }
-            else if (type_sync_fld === string) {
+            else if (type_sync_fld === "string") {
               sync = main_sync_val + str_delim + linked_sync_val;
             }
            // else if (type_sync_fld === )
