@@ -765,6 +765,10 @@ var Type = {
    */
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
+  /**
+   * @par
+   *
+   */
   isUDN: (type) => TYPES.UDN.has(type),  
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
   isArray: (type) => TYPES.ARRAY.has(type)
