@@ -218,7 +218,9 @@ var Type = {
     // get subtype based on main type
     if (this.isArray(type)) {
       // get type of each item 
-      for (let item in main_value) subs.push(this.get(item)));
+      for (let item in main_value) {
+        subs.push(this.get(item)));
+      }
       return new Set([...subs]);
     }
     else if (this.isUDN(type) || this.isPrimitive(type)) return null;
