@@ -341,6 +341,11 @@ let Str = {
 // note ────￫ Arr <#C678FF>
 let Arr = {
   // *−−−⊣  Arr.getRange ⊢−−− // <#69D204>
+  /**
+   * @param {number} start
+   * @param {number} end
+   *
+   */
   getRange: (start, end) => Array.from({ length: end - start + 1 }, (v, i) => start + i),
   // *−−−⊣  Arr.rangeToString ⊢−−− // <#69D204>
   rangeToString(range) {
