@@ -484,7 +484,7 @@ var nb = {
    * @param {string} type 
    *
    */
-  update(entry, type) {
+  /*update(entry, type) {
     let f_date = `<font color=${c.ct.blue}>${now()}</font>`;
     let types = {
       ERROR: { color: c.ct.red, msg: `General error: `},
@@ -497,7 +497,7 @@ var nb = {
       DELETED: { color: c.ct.pink, msg: ""},
       UNLINKED: { color: c.ct.pink, msg: ""}
     }
-  },
+  },*/
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   /**
    * @param {string} msg 
