@@ -528,6 +528,10 @@ let Func = {
 let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   // ?────￫ pna <#4695E4>
+  /**
+   * @param {object} args_arr 
+   * @param {object} def_obj 
+   */
   parseNamedArgs(args_arr, def_obj) {
     let results = {};
     let last_arg = args_arr[args_arr.length - 1];
