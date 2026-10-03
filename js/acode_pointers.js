@@ -1,55 +1,63 @@
+// keep me to fix broken comments
+
+// 𝄛𝄛𝄛𝄛𝄛𝄛 GLOBAL FUNCTIONS 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
+
+// 𝄚𝄚𝄚𝄚𝄚 LIBRARY 𝄚𝄚𝄚𝄚𝄚 // <#1E90FF>
+
+// fixme−−−⊣	lib ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Get the Library object of the current event.<br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the current library</i></font>*/
+function lib() { return lib() }
+
+// fixme−−−⊣	libByName ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Find a library by its name. Requires appropriate security permissions to access the library.<br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The name of the library to find</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Library|null} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>the library with the specified name if found. null if library not found or permissions are insufficient.</i></font>*/
+function libByName(name) { return libByName(name) };
+
+// fixme−−−⊣	libById ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Find a library by its ID. Requires appropriate security permissions to access the library. More reliable than libByName() as IDs don’t change when libraries are renamed.<br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The ID of the library to find</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
+function libById(id) { return libById(id) };
+
+
 /** @class */
 // @ts-ignore
 class File {
-  constructor() {
-    
-  }
+  constructor() {}
 }
 
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
- * description
- * <b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * description<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i></i><b><font color="#5BAE98">
  * </b></font><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18"></i></font>*/
 function log(msg) { msg; }
 
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
- * description
- * <b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * description<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i></i><b><font color="#5BAE98">
  * </b></font><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18"></i></font>*/
 function message(msg) { msg; }
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
- * Get the Library object of the current event.
- * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the current library</i></font>*/
-function lib() { return lib() }
-
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
- * Find a library by its name. Requires appropriate security permissions to access the library.
- * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
- * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The name of the library to find</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {Library|null} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>the library with the specified name if found. null if library not found or permissions are insufficient.</i></font>*/
-function libByName(name) { return libByName(name) };
-
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
- * Find a library by its ID. Requires appropriate security permissions to access the library. More reliable than libByName() as IDs don’t change when libraries are renamed.
- * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
- * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The ID of the library to find</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
-function libById(id) { return libById(id) };
 
 /** @return {Entry} */
 function entry() { return entry() }
 function ui() {}
 function dialog() {}
 
+// 𝄛𝄛𝄛𝄛𝄛𝄛 OBJECTS 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
+
 // note ────￫ Library <#C678FF>
-/** A pseudo class type Library object to mimic memento database's for the purpose of autocompletion etc
+/** A pseudo class type Library object to mimic memento database's for the purpose of autocompletion etc<br><br>
+ * The Library object provides access to library entries and operations. It can be obtained through lib(), libByName(), or libById().
  * @class
  */
 class Library {
+  // note ────￫ Library.properties <#C678FF>
   /**
    * keep this or jsdoc will complain
    * @param {string} name 
@@ -73,21 +81,49 @@ class Library {
   }
 
   // *−−−⊣ Library.create ⊢−−− // <#69D204>
-  /** 
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Create a new entry in the library with specified field values.
    * @param {object} values key-value pairs corresponding to new fieldname-field value pairs
-   * @return {Entry} returns the newly created entry </i></font>*/
+   * @return {Entry} returns the newly created entry</font>*/
   create(values) { return lib().create(values) }
   // *−−−⊣ Library.entries ⊢−−− // <#69D204>
-  /** @return {Entry[]} returns an array of all library entries sorted by creation time (newest first)</i></font>*/
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Get all entries in the library.
+   * @return {Entry[]} returns an array of all library entries sorted by creation time (newest first)</font>*/
   entries() { return lib().entries() }
   // *−−−⊣ Library.lastEntry ⊢−−− // <#69D204>
-  /** @return {Entry|null} returns the newest entry or null if library is empty</i></font>*/
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Get the most recently created entry.
+   * @return {Entry|null} returns the newest entry or null if library is empty</font>*/
   lastEntry() { return lib().lastEntry() }
   // *−−−⊣ Library.firstEntry ⊢−−− // <#69D204>
-  /** @return {Entry|null} returns the oldest entry or null if library is empty</i></font>*/
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Get the oldest entry in the library.
+   * @return {Entry|null} returns the oldest entry or null if library is empty</font>*/
   firstEntry() { return lib().firstEntry() }
-  /** @return {string[]} returns an array of field names in definition order</i></font>*/
+  // *−−−⊣ Library.fields ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Get field names defined in the library.
+   * @return {string[]} returns an array of field names in definition order</i></font>*/
   fields() { return lib().fields() }
+  // *−−−⊣ Library.find ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Search for entries matching the given query. Performs a search similar to the Memento user interface search. Returns entries sorted by creation time, from newest to oldest.<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} query </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The search query string</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>Array of Entry objects - entries matching the search criteria</i></font>*/
+  find(query) { return lib().find(query) }
+  // *−−−⊣ Library.findById ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Find an entry by its unique ID.<br><br>Searches for an entry using its unique identifier. This is the most reliable way to find a specific entry.<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The unique identifier of the entry</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>the entry with the specified ID if found</i></font>*/
+  findById(id) { return lib().findById(id) }
+  // *−−−⊣ Library.findByKey ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Find an entry by its name field value.<br><br>Searches for an entry using the entry name. The library must be configured to use unique entry names for this method to work reliably.<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The value of the Entry name field</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>the entry with the specified name if found</i></font>*/
+  findByKey(name) { return this.findByKey(name) }
 }
 
 // note ────￫ Entry <#C678FF>
