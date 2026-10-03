@@ -1770,7 +1770,7 @@ let Ent = {
       
       let full = [];
       let fld = f.get(fn, entry);
-      let type = TypeMD.get(fld);
+      let type = TypeMD.get();
 
       if (type === "string")
         full = [fld];
