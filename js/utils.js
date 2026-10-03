@@ -580,6 +580,7 @@ let Date_Time = {
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
+  /** @return {string} */
   now() {
     let now = new Date();
 
@@ -596,7 +597,7 @@ let Date_Time = {
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /**
   * @param {Date} start
-  * @param {string} end
+  * @param {Date|string} end
   */
   compare: (start, end=now()) => Math.abs(start - end)
 };
