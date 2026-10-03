@@ -481,7 +481,7 @@ var nb = {
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
   /**
    * @param {Entry} entry 
-   * @param {*} type 
+   * @param {string} type 
    *
    */
   update(entry, type) {
