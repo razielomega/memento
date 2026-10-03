@@ -385,6 +385,7 @@ let Arr = {
   /**
    * @param {string[]} array 
    * @param {string} [delim=""] 
+   * @param {boolean} [clean=true] 
    */
   join(array, delim="", clean=true) {
     let cleaned = (clean) && array.filter(Boolean)
