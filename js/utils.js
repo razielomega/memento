@@ -266,7 +266,7 @@ function validate(variable, ...args) {
 
   if (variable) {
     /**
-     * @param 
+     * @param {number} test
      *
      */
     let compare = (test) => {
