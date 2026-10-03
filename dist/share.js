@@ -921,8 +921,8 @@ let Arr = {
    * @param {boolean} [clean=true] 
    */
   join(array, delim="", clean=true) {
-    if (clean) return array.filter(Boolean)
-    return cleaned.join(delim);
+    if (clean) return array.filter(Boolean).join(delim)
+    else return array.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
