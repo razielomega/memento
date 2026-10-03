@@ -1106,6 +1106,10 @@ let Date_Time = {
    */
   toMins: (time) => time / (1000 * 60),
   // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
+  /**
+   * @param {number} time
+   *
+   */
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
