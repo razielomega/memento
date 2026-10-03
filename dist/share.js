@@ -989,6 +989,10 @@ let Obj = {
   /** collection of trie functions */
   trie: {
     // *−−−⊣  Obj.trie.getHierarchy ⊢−−− // <#69D204>
+    /**
+     * @param {string[]} trie 
+     * @param {boolean} duplicate 
+     */
     getHierarchy(trie, duplicate) {
       return this.parse(trie, duplicate).h_lines;
     },
