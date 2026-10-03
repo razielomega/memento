@@ -140,6 +140,7 @@ let Print = {
   /**
    * @param {string} input
    * @param {number} indent
+   @return void
    */
   // @ts-ignore
   json: (input, indent) => print(Str.json(input, indent))
