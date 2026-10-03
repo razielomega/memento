@@ -726,7 +726,7 @@ var Type = {
     let subs = [];
     // get subtype based on main type
     if (this.isArray(type)) {
-      // get type of each item
+      /** get type of each item */
       main_value.forEach(item => subs.push(this.get(item)));
       return new Set([...subs]);
     }
