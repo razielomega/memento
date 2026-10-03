@@ -43,7 +43,7 @@ var nb = {
     let { return_val, error, toggle } = pna(args, defaults);
   
     if (this.tracing && toggle === 1)
-      return this.parse(msg, lineno, return_val, error);
+      return this.parse(msg, lineno, return_val, error, toggle);
     else
       return return_val;
   },
