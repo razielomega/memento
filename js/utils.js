@@ -106,6 +106,10 @@ let Print = {
    */
   message: (input) => message(input),
   // *−−−⊣ Print.log ⊢−−− // <#69D204>
+  /**
+   * @param {string} input
+   * @return void
+   */
   log: (input) => log(input),
   // *−−−⊣ Print.both ⊢−−− // <#69D204>
   both(input) {
