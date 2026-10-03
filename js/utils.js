@@ -108,7 +108,10 @@ let Print = {
    */
   json: (input, indent) => print(Str.json(input, indent))
 }
-
+/**
+ * @global
+ * @type {(message: string) => void}
+ */
 let print = Print.both;
 let pj = Print.json;
 let pr = {};
