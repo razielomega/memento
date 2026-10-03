@@ -65,7 +65,7 @@ let Params = {
     // helper function
     /**
      * @param {any} value
-     *
+     * @return {boolean}
      */
     let isObj = (value) => value && typeof value === 'object' && value.constructor === Object;
     
