@@ -914,21 +914,6 @@ let Arr = {
   
     return output.join(",");
   },
-  // *−−−⊣  Arr.flattenObject ⊢−−− // <#69D204>
-  flattenObject(obj, delim, prefix) {    
-    return Object.keys(obj).reduce((acc, k) => 
-    {
-      let pre = prefix ? `${prefix}${delim}` : '';
-      
-      // check if the value is an object, and not null or an array
-      if (typeof obj[k] === 'object' && obj[k] !== null && !Array.isArray(obj[k]))
-        Object.assign(acc, this.flattenObject(obj[k], delim, pre + k));
-      else 
-        acc[pre + k] = obj[k];
-      
-      return acc;
-    }, {});
-  },
   // *−−−⊣  Arr.join ⊢−−− // <#69D204>
   join(array, delim="", clean=true) {
     let cleaned = (clean) && array.filter(Boolean)
