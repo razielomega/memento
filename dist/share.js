@@ -1765,11 +1765,11 @@ let Ent = {
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the input field</i><b><font color="#5BAE98">
      * @param {string} delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the joined string</i></font>*/
-    join(fn, delim=" ⎪ ") {
+    join(fn, delim=" ⎪ ", entry=ent) {
       if (!val(fld)) { return nb.err(`invalid field ${fld}`,line()); }
       
       let full = [];
-      let fld = 
+      let fld = f.get()
       let type = TypeMD.get(fld);
 
       if (type === "string")
