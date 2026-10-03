@@ -469,6 +469,11 @@ var nb = {
     else
       return return_val;
   },
+  /**
+   * @param {string} lineno 
+   * @param {*} return_val 
+   *
+   */
   // *−−−⊣ nb.wtf ⊢−−− // <#69D204>
   wtf(lineno, return_val) {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
