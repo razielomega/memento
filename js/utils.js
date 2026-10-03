@@ -548,6 +548,11 @@ let Obj = {
 // note ────￫ Sync <#C678FF>
 let Sync = {
   // *−−−⊣ Sync.array ⊢−−− // <#69D204>
+  /**
+   * @param {*} arr1 
+   * @param {*} arr2
+   * @param {string} [sync_type="JOIN"] 
+   */
   array(arr1, arr2, sync_type="JOIN") {
     let synced = [];
     
