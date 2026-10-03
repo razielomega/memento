@@ -82,6 +82,11 @@ let Params = {
   },
   // *−−−⊣ Params.getDefaultParameter ⊢−−− // <#69D204>
   // ?────￫ dp <#4695E4>
+  /**
+   * @param {*} v
+   * @param {*} dv
+   * @return {*}
+   */
   getDefaultParameter: (v, dv) => (v === UD) ? dv : v
 };
 let pna = Params.parseNamedArgs;
