@@ -1552,7 +1552,7 @@ let Lib = {
   /** <font size=1>search a Library for a string term
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    * @param {string} query </font></b><font color="#EDDEAA">✦</font> — <i>term to search for</i><b><font color="#6BC6FF">
-   * @param {Array<({exclude_id?:string|null, library:Library})>} args </font></b><font color="#EDDEAA">✧</font> — <i>optional parameters</i><br>└≻ <b><font color="#6BC6FF">exclude_id — </font></b><font color="#EDDEAA">✧</font> — <i>entry id to exclude from search results</i><br>└≻ <b><font color="#6BC6FF">library — </font></b><font color="#EDDEAA">✧</font> — <i>library to search for query</i><br>&emsp;&emsp;—≻ [&nbsp;<font color="#75F4FF">libr</font>&nbsp;]<br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
+   * @param {Array<({exclude_id:string|null, library:Library})>} args </font></b><font color="#EDDEAA">✧</font> — <i>optional parameters</i><br>└≻ <b><font color="#6BC6FF">exclude_id — </font></b><font color="#EDDEAA">✧</font> — <i>entry id to exclude from search results</i><br>└≻ <b><font color="#6BC6FF">library — </font></b><font color="#EDDEAA">✧</font> — <i>library to search for query</i><br>&emsp;&emsp;—≻ [&nbsp;<font color="#75F4FF">libr</font>&nbsp;]<br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
    * @return {Entry[]} </font></b><i>array of entries that contain the search query</i></font>*/
   find(query, ...args) {
     let defaults = { exclude_id: null, library: libr };
