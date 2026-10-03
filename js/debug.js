@@ -57,6 +57,11 @@ var nb = {
     this.err(`IDK how you got here but something went wrong`, lineno, return_val);
   },
   // *−−−⊣ nb.update ⊢−−− // <#69D204>
+  /**
+   * @param {Entry} entry 
+   * @param {*} type 
+   *
+   */
   update(entry, type) {
     let f_date = `<font color=${c.ct.blue}>${now()}</font>`;
     let types = {
