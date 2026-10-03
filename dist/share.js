@@ -1945,12 +1945,12 @@ let Ent = {
   /** <font size=1>(re)names an entry based on uniqueness and related values
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    * @param {string} main_fn </font></b><i>the name of the main entry field to base name update on</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
-   * @param {string} diff_fieldname </font></b><i>field to use when adding to main name to differentiate between identical values</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
+   * @param {string} diff_fn </font></b><i>field to use when adding to main name to differentiate between identical values</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
    * @param {string} name_fn </font></b><i>the name of the field to use whej setting the updated name</i> <font color="#EDDEAA">✦</font> <br>—≻ [&nbsp;<font color="#75F4FF">"name"</font>&nbsp;]<b><font color="#6BC6FF">
    * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
    
    </i></font>*/
-  differentiateNames(main_fn, diff_fieldname, name_fn, ...args) {
+  differentiateNames(main_fn, diff_fn, name_fn, ...args) {
     let defaults = {
       entry: ent,
       library: libr,
@@ -1963,7 +1963,7 @@ let Ent = {
     let { entry, library, main_delim, diff_delims, diff_only_delims, generic_name } = pna(args, defaults);   
     
     let main = f.get(main_fn, entry);
-    let diff = f.get(diff_fieldname, entry);
+    let diff = f.get(diff_fn, entry);
     let old_n = f.get(name_fn, entry);
     let n = main;
     let type = TypeMD.get(main);
@@ -1998,7 +1998,7 @@ let Ent = {
       // update current duplicate name && main name
       if (matches.length === 1) {
         // update duplicate
-        let dup_diff = f.join(f.get(diff_fieldname, matches[0]), " | ");      
+        let dup_diff = f.join(f.get(diff_fn, matches[0]), " | ");      
         let dup_n = (val(dup_diff))
           ? Arr.join([main, dd0, dup_diff, dd1])
           : nb.err("Invalid duplicate diff name", line(), "");
