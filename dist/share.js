@@ -897,12 +897,9 @@ let Arr = {
       } 
       else {
         // if range is broken or reached the end: push the group to output
-        if (start === current) {
-          output.push(start);
-        } 
-        else {
-          output.push(`${start}-${current}`);
-        }
+        if (start === current) output.push(start);
+        else output.push(`${start}-${current}`);
+        
         // reset pointers for the next sub-range
         if (i < sorted.length) {
           start = sorted[i];
