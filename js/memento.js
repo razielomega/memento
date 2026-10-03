@@ -534,7 +534,7 @@ let Ent = {
       diff_only_delims: ["", ""],
       generic_name: "generic"
     };
-    /** @type {{Entry}}*/
+    /** @type {{entry:Entry, library:Library, main_delim:string, diff_delims:string[], diff_only_delims:string[], generic_name:string }}*/
     let { entry, library, main_delim, diff_delims, diff_only_delims, generic_name } = pna(args, defaults);   
     
     let main = f.get(main_fieldname, entry);
