@@ -2,7 +2,7 @@
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
   /** 
-   * param
+   * @param
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
 };
