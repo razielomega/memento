@@ -312,8 +312,8 @@ let Str = {
   },
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
   /**
-   * description
-   *
+   * @param {string} input 
+   * @param {string} start_str 
    */
   getStrBetween(input, start_str, end_str) {
     let start_index = input.indexOf(start_str);
