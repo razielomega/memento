@@ -39,7 +39,7 @@ function differentiateNames(
   let diff_val = f.get(diff_fieldname, entry);
   /** @type string */
   let old_n = f.get(name_fieldname, entry);
-  let type = TypeMD.get(main);
+  //let type = TypeMD.get(main_val, main_fieldname);
 
   let main = f.join(main_val, main_delim);
   let diff = f.join(diff_val, main_delim);
@@ -80,8 +80,8 @@ function differentiateNames(
     
 
     
-    let matches = Lib.find(n, { exclude_id: entry.id, library: library })
-      .filter((match) => match.name === n);
+   // let matches = Lib.find(n, { exclude_id: entry.id, library: library })
+    //  .filter((match) => match.name === n);
 
     // update current duplicate name && main name
     if (matches.length === 1) {
@@ -120,4 +120,6 @@ function differentiateNames(
   }
   // set new name
   if (val(n)) Ent.set("name", n);
+
+  return n;
 }

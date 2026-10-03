@@ -239,7 +239,7 @@ var Type = {
   isUDN: (type) => TYPES.UDN.has(type),  
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
   /**
-   * @par
+   * @param
    *
    */
   isArray: (type) => TYPES.ARRAY.has(type)
