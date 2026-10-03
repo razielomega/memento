@@ -22,7 +22,7 @@ let Params = {
   /**
    * @param {object} args_arr 
    * @param {object} def_obj 
-   * returns {object} 
+   * @return {object} 
    */
   parseNamedArgs(args_arr, def_obj) {
     let results = {};
