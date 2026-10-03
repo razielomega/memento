@@ -287,25 +287,6 @@ function validate(variable, ...args) {
 }
 let val = validate;
 
-// fixme−−−⊣	clean ⊢−−− // <orangered>
-/** <font size=1>cleans an input string, or the substrings of arrays, objects, maps, sets
- * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-  * @param {any} input the input value to clean
- * </i></font>*/
-function clean(input, ...args) {
-  let defaults = { include: REGEX.ws, exclude: [] };
-  let { include, exclude } = pna(args, defaults);
-  
-  if (!val(input)) return nb.trace("invalid input", line(), input);
-  
-  let type = Type.get(input);
-
-//  switch (true) {
-   // case type === "string": input.
- // }
-  
-}
-
 // note ────￫ Str <#C678FF>
 let Str = {
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
