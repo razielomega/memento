@@ -611,6 +611,10 @@ let Print = {
       print(unnamed.join(delim));
   },
   // *−−−⊣  Print.json ⊢−−− // <#69D204>
+  /**
+   * @param {string} input
+   * @param {number} indent
+   */
   json: (input, indent) => print(Str.json(input, indent))
 }
 
