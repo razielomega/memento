@@ -1,7 +1,9 @@
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
-  /** @para
+  /** 
+   * param
+   */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
 };
 
