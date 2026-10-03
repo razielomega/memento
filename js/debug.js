@@ -101,6 +101,7 @@ var nb = {
    * @param {string} lineno 
    * @param {*} return_val 
    * @param {string} error 
+   * @param {number} toggle 
    */
   parse(msg, lineno, return_val, error, toggle) {
     if(toggle === 1) 
