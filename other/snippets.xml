@@ -1,0 +1,93 @@
+
+<font size=1> {1:main_description}
+  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+  <style>
+    .jsdoc { width: 105%; border-collapse: collapse; }
+    .jsdoc tr { border-bottom: 1px solid #ffffff11; }
+    .jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}
+    .jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }
+    .jsdoc td { padding: 4px 6px; }
+    .jsdoc td:first-child { width: 3% ; border-top: hidden; padding: 0px 0px; }
+    .jsdoc td:nth-child(2) { width: 15% ; }
+    .jsdoc td:nth-child(3) { width: 20% ; }
+    .jsdoc td:nth-child(4) { width: 25% ; }
+  </style>
+  
+  <table class="jsdoc"></table>
+  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+  <i></i>
+</font>
+
+snippet jsdoc_main_return_only
+<font size=1><!--${1:main_description}-->
+  ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+  <style>
+    .jsdoc { width: 105%; border-collapse: collapse; }
+    .jsdoc td { padding: 4px 6px; }
+    .jsdoc td:first-child { width: 3% ; }
+    .jsdoc td:nth-child(2) { width: 15% ; }
+    .jsdoc td:nth-child(3) { width: 20% ; }
+    .jsdoc td:nth-child(4) { width: 25% ; }
+  </style>
+  <table class="jsdoc">
+    <tr style="background-color: "
+      ${2|--return type--,
+      #F6987911<!--null-->,
+      #F9A76C11<!--undefined-->,
+      #F9C36C11<!--symbol-->,#FFDE7011<!--string-->,#FFFF6611<!--boolean-->,#BBFF3311<!--number-->,#8BEB4711<!--array-->,#6ADF5311<!--set-->,#5CD66611<!--map-->,#40E27E11<!--object-->,#2BEEA311<!--function-->,#00FFD511<!--memento-->,#92ACF611<!--any-->|}; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF; width:20%;">return ≻</font></td><td>{ ${3|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|} }</td><td><font color="#75F4FF">${4:default_value}</font><td></td></td>
+    </tr>
+   <tr style="background-color: ${2|--return type--,#F6987911<!--null-->,#F9A76C11<!--undefined-->,#F9C36C11<!--symbol-->,#FFDE7011<!--string-->,#FFFF6611<!--boolean-->,#BBFF3311<!--number-->,#8BEB4711<!--array-->,#6ADF5311<!--set-->,#5CD66611<!--map-->,#40E27E11<!--object-->,#2BEEA311<!--function-->,#00FFD511<!--memento-->,#92ACF611<!--any-->|}; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>${5:description}</td></tr>
+ </table>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<i>
+ @return {${6:type}} ${5:description}</i></font>*/
+snippet param_jsdoc
+ <tr><td>${1|--optional?--,*|}</td><td rowspan=2 style="width: 33%; color: #47B9FF; font-weight: bold;">${2:field_name}</td><td>{ ${3|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|} }</td><td><font color="#75F4FF">${4:default_value}</font></td><td></td></tr>
+ <tr><td></td><td colspan=3>${5:description}</td></tr>
+ @param {${6:type}} ${2:field_name} ${5:description}
+snippet return_jsdoc
+ <tr style="background-color: ${1|--return type--,#F6987911<!--null-->,#F9A76C11<!--undefined-->,#F9C36C11<!--symbol-->,#FFDE7011<!--string-->,#FFFF6611<!--boolean-->,#BBFF3311<!--number-->,#8BEB4711<!--array-->,#6ADF5311<!--set-->,#5CD66611<!--map-->,#40E27E11<!--object-->,#2BEEA311<!--function-->,#00FFD511<!--memento-->,#92ACF611<!--any-->|}; border-bottom: hidden; border-top: hidden; "><td></td><td rowspan=2 style="color: #E2A8FF">return ≻</font></td><td> { ${2|--return type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|} }</td><td><font color="#75F4FF">${4:default_value}</font><td></td></td></td></tr>
+ <tr style="background-color: ${1|--return type--,#F6987911<!--null-->,#F9A76C11<!--undefined-->,#F9C36C11<!--symbol-->,#FFDE7011<!--string-->,#FFFF6611<!--boolean-->,#BBFF3311<!--number-->,#8BEB4711<!--array-->,#6ADF5311<!--set-->,#5CD66611<!--map-->,#40E27E11<!--object-->,#2BEEA311<!--function-->,#00FFD511<!--memento-->,#92ACF611<!--any-->|}; border-bottom: hidden; border-top: hidden; "><td></td><td colspan=3>${4:description}</td></tr>
+ @return {${5:type}} ${4:description}
+snippet typedef
+ @typedef {${1:type}} ${2:name}
+snippet property
+ @property {${1:type}} ${2:name} - ${3:description}
+
+snippet class_property_jsdoc
+<font size=1><table style="font-size: 10px; width:100%;">
+ <tr><td style="width:20%; color:#47B9FF; font-size:12px; font-weight: bold; ">${1:property_name}</td>
+ <td style="width:28%"; ">{ ${2|--choose type--,<font color="#F69879">null</font>,<font color="#F9A76C">undefined</font>,<font color="#F9C36C">symbol</font>,<font color="#FFDE70">string</font>,<font color="#FFFF66">bool</font>,<font color="#BBFF33">number</font>,<font color="#8BEB47">[]</font>,<font color="#6ADF53">set</font>,<font color="#5CD666">map</font>,<font color="#40E27E">object</font>,<font color="#2BEEA3">function</font>,<font color="#00C7B0">Entry</font>,<font color="#00C7B0">Library</font>,<font color="#92ACF6">any</font>|} }</td><td>${3:description}</td></table><i>
+ @type {${4:type}}</i></font> */
+
+
+snippet null_jsdoc_type
+<font color="#F69879">null</font>
+snippet undefined_jsdoc_type
+<font color="#F9A76C">undefined</font>
+snippet symbol_jsdoc_type
+<font color="#F9C36C">symbol</font>
+snippet string_jsdoc_type
+<font color="#FFDE70">string</font>
+snippet bool_jsdoc_type
+<font color="#FFFF66">bool</font>
+snippet number_jsdoc_type
+<font color="#BBFF33">number</font>
+snippet array_jsdoc_type
+<font color="#8BEB47">[]</font>
+snippet set_jsdoc_type
+<font color="#6ADF53">set</font>
+snippet map_jsdoc_type
+<font color="#5CD666">map</font>
+snippet obj_jsdoc_type
+<font color="#40E27E">object</font>
+snippet func_jsdoc_type
+<font color="#2BEEA3">function</font>
+snippet memento_jsdoc_type
+<font color="#00C7B0">${1|Entry,Library|}</font>
+snippet any_jsdoc_type
+<font color="#92ACF6">any</font>
+snippet call_jsdoc_end
+<font color="#9ED2FF"><b>${1:call}</b></font>
+snippet call_jsdoc_mid
+</i><font color="#9ED2FF"><b>${1:call}</b></font><i>
+snippet shortjsdoc
+${1:desc} */

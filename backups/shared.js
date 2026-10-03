@@ -370,10 +370,10 @@
         es.forEach(e => 
         {
           v = f.get(field_name, e),
-           t = Type.get(v);
+           tax = Type.get(v);
     
           // handle arrays 
-          if (t === "scriptablelist" && validate(v))
+          if (tax === "scriptablelist" && validate(v))
             types.push(this.sub(v));
         });
         
