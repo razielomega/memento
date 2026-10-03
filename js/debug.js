@@ -35,7 +35,7 @@ var nb = {
   // only prints when tracing set to true
   /**
    * @param {string} msg message
-   * 
+   * @param {*} lineno 
    */
   trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
