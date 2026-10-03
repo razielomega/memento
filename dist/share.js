@@ -1100,6 +1100,10 @@ let Sync = {
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
+  /**
+   * @param {Time}
+   *
+   */
   toMins: (time) => time / (1000 * 60),
   // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
   toHrs: (time) => time / (1000 * 60 * 60),
