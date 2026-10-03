@@ -502,7 +502,7 @@ var nb = {
   /**
    * @param {string} msg 
    *@param {string} lineno 
-   * @param {*} error 
+   * @param {Error} error 
    */
   printFull(msg, lineno, error) {
     msg = dp(msg, "");
