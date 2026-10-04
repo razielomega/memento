@@ -1550,7 +1550,7 @@ let Lib = {
       try { return library.findByKey(name); }
       catch (error) { return nb.err(`Error getting entry name ${name} from library "${library.name}"`, line(), { error:error }); }
     }
-    else { return nb.err("No parameters entered.", line(), null) }
+    else { return nb.err("No parameters entered.", line()) }
   },
   // *−−−⊣ Lib.find ⊢−−− // <#69D204>
   /** <font size=1>search a Library for a string term
