@@ -1533,6 +1533,12 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), { error:error }); }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * description<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   getEntry(...args) {
     let defaults = { id: null, name: null, library: libr }
     let { id, name, library } = pna(args, defaults);
