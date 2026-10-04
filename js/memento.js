@@ -614,7 +614,7 @@ let f = Ent.field;
 
 let Control = {
   lib: () => Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"}),
-  entry: () => control_lib && Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:control_lib}),
+  entry() = { control_lib && Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:control_lib}) },
   /** @type Entry */
   control = control_entry && control_entry;
 }
