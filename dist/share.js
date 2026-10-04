@@ -1493,9 +1493,9 @@ let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>get a library by name or id
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<style>.jsdoc { width: 105%; border-collapse: collapse; }.jsdoc tr { border-bottom: 1px solid #ffffff11; }.jsdoc tr:last-child td { padding-top: 6px; padding-bottom: 6px;}.jsdoc tr:nth-last-child(2) td { padding-bottom: 4px }.jsdoc td { padding: 4px 6px; }.jsdoc td:first-child { border-top: hidden; padding: 0px 0px; }
-   * @return {Library|null} returns a library object</i></font>*/
+   * @return {Library|undefined} returns a library object</i></font>*/
   get(...args) {
-    let defaults = { name: null, id: null };
+    let defaults = { name: UD, id: UD };
     let { name, id } = pna(args, defaults);
 
     if (val(name)) {
