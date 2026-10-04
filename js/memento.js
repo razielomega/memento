@@ -597,7 +597,7 @@ let Ent = {
       else if (matches.length > 1)
         nb.err("Error: multiple duplicates found.", line());
       else
-        nb.error("Error finding duplicates.", line());
+        nb.err("Error finding duplicates.", line());
     }
     else {
       if (val(diff))
