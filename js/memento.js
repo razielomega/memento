@@ -625,9 +625,7 @@ let Control = {
     else return nb.err("error accessing control entry", line(), null);
   },
   /** @type Entry */
-  get() {
-    
-  }
+  get() { return this }
 }
 
 // note ────￫ changelog <#C678FF>
