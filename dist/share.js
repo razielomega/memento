@@ -2043,6 +2043,7 @@ let Control = {
     if (cl) return cl;
     else return nb.err("error accessing control library", line(), null);
   },
+  /** @return {Entry} */
   get entry() { 
     let ce = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib});
     if (ce) return ce;
