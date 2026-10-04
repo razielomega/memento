@@ -609,7 +609,6 @@ let Ent = {
     if (val(n)) Ent.set("name", n);
   }
 };
-/** testing */
 let f = Ent.field;
 
 let Control = {
