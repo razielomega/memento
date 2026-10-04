@@ -1535,7 +1535,7 @@ let Lib = {
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library entry<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param { /** @type Array<({id:string|null,param2_name: param2_type})>}} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Array<({id:string|null,name: string|null})>}} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>returns entry if found, else null</i></font>*/
   getEntry(...args) {
     let defaults = { id: null, name: null, library: libr }
