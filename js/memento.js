@@ -624,7 +624,8 @@ let Control = {
     if (ce) return ce;
     else return nb.err("error accessing control entry", line(), null);
   }
-}
+};
+let control = Control.entry;
 
 // note ────￫ changelog <#C678FF>
 let changelog = {
