@@ -2038,6 +2038,7 @@ let f = Ent.field;
 
 let control_lib = Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"});
 let control_entry = control_lib && Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:control_lib});
+/** @type Entry */
 let control = control_entry && control_entry;
 
 // note ────￫ changelog <#C678FF>
