@@ -2045,7 +2045,8 @@ let Control = {
   },
   get entry() { 
     let ce = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib});
-    if (ce)
+    if (ce) return ce;
+    else return nb.err("error accessing control entry", line(), null);
   },
   /** @type Entry */
   control = control_entry && control_entry;
