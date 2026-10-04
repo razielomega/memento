@@ -1535,9 +1535,8 @@ let Lib = {
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library entry<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {...[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * </b></font><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
+   * @param {...[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>description
    </i></font>*/
   getEntry(...args) {
     let defaults = { id: null, name: null, library: libr }
