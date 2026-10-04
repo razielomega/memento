@@ -14,7 +14,7 @@ let run = {
     let compare = dt.compare(edit_time);
 
     // if its been more than an hour, run checks
-    if (dt.toHrs(compare) > 1) {
+    if (dt.toHrs(compare) > 1 || override) {
       // @ts-ignore
       print(`Running checks...`);
       TypeMD.check(); // types check
