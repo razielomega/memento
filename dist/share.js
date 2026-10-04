@@ -2061,11 +2061,11 @@ let run = {
     if (dt.toHrs(compare) > 1 || override) {
       // @ts-ignore
       print(`Running checks...`);
+    // set new edit time
+    Ent.set("edit_time_control", now(), control);
       TypeMD.check(); // types check
     }
     
-    // set new edit time
-    Ent.set("edit_time_control", now(), control);
   }
 }
 
