@@ -2040,7 +2040,7 @@ let Control = {
   get lib() {
     let cl = Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"});
     if (cl) return cl;
-    else return libr;
+    else return nb.err("error accessing control library", line(), lib());
   },
   entry() { return this.lib() ? Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib()}) : nb.err("error accessing control library", line(), lib()) },
   /** @type Entry */
