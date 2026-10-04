@@ -2061,7 +2061,7 @@ let run = {
     // if its been more than an hour, run checks
     if (dt.toHrs(compare) > 1)
       // @ts-ignore
-      print(`Running checks...`)
+      print(`Running checks...`);
       TypeMD.check(); // types check
 
     // set new edit time
