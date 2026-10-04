@@ -623,9 +623,7 @@ let Control = {
     let ce = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib});
     if (ce) return ce;
     else return nb.err("error accessing control entry", line(), null);
-  },
-  /** @type Entry */
-  get() { return this }
+  }
 }
 
 // note ────￫ changelog <#C678FF>
