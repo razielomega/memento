@@ -67,7 +67,7 @@ let uie = ui();
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
-  /** <font size=1>get a library by name or id
+  /** <font size=1>
    * @return {Library|null} returns a library object</i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
