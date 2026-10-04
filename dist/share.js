@@ -2037,7 +2037,7 @@ let Ent = {
 let f = Ent.field;
 
 let control_lib = Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"});
-let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:control_lib});
+let control = control_lib && Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:control_lib});
 
 
 // note ────￫ changelog <#C678FF>
