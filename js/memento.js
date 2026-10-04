@@ -612,7 +612,7 @@ let Ent = {
 /** testing */
 let f = Ent.field;
 
-let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"})})
+let control = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:})
 
 
 // note ────￫ changelog <#C678FF>
