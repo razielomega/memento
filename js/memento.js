@@ -112,8 +112,7 @@ let Lib = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library entry<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {...[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>description
-   </i></font>*/
+   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>returns entry if found, else null</i></font>*/
   getEntry(...args) {
     let defaults = { id: null, name: null, library: libr }
     let { id, name, library } = pna(args, defaults);
