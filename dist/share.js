@@ -2047,7 +2047,7 @@ let changelog = {
 
 
 // @ts-ignore
-print("v1.384")
+print("v1.39")
 
 // note ────￫ run <#C678FF>
 let run = {
