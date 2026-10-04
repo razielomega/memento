@@ -2046,9 +2046,8 @@ let changelog = {
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-// @ts-ignore
-// @ts-ignore
 
+// @ts-ignore
 print("v1.383")
 
 // note ────￫ run <#C678FF>
@@ -2061,6 +2060,7 @@ let run = {
 
     // if its been more than an hour, run checks
     if (dt.toHrs(compare) > 1)
+      // @ts-ignore
       print(`Running checks...`)
       TypeMD.check(); // types check
 
