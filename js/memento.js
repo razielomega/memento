@@ -613,6 +613,7 @@ let Ent = {
 let f = Ent.field;
 
 let Control = {
+  /** @return Library */
   get lib() {
     let cl = Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"});
     if (cl) return cl;
