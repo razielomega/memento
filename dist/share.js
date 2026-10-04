@@ -2052,7 +2052,7 @@ print("v1.384")
 // note ────￫ run <#C678FF>
 let run = {
   // *−−−⊣  run.checkType ⊢−−− // <#69D204>
-  checks()  {
+  checks(override=false)  {
     // compare current time to last edit time
     let edit_time = f.get("edit_time_control", control);
     let compare = dt.compare(edit_time);
