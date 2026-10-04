@@ -834,8 +834,7 @@ let Str = {
    * @param {any} input <i>input value to be stringified</i>
    * @return {string} stringified input value</font> */
   json(input, indent=2) {
-    try
-    {
+    try {
       if (input instanceof Set) 
         return JSON.stringify([...input], null, indent);
       else
