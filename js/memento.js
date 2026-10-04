@@ -621,6 +621,7 @@ let Control = {
   },
   get entry() { 
     let ce = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib});
+    if (ce)
   },
   /** @type Entry */
   control = control_entry && control_entry;
