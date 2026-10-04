@@ -2038,7 +2038,7 @@ let f = Ent.field;
 
 let Control = {
   lib: () => Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"}),
-  entry() { return this.lib() ? Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib()}) : nb.err("error accessing control library", line(), ) },
+  entry() { return this.lib() ? Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib()}) : nb.err("error accessing control library", line(), lib()) },
   /** @type Entry */
   control = control_entry && control_entry;
 }
