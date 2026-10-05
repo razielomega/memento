@@ -311,19 +311,19 @@ let TypeMD = {
     old_fields.forEach(
       /** @param {object} old_field */
       old_field => {
-      let n = old_field.name;
-      let eofs = [ "type", "type_md", "sub", "value" ];
-   
-      if (Object.hasOwn(cfo, n)) {
-        eofs.forEach(eof => {
-          if (old_field[eof] !== cfo[n][eof]) {
-            (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
-            old_field[eof] = cfo[n][eof];
-          }
-        });
-        val(old_field) && field_updates.push(old_field);
-      }
-      else nb.err(`mfer updated types and field ${n} no longer exists`, line());
+        let n = old_field.name;
+        let eofs = [ "type", "type_md", "sub", "value" ];
+     
+        if (Object.hasOwn(cfo, n)) {
+          eofs.forEach(eof => {
+            if (old_field[eof] !== cfo[n][eof]) {
+              (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
+              old_field[eof] = cfo[n][eof];
+            }
+          });
+          val(old_field) && field_updates.push(old_field);
+        }
+        else nb.err(`mfer updated types and field ${n} no longer exists`, line());
     });
 
     // check if all current fields exist in old
