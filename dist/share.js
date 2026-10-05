@@ -1805,13 +1805,18 @@ let Ent = {
 
       if (type === "string")
         full = [fld];
-      else if (type === "linked_entries")
+      else if (type === "linked_entries") {
         fld.forEach(
           /** @param {Entry} fd */
           fd => full.push(fd.name)
         );
-      else if (Type.isArray(type))
-        fld.forEach(fd => full.push(fd));
+      }
+      else if (Type.isArray(type)) {
+        fld.forEach(
+          /** @param {*} fd */
+          fd => full.push(fd)
+        );
+      }
       else
         nb.err(`update Ent.field.join for type ${type}`, line());
 
