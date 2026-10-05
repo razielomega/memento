@@ -1504,7 +1504,7 @@ let Lib = {
     /** @type {{name?:?string, id?:?string}} */
     let { name, id } = pna(args, defaults);
 
-    if (val(name)) {
+    if (name) {
       try { return libByName(name); }
       catch (error) { return nb.err(`error accessing library ${name}`, line(), { return_val:null, error:error} ); }
     }
