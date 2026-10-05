@@ -2019,7 +2019,7 @@ let Ent = {
         let dup_diff = f.join(f.get(diff_fn, matches[0]), " | ");      
         let dup_n = (val(dup_diff))
           ? Arr.join([main, dd0, dup_diff, dd1])
-          : nb.err("Invalid duplicate diff name", line(), "");
+          : nb.err("Invalid duplicate diff name", line(), { return_val:"" });
     
         Ent.set(name_fn, dup_n, matches[0]);
 
@@ -2053,13 +2053,13 @@ let Control = {
   get lib() {
     let cl = Lib.get({id: "Tk1TVUIwLTsqKU5KVDtnYVpwKWs"});
     if (cl) return cl;
-    else return nb.err("error accessing control library", line(), null);
+    else return nb.err("error accessing control library", line(), { return_val:null });
   },
   /** @return {Entry} */
   get entry() { 
     let ce = Lib.getEntry({id:"TWRTbHZPSzs8Km91Y3JzViV3ISg", library:this.lib});
     if (ce) return ce;
-    else return nb.err("error accessing control entry", line(), null);
+    else return nb.err("error accessing control entry", line(), { return_val:null });
   }
 };
 let control = Control.entry;
