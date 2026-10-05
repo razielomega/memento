@@ -20,9 +20,15 @@ let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   // ?────￫ pna <#4695E4>
   /**
-   * @param {object} args_arr 
+   * @param {object[]} args_arr 
    * @param {object} def_obj 
    * @return {object} 
+   */
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
    */
   parseNamedArgs(args_arr, def_obj) {
     let results = {};
