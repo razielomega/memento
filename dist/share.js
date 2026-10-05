@@ -1493,6 +1493,7 @@ let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library by name or id<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param { } args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i> </i></font> } — <i>description</i><b><font color="#5BAE98">
    * @param {Array<({name?:string|null, id?:string|null})>} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>[]</i></font> } — <i>enter either id ir name</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Library|null} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>returns library if found</i></font>*/
   get(...args) {
