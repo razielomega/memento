@@ -28,7 +28,10 @@ var nb = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
-   * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
+   * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
+   * @param {type1} args[].name1 </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type1</i></font> } — <i>description</i><b><font color="#D5BAEE">
+   * @param {type2} args[].name2 </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type2</i></font> } — <i>description</i><b><font color="#D5BAEE">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    */
