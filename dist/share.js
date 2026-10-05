@@ -1818,9 +1818,9 @@ let Ent = {
           }
           else n = nb.trace("Invalid sub.", line(), main);
         }
-        else n = nb.err("Error joining main.", line(), "");
+        else n = nb.err("Error joining main.", line(), { return_val:"" });
       }
-      else n = nb.err("Invalid main.", line(), "");
+      else n = nb.err("Invalid main.", line(), { return_val:"" });
      
       if (val(n)) return n
       else return "";
