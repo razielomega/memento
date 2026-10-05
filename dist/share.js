@@ -686,7 +686,7 @@ pr.v = Print.vars;
 
 // fixme−−−⊣ getLineNumber ⊢−−− // <orangered>
 // ?────￫ line // <#4695E4>
-get getLineNumber() {
+function getLineNumber() {
   let obj = {};
   let full = [];
   
