@@ -287,7 +287,7 @@ function validate(variable, ...args) {
       case type === "object": return compare(Object.keys(variable).length);
       case type === "regex": return compare(variable.source.length);
       case type === "date": return true;
-      default: return nb.err(`Unknown type "${type}."`, line(), false);
+      default: return nb.err(`Unknown type "${type}."`, line(), { return_val:false });
     }
   }
   else if (allow_udn && (type === undefined || type === null))
