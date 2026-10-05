@@ -180,7 +180,10 @@ let Lib = {
       let ts = f.get(tree_field_name, e);
 
       // loop thru trees and get tree array
-      ts.forEach(t => tree_arrays.push(t.split("/")));
+      ts.forEach(
+        /** param {*/
+        t => tree_arrays.push(t.split("/"))
+      );
     });
     return Arr.getTrie(tree_arrays.filter(Boolean));
   }
