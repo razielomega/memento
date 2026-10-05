@@ -445,6 +445,12 @@ var nb = {
   * @param  {string}   lineno    —    <i>call as </i><font color="#9ED2FF"><b>line()</b></font>
   * @param  {any[]}    args    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
   </font> */
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
