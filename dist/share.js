@@ -438,7 +438,7 @@ let nb = {
    * @param {?*} args[].return_val </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?*</i></font> } — <i>the value to return, if specified</i><b><font color="#D5BAEE">
    * @param {string} args[].error </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the thrown error if called from a try catch</i><b><font color="#D5BAEE">
    * @param {0 | 1} args[].toggle </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>enum</i></font> } 《&nbsp;<font color="#FEC85B">0</font> | [&nbsp;<font color="#75F4FF">1</font>&nbsp;]&nbsp;》— <i>toggle whether the error logs</i></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>description</i></font>
+   * @return {?*} </font></b>{ <font color="#FFB6D3"><i>?*</i></font> } <i>description</i></font>
    */
   err(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 1 };
