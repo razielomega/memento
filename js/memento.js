@@ -223,7 +223,7 @@ let TypeMD = {
         case "entry": return "linked_entries";
         case "embedded_object": return "embedded_objects";
         case "list_item": return "list";
-        default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), subtype);
+        default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
       }  
     }
     else if (type === "jsusers") return "user";
