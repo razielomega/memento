@@ -113,9 +113,9 @@ let REGEX = {
   // *−−−⊣ REGEX.flag ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * takes an input regex and adds additional flags
-   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {RegExp} regex </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>regex</i></font> } — <i>the source regex to append flags to</i><b><font color="#5BAE98">
-   * @param {string} new_flags </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the new flags to append. multiple flags can be added consecutively, e.g. "gi"</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {string} new_flags </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the new flags to append. multiple flags can be added consecutively, e.g. "gi"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {RegExp} </font></b>{ <font color="#FFB6D3"><i>regex</i></font> } <i>the source regex with updated flags</i></font>*/
   flag: (regex, new_flags) => new RegExp(regex.source, regex.flags + new_flags),
   // *−−−⊣ REGEX.get ⊢−−− // <#69D204>
@@ -401,8 +401,8 @@ let Colors = {
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a hex formatted color from a hex number or named color
-   * <b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {string} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the hex or named color</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * <b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the hex or named color</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>hex formatted color</i></font>*/
   getHex(input) {
     let regex = /^#?([0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6}|[0-9A-F]{8})$/i
@@ -586,9 +586,9 @@ let Params = {
   // ?────￫ pua <#4695E4>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * parses an unspecified number of unnamed and optional named arguments
-   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>array of input arguments</i><b><font color="#5BAE98">
-   * @param {Object} defaults </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object</i></font> } [&nbsp;<font color="#75F4FF">{}</font>&nbsp;]— <i>optional sets of default values</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Object} defaults </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object</i></font> } [&nbsp;<font color="#75F4FF">{}</font>&nbsp;]— <i>optional sets of default values</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @example - 
    * @return {{named: Object, unnamed: any[]}} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>returns an object with keys named and unnamed</i></font>*/
   parseUnnamedArgs(args, defaults = {}) {
@@ -782,9 +782,9 @@ var Type = {
 // ?────￫ val <#4695E4>
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * validate an input (exists and has length)
- * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any</i></font> } <i>any input to test for validity</i><b><font color="#5BAE98">
- * @param {Array<({req_len?: number,allow_udn: boolean})>} args</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @param {Array<({req_len?: number,allow_udn: boolean})>} args</font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>any[]</i></font> } <i>optional parameters</i><br>└≻ <b><font color="#D5BAEE">req_len — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">0</font>&nbsp;] — <i>value the length of the input must be greater than to pass</i><br>└≻ <b><font color="#D5BAEE">allow_udn — </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">false</font>&nbsp;] — <i>if true, null and undefined values will pass</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {boolean} </font></b><i>whether the input passes or not</i></font>*/
 function validate(variable, ...args) {
   // set default args
@@ -926,8 +926,8 @@ let Arr = {
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * for use with Obj.getTrie
-   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {any[]} arrays </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>an array(s) to be converted into a trie object</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {any[]} arrays </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>an array(s) to be converted into a trie object</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>trie object</i></font>*/
   getTrie(arrays) {
     let root = {};
@@ -1014,9 +1014,9 @@ let Obj = {
     // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * input trie must be formatted as a nested object using is_item<br>→use Arr.getTrie to properly format input arrays
-     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string[]} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>inout formatted trie</i><b><font color="#5BAE98">
-     * @param {boolean} duplicate </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle for whether to include items that are also folders as seperate items</i><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {boolean} duplicate </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle for whether to include items that are also folders as seperate items</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
     parse(trie, duplicate) {    
@@ -1492,10 +1492,10 @@ let uie = ui();
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * get a library by name or id<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * get a library by name or id<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {object[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>object[]</i></font> } — <i>enter either id or name</i><b><font color="#D5BAEE">
    * @param {?string} [args[].name=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>name of library</i><b><font color="#D5BAEE">
-   * @param {?string} [args[].id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>id of library</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {?string} [args[].id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>id of library</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>returns library if found</i></font>*/
   get(...args) {
     /** default values
@@ -1516,8 +1516,8 @@ let Lib = {
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * get an array of entry objects in a library<br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * get an array of entry objects in a library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
   entries(library=libr) {    
     try { return library.entries(); }
@@ -1526,8 +1526,8 @@ let Lib = {
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * gets the most recently created entry from a specified library
-   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
   lastEntry(library=libr) {
     try { return library.lastEntry(); }
@@ -1540,9 +1540,9 @@ let Lib = {
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * get a library entry<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * get a library entry<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Array<({id?:string|null, name?:string|null, library:Library})>} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>{Array<({id?:string|null, name?:string|null, library:Library})>}</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * @param {Object} args [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Object} args [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>...[]</i></font> } — <i></i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>returns entry if found, else null</i></font>*/
   getEntry(...args) {
     let defaults = { id: null, name: null, library: libr }
@@ -1673,9 +1673,9 @@ let TypeMD = {
   // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get the type of a library field (disregards empty values)
-   * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to get type from</i><b><font color="#5BAE98">
-   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library that contains the field with name specified previously</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library that contains the field with name specified previously</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the type of the library field</i></font>*/
   field(field_name, library=libr) {
     // get first entry with a valid value for the input field
@@ -1753,9 +1753,9 @@ let Ent = {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * gets an entry field with a given input fieldname
-     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
-     * @param {Entry} entry </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {Entry} entry </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {any} </font></b>{ <font color="#FFB6D3"><i>any</i></font> } <i>the field value</i></font>*/
     get(field_name, entry=ent) {      
       try {
@@ -1771,9 +1771,9 @@ let Ent = {
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-     * concat a field of any type into a single string value. entries concat by name.<br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     * concat a field of any type into a single string value. entries concat by name.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the input field</i><b><font color="#5BAE98">
-     * @param {string} delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {string} delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the joined string</i></font>*/
     join(fn, delim=" ⎪ ", entry=ent) {
       if (!val(fn)) { return nb.err(`invalid field ${fn}`,line()); }
@@ -1905,9 +1905,9 @@ let Ent = {
      * @return {null} </b><i>no return</i></font>*/
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * syncs a specified field in a given entry with entries in a specified linked entries field
-     * <font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+     * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      
-     * </b></font><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * </b></font><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
     sync(linked_fn, sync_fn, sync_type="JOIN", ...args) {
