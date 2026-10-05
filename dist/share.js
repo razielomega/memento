@@ -1591,7 +1591,7 @@ let Lib = {
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
    * @param {string} tree_field_name 
-   *
+   * @param {Library} [library=libr] 
    */
   getFullTree(tree_field_name, library=libr) {   
     let es = this.entries(library);
