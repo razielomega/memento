@@ -251,7 +251,7 @@ let TypeMD = {
   getSub(value, field_name) {
     // get type of first item in the list that is valid
     let subval = value.find(
-      /** @param {*} name */
+      /** @param {*} sub_value */
       sub_value => val(sub_value)
     );
     let subtype = Type.get(subval);
