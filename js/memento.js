@@ -385,6 +385,7 @@ let Ent = {
         full = [fld];
       else if (type === "linked_entries")
         fld.forEach(
+          /** @param {Entry} fd */
           fd => full.push(fd.name)
         );
       else if (Type.isArray(type))
