@@ -1527,7 +1527,7 @@ let Lib = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * gets the most recently created entry from a specified library<font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Library} library </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
+   * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>returns the most recently created entry</i></font>*/
   lastEntry(library=libr) {
     try { return library.lastEntry(); }
     catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { return_val:null, error:error }); }
