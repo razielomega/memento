@@ -28,8 +28,7 @@ let Params = {
    * parses functions with args parameters that are known akd named<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any[]} args_arr </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>args array</i><b><font color="#5BAE98">
    * @param {object} def </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>object</i></font> } — <i>defaults object</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {object} </font></b>{ <font color="#FFB6D3"><i>object</i></font> } <i>description</i></font>
-   */
+   * @return {object} </font></b>{ <font color="#FFB6D3"><i>object</i></font> } <i>an object containing all parameters, with defaults or user values</i></font>*/
   parseNamedArgs(args_arr, def_obj) {
     let results = {};
     let last_arg = args_arr[args_arr.length - 1];
