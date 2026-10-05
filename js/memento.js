@@ -181,7 +181,7 @@ let Lib = {
 
       // loop thru trees and get tree array
       ts.forEach(
-        /** param {*/
+        /** param {Entry} t*/
         t => tree_arrays.push(t.split("/"))
       );
     });
