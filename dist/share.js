@@ -1508,7 +1508,7 @@ let Lib = {
       try { return libByName(name); }
       catch (error) { return nb.err(`error accessing library ${name}`, line(), { return_val:null, error:error} ); }
     }
-    else if (val(id)) {
+    else if (id) {
       try { return libById(id); }
       catch (error) { return nb.err(`error accessing library ${id}`, line(), { return_val:null, error:error }); }
     }
