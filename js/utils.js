@@ -192,7 +192,7 @@ let Debug = {
       return nb.err(`Invalid stack.`, line());
   }
 }
-let line = getLineNumber; 
+let line = Debug.getLineNumber; 
 
 // note ────￫ Type <#C678FF>
 
