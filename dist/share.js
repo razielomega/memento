@@ -440,7 +440,7 @@ let nb = {
    * @param {0 | 1} args[].toggle </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>enum</i></font> }《&nbsp;<font color="#FEC85B">0</font> | [&nbsp;<font color="#75F4FF">1</font>&nbsp;]&nbsp;》— <i>toggle whether the error logs</i></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font size=1><font color="#FFAC18">
    * @return {?*} </font></b>{ <font color="#FFB6D3"><i>?*</i></font> } <i>returns a value if specified</i></font>*/
   err(msg, lineno, ...args) {
-    Array<({param1_name: param1_type,param2_name: param2_type})>}
+    /** @type {{return_val}} */
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
