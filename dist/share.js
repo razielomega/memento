@@ -452,7 +452,7 @@ var nb = {
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {?*} args[].return_val </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?*</i></font> } — <i>the value to return, if specified</i><b><font color="#D5BAEE">
    * @param {string} args[].error </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the thrown error if called from a try catch</i><b><font color="#D5BAEE">
-   * @param {number} args[].name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>description</i><b><font color="#D5BAEE">
+   * @param {number} args[].toggle </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>description</i><b><font color="#D5BAEE">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    */
