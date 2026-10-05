@@ -111,8 +111,7 @@ let REGEX = {
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ REGEX.flag ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * takes an input regex and adds additional flags
-   * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * takes an input regex and adds additional flags<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {RegExp} regex </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>regex</i></font> } — <i>the source regex to append flags to</i><b><font color="#5BAE98">
    * @param {string} new_flags </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the new flags to append. multiple flags can be added consecutively, e.g. "gi"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {RegExp} </font></b>{ <font color="#FFB6D3"><i>regex</i></font> } <i>the source regex with updated flags</i></font>*/
