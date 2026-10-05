@@ -1519,7 +1519,7 @@ let Lib = {
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
   entries(library=libr) {    
     try { return library.entries(); }
-    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), [], error); }
+    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
