@@ -1671,26 +1671,23 @@ let TypeMD = {
    * @param {string} field_name optional field name, recommended for more accurate typing
    * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
   getSub(value, field_name) {
-    let subval = f.get()
-      // get type of first item in the list that is valid
-      let subval = value.find(
-        /** @param {type} name */
-        sub_value => val(sub_value)
-      );
-      let subtype = Type.get(subval);
-  
-      if (subtype === "string") {
-        if (subval.includes("file:///")) return "file";
-        else if (field_name.includes("tag")) return "tag";
-        else if (field_name.includes("tree")) return "hierarchy";
-        else return subtype;
-      }
-      else if (subtype === "object") return "embedded_object";
-      else if (subtype === "jslistitem") return "list_item";
-      else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
-      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+    // get type of first item in the list that is valid
+    let subval = value.find(
+      /** @param {type} name */
+      sub_value => val(sub_value)
+    );
+    let subtype = Type.get(subval);
+
+    if (subtype === "string") {
+      if (subval.includes("file:///")) return "file";
+      else if (field_name.includes("tag")) return "tag";
+      else if (field_name.includes("tree")) return "hierarchy";
+      else return subtype;
     }
-    else return null;
+    else if (subtype === "object") return "embedded_object";
+    else if (subtype === "jslistitem") return "list_item";
+    else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
+    else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
   },
   // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
