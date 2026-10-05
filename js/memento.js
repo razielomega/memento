@@ -158,7 +158,7 @@ let Lib = {
       
       if (exclude_id) { 
         return q.filter(
-          /** @type Entry */
+          /** @param {Entry} match */
           match => match.id !== exclude_id
         ); 
       }
