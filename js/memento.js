@@ -88,7 +88,7 @@ let Lib = {
       try { return libById(id); }
       catch (error) { return nb.err(`error accessing library ${id}`, line(), { return_val:null, error:error }); }
     }
-    else return nb.err(`no valid input given for Lib.get`, line(), {return_val:null})
+    else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
