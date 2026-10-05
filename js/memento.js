@@ -251,7 +251,7 @@ let TypeMD = {
       else if (subtype === "object") return "embedded_object";
       else if (subtype === "jslistitem") return "list_item";
       else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
-      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), subtype);
+      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
     }
     else return null;
   },
