@@ -157,7 +157,10 @@ let Lib = {
       let q = library.find(query).filter(Boolean);
       
       if (exclude_id) { 
-        return q.filter(match => match.id !== exclude_id); 
+        return q.filter(
+          /** @type Entry */
+          match => match.id !== exclude_id
+        ); 
       }
       else { return q; } 
     }
