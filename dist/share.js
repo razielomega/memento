@@ -1498,8 +1498,8 @@ let Lib = {
    * @param {?string} [args[].id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>id of library</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>returns library if found</i></font>*/
   get(...args) {
-    /** @description description
-     * @type Object */
+    /** default values
+     * @type {{name:?string?, id:?string?}} */
     let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
 
