@@ -352,7 +352,7 @@ let Ent = {
         }
         else return fld;
       }
-      catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), [], error); }
+      catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), { return_val:[], error:error }); }
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
