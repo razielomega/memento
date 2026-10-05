@@ -157,40 +157,40 @@ pr.v = Print.vars;
 // ?────￫ line // <#4695E4>
 let Debug = {
   getLineNumber() {
-  let obj = {};
-  let full = [];
+    let obj = {};
+    let full = [];
+    
+    if (Error.captureStackTrace)
+      Error.captureStackTrace(obj, getLineNumber);
+    else
+      obj.stack = ( new Error() ).stack;
+    
+    if (obj.stack) {
+      let stck = obj.stack.split("\n");
   
-  if (Error.captureStackTrace)
-    Error.captureStackTrace(obj, getLineNumber);
-  else
-    obj.stack = ( new Error() ).stack;
+      stck.forEach(s => {
+        let line = s.replace("at ", "")
+          .replace(".js", "")
+          .replace("(", "⟝")
+          .replace(")", "⟞")
+          .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
+          .replace(":", "⬩")
+          .trim();
+        
+        if (s !== "") full.push(`［${line}］`);
+      });
   
-  if (obj.stack) {
-    let stck = obj.stack.split("\n");
-
-    stck.forEach(s => {
-      let line = s.replace("at ", "")
-        .replace(".js", "")
-        .replace("(", "⟝")
-        .replace(")", "⟞")
-        .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
-        .replace(":", "⬩")
-        .trim();
+      full = full.reverse();
       
-      if (s !== "") full.push(`［${line}］`);
-    });
-
-    full = full.reverse();
-    
-    let output = full.join("→\n");
-    output = `⟣\n${output}\n⟢`;
-    
-    if (output) return output;
-    else return nb.err(`Output "${output}" is invalid.`, line());
+      let output = full.join("→\n");
+      output = `⟣\n${output}\n⟢`;
+      
+      if (output) return output;
+      else return nb.err(`Output "${output}" is invalid.`, line());
+    }
+    else
+      return nb.err(`Invalid stack.`, line());
   }
-  else
-    return nb.err(`Invalid stack.`, line());
-}
 let line = getLineNumber; 
 
 // note ────￫ Type <#C678FF>
