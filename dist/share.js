@@ -1707,7 +1707,7 @@ let TypeMD = {
   check() {
     let cfo = {};
     let old_fields = f.get("fields_types_control", control);
-    let changelog = f.get("changelog", control);
+    //let changelog = f.get("changelog", control);
     let field_updates = []
     let changelog_updates = "";
 
