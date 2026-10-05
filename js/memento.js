@@ -75,7 +75,7 @@ let Lib = {
    * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>returns library if found</i></font>*/
   get(...args) {
     /** default values
-     * @type {{name:?string?, id:?string?}} */
+     * @type {{name?:?string, id?:?string}} */
     let defaults = { name: null, id: null };
     let { name, id } = pna(args, defaults);
 
