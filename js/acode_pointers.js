@@ -14,14 +14,14 @@ function lib() { return lib() }
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * Find a library by its name. Requires appropriate security permissions to access the library.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The name of the library to find</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {Library|null} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>the library with the specified name if found. null if library not found or permissions are insufficient.</i></font>*/
+ * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>?Library</i></font> } <i>the library with the specified name if found. null if library not found or permissions are insufficient.</i></font>*/
 function libByName(name) { return libByName(name) };
 
 // fixme−−−⊣	libById ⊢−−− // <orangered>
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * Find a library by its ID. Requires appropriate security permissions to access the library. More reliable than libByName() as IDs don’t change when libraries are renamed.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The ID of the library to find</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
+ * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>?Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
 function libById(id) { return libById(id) };
 
 
@@ -94,12 +94,12 @@ class Library {
   // *−−−⊣ Library.lastEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * Get the most recently created entry.
-   * @return {Entry|null} returns the newest entry or null if library is empty</font>*/
+   * @return {?Entry} returns the newest entry or null if library is empty</font>*/
   lastEntry() { return lib().lastEntry() }
   // *−−−⊣ Library.firstEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * Get the oldest entry in the library.
-   * @return {Entry|null} returns the oldest entry or null if library is empty</font>*/
+   * @return {?Entry} returns the oldest entry or null if library is empty</font>*/
   firstEntry() { return lib().firstEntry() }
   // *−−−⊣ Library.fields ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
@@ -116,13 +116,13 @@ class Library {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * Find an entry by its unique ID.<br><br>Searches for an entry using its unique identifier. This is the most reliable way to find a specific entry.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The unique identifier of the entry</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>the entry with the specified ID if found</i></font>*/
+   * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>the entry with the specified ID if found</i></font>*/
   findById(id) { return lib().findById(id) }
   // *−−−⊣ Library.findByKey ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * Find an entry by its name field value.<br><br>Searches for an entry using the entry name. The library must be configured to use unique entry names for this method to work reliably.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The value of the Entry name field</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry|null} </font></b>{ <font color="#FFB6D3"><i>Entry|null</i></font> } <i>the entry with the specified name if found</i></font>*/
+   * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>the entry with the specified name if found</i></font>*/
   findByKey(name) { return this.findByKey(name) }
 }
 
@@ -184,7 +184,7 @@ class Entry {
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>Name of the field to update</i><b><font color="#5BAE98">
    * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>Value to set (type must match field type)</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> }</font>*/
-  set(name, value) {}
+  set(name, value) { this.set(name, value)}
 }
 
 
