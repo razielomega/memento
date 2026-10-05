@@ -1501,7 +1501,7 @@ let Lib = {
     /** default values
      * @type {{name?:?string, id?:?string}} */
     let defaults = { name: null, id: null };
-    /** @type {{}} */
+    /** @type {{name?:?string, id?:?string}} */
     let { name, id } = pna(args, defaults);
 
     if (val(name)) {
