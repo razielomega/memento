@@ -309,7 +309,7 @@ let TypeMD = {
 
     // loop thru all old field eos and check if the field still exists and the type is the same
     old_fields.forEach(
-      /** @param {type} name */
+      /** @param {object} old_field */
       old_field => {
       let n = old_field.name;
       let eofs = [ "type", "type_md", "sub", "value" ];
