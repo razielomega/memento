@@ -1806,7 +1806,9 @@ let Ent = {
       if (type === "string")
         full = [fld];
       else if (type === "linked_entries")
-        fld.forEach(fd => full.push(fd.name))
+        fld.forEach(
+          fd => full.push(fd.name)
+        );
       else if (Type.isArray(type))
         fld.forEach(fd => full.push(fd));
       else
