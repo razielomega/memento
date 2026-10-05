@@ -10,21 +10,6 @@ var nb = {
   /** default is false, set true for debug */
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  /** <font size=1>
-  * <font color="#E4A7AE"><b>msg</b></font> &nbsp;&nbsp;&nbsp;&nbsp;
-      {<font color="#FFDE70">string</font>}&nbsp;   
-      <i>input message</i><br>
-  * <font color="#E4A7AE"><b>lineno</b></font> &nbsp;
-      {<font color="#FFDE70">string</font>}&nbsp;   
-      <i>call as </i><font color="#9ED2FF"><b>line()</b></font><br>
-  * <font color="#c8767f">[</font><font color="#E4A7AE"><b>args</b></font><font color="#c8767f">]</font> &nbsp;
-      {<font color="#F9A76C">any</font><font color="#8BEB47">[]</font>}&nbsp;&nbsp;    
-      <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b><br>
-  * &emsp;- <font color="#E4A7AE"><b>return_val</b></font> {string}<font color="#00cadb">[</font><font color="#75F4FF"><b>undefined</b></font>]
-  * @param  {string}   msg       —    <i>input message</i>
-  * @param  {string}   lineno    —    <i>call as </i><font color="#9ED2FF"><b>line()</b></font>
-  * @param  {any[]}    args    —    <i>optional additional parameters, call as </i><b><font color="#9ED2FF">{ param:val }</font></b>
-  </font> */
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
