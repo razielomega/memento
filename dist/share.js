@@ -1570,7 +1570,7 @@ let Lib = {
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    * @param {string} query </font></b><font color="#EDDEAA">✦</font> — <i>term to search for</i><b><font color="#6BC6FF">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {?string} [args[].exclude_id] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>an id to exclude feom the search</i><b><font color="#D5BAEE">
+   * @param {?string} args[].exclude_id </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>an id to exclude feom the search</i><b><font color="#D5BAEE">
    * @param {Library} args[].library=libr </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b><i>array of entries that contain the search query</i></font>*/
   find(query, ...args) {
