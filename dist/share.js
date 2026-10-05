@@ -754,7 +754,7 @@ var Type = {
       return new Set([...subs]);
     }
     else if (this.isUDN(type) || this.isPrimitive(type)) return null;
-    else return nb.err(`update Type.getSub for type ${type}`, line(), null);
+    else return nb.err(`update Type.getSub for type ${type}`, line(), { return_val:null });
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
   /**
