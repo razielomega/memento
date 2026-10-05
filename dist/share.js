@@ -1494,7 +1494,7 @@ let Lib = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library by name or id<br><b><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Array<({name?:string|null, id?:string|null})>} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i> </i></font> } — <i>enter either id ir name</i><br><font color="#696C75">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {type} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>description
+   * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>description
    </i></font>*/
   get(...args) {
     let defaults = { name: null, id: null };
