@@ -161,7 +161,7 @@ let Debug = {
     let full = [];
     
     if (Error.captureStackTrace)
-      Error.captureStackTrace(obj, getLineNumber);
+      Error.captureStackTrace(obj, this.getLineNumber);
     else
       obj.stack = ( new Error() ).stack;
     
