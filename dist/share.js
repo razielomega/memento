@@ -838,7 +838,7 @@ let Str = {
       else
         return JSON.stringify(input, null, indent);
     }
-    catch (error) { return nb.err("JSON error", line(), "", error); }
+    catch (error) { return nb.err("JSON error", line(), { return_val:"", error:error }); }
   },
   // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
   /**
