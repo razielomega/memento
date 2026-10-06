@@ -1595,14 +1595,11 @@ let Lib = {
 
     // loop thru entries
     es.forEach(e => {
-      /** */
+      /** @type string */
       let ts = f.get(tree_field_name, e);
 
       // loop thru trees and get tree array
-      ts.forEach(
-        /** @param {string} t*/
-        t => tree_arrays.push(t.split("/"))
-      );
+      ts.forEach(t => tree_arrays.push(t.split("/")));
     });
     return Arr.getTrie(tree_arrays.filter(Boolean));
   }
