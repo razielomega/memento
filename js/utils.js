@@ -269,7 +269,7 @@ var Type = {
 
       if (!val(e)) return nb.err(`invalid field ${fn}`, line(), { return_val:"" });
       
-      let fld = f.get(fn, e);
+      let value = f.get(fn, e);
       let type = Type.get(value);
 
       // return based on value type
