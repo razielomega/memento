@@ -577,14 +577,7 @@ let Ent = {
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
   // include desired spacing in delims
   // called on a specific entry
-  /** <font size=1>(re)names an entry based on uniqueness and related values
-   * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
-   * @param {string} main_fn </font></b><i>the name of the main entry field to base name update on</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
-   * @param {string} diff_fn </font></b><i>field to use when adding to main name to differentiate between identical values</i> <font color="#EDDEAA">✦</font><b><font color="#6BC6FF">
-   * @param {string} name_fn </font></b><i>the name of the field to use whej setting the updated name</i> <font color="#EDDEAA">✦</font> <br>—≻ [&nbsp;<font color="#75F4FF">"name"</font>&nbsp;]<b><font color="#6BC6FF">
-   * </b></font>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#E2A8FF">
-   
-   </i></font>*/
+  
   differentiateNames(main_fn, diff_fn, name_fn, ...args) {
     let defaults = {
       entry: ent,
