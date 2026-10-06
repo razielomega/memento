@@ -293,8 +293,8 @@ var Type = {
       
         if (subtype === "string") {
           if (subval.includes("file:///")) sub_type = "file";
-          else if (fn.includes("tag")) return "tag";
-          else if (fn.includes("tree")) return "hierarchy";
+          else if (fn.includes("tag")) sub_type = "tag";
+          else if (fn.includes("tree")) sub_type = "hierarchy";
           else return subtype;
         }
         else if (subtype === "object") return "embedded_object";
