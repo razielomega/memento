@@ -813,8 +813,7 @@ function validate(variable, ...args) {
       default: return nb.err(`Unknown type "${type}."`, line(), { return_val:false });
     }
   }
-  else if (allow_udn && Type.isUDN(type)
-    return true;
+  else if (allow_udn && Type.isUDN(type)) return true;
   else return nb.trace(`Variable ${variable} does not exist`, line(), { return_val:false });
 }
 let val = validate;
