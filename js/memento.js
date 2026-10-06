@@ -500,7 +500,9 @@ let Ent = {
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {Entry[]} link_field </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry[]</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>description</i></font>*/
-    names: (link_field) => val(link_field) && link_field.map(link => link.name),
+    names(link_field) {
+      val(link_field) && link_field.map(link => link.name)
+    },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
      * @param {string} link_fn the name of the linked field that contains a subfield
