@@ -815,7 +815,7 @@ var Type = {
         let subtype = this.getSub(f_val, fn);
   
         switch (subtype) {
-          case "file": main_type = "files";
+          case "file": main_type = "files"; break;
           case "tag": main_type = "tags";
           case "hierarchy": main_type = "hierarchies";
           case "string": main_type = "string_array";
