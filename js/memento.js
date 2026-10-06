@@ -523,7 +523,7 @@ let Ent = {
      * syncs a specified field in a given entry with entries in a specified linked entries field<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} linked_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>name of the linked entries field</i><b><font color="#5BAE98">
      * @param {string} sync_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>name of the field tonsync</i><b><font color="#5BAE98">
-     * @param {"JOIN" | "RIGHT" | "LEFT"} sync_type </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>"JOIN" | "RIGHT" | "LEFT"</i></font> } — <i>description</i><b><font color="#5BAE98">
+     * @param {"JOIN" | "RIGHT" | "LEFT"} sync_type </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>"JOIN" | "RIGHT" | "LEFT"</i></font> } — <i>the join method</i><b><font color="#5BAE98">
      * </b></font><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
