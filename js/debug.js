@@ -34,8 +34,7 @@ let nb = {
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>optional return value</i><b><font color="#D5BAEE">
    * @param {string} [args[].error] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>try catch error</i><b><font color="#D5BAEE">
-   * @param {type} [args[].name] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#D5BAEE">
-   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {0 | 1} [args[].toggle] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>0 | 1</i></font> } 《&nbsp;<font color="#FEC85B">option1</font> | <font color="#FEC85B">option2</font>&nbsp;》— <i>toggle for whether to log this error:<br>→ 0 = no displayed<br>→ 1 = display</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    */
   trace(msg, lineno, ...args) {
