@@ -872,7 +872,7 @@ var Type = {
         /** @param {object} old_field */
         old_field => {
           let n = old_field.name;
-          let eofs = [ "type", "type_md", "sub", "value" ];
+          let eofs = [ "type", "type_md", "sub", "value", "json_val" ];
        
           if (Object.hasOwn(cfo, n)) {
             eofs.forEach(eof => {
