@@ -1670,20 +1670,20 @@ let TypeMD = {
   getSub(value, field_name) {
     // get type of first item in the list that is valid
     if (Type.isArray(value)) {
-    /** @type * */
-    let subval = value.find((sv) => val(sv) );
-    let subtype = Type.get(subval);
-
-    if (subtype === "string") {
-      if (subval.includes("file:///")) return "file";
-      else if (field_name.includes("tag")) return "tag";
-      else if (field_name.includes("tree")) return "hierarchy";
-      else return subtype;
-    }
-    else if (subtype === "object") return "embedded_object";
-    else if (subtype === "jslistitem") return "list_item";
-    else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
-    else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+      /** @type * */
+      let subval = value.find((sv) => val(sv) );
+      let subtype = Type.get(subval);
+    
+      if (subtype === "string") {
+        if (subval.includes("file:///")) return "file";
+        else if (field_name.includes("tag")) return "tag";
+        else if (field_name.includes("tree")) return "hierarchy";
+        else return subtype;
+      }
+      else if (subtype === "object") return "embedded_object";
+      else if (subtype === "jslistitem") return "list_item";
+      else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
+      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
     }
     else return null;
   },
