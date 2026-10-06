@@ -266,6 +266,8 @@ var Type = {
       // find the first valid entry in a library field
       let e = Lib.entries(library).find(entr => 
         val(f.get(fn, entr)));
+
+      if (!val(e)) return nb.err(`invalid field ${fn}`, line(), { return_val:"" });
       let fld = f.get(fn, e);
     }
   }
