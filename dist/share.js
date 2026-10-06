@@ -493,7 +493,7 @@ let nb = {
   },*/
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   /**
-   * @param {string} msg 
+   * @param {string} [msg=""]
    * @param {string} lineno 
    * @param {string} error 
    */
