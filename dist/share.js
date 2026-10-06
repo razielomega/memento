@@ -842,65 +842,65 @@ var Type = {
       return { main: main_type, sub: sub_type };
     },
     check() {
-    let cfo = {};
-    let old_fields = f.get("fields_types_control", control);
-    //let changelog = f.get("changelog", control);
-    let field_updates = []
-    //let changelog_updates = "";
-
-    // parse current existing fields
-    field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
-      .forEach(fn => {
-        let fld = f.get(fn, control);
-        let sub = this.getSub(fld, fn);
-        sub = (sub === null) ? "" : sub;
-      
-        if (val(fld)) {
-          cfo[fn] = {
-            type: Type.get(fld),
-            type_md: this.get(fld, fn),
-            sub: sub,
-            value: fld,
-            json_val: Str.json(fld)
-          };
+      let cfo = {};
+      let old_fields = f.get("fields_types_control", control);
+      //let changelog = f.get("changelog", control);
+      let field_updates = []
+      //let changelog_updates = "";
+    
+      // parse current existing fields
+      field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
+        .forEach(fn => {
+          let fld = f.get(fn, control);
+          let sub = this.getSub(fld, fn);
+          sub = (sub === null) ? "" : sub;
+        
+          if (val(fld)) {
+            cfo[fn] = {
+              type: Type.get(fld),
+              type_md: this.get(fld, fn),
+              sub: sub,
+              value: fld,
+              json_val: Str.json(fld)
+            };
+          }
+        });
+    
+      // loop thru all old field eos and check if the field still exists and the type is the same
+      old_fields.forEach(
+        /** @param {object} old_field */
+        old_field => {
+          let n = old_field.name;
+          let eofs = [ "type", "type_md", "sub", "value" ];
+       
+          if (Object.hasOwn(cfo, n)) {
+            eofs.forEach(eof => {
+              if (old_field[eof] !== cfo[n][eof]) {
+                (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
+                old_field[eof] = cfo[n][eof];
+              }
+            });
+            val(old_field) && field_updates.push(old_field);
+          }
+          else nb.err(`mfer updated types and field ${n} no longer exists`, line());
+      });
+    
+      // check if all current fields exist in old
+      Object.keys(cfo).forEach(cf => {
+        if (!val(field_updates.find(fld => fld.name === cf))) {
+          field_updates.push({
+            name: cf,
+            type: cfo[cf].type,
+            type_md: cfo[cf].type_md,
+            sub: cfo[cf].sub,
+            value: cfo[cf].value,
+            json_val: cfo[cf].json_val
+          });
         }
       });
-
-    // loop thru all old field eos and check if the field still exists and the type is the same
-    old_fields.forEach(
-      /** @param {object} old_field */
-      old_field => {
-        let n = old_field.name;
-        let eofs = [ "type", "type_md", "sub", "value" ];
-     
-        if (Object.hasOwn(cfo, n)) {
-          eofs.forEach(eof => {
-            if (old_field[eof] !== cfo[n][eof]) {
-              (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
-              old_field[eof] = cfo[n][eof];
-            }
-          });
-          val(old_field) && field_updates.push(old_field);
-        }
-        else nb.err(`mfer updated types and field ${n} no longer exists`, line());
-    });
-
-    // check if all current fields exist in old
-    Object.keys(cfo).forEach(cf => {
-      if (!val(field_updates.find(fld => fld.name === cf))) {
-        field_updates.push({
-          name: cf,
-          type: cfo[cf].type,
-          type_md: cfo[cf].type_md,
-          sub: cfo[cf].sub,
-          value: cfo[cf].value,
-          json_val: cfo[cf].json_val
-        });
-      }
-    });
-
-    val(field_updates) && Ent.set("fields_types_control", field_updates, control);
-  }
+    
+      val(field_updates) && Ent.set("fields_types_control", field_updates, control);
+    }
   }
 };
 
