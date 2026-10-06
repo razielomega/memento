@@ -1598,6 +1598,7 @@ let Lib = {
       /** @type string */
       let ts = f.get(tree_field_name, e);
 
+      if (ts.includes(" "))
       // loop thru trees and get tree array
       ts.forEach(t => tree_arrays.push(t.split("/")));
     });
