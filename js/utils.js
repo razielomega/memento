@@ -359,7 +359,6 @@ var Type = {
                 (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
               }
             });
-            //val(old_field) && field_updates.push(old_field);
           }
           else nb.err(`mfer updated types and field ${n} no longer exists`, line());
       });
