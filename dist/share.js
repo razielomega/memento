@@ -884,7 +884,7 @@ var Type = {
                 old_field[eof] = cfo[n][eof];
               }
             });
-            val(old_field) && field_updates.push(old_field);
+            //val(old_field) && field_updates.push(old_field);
           }
           else nb.err(`mfer updated types and field ${n} no longer exists`, line());
       });
