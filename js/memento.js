@@ -690,4 +690,3 @@ let control = Control.entry;
     let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-*/

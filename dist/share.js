@@ -2112,7 +2112,6 @@ let control = Control.entry;
     let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
