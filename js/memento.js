@@ -537,7 +537,7 @@ let Ent = {
       let linked_es = f.get(linked_fn, entry);
       let main_sync_val = f.get(sync_fn, entry);
 
-      linked_es.forEach(linked_e => {
+      /*linked_es.forEach(linked_e => {
         let linked_sync_val = f.get(sync_fn, linked_e);
         let sync;
         
@@ -560,7 +560,7 @@ let Ent = {
             break;
           default: nb.err(`unknown sync_type ${sync_type}`, line(), {return_val:new Set ([])});
         }
-      });
+      });*/
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
