@@ -448,7 +448,7 @@ let nb = {
   /**
    * @param {string} msg message
    * @param {string} lineno 
-   * @param {...*} args 
+   * @param 
    */
   trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
