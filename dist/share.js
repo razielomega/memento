@@ -839,7 +839,7 @@ var Type = {
       else if (type === "jsgeolocation") main_type = "location";
       else if (type === "jscontact") main_type = "contact";
 
-      return { main_type, sub_type };
+      return { main: main_type, sub: sub_type };
     }
   }
 };
