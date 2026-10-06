@@ -526,8 +526,7 @@ let Ent = {
      * @param {"JOIN" | "RIGHT" | "LEFT"} sync_type </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>enum</i></font> } 《&nbsp;[&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] | <font color="#FEC85B">"RIGHT"</font> | <font color="#FEC85B">LEFT</font>&nbsp;》— <i>the join method</i><b><font color="#5BAE98">
      * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
      * @param {string} args[].str </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the delimiter</i><b><font color="#D5BAEE">
-    * @param {Entry} [args[].entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>entry to access</i><b><font color="#D5BAEE">
-     * </b></font><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {Entry} [args[].entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>entry to access</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
     sync(linked_fn, sync_fn, sync_type="JOIN", ...args) {
