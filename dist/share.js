@@ -1833,7 +1833,7 @@ let Ent = {
             if (val(sub)) n = `${main} (${sub})`;
             else n = nb.err("Error joining sub.", line(), { return_val:"" });
           }
-          else n = nb.trace("Invalid sub.", line(), main);
+          else n = nb.trace("Invalid sub.", line(), { return_val:main });
         }
         else n = nb.err("Error joining main.", line(), { return_val:"" });
       }
