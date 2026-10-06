@@ -820,9 +820,9 @@ var Type = {
           else if (fn.includes("tree")) sub_type = "hierarchy";
           else sub_type = subtype;
         }
-        else if (subtype === "object") return "embedded_object";
-        else if (subtype === "jslistitem") return "list_item";
-        else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
+        else if (subtype === "object") sub_type = "embedded_object";
+        else if (subtype === "jslistitem") sub_type = "list_item";
+        else if (Type.isUDN(subtype) || subtype === "entry") sub_type = subtype;
         else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
 
   
