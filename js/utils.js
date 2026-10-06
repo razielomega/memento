@@ -282,13 +282,11 @@ var Type = {
           else if (fn.includes("password")) { main_type = "password"; }
           else if (fn.includes("email") && f_val.includes("@")) { main_type = "email"; }
           else if (fn.includes("phone")) { main_type = "phone"; }
-          else main_type = type;
         }
         else if (type === "number") {
           if (fn.includes("rating") || fn.includes("scale")) main_type = "rating";
           else main_type = type;
         }
-        else main_type = type;
       }
       else if (Type.isArray(type)) {
         let subtype = this.getSub(f_val, fn);
