@@ -267,7 +267,6 @@ var Type = {
       let e = Lib.entries(library).find(entr => 
         val(f.get(fn, entr)));
       let fld = f.get(fn, e);
-      return this.get(fld, fn);
     }
   }
 };
