@@ -2256,7 +2256,7 @@ let run = {
     if (dt.toHrs(compare) > 1 || override) {
       // @ts-ignore
       print(`Running checks...`);
-      TypeMD.check(); // types check
+      Type. // types check
       
       // set new edit time
       Ent.set("edit_time_control", now(), control);
