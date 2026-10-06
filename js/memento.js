@@ -173,6 +173,7 @@ let Lib = {
 
     // loop thru entries
     es.forEach(e => {
+      /** @type Entry[] */
       let ts = f.get(tree_field_name, e);
 
       // loop thru trees and get tree array

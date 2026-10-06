@@ -268,3 +268,20 @@ function masterLib() { return masterLib() }
  * Returns the entry from which the current record was referenced.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>the entry from which the current record was referenced.</i></font>*/
 function masterEntry() { return masterEntry() }
+
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Get the value of the attribute for the current reference.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>attribute name</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>the link attribute value</i></font>*/
+Entry.prototype.attr = function(name) {
+  return this.attr(name);
+}
+
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Set the value of the attribute for the current reference.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the attribute name</i><b><font color="#5BAE98">
+ * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the value to set</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {void} </font></b>{ <font color="#c1b6ff"><i>void</i></font> }</font>*/
+Entry.prototype.setAttr = function(name, value) {
+  return this.setAttr(name, value);
+}
