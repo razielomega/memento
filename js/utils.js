@@ -302,7 +302,7 @@ var Type = {
         else if (Type.isUDN(subtype) || subtype === "entry") sub_type = subtype;
         else sub_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
         
-        switch (subtype) {
+        switch (sub_type) {
           case "file": main_type = "files"; break;
           case "tag": main_type = "tags"; break;
           case "hierarchy": main_type = "hierarchies"; break;
