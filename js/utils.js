@@ -58,7 +58,7 @@ let Params = {
    * @example function(...args) {
    * ```let defaults = { delim: ", " };
    *   let { named, unnamed } = pua(args, defaults);
-   *   let delim = named.delim;````
+   *   let delim = named.delim;
    }
    * @return {{named: Object, unnamed: any[]}} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>returns an object with keys named and unnamed</i></font>*/
   parseUnnamedArgs(args, defaults = {}) {
