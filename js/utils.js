@@ -322,11 +322,12 @@ var Type = {
       let cfo = {};
       let old_fields = f.get("fields_types_control", control);
       //let changelog = f.get("changelog", control);
+      let fields = Lib.fields(Control.lib);
       let field_updates = []
       //let changelog_updates = "";
     
       // parse current existing fields
-      field_names.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
+      fields.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
         .forEach(fn => {
           let fld = f.get(fn, control);
           let sub = this.getSub(fld, fn);
