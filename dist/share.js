@@ -1923,8 +1923,8 @@ let Ent = {
      * @param {Entry[]} link_field </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry[]</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>description</i></font>*/
     names(link_field) {
-      if {!val(link_field)) {return nb.err(`invalid link_field ${link_field}`), line(), { return_val:[] }} 
-          link_field.map(link => link.name)
+      if {!val(link_field)) { return nb.err(`invalid link_field ${link_field}`), line(), { return_val:[] } };
+      let link_names = link_field.map(link => link.name)
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
