@@ -794,6 +794,8 @@ var Type = {
       
       let f_val = f.get(fn, e);
       let type = Type.get(f_val);
+      let main_type = type;
+      let sub_type = null;
 
       // return based on value type
       if (Type.isPrimitive(type)) {
