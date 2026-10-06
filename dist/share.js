@@ -587,7 +587,8 @@ let Params = {
    *   let { named, unnamed } = pua(args, defaults);
    *   let delim = named.delim;
    * }
-   * ```</font>
+   * ```
+   * </font>
    */
   parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
