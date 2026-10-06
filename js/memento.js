@@ -519,12 +519,6 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     },     
     // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    /** <font size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
-     * @param {string} linked_fn ✦</font></b><i>name of field that contains link to entries to sync with</i>✦<b>
-     * @param {string} sync_fn ✦</b><i>field name in the target linked entries to sync</i>✧ <wbr>&emsp;[&nbsp;<font color="#75F4FF">[]</font>&nbsp;]<b>
-     * @param {string} sync_type ✧</b><i>the method of syncing to use</i>✧<br> —≻ [&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] <br> —≻《&nbsp;<font color="#FF99CC">"JOIN"</font> | <font color="#FF99CC">"LEFT"</font> | <font color="#FF99CC">"RIGHT"</font>&nbsp;》<b>
-     * @param {Array<({str_delim: string, entry: Entry, unique: boolean})>} args ✧</b><i>⟡ optional parameters</i>⟡<b>
-     * @return {null} </b><i>no return</i></font>*/
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * syncs a specified field in a given entry with entries in a specified linked entries field
      * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
