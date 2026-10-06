@@ -1,6 +1,5 @@
 
-/*jslint maxerr: 50000, white: true, browser: true */
-/*jshint laxbreak:true */
+//
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
