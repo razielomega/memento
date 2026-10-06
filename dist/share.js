@@ -824,13 +824,13 @@ var Type = {
           case "entry": main_type = "linked_entries";
           case "embedded_object": main_type = "embedded_objects";
           case "list_item": main_type = "list";
-          default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+          default: main_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
         }  
       }
-      else if (type === "jsusers") return "user";
-      else if (type === "jsgeolocation") return "location";
-      else if (type === "jscontact") return "contact";
-      else return type;
+      else if (type === "jsusers") main_type = "user";
+      else if (type === "jsgeolocation") main_type = "location";
+      else if (type === "jscontact") main_type = "contact";
+      else main_type = type;
     }
   }
 };
