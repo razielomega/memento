@@ -1934,7 +1934,7 @@ let Ent = {
     // get attrs of a linked entry
     /**
      * @param {string} attr_name 
-     * @param {*} linked_ent 
+     * @param {Entry} linked_ent 
      */
     getAttr(attr_name, linked_ent) {
       try { return linked_ent.attr(attr_name); }
