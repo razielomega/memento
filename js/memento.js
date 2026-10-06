@@ -583,7 +583,6 @@ let Ent = {
  * @param {string} name_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to use when setting the updated name</i><b><font color="#5BAE98">
  * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
  * @param {Entry} [args[].entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>entry to access</i><b><font color="#D5BAEE">
- * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>library to access</i><b><font color="#D5BAEE">
  * @param {string} [args[].main_delim] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining the main field items</i><b><font color="#D5BAEE">
  * @param {string[]} [args[].diff_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">[" (", ")"]</font>&nbsp;] — <i>the two delimiters to place on either end of the differentiation field<br>→ include spacing between main and diff here</i><b><font color="#D5BAEE">
  * @param {string[]} [args[].diff_only_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">["",""]</font>&nbsp;] — <i>the delimiters to use when main does not exist and only diff is displayed</i><b><font color="#D5BAEE">
@@ -592,14 +591,13 @@ let Ent = {
   differentiateNames(main_fn, diff_fn, name_fn, ...args) {
     let defaults = {
       entry: ent,
-      library: libr,
       main_delim: " | ",
       diff_delims: [" (", ")"],
       diff_only_delims: ["", ""],
       generic_name: "generic"
     };
     /** @type {{entry:Entry, library:Library, main_delim:string, diff_delims:string[], diff_only_delims:string[], generic_name:string }}*/
-    let { entry, library, main_delim, diff_delims, diff_only_delims, generic_name } = pna(args, defaults);   
+    let { entry, main_delim, diff_delims, diff_only_delims, generic_name } = pna(args, defaults);   
     
     let main = f.get(main_fn, entry);
     let diff = f.get(diff_fn, entry);
