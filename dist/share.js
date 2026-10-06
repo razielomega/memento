@@ -1918,6 +1918,7 @@ let Ent = {
   /** Entry functions for working with linked entry fields */
   link: {
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
+    
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
