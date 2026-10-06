@@ -276,21 +276,21 @@ var Type = {
       // return based on value type
       if (Type.isPrimitive(type)) {
         if (type === "string") {
-          if (field_name.includes("color") && REGEX.hex6.test(value)) { return "color"; }
-          else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) { return "link"; }
-          else if (field_name.includes("password")) { return "password"; }
-          else if (field_name.includes("email") && value.includes("@")) { return "email"; }
-          else if (field_name.includes("phone")) { return "phone"; }
+          if (fn.includes("color") && REGEX.hex6.test(value)) { return "color"; }
+          else if (fn.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) { return "link"; }
+          else if (fn.includes("password")) { return "password"; }
+          else if (fn.includes("email") && value.includes("@")) { return "email"; }
+          else if (fn.includes("phone")) { return "phone"; }
           else return type;
         }
         else if (type === "number") {
-          if (field_name.includes("rating") || field_name.includes("scale")) return "rating";
+          if (fn.includes("rating") || fn.includes("scale")) return "rating";
           else return type;
         }
         else return type;
       }
       else if (Type.isArray(type)) {
-        let subtype = this.getSub(value, field_name);
+        let subtype = this.getSub(value, fn);
   
         switch (subtype) {
           case "file": return "files";
