@@ -450,7 +450,8 @@ let nb = {
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number of the error</i><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>optional return value</i><b><font color="#D5BAEE">
-   * @param {string} [args[].error] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#D5BAEE">
+   * @param {string} [args[].error] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>try catch error</i><b><font color="#D5BAEE">
+   * @param {type} [args[].name] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#D5BAEE">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    */
