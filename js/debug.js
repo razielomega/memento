@@ -80,11 +80,7 @@ let nb = {
    * @param {string} lineno 
    * @param {string} error 
    */
-  printFull(msg, lineno, error) {
-    msg = dp(msg, "");
-    lineno = dp(lineno, "");
-    error = dp(error, "");
-
+  printFull(msg="", lineno="", error="") {
     if (msg !== "") msg = `⸨${msg}⸩`;
     if (error !== "") error = `⟦${error}⟧`;
 
