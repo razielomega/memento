@@ -524,6 +524,9 @@ let Ent = {
      * @param {string} linked_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>name of the linked entries field</i><b><font color="#5BAE98">
      * @param {string} sync_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>name of the field tonsync</i><b><font color="#5BAE98">
      * @param {"JOIN" | "RIGHT" | "LEFT"} sync_type </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>enum</i></font> } 《&nbsp;[&nbsp;<font color="#75F4FF">"JOIN"</font>&nbsp;] | <font color="#FEC85B">"RIGHT"</font> | <font color="#FEC85B">LEFT</font>&nbsp;》— <i>the join method</i><b><font color="#5BAE98">
+     * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
+     * @param {type1} args[].name1 </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type1</i></font> } — <i>description</i><b><font color="#D5BAEE">
+     * @param {type2} args[].name2 </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type2</i></font> } — <i>description</i><b><font color="#D5BAEE">
      * </b></font><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      
      </i></font>*/
