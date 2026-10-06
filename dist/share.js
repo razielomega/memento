@@ -883,6 +883,7 @@ var Type = {
             eofs.forEach(eof => {
               if (old_field[eof] !== cfo[n][eof]) {
                 (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
+                
               }
             });
           }
