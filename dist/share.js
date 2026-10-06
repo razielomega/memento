@@ -444,11 +444,11 @@ let nb = {
     return this.parse(msg, lineno, return_val, error, toggle);
   },
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
-  // only prints when tracing set to true
-  /**
-   * @param {string} msg message
-   * @param {string} lineno 
-   * @param 
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * only prints when tracing set to true<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
    */
   trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
