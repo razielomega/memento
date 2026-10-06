@@ -353,7 +353,7 @@ var Type = {
           let n = old_field.name;
           let eofs = [ "type", "type_md", "sub", "value", "json_val" ];
 
-          // if new fields obj has old name
+          // if new fields obj has old name, check if values are the same
           if (Object.hasOwn(cfo, n)) {
             eofs.forEach(eof => {
               if (old_field[eof] !== cfo[n][eof]) {
