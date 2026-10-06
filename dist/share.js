@@ -1961,7 +1961,7 @@ let Ent = {
 
       linked_es.forEach(linked_e => {
         let linked_sync_val = f.get(sync_fn, linked_e);
-        let sync;
+       // let sync;
         
         switch (sync_type) {
           case "JOIN": 
