@@ -787,7 +787,7 @@ var Type = {
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, library=libr, entry=ent) {
       let e = Lib.entries(library).find(entry => 
-        val(f.get(field_name, entry)));
+        val(f.get(fn, entry)));
       let fld = f.get(field_name, e);
       return this.get(fld, field_name);
     }
