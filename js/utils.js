@@ -269,16 +269,16 @@ var Type = {
 
       if (!val(e)) return nb.err(`invalid field ${fn}`, line(), { return_val:"" });
       
-      let value = f.get(fn, e);
-      let type = Type.get(value);
+      let f_val = f.get(fn, e);
+      let type = Type.get(f_val);
 
       // return based on value type
       if (Type.isPrimitive(type)) {
         if (type === "string") {
-          if (fn.includes("color") && REGEX.hex6.test(value)) { return "color"; }
-          else if (fn.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) { return "link"; }
+          if (fn.includes("color") && REGEX.hex6.test(f_val)) { return "color"; }
+          else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) { return "link"; }
           else if (fn.includes("password")) { return "password"; }
-          else if (fn.includes("email") && value.includes("@")) { return "email"; }
+          else if (fn.includes("email") && f_val.includes("@")) { return "email"; }
           else if (fn.includes("phone")) { return "phone"; }
           else return type;
         }
@@ -289,7 +289,7 @@ var Type = {
         else return type;
       }
       else if (Type.isArray(type)) {
-        let subtype = this.getSub(value, fn);
+        let subtype = this.getSub(f_val, fn);
   
         switch (subtype) {
           case "file": return "files";
