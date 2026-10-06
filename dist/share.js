@@ -778,7 +778,10 @@ var Type = {
   isArray: (type) => TYPES.ARRAY.has(type),
   // note ────￫ md <#C678FF>
   md: {
-    
+    // *−−−⊣ get ⊢−−− // <#69D204>
+    get() {
+      
+    }
   }
 };
 
