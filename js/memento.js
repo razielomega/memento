@@ -510,6 +510,10 @@ let Ent = {
     },
     // *−−−⊣ Ent.link.getAttr ⊢−−− // <#69D204>
     // get attrs of a linked entry
+    /**
+     * @param {string} attr_name 
+     * @param {*} linked_ent 
+     */
     getAttr(attr_name, linked_ent) {
       try { return linked_ent.attr(attr_name); }
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
