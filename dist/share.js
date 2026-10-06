@@ -876,7 +876,6 @@ var Type = {
           let n = old_field.name;
           let eofs = [ "type", "type_md", "sub", "value", "json_val" ];
 
-          
           if (Object.hasOwn(cfo, n)) {
             eofs.forEach(eof => {
               if (old_field[eof] !== cfo[n][eof]) {
