@@ -816,12 +816,12 @@ var Type = {
   
         switch (subtype) {
           case "file": main_type = "files"; break;
-          case "tag": main_type = "tags";
-          case "hierarchy": main_type = "hierarchies";
-          case "string": main_type = "string_array";
-          case "entry": main_type = "linked_entries";
-          case "embedded_object": main_type = "embedded_objects";
-          case "list_item": main_type = "list";
+          case "tag": main_type = "tags"; break;
+          case "hierarchy": main_type = "hierarchies"; break;
+          case "string": main_type = "string_array"; break;
+          case "entry": main_type = "linked_entries"; break;
+          case "embedded_object": main_type = "embedded_objects"; break;
+          case "list_item": main_type = "list"; break;
           default: main_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
         }  
       }
