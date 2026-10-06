@@ -858,7 +858,7 @@ var Type = {
           if (val(fld)) {
             cfo[fn] = {
               type: Type.get(fld),
-              type_md: this.get(fn),
+              type_md: this.get(fn,),
               sub: sub,
               value: fld,
               json_val: Str.json(fld)
