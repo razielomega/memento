@@ -277,30 +277,30 @@ var Type = {
       // return based on value type
       if (Type.isPrimitive(type)) {
         if (type === "string") {
-          if (fn.includes("color") && REGEX.hex6.test(f_val)) { return "color"; }
-          else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) { return "link"; }
-          else if (fn.includes("password")) { return "password"; }
-          else if (fn.includes("email") && f_val.includes("@")) { return "email"; }
-          else if (fn.includes("phone")) { return "phone"; }
-          else return type;
+          if (fn.includes("color") && REGEX.hex6.test(f_val)) { main_type = "color"; }
+          else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) { main_type = "link"; }
+          else if (fn.includes("password")) { main_type = "password"; }
+          else if (fn.includes("email") && f_val.includes("@")) { main_type = "email"; }
+          else if (fn.includes("phone")) { main_type = "phone"; }
+          else main_type = type;
         }
         else if (type === "number") {
-          if (fn.includes("rating") || fn.includes("scale")) return "rating";
-          else return type;
+          if (fn.includes("rating") || fn.includes("scale")) main_type = "rating";
+          else main_type = type;
         }
-        else return type;
+        else main_type = type;
       }
       else if (Type.isArray(type)) {
         let subtype = this.getSub(f_val, fn);
   
         switch (subtype) {
-          case "file": return "files";
-          case "tag": return "tags";
-          case "hierarchy": return "hierarchies";
-          case "string": return "string_array";
-          case "entry": return "linked_entries";
-          case "embedded_object": return "embedded_objects";
-          case "list_item": return "list";
+          case "file": main_type = "files";
+          case "tag": main_type = "tags";
+          case "hierarchy": main_type = "hierarchies";
+          case "string": main_type = "string_array";
+          case "entry": main_type = "linked_entries";
+          case "embedded_object": main_type = "embedded_objects";
+          case "list_item": main_type = "list";
           default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
         }  
       }
