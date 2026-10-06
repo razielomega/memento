@@ -322,6 +322,7 @@ var Type = {
       /** current field object 
        * @type {{name?:string, type?:string, type_md?:string, sub?:string, value?:string, json_val?:string}} */
       let cfo = {};
+       * @type {{name?:string, type?:string, type_md?:string, sub?:string, value?:string, json_val?:string}} */
       let old_fields = f.get("fields_types_control", control);
       //let changelog = f.get("changelog", control);
       let fields = Lib.fields(Control.lib);
