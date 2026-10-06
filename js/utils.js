@@ -287,7 +287,7 @@ var Type = {
           else main_type = type;
         }
       }
-      else if (Type.isArray(type)) {
+      else if (type typeof Array) {
         let subval = f_val.find((sv) => val(sv));
         let subtype = Type.get(subval);
       
