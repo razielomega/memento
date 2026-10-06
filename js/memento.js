@@ -603,7 +603,7 @@ let Ent = {
     let diff = f.get(diff_fn, entry);
     let old_n = f.get(name_fn, entry);
     let n = main;
-    let type = TypeMD.get(main, main_fn);
+    //let type = TypeMD.get(main, main_fn);
   
     main = f.join(main, main_delim);
     diff = f.join(diff, main_delim);
