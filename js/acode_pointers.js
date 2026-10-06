@@ -252,3 +252,19 @@ class HttpResult {
    * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>The value of the specified header</i></font>*/
   header(tag) { return this.header(tag) }
 }
+
+// 𝄚𝄚𝄚𝄚𝄚 ⟢ LINK EVENT 𝄚𝄚𝄚𝄚𝄚 // <#1E90FF>
+
+// 𝄙𝄙𝄙𝄙 ─⟢ after save 𝄙𝄙𝄙𝄙 // <#9370DB>
+
+// fixme−−−⊣	masterLib ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Returns the library from which the current record was referenced.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the library from which the current record was referenced.</i></font>*/
+function masterLib() { return masterLib() }
+
+// fixme−−−⊣	masterEntry ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Returns the entry from which the current record was referenced.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>the entry from which the current record was referenced.</i></font>*/
+function masterEntry() { return masterEntry() }
