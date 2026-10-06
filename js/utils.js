@@ -370,15 +370,15 @@ var Type = {
       let old_names = old_fields.map(of => of.name);
     
       // check if all current fields exist in old
-      Object.keys(cfo).forEach(cf => {
-        if (!val(old_names.find(old_name => old_name === cf))) {
+      Object.keys(cfo).forEach(cfo_name => {
+        if (!val(old_names.find(old_name => old_name === cfo_name))) {
           field_updates.push({
-            name: cf,
-            type: cfo[cf].type,
-            type_md: cfo[cf].type_md,
-            sub: cfo[cf].sub,
-            value: cfo[cf].value,
-            json_val: cfo[cf].json_val
+            name: cfo_name,
+            type: cfo[cfo_name].type,
+            type_md: cfo[cfo_name].type_md,
+            sub: cfo[cfo_name].sub,
+            value: cfo[cfo_name].value,
+            json_val: cfo[cfo_name].json_val
           });
         }
       });
