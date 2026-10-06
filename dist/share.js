@@ -818,7 +818,7 @@ var Type = {
           if (subval.includes("file:///")) sub_type = "file";
           else if (fn.includes("tag")) sub_type = "tag";
           else if (fn.includes("tree")) sub_type = "hierarchy";
-          else return subtype;
+          else sub_type = subtype;
         }
         else if (subtype === "object") return "embedded_object";
         else if (subtype === "jslistitem") return "list_item";
