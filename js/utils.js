@@ -371,7 +371,7 @@ var Type = {
     
       // check if all current fields exist in old
       Object.keys(cfo).forEach(cf => {
-        if (!val(field_updates.find(fld => fld.name === cf))) {
+        if (!val(old_names.find(old_name => fld.name === cf))) {
           field_updates.push({
             name: cf,
             type: cfo[cf].type,
