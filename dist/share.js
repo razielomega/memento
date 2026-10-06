@@ -2000,7 +2000,8 @@ let Ent = {
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * (re)names an entry based on uniqueness and related values<br>→include desired spacing in delims<br>→ called on a specific entry
   <br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
- * @param {string} main_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+ * @param {string} main_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the main entry field to base name update on</i><b><font color="#5BAE98">
+ * @param {stri} diff_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>stri</i></font> } — <i>description</i><b><font color="#5BAE98">
  * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  
  */
