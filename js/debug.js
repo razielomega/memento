@@ -96,6 +96,7 @@ let nb = {
    * @param {*} return_val 
    * @param {string} error 
    * @param {number} toggle 
+   * @return {*}
    */
   parse(msg, lineno, return_val, error, toggle) {
     if(toggle === 1) 
