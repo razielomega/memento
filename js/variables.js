@@ -409,9 +409,8 @@ let Colors = {
     }
     else if (Object.keys(this.names).includes(input))
       return this.names[input];
-    else {
+    else
       return nb.err(`Input "${input}" is not a valid hex or CSS named color. Returning default color white.`, line(), { return_val:"#FFFFFF" });
-    }
   }
 }
 let c = Colors.names;
