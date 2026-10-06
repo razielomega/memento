@@ -785,7 +785,10 @@ var Type = {
      * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, entry=ent) {
-      
+      let e = Lib.entries(library).find(entry => 
+      val(f.get(field_name, entry)));
+    let fld = f.get(field_name, e);
+    return this.get(fld, field_name);
     }
   }
 };
