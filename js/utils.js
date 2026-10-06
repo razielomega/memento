@@ -319,6 +319,8 @@ var Type = {
       return { main: main_type, sub: sub_type };
     },
     check() {
+      /** current field object 
+       * @type {{name:string, }} */
       let cfo = {};
       let old_fields = f.get("fields_types_control", control);
       //let changelog = f.get("changelog", control);
