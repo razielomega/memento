@@ -246,6 +246,7 @@ let TypeMD = {
    * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
   getSub(value, field_name) {
     // get type of first item in the list that is valid
+    if (Type.isArray(value)) {
     /** @type * */
     let subval = value.find((sv) => val(sv) );
     let subtype = Type.get(subval);
@@ -260,6 +261,8 @@ let TypeMD = {
     else if (subtype === "jslistitem") return "list_item";
     else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
     else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+    }
+    else return null;
   },
   // *−−−⊣ TypeMD.field ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
