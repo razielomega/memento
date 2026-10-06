@@ -403,12 +403,7 @@ let Ent = {
         : nb.err(`invalid full`,line());
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-     * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-     
-     * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-     
-     */
+    
     subJoin(main, sub) {
       let n;
       
