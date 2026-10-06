@@ -788,8 +788,8 @@ var Type = {
     get(fn, library=libr, entry=ent) {
       let e = Lib.entries(library).find(entry => 
         val(f.get(fn, entry)));
-      let fld = f.get(field_name, e);
-      return this.get(fld, field_name);
+      let fld = f.get(fn, e);
+      return this.get(fld, fn);
     }
   }
 };
