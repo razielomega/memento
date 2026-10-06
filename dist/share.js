@@ -2106,13 +2106,13 @@ let Control = {
 let control = Control.entry;
 
 // note ────￫ changelog <#C678FF>
-let changelog = {
+/*let changelog = {
   update(entry=ent) {
     let old_chl = f.get("changelog", entry);
     let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
   }
 };
-
+*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
