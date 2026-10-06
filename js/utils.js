@@ -270,6 +270,43 @@ var Type = {
       if (!val(e)) return nb.err(`invalid field ${fn}`, line(), { return_val:"" });
       
       let fld = f.get(fn, e);
+
+      let type = Type.get(value);
+
+      // return based on value type
+      if (Type.isPrimitive(type)) {
+        if (type === "string") {
+          if (field_name.includes("color") && REGEX.hex6.test(value)) { return "color"; }
+          else if (field_name.includes("link") && (value.startsWith("http:") || value.startsWith("www."))) { return "link"; }
+          else if (field_name.includes("password")) { return "password"; }
+          else if (field_name.includes("email") && value.includes("@")) { return "email"; }
+          else if (field_name.includes("phone")) { return "phone"; }
+          else return type;
+        }
+        else if (type === "number") {
+          if (field_name.includes("rating") || field_name.includes("scale")) return "rating";
+          else return type;
+        }
+        else return type;
+      }
+      else if (Type.isArray(type)) {
+        let subtype = this.getSub(value, field_name);
+  
+        switch (subtype) {
+          case "file": return "files";
+          case "tag": return "tags";
+          case "hierarchy": return "hierarchies";
+          case "string": return "string_array";
+          case "entry": return "linked_entries";
+          case "embedded_object": return "embedded_objects";
+          case "list_item": return "list";
+          default: return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+        }  
+      }
+      else if (type === "jsusers") return "user";
+      else if (type === "jsgeolocation") return "location";
+      else if (type === "jscontact") return "contact";
+      else return type;
     }
   }
 };
