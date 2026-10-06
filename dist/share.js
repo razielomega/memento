@@ -1921,7 +1921,7 @@ let Ent = {
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {Entry[]} link_field </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry[]</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-     * @return {type} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>description</i></font>
+     * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>description</i></font>
      */
     names: (link_field) => val(link_field) && link_field.map(link => link.name),
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
