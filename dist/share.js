@@ -853,14 +853,14 @@ var Type = {
       fields.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
         .forEach(fn => {
           let fld = f.get(fn, control);
-          let sub = this.getSub(fld, fn);
+          let sub = this.get(fn, Control.lib).sub;
           sub = (sub === null) ? "" : sub;
         
           if (val(fld)) {
             cfo[fn] = {
               type: Type.get(fld),
               type_md: this.get(fn, Control.lib).main,
-              sub: this.get(fn, Control.lib).sub,
+              sub: sub,
               value: fld,
               json_val: Str.json(fld)
             };
