@@ -1670,7 +1670,6 @@ let TypeMD = {
   getSub(value, field_name) {
     // get type of first item in the list that is valid
     if (Type.isArray(value)) {
-      /** @type * */
       let subval = value.find((sv) => val(sv) );
       let subtype = Type.get(subval);
     
