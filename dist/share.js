@@ -815,7 +815,7 @@ var Type = {
         let subtype = Type.get(subval);
       
         if (subtype === "string") {
-          if (subval.includes("file:///")) return "file";
+          if (subval.includes("file:///")) sub_type = "file";
           else if (fn.includes("tag")) return "tag";
           else if (fn.includes("tree")) return "hierarchy";
           else return subtype;
