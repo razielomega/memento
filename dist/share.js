@@ -899,12 +899,12 @@ var Type = {
       Object.keys(cfo).forEach(cfo_name => {
           if (!val(old_names.find(old_name => old_name === cfo_name))) {
             field_updates.push({
-            name: cf,
-            type: cfo[cf].type,
-            type_md: cfo[cf].type_md,
-            sub: cfo[cf].sub,
-            value: cfo[cf].value,
-            json_val: cfo[cf].json_val
+            name: cfo_name,
+            type: cfo[cfo_name].type,
+            type_md: cfo[cfo_name].type_md,
+            sub: cfo[cfo_name].sub,
+            value: cfo[cfo_name].value,
+            json_val: cfo[cfo_name].json_val
           });
           nb.err(`mfer updated types with new field ${cfo_name}`, line());
         }
