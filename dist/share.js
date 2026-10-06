@@ -858,8 +858,7 @@ var Type = {
           let sub = this.get(fn, Control.lib).sub;
           sub = (sub === null) ? "" : sub;
         
-          if (val(fld)) {
-            cfo[fn] = {
+          if (val(fld)) { cfo[fn] = {
               type: Type.get(fld),
               type_md: this.get(fn, Control.lib).main,
               sub: sub,
