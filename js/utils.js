@@ -320,7 +320,7 @@ var Type = {
     },
     check() {
       /** current field object 
-       * @type {{name:string, name:string, type}} */
+       * @type {{name:string, type:string, name:string }} */
       let cfo = {};
       let old_fields = f.get("fields_types_control", control);
       //let changelog = f.get("changelog", control);
