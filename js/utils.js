@@ -64,7 +64,8 @@ let Params = {
    *   let { named, unnamed } = pua(args, defaults);
    *   let delim = named.delim;
    * }
-   * ```*/
+   * ```</font>
+   */
   parseUnnamedArgs(args, defaults = {}) {
     let remains = [...args];
     let defined = {};
