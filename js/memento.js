@@ -378,23 +378,16 @@ let Ent = {
       if (!val(fn)) { return nb.err(`invalid field ${fn}`,line()); }
       
       let full = [];
+      /** @type Entry[] */
       let fld = f.get(fn, entry);
       let type = TypeMD.get(fld, fn);
 
       if (type === "string")
         full = [fld];
-      else if (type === "linked_entries") {
-        fld.forEach(
-          /** @param {Entry} fd */
-          fd => full.push(fd.name)
-        );
-      }
-      else if (Type.isArray(type)) {
-        fld.forEach(
-          /** @param {*} fd */
-          fd => full.push(fd)
-        );
-      }
+      else if (type === "linked_entries")
+        fld.forEach(fd => full.push(fd.name));
+      else if (Type.isArray(type))
+        fld.forEach(fd => full.push(fd));
       else
         nb.err(`update Ent.field.join for type ${type}`, line());
 
