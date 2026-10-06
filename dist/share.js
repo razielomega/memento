@@ -1932,7 +1932,8 @@ let Ent = {
      * @param {string} sub_fn 
      * @param {Entry} [entry=ent] 
      */
-    sub(link_fn, sub_fn, entry=ent) {      
+    sub(link_fn, sub_fn, entry=ent) {
+      
       let link_field = f.get(link_fn, entry);
     
       if (val(link_field))
