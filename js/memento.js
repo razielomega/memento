@@ -247,7 +247,7 @@ let TypeMD = {
   getSub(value, field_name) {
     let checkVal = (input) => val(input);
     // get type of first item in the list that is valid
-    let subval = value.find(val(checkVal));
+    let subval = value.find(checkVal);
     let subtype = Type.get(subval);
 
     if (subtype === "string") {
