@@ -1596,6 +1596,7 @@ let Lib = {
     // loop thru entries
     es.forEach(e => {
       let trees = f.get(tree_field_name, e);
+      /** @type string[] */
       let ts = [];
 
       if (trees.includes(" ")) ts = trees.split(" ");
