@@ -158,7 +158,7 @@ let Lib = {
       let q = library.find(query).filter(Boolean);
       
       if (exclude_id) return q.filter(match => match.id !== exclude_id); 
-      else { return q; } 
+      else return q;
     }
     catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { return_val:[], error:error }); }
   },
