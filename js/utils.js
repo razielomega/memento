@@ -331,17 +331,17 @@ var Type = {
       // parse current existing fields
       fields.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
         .forEach(fn => {
-          let fld = f.get(fn, control);
+          let f_val = f.get(fn, control);
           let sub = this.get(fn, Control.lib).sub;
           sub = (sub === null) ? "" : sub;
         
-          if (val(fld)) {
+          if (val(f_val)) {
             cfo[fn] = {
-              type: Type.get(fld),
+              type: Type.get(f_val),
               type_md: this.get(fn, Control.lib).main,
               sub: sub,
-              value: fld,
-              json_val: Str.json(fld)
+              value: f_val,
+              json_val: Str.json(f_val)
             };
           }
         });
