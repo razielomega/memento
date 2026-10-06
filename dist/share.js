@@ -910,7 +910,7 @@ var Type = {
         }
       });
     
-      val(cfo) && Ent.set("fields_types_control", cfo, control);
+      val(field_updates) && Ent.set("fields_types_control", field_updates, control);
     }
   }
 };
