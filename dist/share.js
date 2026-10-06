@@ -1669,7 +1669,7 @@ let TypeMD = {
    * @returns {string|null} type of the input field value's subvalue, if it exists </font>*/
   getSub(value, field_name) {
     // get type of first item in the list that is valid
-    /** @type * */
+  
     let subval = value.find((sv) => val(sv) );
     let subtype = Type.get(subval);
 
