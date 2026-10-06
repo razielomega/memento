@@ -828,7 +828,6 @@ var Type = {
       else if (type === "jsusers") main_type = "user";
       else if (type === "jsgeolocation") main_type = "location";
       else if (type === "jscontact") main_type = "contact";
-      else main_type = type;
     }
   }
 };
