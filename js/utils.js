@@ -326,7 +326,6 @@ var Type = {
       let old_fields = f.get("fields_types_control", control);
       //let changelog = f.get("changelog", control);
       let fields = Lib.fields(Control.lib);
-      let field_updates = []
       //let changelog_updates = "";
     
       // parse current existing fields
@@ -376,7 +375,7 @@ var Type = {
         }
       });
     
-      val(field_updates) && Ent.set("fields_types_control", field_updates, control);
+      val(cfo) && Ent.set("fields_types_control", cfo, control);
     }
   }
 };
