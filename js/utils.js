@@ -300,7 +300,7 @@ var Type = {
         else if (subtype === "object") sub_type = "embedded_object";
         else if (subtype === "jslistitem") sub_type = "list_item";
         else if (Type.isUDN(subtype) || subtype === "entry") sub_type = subtype;
-        else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+        else sub_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
 
   
         switch (subtype) {
