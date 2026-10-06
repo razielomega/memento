@@ -1949,8 +1949,7 @@ let Ent = {
      * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
      * @param {string} args[].str </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the delimiter</i><b><font color="#D5BAEE">
      * @param {Entry} [args[].entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>entry to access</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-     
-     </i></font>*/
+     * @return {void} </font></b>{ <font color="#c1b6ff"><i>void</i></font> }</font>*/
     sync(linked_fn, sync_fn, sync_type="JOIN", ...args) {
       let defaults = { str_delim: ",",  entry: ent };
       let { str_delim, entry } = pna(args, defaults);
