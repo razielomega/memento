@@ -289,18 +289,18 @@ var Type = {
       }
       else if (Type.isArray(type)) {
         let subval = f_val.find((sv) => val(sv));
-        let subtype = Type.get(subval);
+        let st = Type.get(subval);
       
-        if (subtype === "string") {
+        if (st === "string") {
           if (subval.includes("file:///")) sub_type = "file";
           else if (fn.includes("tag")) sub_type = "tag";
           else if (fn.includes("tree")) sub_type = "hierarchy";
-          else sub_type = subtype;
+          else sub_type = st;
         }
-        else if (subtype === "object") sub_type = "embedded_object";
-        else if (subtype === "jslistitem") sub_type = "list_item";
-        else if (Type.isUDN(subtype) || subtype === "entry") sub_type = subtype;
-        else sub_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+        else if (st === "object") sub_type = "embedded_object";
+        else if (st === "jslistitem") sub_type = "list_item";
+        else if (Type.isUDN(st) || st === "entry") sub_type = st;
+        else sub_type = nb.err(`update TypeMD.field for type ${st}`, line(), { return_val:st });
         
         switch (sub_type) {
           case "file": main_type = "files"; break;
@@ -310,7 +310,7 @@ var Type = {
           case "entry": main_type = "linked_entries"; break;
           case "embedded_object": main_type = "embedded_objects"; break;
           case "list_item": main_type = "list"; break;
-          default: main_type = nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+          default: main_type = nb.err(`update TypeMD.field for type ${st}`, line(), { return_val:st });
         }  
       }
       else if (type === "jsusers") main_type = "user";
