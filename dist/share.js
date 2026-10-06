@@ -1924,7 +1924,7 @@ let Ent = {
      * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>description</i></font>*/
     names(link_field) {
       if {!val(link_field)) { return nb.err(`invalid link_field ${link_field}`), line(), { return_val:[] } };
-      let link_names = link_field.map(link => link.name)
+      let link_names = link_field.map(link => link.name);
     },
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
