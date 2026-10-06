@@ -372,7 +372,7 @@ var Type = {
       // check if all current fields exist in old
       Object.keys(cfo).forEach(cfo_name => {
         if (!val(old_names.find(old_name => old_name === cfo_name))) {
-          nb.err(`mfer updated types with new field ${n} no longer exists`, line());
+          nb.err(`mfer updated types with new field ${cfo_name}`, line());
         }
       });
     
