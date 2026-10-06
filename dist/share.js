@@ -2006,9 +2006,8 @@ let Ent = {
  * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
  * @param {string} [args[].main_delim] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining the main field items</i><b><font color="#D5BAEE">
  * @param {string[]} [args[].diff_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">[" (", ")"]</font>&nbsp;] — <i>the two delimiters to place on either end of the differentiation field<br>→ include spacing between main and diff here</i><b><font color="#D5BAEE">
- * @param {string[]} [args[].diff_only_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } — <i>the delimiters to use when main does not exist and only diff is displayed</i><b><font color="#D5BAEE">
-* @param {string} [args[].generic_name] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the term to add when either maij or diff is missing</i><b><font color="#D5BAEE">
- * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @param {string[]} [args[].diff_only_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">["",""]</font>&nbsp;] — <i>the delimiters to use when main does not exist and only diff is displayed</i><b><font color="#D5BAEE">
+* @param {string} [args[].generic_name] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">"generic"</font>&nbsp;] — <i>the term to add when either main or diff is missing</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  
  */
   differentiateNames(main_fn, diff_fn, name_fn, ...args) {
