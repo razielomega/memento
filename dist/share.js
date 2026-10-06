@@ -452,8 +452,7 @@ let nb = {
    * @param {*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>optional return value</i><b><font color="#D5BAEE">
    * @param {string} [args[].error] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>try catch error</i><b><font color="#D5BAEE">
    * @param {0 | 1} [args[].toggle] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>0 | 1</i></font> } 《&nbsp;[&nbsp;<font color="#75F4FF">0</font>&nbsp;] | <font color="#FEC85B">1</font>&nbsp;》— <i>toggle for whether to log this error:<br>→ 0 = no displayed<br>→ 1 = display</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>optional return</i></font>
-   */
+   * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>optional return value if specified</i></font>*/
   trace(msg, lineno, ...args) {
     let defaults = { return_val: undefined, error: "", toggle: 0 };
     let { return_val, error, toggle } = pna(args, defaults);
