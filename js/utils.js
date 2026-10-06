@@ -264,8 +264,7 @@ var Type = {
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     parse(fn, library=libr, entry=ent) {
       // find the first valid entry in a library field
-      let e = Lib.entries(library).find(entr => 
-        val(f.get(fn, entr)));
+      let e = Lib.entries(library).find(entr => val(f.get(fn, entr)));
 
       if (!val(e)) return nb.err(`invalid field ${fn}`, line(), { return_val:"" });
       
