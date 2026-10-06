@@ -810,7 +810,7 @@ var Type = {
           else main_type = type;
         }
       }
-      else if (value.isArray()) {
+      else if (f_val.isArray()) {
         let subval = f_val.find((sv) => val(sv));
         let subtype = Type.get(subval);
       
