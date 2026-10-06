@@ -810,7 +810,10 @@ var Type = {
         }
       }
       else if (Type.isArray(type)) {
-        let subval = f_val.find((sv) => val(sv));
+        let subval = f_val.find(
+          
+          (sv) => val(sv)
+        );
         let st = Type.get(subval);
       
         if (st === "string") {
