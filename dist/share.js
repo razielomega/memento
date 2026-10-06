@@ -1997,9 +1997,14 @@ let Ent = {
     catch (error) { nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error }); }
   },
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
-  // include desired spacing in delims
-  // called on a specific entry
-  
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * (re)names an entry based on uniqueness and related values  // include desired spacing in delims
+   called on a specific entry
+  <br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ 
+ * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ 
+ */
   differentiateNames(main_fn, diff_fn, name_fn, ...args) {
     let defaults = {
       entry: ent,
