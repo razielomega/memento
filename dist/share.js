@@ -812,7 +812,7 @@ var Type = {
         }
       }
       else if (Type.isArray(type)) {
-        let subtype = this.getSub(f_val, fn);
+        
   
         switch (subtype) {
           case "file": main_type = "files"; break;
