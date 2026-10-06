@@ -507,6 +507,8 @@ let Ent = {
     // *−−−⊣ Ent.link.sub ⊢−−− // <#69D204>
     /** get a linked entry list's subfield
      * @param {string} link_fn the name of the linked field that contains a subfield
+     * @param {string} sub_fn 
+     * @param {Entry} [entry=ent] 
      */
     sub(link_fn, sub_fn, entry=ent) {      
       let link_field = f.get(link_fn, entry);
