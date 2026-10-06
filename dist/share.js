@@ -2005,7 +2005,7 @@ let Ent = {
  * @param {string} name_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to use when setting the updated name</i><b><font color="#5BAE98">
  * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
  * @param {string} args[].main_delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the delimiter to use when joining the main field items</i><b><font color="#D5BAEE">
- * @param {string[]} args[].diff_delims </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } — <i>description</i><b><font color="#D5BAEE">
+ * @param {string[]} args[].diff_delims </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } — <i>the two delikiters to place on either end of the differe</i><b><font color="#D5BAEE">
  * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  
  */
