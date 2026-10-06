@@ -1670,7 +1670,7 @@ let TypeMD = {
   getSub(value, field_name) {
     // get type of first item in the list that is valid
     /** @type * */
-    let subval = value.find((sv) => sv && sv !== UD );
+    let subval = value.find((sv) => val(sv) );
     let subtype = Type.get(subval);
 
     if (subtype === "string") {
