@@ -564,6 +564,12 @@ let Ent = {
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * set an entry field to a specified value<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to set</i><b><font color="#5BAE98">
+   * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the value to set the field to</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {type} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>description</i></font>
+   */
   set(field_name, value, entry=ent) {    
     try { entry.set(field_name, value); }
     catch (error) { nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error }); }
