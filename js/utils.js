@@ -59,12 +59,12 @@ let Params = {
    <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><font color="#6BC6FF" size=1>
    * @example 
    * ``` js
-   * function(...args) {
+   * function join(...args) {
    *   let defaults = { delim: ", " };
    *   let { named, unnamed } = pua(args, defaults);
    *   let delim = named.delim;
    * }
-   
+   * join({ delim: " " }, "a", "b")
    * ```
    * </font>
    */
