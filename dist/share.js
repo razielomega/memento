@@ -1595,10 +1595,9 @@ let Lib = {
 
     // loop thru entries
     es.forEach(e => {
-      /** @type string */
-      let ts = f.get(tree_field_name, e);
+      let trees = f.get(tree_field_name, e);
 
-      if (ts.includes(" "))
+      if (trees.includes(" "))
       // loop thru trees and get tree array
       ts.forEach(t => tree_arrays.push(t.split("/")));
     });
