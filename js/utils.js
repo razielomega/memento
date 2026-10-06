@@ -290,18 +290,18 @@ var Type = {
       }
       else if (Type.isArray(type)) {
             let subval = value.find((sv) => val(sv) );
-      let subtype = Type.get(subval);
-    
-      if (subtype === "string") {
-        if (subval.includes("file:///")) return "file";
-        else if (field_name.includes("tag")) return "tag";
-        else if (field_name.includes("tree")) return "hierarchy";
-        else return subtype;
-      }
-      else if (subtype === "object") return "embedded_object";
-      else if (subtype === "jslistitem") return "list_item";
-      else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
-      else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
+            let subtype = Type.get(subval);
+          
+            if (subtype === "string") {
+              if (subval.includes("file:///")) return "file";
+              else if (field_name.includes("tag")) return "tag";
+              else if (field_name.includes("tree")) return "hierarchy";
+              else return subtype;
+            }
+            else if (subtype === "object") return "embedded_object";
+            else if (subtype === "jslistitem") return "list_item";
+            else if (Type.isUDN(subtype) || subtype === "entry") return subtype;
+            else return nb.err(`update TypeMD.field for type ${subtype}`, line(), { return_val:subtype });
 
   
         switch (subtype) {
