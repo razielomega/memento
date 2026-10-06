@@ -336,8 +336,8 @@ var Type = {
           if (val(fld)) {
             cfo[fn] = {
               type: Type.get(fld),
-              type_md: this.get(fn, Control.lib),
-              sub: sub,
+              type_md: this.get(fn, Control.lib).main,
+              sub: this.get(fn, Control.lib).sub,
               value: fld,
               json_val: Str.json(fld)
             };
