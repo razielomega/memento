@@ -775,7 +775,11 @@ var Type = {
    * @param {*} type
    *
    */
-  isArray: (type) => TYPES.ARRAY.has(type)
+  isArray: (type) => TYPES.ARRAY.has(type),
+  // note ────￫ md <#C678FF>
+  md: {
+    
+  }
 };
 
 // fixme−−−⊣ validate ⊢−−− // <orangered>
