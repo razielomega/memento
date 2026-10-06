@@ -579,7 +579,7 @@ let Params = {
    * @param {any[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>array of input arguments</i><b><font color="#5BAE98">
    * @param {Object} defaults </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object</i></font> } [&nbsp;<font color="#75F4FF">{}</font>&nbsp;]— <i>optional sets of default values</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @example function(...args) {
-   *   let defaults = { delim: ", " };
+   *   let defaults = { delim: ", " };
    *   let { named, unnamed } = pua(args, defaults);
    *   let delim = named.delim;
    }
