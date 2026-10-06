@@ -587,6 +587,7 @@ let Params = {
    *   let { named, unnamed } = pua(args, defaults);
    *   let delim = named.delim;
    * }
+   * join("a", "b"); // a, b
    * join({ delim: " " }, "a", "b"); // a b
    * ```
    * </font>
