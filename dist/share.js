@@ -811,7 +811,7 @@ var Type = {
       }
       else if (Type.isArray(type)) {
         let subval = f_val.find(
-          
+          /** @type * */
           (sv) => val(sv)
         );
         let st = Type.get(subval);
