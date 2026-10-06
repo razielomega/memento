@@ -367,7 +367,7 @@ var Type = {
       });
 
       // get array of old names
-      let old_names = old_fields.map(of => )
+      let old_names = old_fields.map(of => of.name);
     
       // check if all current fields exist in old
       Object.keys(cfo).forEach(cf => {
