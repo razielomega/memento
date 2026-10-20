@@ -346,7 +346,7 @@ let Type = {
               type_md: this.get(fn, Control.lib).main,
               sub: sub,
               value: f_val,
-              json_val: Str.json(f_val)
+              json_val: Str.json(f_val).replace("\n", " ")
             };
           }
         });
