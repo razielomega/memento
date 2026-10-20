@@ -124,6 +124,12 @@ class Library {
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The value of the Entry name field</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>the entry with the specified name if found</i></font>*/
   findByKey(name) { return this.findByKey(name) }
+  // *−−−⊣ Library.linksTo ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Find entries that contain links to the specified entry.<br>Searches for entries that have a link to the specified entry in any of their Link to Entry fields.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {Entry} entry </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } — <i>The entry to search for links to</i><b><font color="#5BAE98"><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>entries that link to the specified entry</i></font>*/
+  linksTo(entry) { return this.linksTo(entry) }
 }
 
 // note ────￫ Entry <#C678FF>

@@ -487,7 +487,12 @@ let Ent = {
   link: {
     // *−−−⊣ Ent.link.to ⊢−−− // <#69D204>
     to(library=libr, entry=ent) {
-      return library.
+      try {
+        return library.linksTo(entry);
+      }
+      catch(error) {
+        return nb.err(`error finding entries in library that link to input entry`,line(), { return_val:[] });
+      }
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
