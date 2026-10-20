@@ -862,7 +862,7 @@ let Type = {
           let f_val = control.field(fn);
           let sub = this.get(fn, Control.lib).sub;
           sub = (sub === null) ? "" : sub;
-        log(fn + Type.get(f_val))
+          
           if (val(f_val)) {
             cfo[fn] = {
               type: Type.get(f_val),
