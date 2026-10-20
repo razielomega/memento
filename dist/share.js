@@ -727,7 +727,7 @@ let line = getLineNumber;
 
 // note ────￫ Type <#C678FF>
 
-var Type = {
+let Type = {
   // *−−−⊣ Type.get ⊢−−− // <#69D204>
   /**
    * @param {*} input
