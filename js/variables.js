@@ -77,7 +77,7 @@ var TYPES = {
   SIZE: new Set(["map", "set"]),
 
   /** included types: entry, library, scriptablelist, jsdialog, jslistitem, jsusers, jsgeolocation, jscontact*/
-  MD: new Set(["entry", "library", "scriptablelist", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
+  MD: new Set(["entry", "library", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
   /** included TYPES: file, image, drawing */
   MD_FILES: new Set(["file", "image", "drawing"]),
   
