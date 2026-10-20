@@ -844,7 +844,7 @@ var Type = {
 
       return { main: main_type, sub: sub_type };
     },
-    hea
+    
     check() {
       /** current field object 
        * @type {{name?:string, type?:string, type_md?:string, sub?:string, value?:string, json_val?:string}} */
