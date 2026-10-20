@@ -519,7 +519,6 @@ let Ent = {
         return nb.err(`invalid linked field ${link_fn}`, line());
     },
     // *−−−⊣ Ent.link.getAttr ⊢−−− // <#69D204>
-    // get attrs of a linked entry
     /**
      * @param {string} attr_name 
      * @param {Entry} linked_ent 
