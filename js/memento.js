@@ -486,8 +486,8 @@ let Ent = {
   /** Entry functions for working with linked entry fields */
   link: {
     // *−−−⊣ Ent.link.to ⊢−−− // <#69D204>
-    to(entry=ent) {
-      return entry.
+    to(library=libr, entry=ent) {
+      return library.
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
