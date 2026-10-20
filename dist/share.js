@@ -2048,7 +2048,7 @@ let Ent = {
   link: {
     // *−−−⊣ Ent.link.to ⊢−−− // <#69D204>
     to(entry=ent) {
-      
+      return entry.
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
