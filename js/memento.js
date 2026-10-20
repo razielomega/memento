@@ -347,7 +347,7 @@ let Ent = {
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-     * gets an entry field with a given input fieldname<br>→ if the 
+     * gets an entry field with a given input fieldname<br>→ if the field is a scriptablelist, returns a real array
      * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
      * @param {Entry} entry </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
