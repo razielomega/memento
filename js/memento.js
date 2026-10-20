@@ -491,7 +491,7 @@ let Ent = {
         return library.linksTo(entry);
       }
       catch(error) {
-        return nb.err(`error finding entries in library that link to input entry`,line(), { return_val:[] });
+        return nb.err(`error finding entries in library that link to input entry`,line(), { return_val:[], error:error });
       }
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
