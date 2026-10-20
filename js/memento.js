@@ -528,9 +528,7 @@ let Ent = {
     getAttr(attr_name, linked_ent) {
       try { return linked_ent.attr(attr_name); }
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
-    },     
-    // *−−−⊣ Ent.link.sync ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
