@@ -485,6 +485,7 @@ let Ent = {
   // *−−−⊣ Ent.link ⊢−−− // <#69D204>
   /** Entry functions for working with linked entry fields */
   link: {
+    
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
