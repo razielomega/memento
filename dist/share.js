@@ -2047,7 +2047,7 @@ let Ent = {
   /** Entry functions for working with linked entry fields */
   link: {
     // *−−−⊣ Ent.link.to ⊢−−− // <#69D204>
-    to(entry) {
+    to(entry=ent) {
       
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
