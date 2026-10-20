@@ -123,3 +123,32 @@ function differentiateNames(
 
   return n;
 }
+
+ents.forEach(e => 
+{ 
+  let stage = f.get("evol_stsge", e);
+  let rarity = f.get("rarity", e)[0];
+  let creature = f.get("creature", e);
+  
+  let type = f.get("type", creature[0]);
+  let role = f.get("role", creature[0]);
+
+  let color_s;
+
+  if (rarity === "common") {
+    if (stage === 1) color_s = "#2436e0";
+    else if (stage === 2) color_s = "#8313c1";
+  }
+  else if (rarity === "rare") {
+    switch(stage) {
+      case 1: color_s = "#8313c1"; break;
+      case 2: color_s = "#ffd100"; break;
+      case 3: color_s = "#cb3939"; break;
+      case 4: color_s = "#cdfff4"; break;
+    }
+  }
+
+  Ent.set("type", type, e); 
+  Ent.set("role", role, e); 
+  Ent.set("color_stage", color_s, e); 
+});
