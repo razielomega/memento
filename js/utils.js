@@ -336,7 +336,7 @@ let Type = {
       // parse current existing fields
       fields.filter(fn => !fn.includes("header") && !fn.includes("control") && fn !== "changelog")
         .forEach(fn => {
-          let f_val = f.get(fn, control);
+          let f_val = control.field(fn);
           let sub = this.get(fn, Control.lib).sub;
           sub = (sub === null) ? "" : sub;
         log(fn + Type.get(f_val))
