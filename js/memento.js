@@ -5,7 +5,6 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 
-
 /** @type Library */
 let libr = lib();
 /** @type Entry */
