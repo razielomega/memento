@@ -191,6 +191,11 @@ let last = Lib.lastEntry();
 /** @type string[] */
 let field_names = Lib.fields();
 
+let libs = {
+  
+}
+
+
 // note ────￫ TypeMD <#C678FF>
 let TypeMD = {
   // *−−−⊣ TypeMD.get ⊢−−− // <#69D204>
