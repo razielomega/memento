@@ -1759,7 +1759,7 @@ let libs = {
       skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" })
     }
   }
-}
+};
 
 
 // note ────￫ TypeMD <#C678FF>
