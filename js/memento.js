@@ -192,7 +192,11 @@ let last = Lib.lastEntry();
 let field_names = Lib.fields();
 
 let libs = {
-  
+  games: { 
+    coc: {
+      
+    }
+  }
 }
 
 
