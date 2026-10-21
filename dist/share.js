@@ -1755,7 +1755,7 @@ let field_names = Lib.fields();
 let libs = {
   games: { 
     coc: {
-      creatures: Lib
+      creatures: Lib.
     }
   }
 }
