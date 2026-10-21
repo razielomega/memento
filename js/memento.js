@@ -195,7 +195,7 @@ let libs = {
   games: { 
     coc: {
       creatures: Lib.get({ id:"RzIqd0NOIVBYY08oMiVsRmJKeHQ" }),
-      skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" });
+      skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" })
     }
   }
 }
