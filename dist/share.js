@@ -1755,7 +1755,8 @@ let field_names = Lib.fields();
 let libs = {
   games: { 
     coc: {
-      creatures: Lib.get({ id:"RzIqd0NOIVBYY08oMiVsRmJKeHQ" })
+      creatures: Lib.get({ id:"RzIqd0NOIVBYY08oMiVsRmJKeHQ" }),
+      skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" });
     }
   }
 }
