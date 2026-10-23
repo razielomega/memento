@@ -579,10 +579,8 @@ let Obj = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * merge two objects with nested values<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object} target </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * @param {Object} source </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
-   */
+   * @param {Object} source </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><b><font color="#5BAE98"><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>the merged object</i></font>*/
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(target, source) {
     
