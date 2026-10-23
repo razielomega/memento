@@ -523,7 +523,7 @@ let nb = {
 }
 
 function zeroCheck(input) {
-
+  if(input)
 }   
 // note ────￫ math <#C678FF>
 let m = {
