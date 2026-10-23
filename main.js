@@ -14,16 +14,21 @@ function calc() {
     avg: f.get("cd_avg", attack[0])
   };
 
-  let p = getParams(ent);
   // if has a base effect check parameters
   let base_eff = f.get("base_effect");
+  let pss = getParams(ent);
+  let params;
 
-  if (val(base_eff))
-  let p = (val(base_eff) && !base_eff[0].attr("override parameters"))
-    ? getParams(base_eff[0])
-    : getParams(ent);
-  let factor_out;
+  if (val(base_eff)) {
+    let pbs = getParams(base_eff[0]);
+    
+    Object.keys(pss).forEach(p => {
+      if(ps[p] !== pbs[p])
+      if (!base_eff[0].attr("override parameters"))
+    });
+  }
   
+  let factor_out;
   switch(cat) {
     case "damage":
       factor_out = 
