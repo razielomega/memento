@@ -521,6 +521,8 @@ let nb = {
     return return_val;
   }
 
+function zeroCheck(input) {
+
 }   
 // note ────￫ math <#C678FF>
 let m = {
