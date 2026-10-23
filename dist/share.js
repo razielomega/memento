@@ -524,7 +524,7 @@ let nb = {
 
 function zeroCheck(input) {
   if(input === 0) return nb.trace("error: input is zero", line(), { return_val:false });
-  else if (Type.isUDN(input) || )
+  else if (Type.isUDN(Type.get(input))) || )
 }   
 // note ────￫ math <#C678FF>
 let m = {
