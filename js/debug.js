@@ -103,6 +103,7 @@ let nb = {
       this.printFull(msg, lineno, error);
     return return_val;
   }
+}
 
 function zeroCheck(input) {
 
