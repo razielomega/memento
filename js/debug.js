@@ -109,7 +109,7 @@ let nb = {
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * a function that tests if the input is zero, undefined, null, or empty<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {*} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the input to test</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
- * @return {boolean} </font></b>{ <font color="#FFB6D3"><i>boolean</i></font> } <i>description</i></font>
+ * @return {type} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>description</i></font>
  */
 function zeroCheck(input) {
   if (input === 0) return nb.trace("error: input is zero", line(), { return_val:false });
