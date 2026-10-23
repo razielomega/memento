@@ -107,5 +107,5 @@ let nb = {
 
 function zeroCheck(input) {
   if(input === 0) return nb.trace("error: input is zero", line(), { return_val:false });
-  else if (Type.isUDN(Type.get(input))) || input === "") return
+  else if (!val(input)) return nb.trace()
 }   
