@@ -595,11 +595,6 @@ let Obj = {
       }
     }
     return output;
-}
-
-console.log(deepMerge(obj1, obj2));
-// { user: { name: 'Alice', role: 'Admin', age: 30 } }
-
   },
   // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
   /**
