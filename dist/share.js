@@ -1106,17 +1106,17 @@ let Obj = {
    * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>the merged object</i></font>*/
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(target, source) {
-  const output = { ...target };
-  for (const key in source) {
-    if (source.hasOwnProperty(key)) {
-      if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key])) {
-        output[key] = deepMerge(target[key] || {}, source[key]);
-      } else {
-        output[key] = source[key];
+    const output = { ...target };
+    for (const key in source) {
+      if (source.hasOwnProperty(key)) {
+        if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key])) {
+          output[key] = deepMerge(target[key] || {}, source[key]);
+        } else {
+          output[key] = source[key];
+        }
       }
     }
-  }
-  return output;
+    return output;
 }
 
 console.log(deepMerge(obj1, obj2));
