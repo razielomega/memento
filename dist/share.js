@@ -1106,10 +1106,6 @@ let Obj = {
    * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>the merged object</i></font>*/
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(target, source) {
-    const obj1 = { user: { name: 'Alice', role: 'Guest' } };
-const obj2 = { user: { role: 'Admin', age: 30 } };
-
-function deepMerge(target, source) {
   const output = { ...target };
   for (const key in source) {
     if (source.hasOwnProperty(key)) {
