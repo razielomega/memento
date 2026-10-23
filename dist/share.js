@@ -523,7 +523,8 @@ let nb = {
 }
 
 function zeroCheck(input) {
-  if(input === 0) return nb.trace("error: input is zero", line(), { retur})
+  if(input === 0) return nb.trace("error: input is zero", line(), { return_val:false });
+  else if ()
 }   
 // note ────￫ math <#C678FF>
 let m = {
