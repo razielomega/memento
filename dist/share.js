@@ -1107,6 +1107,7 @@ let Obj = {
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(target, source) {
     let output = { ...target };
+    
     for (let key in source) {
       if (source.hasOwnProperty(key)) {
         if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key])) {
