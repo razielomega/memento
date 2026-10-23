@@ -588,7 +588,7 @@ let Obj = {
     for (let key in source) {
       if (source.hasOwnProperty(key)) {
         if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key])) {
-          output[key] = deepMerge(target[key] || {}, source[key]);
+          output[key] = this.(target[key] || {}, source[key]);
         } else {
           output[key] = source[key];
         }
