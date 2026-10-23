@@ -1102,17 +1102,17 @@ let Obj = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * merge two objects with nested values<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object} base </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * @param {Object} source </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Object} insert </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>the merged object</i></font>*/
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
-  mergeNested(base, source) {
+  mergeNested(base, insert) {
     let output = { ...base };
     
-    for (let key in source) {
-      if (source.hasOwnProperty(key)) {
-        if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key]))
-          output[key] = this.mergeNested(base[key] || {}, source[key]);
-        else output[key] = source[key];
+    for (let key in insert) {
+      if (insert.hasOwnProperty(key)) {
+        if (insert[key] && typeof insert[key] === 'object' && !Array.isArray(insert[key]))
+          output[key] = this.mergeNested(base[key] || {}, insert[key]);
+        else output[key] = insert[key];
       }
     }
     return output;
