@@ -1099,10 +1099,16 @@ let Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * merge two objects with nested values<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {type} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   */
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(target, source) {
     
-  }
+  },
   // *−−−⊣  Obj.filterOutNestedKey ⊢−−− // <#69D204>
   /**
    * @param {*} obj 
