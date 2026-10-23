@@ -34,7 +34,7 @@ function calc() {
   switch(cat) {
     case "damage":
       if (zeroCheck(cd.min) && zeroCheck(cd.max) && zeroCheck(cd.avg)) {
-        if (f.get("all or nothing")) {
+        if (f.get("all or none")) {
           factor.min = (p.factor * p.count.min) / cd.max;
           factor.max = (p.factor * p.count.max) / cd.min;
           factor.avg = (p.factor * p.chance * p.count.max) / cd.avg;
