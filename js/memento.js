@@ -237,7 +237,7 @@ let Ent = {
       let full = [];
       /** @type Entry[] */
       let fld = f.get(fn, entry);
-      let type = Type.md.get(fn, );
+      let type = Type.md.get(fn).main;
 
       if (type === "string")
         full = [fld];
