@@ -106,5 +106,5 @@ let nb = {
 }
 
 function zeroCheck(input) {
-  if(input)
+  if(input === 0) return 
 }   
