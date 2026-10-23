@@ -589,7 +589,8 @@ let Obj = {
       if (source.hasOwnProperty(key)) {
         if (source[key] && typeof source[key] === 'object' && !Array.isArray(source[key])) {
           output[key] = this.mergeNested(target[key] || {}, source[key]);
-        } else {
+        } 
+        else {
           output[key] = source[key];
         }
       }
