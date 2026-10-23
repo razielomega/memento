@@ -578,8 +578,8 @@ let Arr = {
 let Obj = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * merge two objects with nested values<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Object} base </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * @param {Object} insert </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Object} base </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>the base object to be added to</i><b><font color="#5BAE98">
+   * @param {Object} insert </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>the object to insert into the base, takes overwrite priority</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Object} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>the merged object</i></font>*/
   // *−−−⊣ Obj.mergeNested ⊢−−− // <#69D204>
   mergeNested(base, insert) {
