@@ -4,10 +4,8 @@ function calc() {
   let attack = f.get("attack");
   if (!val(attack)) return nb.err(`missing attack for ${f.get("name")}`, line(), { return_val:false });
 
-  let cat = f.get("category")
-
+  let cat = f.get("category");
   let creature = f.get("creature", attack[0]);
-
   let cd = {
     min: f.get("cd_min", attack[0]),
     max: f.get("cd_max", attack[0]),
@@ -15,25 +13,43 @@ function calc() {
   };
 
   // if has a base effect check parameters
+  /** @type Entry */
   let base_eff = f.get("base_effect");
-  let pss = getParams(ent);
-  let params;
+  /** @type {{count:{min:number, max:number, avg:number}, factor:number, chance:number}} */
+  let p;
 
   if (val(base_eff)) {
+    let pss = getParams(ent);
     let pbs = getParams(base_eff[0]);
     
-    Object.keys(pss).forEach(p => {
-      if(ps[p] !== pbs[p])
-      if (!base_eff[0].attr("override parameters"))
-    });
+    p = (base_eff[0].attr("override base parameters"))
+      ? Obj.mergeNested(pbs, pss)
+      : Obj.mergeNested(pss, pbs)
   }
+  else p = getParams(ent);
+
+  // calculate based on category
+  let factor = {};
   
-  let factor_out;
   switch(cat) {
     case "damage":
-      factor_out = 
+      if 
+      if (f.get("all or nothing")) {
+        factor.min = (p.factor * p.count.min) / cd.max;
+        factor.max = (p.factor * p.count.max) / cd.min;
+        factor.avg = (p.factor * p.chance * p.count.max) / cd.avg;
+      }
+      else {
+        factor.min = (p.factor * p.chance * p.count.min) / cd.max;
+        factor.max = (p.factor * p.chance * p.count.max) / cd.min;
+        factor.avg = (p.factor * p.chance * p.count.avg) / cd.avg;
+      }
   }
 
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * get parameters from an entry<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {Entry} entr </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } — <i>the entry to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {{count:{min:number, max:number, avg:number}, factor:number, chance:number}} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>description</i></font>*/
   function getParams(entr) {    
     return {
       count: {
@@ -41,8 +57,8 @@ function calc() {
         max: f.get("count_max", entr),
         avg: f.get("count_avg", entr)
       },
-      factor: f.get("factor", entr),
-      chance: f.get("chance", entr)
+      factor: f.get("factor", entr)/100,
+      chance: f.get("chance", entr)/100
     };
   }
 }
