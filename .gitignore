@@ -1,4 +1,9 @@
+# Block Gulp build artifacts & cache
 node_modules/
+dist/
 .gulp/
-build/
-.tmp/
+*.backup
+
+# Block system/editor settings
+.DS_Store
+.vscode/
