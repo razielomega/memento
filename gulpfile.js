@@ -14,7 +14,7 @@ function buildJS() {
 }
 
 // push concated file to git
-function gitConcatPush(cb) {
+function gitPush(cb) {
   // Commands to stage the bundle, commit it, and push it upstream
   const command = `git add . && git commit --allow-empty -m "Automated build: updated ${output_file}" && git push origin main`;
 
