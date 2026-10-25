@@ -3,6 +3,7 @@ const concat = require('gulp-concat');
 const { exec } = require('child_process');
 
 const files_to_concat = ['./js/ref.js', './js/variables.js', './js/debug.js', './js/utils.js', './js/color.js', './js/memento.js', './js/run.js']; 
+//const folders_to_push = ['./js', './dist', './libraries', './other', './backups', ]
 const output_folder = './dist';
 const output_file = 'share.js';
 
@@ -14,7 +15,7 @@ function buildJS() {
 }
 
 // push concated file to git
-function gitPush(cb) {
+function gitConcatPush(cb) {
   // Commands to stage the bundle, commit it, and push it upstream
   const command = `git add . && git commit --allow-empty -m "Automated build: updated ${output_file}" && git push origin main`;
 
@@ -32,8 +33,8 @@ function gitPush(cb) {
 // set up file watch
 function watchFiles() {
   // when files change, run buildJS first, then run gitpush automatically
-  gulp.watch(files_to_concat, gulp.series(buildJS, gitPush));
+  gulp.watch(files_to_concat, gulp.series(buildJS, gitConcatPush));
 }
 
 // export the default runner
-exports.default = gulp.series(buildJS, gitPush, watchFiles);
+exports.default = gulp.series(buildJS, gitConcatPush, watchFiles);

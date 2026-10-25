@@ -1,64 +1,45 @@
-function calc() {
-  if(f.get("is base")) return false;
-  
-  let attack = f.get("attack");
-  if (!val(attack)) return nb.err(`missing attack for ${f.get("name")}`, line(), { return_val:false });
+/**
+ * @param {...[number, number, number]} entries - Tuple of [level, cost, percent]
+ * @returns {Map<number, {cost: number, percent: number}>}
+ */
+let initMap = (...entries) => 
+  new Map(entries.map(([level, cost, percent]) => [level, { cost, percent }]));
 
-  let cat = f.get("category");
-  let creature = f.get("creature", attack[0]);
-  let cd = {
-    min: f.get("cd_min", attack[0]),
-    max: f.get("cd_max", attack[0]),
-    avg: f.get("cd_avg", attack[0])
-  };
+let gray = initMap(
+  [1, 4, 10],
+  [2, 5, 12],
+  [3, 7, 15],
+  [4, 10, 18],
+  [5, 13, 22],
+  [6, 18, 27],
+  [7, 24, 33],
+  [8, 33, 40],
+  [9, 44, 49],
+  [10, 0, 60]
+);
 
-  // if has a base effect check parameters
-  /** @type Entry */
-  let base_eff = f.get("base_effect");
-  /** @type {{count:{min:number, max:number, avg:number}, factor:number, chance:number}} */
-  let p;
+let green = initMap(
+  [1, 6, 20],
+  [2, 8, 23],
+  [3, 10, 27],
+  [4, 13, 32],
+  [5, 16, 37],
+  [6, 21, 44],
+  [7, 26, 51],
+  [8, 34, 60],
+  [9, 43, 70],
+  [10, 55, 82],
+  [11, 71, 96],
+  [12, 91, 112],
+  [13, 116, 132],
+  [14, 149, 154],
+  [15, 0, 180]
+);
 
-  if (val(base_eff)) {
-    let pss = getParams(ent);
-    let pbs = getParams(base_eff[0]);
-    
-    p = (base_eff[0].attr("override base parameters"))
-      ? Obj.mergeNested(pbs, pss)
-      : Obj.mergeNested(pss, pbs)
-  }
-  else p = getParams(ent);
-
-  // calculate based on category
-  let factor = {};
-  
-  switch(cat) {
-    case "damage":
-      if 
-      if (f.get("all or nothing")) {
-        factor.min = (p.factor * p.count.min) / cd.max;
-        factor.max = (p.factor * p.count.max) / cd.min;
-        factor.avg = (p.factor * p.chance * p.count.max) / cd.avg;
-      }
-      else {
-        factor.min = (p.factor * p.chance * p.count.min) / cd.max;
-        factor.max = (p.factor * p.chance * p.count.max) / cd.min;
-        factor.avg = (p.factor * p.chance * p.count.avg) / cd.avg;
-      }
-  }
-
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-   * get parameters from an entry<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Entry} entr </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } — <i>the entry to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {{count:{min:number, max:number, avg:number}, factor:number, chance:number}} </font></b>{ <font color="#FFB6D3"><i>Object</i></font> } <i>description</i></font>*/
-  function getParams(entr) {    
-    return {
-      count: {
-        min: f.get("count_min", entr),
-        max: f.get("count_max", entr),
-        avg: f.get("count_avg", entr)
-      },
-      factor: f.get("factor", entr)/100,
-      chance: f.get("chance", entr)/100
-    };
-  }
-}
+let blue = initMap(
+  [1, 9, 40],
+  [2, 11, 46],
+  [3, 14, 53],
+  [4, 18, 61],
+  []
+)
