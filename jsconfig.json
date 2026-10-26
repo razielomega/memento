@@ -14,7 +14,7 @@
     "strict": true,
     "noImplicitAny": false
   },
-  "include": ["**/*.js"],
+  "include": ["main.js", "**/*.js"],
   "exclude": [
     "node_modules", 
     "dist", 
