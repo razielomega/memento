@@ -791,19 +791,19 @@ function getCombinations(pool, slots) {
     // loop thru pool items from current index (ignore order)
     for (let i = start_index; i < items.length; i++) {
       let [item, max_count] = items[i];
-      let usedCount = current_counts[item] || 0;
+      let used_count = current_counts[item] || 0;
 
       // Only add the item if we haven't exceeded its available pool count
-      if (usedCount < max_count) {
+      if (used_count < max_count) {
         current.push(item);
-        current_counts[item] = usedCount + 1;
+        current_counts[item] = used_count + 1;
 
         // Recursive call: pass 'i' as startIdx so the item can be reused if counts allow
         backtrack(i, current, current_counts);
 
         // Backtrack: undo the choice
         current.pop();
-        current_counts[item] = usedCount;
+        current_counts[item] = used_count;
       }
     }
   }
