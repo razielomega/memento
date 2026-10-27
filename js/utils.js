@@ -537,8 +537,8 @@ let Arr = {
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
   },
-  // *−−−⊣ Arr.push ⊢−−− // <#69D204>
-  push(target, ) {
+  // *−−−⊣ Arr.pushArray ⊢−−− // <#69D204>
+  pushArray(target, array_to_push) {
     
   }
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
