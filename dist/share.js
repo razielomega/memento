@@ -1332,7 +1332,7 @@ function getCombinations(pool, slots) {
         current.push(item);
         current_counts[item] = used_count + 1;
 
-        // Recursive call: pass 'i' as startIdx so the item can be reused if counts allow
+        // recursive call - pass i as start_index so item can be reused if under max count
         backtrack(i, current, current_counts);
 
         // Backtrack: undo the choice
