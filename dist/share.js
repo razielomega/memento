@@ -1307,8 +1307,8 @@ let dt = Date_Time;
 // fixme−−−⊣	getCombinations ⊢−−− // <orangered>
 function getCombinations(pool, slots) {
   let results = [];
-  let items = Object.entries(pool); // Converts to [['red', 2], ['blue', 3], ...]
-
+  let items = Object.entries(pool);
+  
   function backtrack(startIdx, current, currentCounts) {
     // Base case: All slots are filled
     if (current.length === slots) {
