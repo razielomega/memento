@@ -1072,7 +1072,7 @@ let Arr = {
     else return array.join(delim);
   },
   // *−−−⊣ Arr.push ⊢−−− // <#69D204>
-  push() {
+  push(target, ) {
     
   }
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
