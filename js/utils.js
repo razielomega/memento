@@ -775,7 +775,7 @@ function getCombinations(pool, slots) {
   let results = [];
   let items = Object.entries(pool);
   
-  function backtrack(start_index, current, currentCounts) {
+  function backtrack(start_index, current, current_counts) {
     // Base case: All slots are filled
     if (current.length === slots) {
       results.push([...current]);
@@ -785,19 +785,19 @@ function getCombinations(pool, slots) {
     // Loop through pool items starting from the current index to ignore order
     for (let i = start_index; i < items.length; i++) {
       let [item, maxCount] = items[i];
-      let usedCount = currentCounts[item] || 0;
+      let usedCount = current_counts[item] || 0;
 
       // Only add the item if we haven't exceeded its available pool count
       if (usedCount < maxCount) {
         current.push(item);
-        currentCounts[item] = usedCount + 1;
+        current_counts[item] = usedCount + 1;
 
         // Recursive call: pass 'i' as startIdx so the item can be reused if counts allow
-        backtrack(i, current, currentCounts);
+        backtrack(i, current, current_counts);
 
         // Backtrack: undo the choice
         current.pop();
-        currentCounts[item] = usedCount;
+        current_counts[item] = usedCount;
       }
     }
   }
