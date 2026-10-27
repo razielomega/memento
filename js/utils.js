@@ -538,7 +538,7 @@ let Arr = {
     else return array.join(delim);
   },
   // *−−−⊣ Arr.pushArray ⊢−−− // <#69D204>
-  pushArray(target, array_to_push) {
+  pushArray(target_array, array_to_push) {
     
   }
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
