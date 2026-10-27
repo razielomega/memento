@@ -1310,7 +1310,7 @@ function getCombinations(pool, slots) {
   let items = Object.entries(pool);
   
   function backtrack(start_index, current, current_counts) {
-    // Base case: All slots are filled
+    // init - all slots filled
     if (current.length === slots) {
       results.push([...current]);
       return;
