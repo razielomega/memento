@@ -12,7 +12,7 @@ function init(count, stats_list)
   return color;
 }
 
-let gray = init(3, [
+let gray = init(4, [
   [1, 0, 10],
   [2, 4, 12],
   [3, 5, 15],
@@ -24,7 +24,7 @@ let gray = init(3, [
   [9, 33, 49],
   [10, 44, 60]
 ]);
-let green = init(3, [
+let green = init(4, [
   [1, 0, 20],
   [2, 6, 23],
   [3, 8, 27],
@@ -41,7 +41,7 @@ let green = init(3, [
   [14, 116, 154],
   [15, 149, 180]
 ]);
-let blue = init(2, [
+let blue = init(3, [
   [1, 0, 40],
   [2, 9, 46],
   [3, 11, 53],
@@ -63,98 +63,140 @@ let blue = init(2, [
   [19, 400, 495],
   [20, 500, 569]
 ]);
-let colors = { gray, green, blue };
-let budget = 2000;
-let max_p = 0;
-let max = {};
+let purple = init(1, [
+  [1, 0, 80],
+  [2, 14, 90],
+  [3, 17, 100],
+  [4, 20, 112],
+  [5, 25, 126],
+  [6, 30, 141],
+  [7, 36, 158],
+  [8, 44, 177],
+  [9, 53, 198],
+  [10, 64, 222],
+  [11, 78, 248],
+  [12, 94, 278],
+  [13, 114, 312],
+  [14, 138, 349],
+  [15, 167, 391],
+  [16, 202, 438],
+  [17, 244, 490],
+  [18, 296, 549],
+  [19, 358, 615],
+  [20, 433, 689],
+  [21, 524, 772]
+]);
+let purple1 = init(1, [
+  [1, 0, 160],
+  [2, 20, 179],
+  [3, 24, 201],
+  [4, 29, 225],
+  [5, 35, 252],
+  [6, 41, 282],
+  [7, 50, 316],
+  [8, 60, 354],
+  [9, 72, 396],
+  [10, 86, 444],
+  [11, 103, 497],
+  [12, 124, 557],
+  [13, 149, 623],
+  [14, 178, 698],
+  [15, 214, 782],
+  [16, 257, 876],
+  [17, 308, 981],
+  [18, 370, 1099],
+  [19, 444, 1230],
+  [20, 532, 1378]
+]);
+let colors = { gray, green, blue, purple, purple1 };
 
 // calculations
 Object.values(colors).forEach((color) => {
   Object.keys(color)
-    .filter(c => c !== "count")
+    .filter((c) => c !== "count")
     .forEach(lvl => {
+      let next_lvl = (+lvl + 1).toString();
+      let prev_lvl = (+lvl - 1).toString();
+      let len = Object.keys(color).length;
+      
       // set delta
       let delta = 0;
-      let len = Object.keys(color).length;
-      if (+lvl < len - 1) {
-        let next_lvl = +lvl + 1;
-        let next_p = color[next_lvl.toString()].percent;
-        delta = color[lvl].cost.up / (next_p - color[lvl].percent);
-      }
-
+      if (+lvl < len - 1) delta = color[lvl].cost.up / (color[next_lvl].percent - color[lvl].percent);
+      
       // set cumulatives
       let cum_c = 0;
+      if (+lvl > 1 && +lvl <= len - 1) cum_c = color[prev_lvl].cost.cum + color[prev_lvl].cost.up;
       
-      if (+lvl > 1 && +lvl <= len - 1) {
-        
-      }
-
+      // set props
       color[lvl]["delta"] = delta;
+      color[lvl].cost.cum = cum_c;
     })
 });
-/** @type {{1:string[], 2:string[], 3:string[]}}*/
-let pools = {
-  1: [],
-  2: [],
-  3: []
-};
+/** @type {{1:string[], 2:string[], 3:string[], 4:string[]}}*/
+let pools = { 1: [], 2: [], 3: [], 4: [] };
 
-for (let i = 1; i <= 3; i++) {
+// get possible pool for each slot based on count for each color
+for (let i = 1; i <= 4; i++) {
   Object.entries(colors).forEach(([key, color]) => {
     if (i <= color.count) pools[i].push(key);
-  })
+  });
 }
 
-/** @type {[string, string, string][]}*/
-let variations = [];
+let manual1 = pools[1].filter(c => c !== "purple1");
+pools[1] = manual1;
+let manual2 = pools[2];
+manual2.push("purple1");
+pools[2] = manual2;
 
+/** @type {[string, string, string, string][]}*/
+let variations = [];
+let budget = 2727;
+let max_p = 0;
+let max = {};
+
+// get all possible variations
 pools[1].forEach(pool1 => {
   pools[2].forEach(pool2 => {
-    pools[3].forEach(pool3 => variations.push([pool1, pool2, pool3]));
+    pools[3].forEach(pool3 => {
+      pools[4].forEach(pool4 => variations.push([pool1, pool2, pool3, pool4]));
+    });
   });
 });
 
-
+// loop thru variations
 variations.forEach((variation) => {
   // init
-  let [c1, c2, c3] = variation;
-  let curr_lvls = [0, 0, 0];
-  let curr_cost = 0;
-  let curr_percent = colors[c1][1].percent + colors[c2][1].percent + colors[c3][1].percent;
+  let curr_lvls = [0, 0, 0, 0];
 
-  let nextStep = (v_index, cost) => {
+  /** @param {number} v_index */
+  let nextStep = (v_index) => {
     let curr_color = colors[variation[v_index]];
     
-    Object.keys(curr_color).filter(c => c !== "count").forEach(lvl => {
-      curr_lvls[v_index] = lvl;
-      
-      if (v_index >= 2) {
-        curr_cost = colors[c1][lvl1].cost + colors[c2][lvl2].cost + colors[c3][lvl3].cost;
-        curr_percent = colors[c1][lvl1].percent + colors[c2][lvl2].percent + colors[c3][lvl3].percent;
+    Object.keys(curr_color).filter((c) => c !== "count").forEach(lvl => {
+      curr_lvls[v_index] = +lvl;
+
+      if (v_index >= 3) {
+        let curr_cost = 0;
+        let curr_percent = 0;
+        
+        variation.forEach((slot, index) => {
+          let current = colors[slot][curr_lvls[index]];
+          curr_cost += current.cost.cum;
+          curr_percent += current.percent;
+        });
+        
+        if (curr_cost > budget) return;
+        
+        if (curr_percent > max_p) {
+          variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index]]);
+          max_p = curr_percent;
+        }
       }
-      else nextStep(v_index++, cost + colors[variation[v_index]]);
+      else nextStep(v_index + 1);
     });
   };
   
-  Object.keys(c1).filter(c => c !== "count").forEach(lvl1 => {
-    Object.keys(c2).filter(c => c !== "count").forEach(lvl2 => {
-      Object.keys(c3).filter(c => c !== "count").forEach(lvl3 => {
-        curr_lvls = [+lvl1, +lvl2, +lvl3];
-        curr_cost = colors[c1][lvl1].cost + colors[c2][lvl2].cost + colors[c3][lvl3].cost;
-        curr_percent = colors[c1][lvl1].percent + colors[c2][lvl2].percent + colors[c3][lvl3].percent;
-  
-      });
-    });
-  });
-  nextStep(0, 0);
-  
-  
-  
-  if (curr_percent > max_p) {
-    max_p = curr_percent;
-    max[1] = { c1: curr_lvls[1] };
-    max[2] = { c2: curr_lvls[2] };
-    max[3] = { c1: curr_lvls[3] };
-  }
-
+  nextStep(0);
 });
+
+console.log(JSON.stringify(max,null,4));
