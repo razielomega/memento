@@ -784,11 +784,11 @@ function getCombinations(pool, slots) {
 
     // loop thru pool items from current index (ignore order)
     for (let i = start_index; i < items.length; i++) {
-      let [item, maxCount] = items[i];
+      let [item, max_count] = items[i];
       let usedCount = current_counts[item] || 0;
 
       // Only add the item if we haven't exceeded its available pool count
-      if (usedCount < maxCount) {
+      if (usedCount < max_count) {
         current.push(item);
         current_counts[item] = usedCount + 1;
 
