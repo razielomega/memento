@@ -1304,7 +1304,7 @@ var now = Date_Time.now;
 /** Date_Time */
 let dt = Date_Time;
 
-// fixme−−−⊣	getVariations ⊢−−− // <orangered>
+// fixme−−−⊣	getCombinations ⊢−−− // <orangered>
 function getCombinations(pool, slots) {
   const results = [];
   const items = Object.entries(pool); // Converts to [['red', 2], ['blue', 3], ...]
