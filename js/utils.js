@@ -770,4 +770,48 @@ var now = Date_Time.now;
 /** Date_Time */
 let dt = Date_Time;
 
-hea
+// fixme−−−⊣	getVariations ⊢−−− // <orangered>
+function getCombinations(pool, slots) {
+  const results = [];
+  const items = Object.entries(pool); // Converts to [['red', 2], ['blue', 3], ...]
+
+  function backtrack(startIdx, current, currentCounts) {
+    // Base case: All slots are filled
+    if (current.length === slots) {
+      results.push([...current]);
+      return;
+    }
+
+    // Loop through pool items starting from the current index to ignore order
+    for (let i = startIdx; i < items.length; i++) {
+      const [item, maxCount] = items[i];
+      const usedCount = currentCounts[item] || 0;
+
+      // Only add the item if we haven't exceeded its available pool count
+      if (usedCount < maxCount) {
+        current.push(item);
+        currentCounts[item] = usedCount + 1;
+
+        // Recursive call: pass 'i' as startIdx so the item can be reused if counts allow
+        backtrack(i, current, currentCounts);
+
+        // Backtrack: undo the choice
+        current.pop();
+        currentCounts[item] = usedCount;
+      }
+    }
+  }
+
+  backtrack(0, [], {});
+  return results;
+}
+
+// --- Example Usage ---
+const itemPool = {
+  red: 2,
+  blue: 3,
+  green: 1
+};
+
+const combinations = getCombinations(itemPool, 4);
+console.log(combinations);
