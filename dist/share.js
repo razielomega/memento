@@ -1071,10 +1071,6 @@ let Arr = {
     if (clean) return array.filter(Boolean).join(delim);
     else return array.join(delim);
   },
-  // *−−−⊣ Arr.pushArray ⊢−−− // <#69D204>
-  pushArray(target_array, array_to_push) {
-    
-  }
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * for use with Obj.getTrie
