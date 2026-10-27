@@ -811,13 +811,3 @@ function getCombinations(pool, slots) {
   backtrack(0, [], {});
   return results;
 }
-
-// --- Example Usage ---
-let itemPool = {
-  red: 2,
-  blue: 3,
-  green: 1
-};
-
-let combinations = getCombinations(itemPool, 4);
-console.log(combinations);
