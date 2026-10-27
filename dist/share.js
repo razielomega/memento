@@ -1316,7 +1316,7 @@ function getCombinations(pool, slots) {
       return;
     }
 
-    // Loop through pool items starting from the current index to ignore order
+    // loop thru pool items from current index (ignore order)
     for (let i = start_index; i < items.length; i++) {
       let [item, maxCount] = items[i];
       let usedCount = current_counts[item] || 0;
