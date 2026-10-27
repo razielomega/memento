@@ -1305,6 +1305,12 @@ var now = Date_Time.now;
 let dt = Date_Time;
 
 // fixme−−−⊣	getCombinations ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * get all variations to fill an input number of slots from a pool of items with varying counts. Order does not matter.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {{} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>{</i></font> } — <i>description</i><b><font color="#5BAE98">
+ * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ 
+ </i></font>*/
 function getCombinations(pool, slots) {
   let results = [];
   let items = Object.entries(pool);
