@@ -3,9 +3,7 @@
  * @param {[number, number, number][]} stats_list
  * @return {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}
  */
-function init(count, stats_list)
-{
-  /** @type {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}} */
+function init(count, stats_list){
   let color = {};
   color["count"] = count;
   stats_list.forEach(([level, cost, percent]) =>  color[level.toString()] = { "cost": { up:cost }, percent });
@@ -135,6 +133,8 @@ Object.values(colors).forEach((color) => {
 /** @type {{1:string[], 2:string[], 3:string[], 4:string[]}}*/
 let pools = { 1: [], 2: [], 3: [], 4: [] };
 
+
+
 // get possible pool for each slot based on count for each color
 for (let i = 1; i <= 4; i++) {
   Object.entries(colors).forEach(([key, color]) => {
@@ -200,3 +200,4 @@ variations.forEach((variation) => {
 });
 
 console.log(JSON.stringify(max,null,4));
+
