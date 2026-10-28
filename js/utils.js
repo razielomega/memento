@@ -10,11 +10,11 @@ let m = {
   // adds a sequence of numbers starting from 1, where n is 
   sumSequence(start, end, step=1, multiplier=1) {
   // 1. Ensure the last term lines up perfectly with the step size
-  const count = Math.floor((end - start) / step) + 1;
-  const actualEnd = start + (count - 1) * step;
+  let count = Math.floor((end - start) / step) + 1;
+  let actualEnd = start + (count - 1) * step;
 
   // 2. Apply the generalized arithmetic series formula
-  const sequenceSum = (count * (start + actualEnd)) / 2;
+  let sequenceSum = (count * (start + actualEnd)) / 2;
 
   // 3. Apply the factored out multiplier
   return sequenceSum * multiplier;
