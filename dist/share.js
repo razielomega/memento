@@ -546,13 +546,13 @@ let m = {
   
   sumRange(start, end, multiplier=1) {
     // If the inputs are out of order, swap them
-    const a = Math.min(start, end);
-    const n = Math.max(start, end);
+    let a = Math.min(start, end);
+    let n = Math.max(start, end);
     
     // Adjusted Gauss formula
-    const count = n - a + 1;
-    const pairValue = a + n;
-    const sequentialSum = (count * pairValue) / 2;
+    let count = n - a + 1;
+    let pairValue = a + n;
+    let sequentialSum = (count * pairValue) / 2;
     
     return sequentialSum * multiplier;
   }
