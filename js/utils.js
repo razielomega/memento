@@ -18,10 +18,9 @@ let m = {
         end = start + (count - 1) * step;
       else return nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
     }
-    // 2. Apply the generalized arithmetic series formula
+    // generalized arithmetic series formula
     let sum = (count * (start + end)) / 2;
   
-    // 3. Apply the factored out multiplier
     return sum * multiplier;
   }
 };
