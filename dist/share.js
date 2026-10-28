@@ -541,7 +541,7 @@ let m = {
    * @return {number}
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
-  
+  // adds a sequence of numbers, where c is the greatest common denominator and n is 
   gauss: (c, n) => c * ((n * (n + 1)) / 2)
 
 console.log(totalSum); // 2200
