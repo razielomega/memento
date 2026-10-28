@@ -14,7 +14,7 @@ let m = {
     
     if (end / step !== count) {
       if (fix) {
-        nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating`)
+        nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating.`, line());
         end = start + (count - 1) * step;
   
     // 2. Apply the generalized arithmetic series formula
