@@ -545,16 +545,16 @@ let m = {
   gauss: (n) => n * (n + 1)) / 2,
   
   sumRange(start, end, multiplier=1) {
-    // If the inputs are out of order, swap them
+    // if inputs are out of order, swap them
     let a = Math.min(start, end);
     let n = Math.max(start, end);
     
-    // Adjusted Gauss formula (n + a)(n - a + 1)/2
+    // adjusted gauss formula (n + a)(n - a + 1)/2
     let count = n - a + 1;
     let pair_val = a + n;
-    let sequentialSum = (count * pair_val) / 2;
+    let sum = (count * pair_val) / 2;
     
-    return sequentialSum * multiplier;
+    return sum * multiplier;
   }
 
 // Example matching your original logic: 40 * (5 + 6 + 7 + 8 + 9 + 10)
