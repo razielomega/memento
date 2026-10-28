@@ -545,9 +545,9 @@ let m = {
   sumSequence(start, end, step=1, multiplier=1, fix=false) {
     // check step size
     let count = Math.floor((end - start) / step) + 1;
-
+    
     if (end / step !== count) {
-      nb.trace()
+      if (fix) end = nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating`)
     let actualEnd = start + (count - 1) * step;
   
     // 2. Apply the generalized arithmetic series formula
