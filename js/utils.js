@@ -10,7 +10,7 @@ let m = {
   // adds a sequence of numbers starting from 1, where n is 
   gauss: (n) => n * (n + 1)) / 2,
   
-  sumRange(start, end, multiplier = 1) {
+  sumRange(start, end, multiplier=1):
   // If the inputs are out of order, swap them
   const a = Math.min(start, end);
   const n = Math.max(start, end);
