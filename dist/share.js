@@ -551,8 +551,8 @@ let m = {
     
     // Adjusted Gauss formula (n + a)(n - a + 1)/2
     let count = n - a + 1;
-    let pairValue = a + n;
-    let sequentialSum = (count * pairValue) / 2;
+    let pair_val = a + n;
+    let sequentialSum = (count * pair_val) / 2;
     
     return sequentialSum * multiplier;
   }
