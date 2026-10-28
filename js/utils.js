@@ -7,7 +7,14 @@ let m = {
    * @return {number}
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
-  
+  gauss: const n = 10;
+const multiplier = 40;
+
+// Gauss formula: (n * (n + 1)) / 2
+const totalSum = multiplier * ((n * (n + 1)) / 2);
+
+console.log(totalSum); // 2200
+
 };
 
 // note ────￫ Func <#C678FF>
