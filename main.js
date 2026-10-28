@@ -1,6 +1,6 @@
 // COSTUMES
 
-let gray = initCostume(4, [
+let gray = initCostume([
   [1, 0, 10],
   [2, 4, 12],
   [3, 5, 15],
@@ -12,7 +12,7 @@ let gray = initCostume(4, [
   [9, 33, 49],
   [10, 44, 60]
 ]);
-let green = initCostume(4, [
+let green = initCostume([
   [1, 0, 20],
   [2, 6, 23],
   [3, 8, 27],
@@ -29,7 +29,7 @@ let green = initCostume(4, [
   [14, 116, 154],
   [15, 149, 180]
 ]);
-let blue = initCostume(3, [
+let blue = initCostume([
   [1, 0, 40],
   [2, 9, 46],
   [3, 11, 53],
@@ -51,7 +51,7 @@ let blue = initCostume(3, [
   [19, 400, 495],
   [20, 500, 569]
 ]);
-let purple = initCostume(1, [
+let purple = initCostume([
   [1, 0, 80],
   [2, 14, 90],
   [3, 17, 100],
@@ -74,7 +74,7 @@ let purple = initCostume(1, [
   [20, 433, 689],
   [21, 524, 772]
 ]);
-let purple1 = initCostume(0, [
+let purple1 = initCostume([
   [1, 0, 160],
   [2, 20, 179],
   [3, 24, 201],
@@ -96,7 +96,7 @@ let purple1 = initCostume(0, [
   [19, 444, 1230],
   [20, 532, 1378]
 ]);
-let purple2 = initCostume(1, [
+let purple2 = initCostume([
   [1, 0, 256],
   [2, 23, 287],
   [3, 27, 321],
@@ -128,23 +128,6 @@ let color_pool = {
   purple1: 0,
   purple2: 1
 }
-// calculations
-Object.values(colors).forEach((color) => {
-  Object.keys(color)
-    .filter((c) => c !== "count")
-    .forEach(lvl => {
-      let cum_c = 0;
-      
-      if (+lvl > 1) {
-        let prev_lvl = (+lvl - 1).toString();
-        let len = Object.keys(color).length;
-        
-        if (+lvl <= len - 1) 
-          cum_c = color[prev_lvl].cost.cum + color[lvl].cost.up;
-      }
-      color[lvl].cost.cum = cum_c;
-    });
-});
 
 let vars = getCombinations(color_pool, 4);
 let variations = vars.filter(v => v.includes("green"));
@@ -156,74 +139,31 @@ let max = {};
 
 let costumes = 2144;
 let boost_lvl = 4;
-let boost_cost = 40 * (boost_lvl - 1);
-let boost = 2.0 + 0.2 * boost_lvl;
+
 
 // loop thru variations
 variations.forEach((variation) => {
-  // init
-  let curr_lvls = [0, 0, 0, 0];
-
-  for (let bl = 1; )
-  /** @param {number} v_index */
-  let nextStep = (v_index) => {
-    let curr_color = colors[variation[v_index]];
-    
-    if (curr_color) Object.keys(curr_color)
-      .filter((c) => c !== "count")
-      .forEach(lvl => {
-        curr_lvls[v_index] = +lvl;
-  
-        // final slot
-        if (v_index >= 3) {
-          let curr_cost = 0;
-          let curr_percent = 0;
-          
-          variation.forEach((slot, index) => {
-            let current = colors[slot][curr_lvls[index]];
-            curr_cost += current.cost.cum;
-            curr_percent += current.percent;
-          });
-          if (curr_cost > budget) return;
-          
-          if (curr_percent > max_p) {
-            variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index], curr_cost, curr_percent]);
-            max_p = curr_percent;
-          }
-        }
-        else { nextStep(v_index + 1); }
-      });
-  };
-  
-  nextStep(0);
+  for (let bl = 1; bl < 20; bl++) {
+    nextStep(0, bl, variation);
+  }
 });
 
 console.log(JSON.stringify(max,null,4));
 
 
-
-
 /**
- * @param {number} count
  * @param {[number, number, number][]} stats_list
- * @return {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}
- */
-function initCostume(count, stats_list) {
+ * @return {{[key:string]:{cost:number, percent:number}}}*/
+function initCostume(stats_list) {
+  /** @type {{[key:string]:{cost:number, percent:number}}}*/
   let color = {};
-  color["count"] = count;
-  stats_list.forEach(([level, cost, percent]) =>  color[level.toString()] = { "cost": { up:cost }, percent });
+  let prev_cum = 0;
+  stats_list.forEach(([level, cost, percent]) => {
+    let new_cost = prev_cum + cost;
+    color[level.toString()] = { cost: new_cost, percent };
+    prev_cum = new_cost;
+  });
   return color;
-}
-
-/**
- * @param {[number, number, number][]} stats_list
- * @return {{[key:string]:{cost:number, boost:number}}}
- */
-function initBoost(stats_list) {
-  let boosts = {};
-  let level = 0;
-  stats_list.forEach(([cost, boost]) =>  boosts[(level+1).toString()] = { cost, boost });
-  return boosts;
 }
 
 // fixme−−−⊣	getCombinations ⊢−−− // <orangered>
@@ -267,3 +207,53 @@ function getCombinations(pool, slots) {
   return results;
 }
 
+/** @param {number} v_index */
+function nextStep (v_index, boost_level, variation, curr_lvls=[0,0,0,0]) {
+  let curr_color = colors[variation[v_index]];
+
+  // get boost level calcs
+  if (boost_level && curr_color) {    
+    Object.keys(curr_color)
+    .filter((c) => c !== "count")
+    .forEach(lvl => {
+      // increment current slot level
+      curr_lvls[v_index] = +lvl;
+
+      // final slot
+      if (v_index >= 3) {
+        let curr_cost = 0;
+        let curr_percent = 0;
+        
+        variation.forEach((slot, index) => {
+          let current = colors[slot][curr_lvls[index]];
+          curr_cost += current.cost;
+          curr_percent += current.percent;
+        });
+        if (curr_cost > budget) return;
+        
+        if (curr_percent > max_p) {
+          variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index], curr_cost, curr_percent]);
+          max_p = curr_percent;
+        }
+      }
+      else { nextStep(v_index + 1, boost_level, variation, curr_lvls); }
+    });
+  }
+}
+
+function sumSequence(start, end, step=1, multiplier=1, fix=false) {
+  // check step size
+  let count = Math.floor((end - start) / step) + 1;
+  
+  if (end / step !== count) {
+    if (fix) {
+      //nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating.`, line());
+      end = start + (count - 1) * step;
+    }
+    else return;// nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
+  }
+  // generalized arithmetic series formula
+  let sum = (count * (start + end)) / 2;
+
+  return sum * multiplier;
+}
