@@ -547,8 +547,9 @@ let m = {
     let count = Math.floor((end - start) / step) + 1;
     
     if (end / step !== count) {
-      if (fix) end = nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating`)
-    let actualEnd = start + (count - 1) * step;
+      if (fix) {
+        nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating`)
+        end = start + (count - 1) * step;
   
     // 2. Apply the generalized arithmetic series formula
     let sequenceSum = (count * (start + actualEnd)) / 2;
