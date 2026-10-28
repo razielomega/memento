@@ -3,12 +3,6 @@
  * @param {[number, number, number][]} stats_list
  * @return {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}
  */
-function init(count, stats_list){
-  let color = {};
-  color["count"] = count;
-  stats_list.forEach(([level, cost, percent]) =>  color[level.toString()] = { "cost": { up:cost }, percent });
-  return color;
-}
 
 let gray = init(4, [
   [1, 0, 10],
@@ -84,7 +78,7 @@ let purple = init(1, [
   [20, 433, 689],
   [21, 524, 772]
 ]);
-let purple1 = init(1, [
+let purple1 = init(0, [
   [1, 0, 160],
   [2, 20, 179],
   [3, 24, 201],
@@ -106,62 +100,60 @@ let purple1 = init(1, [
   [19, 444, 1230],
   [20, 532, 1378]
 ]);
-let colors = { gray, green, blue, purple, purple1 };
+let purple2 = init(1, [
+  [1, 0, 256],
+  [2, 23, 287],
+  [3, 27, 321],
+  [4, 32, 360],
+  [5, 38, 403],
+  [6, 45, 451],
+  [7, 53, 505],
+  [8, 62, 566],
+  [9, 73, 634],
+  [10, 86, 710],
+  [11, 102, 795],
+  [12, 120, 891],
+  [13, 142, 997],
+  [14, 168, 1117],
+  [15, 198, 1251],
+  [16, 233, 1401],
+  [17, 275, 1569],
+  [18, 325, 1758],
+  [19, 383, 1969],
+  [20, 452, 2205]
+]);
 
+let colors = { gray, green, blue, purple, purple1, purple2 };
+let color_pool = {
+  gray: 4,
+  green: 4,
+  blue: 3,
+  purple: 2,
+  purple1: 0,
+  purple2: 1
+}
 // calculations
 Object.values(colors).forEach((color) => {
   Object.keys(color)
     .filter((c) => c !== "count")
     .forEach(lvl => {
-      let next_lvl = (+lvl + 1).toString();
-      let prev_lvl = (+lvl - 1).toString();
-      let len = Object.keys(color).length;
-      
-      // set delta
-      let delta = 0;
-      if (+lvl < len - 1) delta = color[lvl].cost.up / (color[next_lvl].percent - color[lvl].percent);
-      
-      // set cumulatives
       let cum_c = 0;
-      if (+lvl > 1 && +lvl <= len - 1) cum_c = color[prev_lvl].cost.cum + color[prev_lvl].cost.up;
       
-      // set props
-      color[lvl]["delta"] = delta;
+      if (+lvl > 1) {
+        let prev_lvl = (+lvl - 1).toString();
+        let len = Object.keys(color).length;
+        
+        if (+lvl <= len - 1) 
+          cum_c = color[prev_lvl].cost.cum + color[lvl].cost.up;
+      }
       color[lvl].cost.cum = cum_c;
-    })
+    });
 });
-/** @type {{1:string[], 2:string[], 3:string[], 4:string[]}}*/
-let pools = { 1: [], 2: [], 3: [], 4: [] };
 
-
-
-// get possible pool for each slot based on count for each color
-for (let i = 1; i <= 4; i++) {
-  Object.entries(colors).forEach(([key, color]) => {
-    if (i <= color.count) pools[i].push(key);
-  });
-}
-
-let manual1 = pools[1].filter(c => c !== "purple1");
-pools[1] = manual1;
-let manual2 = pools[2];
-manual2.push("purple1");
-pools[2] = manual2;
-
-/** @type {[string, string, string, string][]}*/
-let variations = [];
-let budget = 2727;
+let variations = getCombinations(color_pool, 4);
+let budget = 2684;
 let max_p = 0;
 let max = {};
-
-// get all possible variations
-pools[1].forEach(pool1 => {
-  pools[2].forEach(pool2 => {
-    pools[3].forEach(pool3 => {
-      pools[4].forEach(pool4 => variations.push([pool1, pool2, pool3, pool4]));
-    });
-  });
-});
 
 // loop thru variations
 variations.forEach((variation) => {
@@ -172,32 +164,84 @@ variations.forEach((variation) => {
   let nextStep = (v_index) => {
     let curr_color = colors[variation[v_index]];
     
-    Object.keys(curr_color).filter((c) => c !== "count").forEach(lvl => {
-      curr_lvls[v_index] = +lvl;
-
-      if (v_index >= 3) {
-        let curr_cost = 0;
-        let curr_percent = 0;
-        
-        variation.forEach((slot, index) => {
-          let current = colors[slot][curr_lvls[index]];
-          curr_cost += current.cost.cum;
-          curr_percent += current.percent;
-        });
-        
-        if (curr_cost > budget) return;
-        
-        if (curr_percent > max_p) {
-          variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index]]);
-          max_p = curr_percent;
+    if (curr_color) Object.keys(curr_color)
+      .filter((c) => c !== "count")
+      .forEach(lvl => {
+        curr_lvls[v_index] = +lvl;
+  
+        // final slot
+        if (v_index >= 3) {
+          let curr_cost = 0;
+          let curr_percent = 0;
+          
+          variation.forEach((slot, index) => {
+            let current = colors[slot][curr_lvls[index]];
+            curr_cost += current.cost.cum;
+            curr_percent += current.percent;
+            //console.log(`${slot}[${index}]: lvl ${curr_lvls[index]} curr $ ${curr_cost} % ${curr_percent}`);
+          });
+          if (curr_cost > budget) return;
+          
+          if (curr_percent > max_p) {
+            variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index], curr_cost, curr_percent]);
+            max_p = curr_percent;
+          }
         }
-      }
-      else nextStep(v_index + 1);
-    });
+        else { nextStep(v_index + 1); }
+      });
   };
   
   nextStep(0);
 });
 
 console.log(JSON.stringify(max,null,4));
+console.log(blue)
+
+function init(count, stats_list) {
+  let color = {};
+  color["count"] = count;
+  stats_list.forEach(([level, cost, percent]) =>  color[level.toString()] = { "cost": { up:cost }, percent });
+  return color;
+}
+
+// fixme−−−⊣	getCombinations ⊢−−− // <orangered>
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * get all variations to fill an input number of slots from a pool of items with varying counts. Order does not matter.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+ * @param {Object<string, number>} pool </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object<string, number></i></font> } — <i>the pool of itwms and their respective counts</i><b><font color="#5BAE98">
+ * @param {number} slots </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the number 9f slots to fill</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {string[][] | void} </font></b>{ <font color="#FFB6D3"><i>string[][] | void</i></font> } <i>an array of variations</i></font>*/
+function getCombinations(pool, slots) {
+  let results = [];
+  let items = Object.entries(pool);
+  
+  function backtrack(start_index, current, current_counts) {
+    // init - all slots filled
+    if (current.length === slots) {
+      results.push([...current]);
+      return;
+    }
+
+    // loop thru pool items from current index (ignore order)
+    for (let i = start_index; i < items.length; i++) {
+      let [item, max_count] = items[i];
+      let used_count = current_counts[item] || 0;
+
+      // if not over item count, add it to current
+      if (used_count < max_count) {
+        current.push(item);
+        current_counts[item] = used_count + 1;
+
+        // recursive call - pass i as start_index so item can be reused if under max count
+        backtrack(i, current, current_counts);
+
+        // 
+        current.pop();
+        current_counts[item] = used_count;
+      }
+    }
+  }
+
+  backtrack(0, [], {});
+  return results;
+}
 
