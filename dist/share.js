@@ -550,6 +550,7 @@ let m = {
       if (fix) {
         nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating.`, line());
         end = start + (count - 1) * step;
+      }
       else return nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
     }
     // generalized arithmetic series formula
