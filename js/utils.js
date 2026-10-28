@@ -12,7 +12,8 @@ let m = {
     // check step size
     let count = Math.floor((end - start) / step) + 1;
 
-    if (end / step !== count) nb.err()
+    if (end / step !== count) {
+      nb.trace()
     let actualEnd = start + (count - 1) * step;
   
     // 2. Apply the generalized arithmetic series formula
