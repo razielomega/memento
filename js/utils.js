@@ -8,8 +8,8 @@ let m = {
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers starting from 1, where n is 
-  gauss: (n) => n * (n + 1)) / 2
-
+  gauss: (n) => n * (n + 1)) / 2,
+  
 function sumRange(start, end, multiplier = 1) {
   // If the inputs are out of order, swap them
   const a = Math.min(start, end);
