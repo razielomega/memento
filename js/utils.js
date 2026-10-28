@@ -16,7 +16,8 @@ let m = {
       if (fix) {
         nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating.`, line());
         end = start + (count - 1) * step;
-      else return 
+      else return nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
+
     // 2. Apply the generalized arithmetic series formula
     let sequenceSum = (count * (start + actualEnd)) / 2;
   
