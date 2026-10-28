@@ -553,10 +553,10 @@ let m = {
       else return nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
     }
     // 2. Apply the generalized arithmetic series formula
-    let sequenceSum = (count * (start + actualEnd)) / 2;
+    let sum = (count * (start + actualEnd)) / 2;
   
     // 3. Apply the factored out multiplier
-    return sequenceSum * multiplier;
+    return sum * multiplier;
   }
 };
 
