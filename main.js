@@ -1,10 +1,6 @@
-/**
- * @param {number} count
- * @param {[number, number, number][]} stats_list
- * @return {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}
- */
+// COSTUMES
 
-let gray = init(4, [
+let gray = initCostume(4, [
   [1, 0, 10],
   [2, 4, 12],
   [3, 5, 15],
@@ -16,7 +12,7 @@ let gray = init(4, [
   [9, 33, 49],
   [10, 44, 60]
 ]);
-let green = init(4, [
+let green = initCostume(4, [
   [1, 0, 20],
   [2, 6, 23],
   [3, 8, 27],
@@ -33,7 +29,7 @@ let green = init(4, [
   [14, 116, 154],
   [15, 149, 180]
 ]);
-let blue = init(3, [
+let blue = initCostume(3, [
   [1, 0, 40],
   [2, 9, 46],
   [3, 11, 53],
@@ -55,7 +51,7 @@ let blue = init(3, [
   [19, 400, 495],
   [20, 500, 569]
 ]);
-let purple = init(1, [
+let purple = initCostume(1, [
   [1, 0, 80],
   [2, 14, 90],
   [3, 17, 100],
@@ -78,7 +74,7 @@ let purple = init(1, [
   [20, 433, 689],
   [21, 524, 772]
 ]);
-let purple1 = init(0, [
+let purple1 = initCostume(0, [
   [1, 0, 160],
   [2, 20, 179],
   [3, 24, 201],
@@ -100,7 +96,7 @@ let purple1 = init(0, [
   [19, 444, 1230],
   [20, 532, 1378]
 ]);
-let purple2 = init(1, [
+let purple2 = initCostume(1, [
   [1, 0, 256],
   [2, 23, 287],
   [3, 27, 321],
@@ -150,16 +146,25 @@ Object.values(colors).forEach((color) => {
     });
 });
 
-let variations = getCombinations(color_pool, 4);
+let vars = getCombinations(color_pool, 4);
+let variations = vars.filter(v => v.includes("green"));
 let budget = 2684;
 let max_p = 0;
 let max = {};
+
+// BOOSTERS
+
+let costumes = 2144;
+let boost_lvl = 4;
+let boost_cost = 40 * (boost_lvl - 1);
+let boost = 2.0 + 0.2 * boost_lvl;
 
 // loop thru variations
 variations.forEach((variation) => {
   // init
   let curr_lvls = [0, 0, 0, 0];
 
+  for (let bl = 1; )
   /** @param {number} v_index */
   let nextStep = (v_index) => {
     let curr_color = colors[variation[v_index]];
@@ -178,7 +183,6 @@ variations.forEach((variation) => {
             let current = colors[slot][curr_lvls[index]];
             curr_cost += current.cost.cum;
             curr_percent += current.percent;
-            //console.log(`${slot}[${index}]: lvl ${curr_lvls[index]} curr $ ${curr_cost} % ${curr_percent}`);
           });
           if (curr_cost > budget) return;
           
@@ -195,13 +199,31 @@ variations.forEach((variation) => {
 });
 
 console.log(JSON.stringify(max,null,4));
-console.log(blue)
 
-function init(count, stats_list) {
+
+
+
+/**
+ * @param {number} count
+ * @param {[number, number, number][]} stats_list
+ * @return {{count:number}} & {{[key:string]:{cost:{up:number, cum:number}, percent:number}}
+ */
+function initCostume(count, stats_list) {
   let color = {};
   color["count"] = count;
   stats_list.forEach(([level, cost, percent]) =>  color[level.toString()] = { "cost": { up:cost }, percent });
   return color;
+}
+
+/**
+ * @param {[number, number, number][]} stats_list
+ * @return {{[key:string]:{cost:number, boost:number}}}
+ */
+function initBoost(stats_list) {
+  let boosts = {};
+  let level = 0;
+  stats_list.forEach(([cost, boost]) =>  boosts[(level+1).toString()] = { cost, boost });
+  return boosts;
 }
 
 // fixme−−−⊣	getCombinations ⊢−−− // <orangered>

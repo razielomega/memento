@@ -6,7 +6,8 @@ let m = {
    * @param {number} places
    * @return {number}
    */
-  round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places)
+  round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
+  
 };
 
 // note ────￫ Func <#C678FF>
