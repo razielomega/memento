@@ -544,7 +544,21 @@ let m = {
   // adds a sequence of numbers starting from 1, where n is 
   gauss: (n) => n * (n + 1)) / 2
 
-console.log(totalSum); // 2200
+function sumRange(start, end, multiplier = 1) {
+  // If the inputs are out of order, swap them
+  const a = Math.min(start, end);
+  const n = Math.max(start, end);
+  
+  // Adjusted Gauss formula
+  const count = n - a + 1;
+  const pairValue = a + n;
+  const sequentialSum = (count * pairValue) / 2;
+  
+  return sequentialSum * multiplier;
+}
+
+// Example matching your original logic: 40 * (5 + 6 + 7 + 8 + 9 + 10)
+console.log(sumRange(5, 10, 40)); // 1800
 
 };
 
