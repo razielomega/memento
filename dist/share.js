@@ -553,14 +553,6 @@ let m = {
   // 3. Apply the factored out multiplier
   return sequenceSum * multiplier;
 }
-
-// Example: 40 * (10 + 15 + 20 + 25 + 30)
-console.log(sumCustomSequence(10, 30, 5, 40)); // 4000
-
-
-// Example matching your original logic: 40 * (5 + 6 + 7 + 8 + 9 + 10)
-console.log(sumRange(5, 10, 40)); // 1800
-
 };
 
 // note ────￫ Func <#C678FF>
