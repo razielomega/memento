@@ -542,20 +542,21 @@ let m = {
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers starting from 1, where n is 
-  gauss: (n) => n * (n + 1)) / 2,
-  // sums a sequence of numbers 
-  sumRange(end, start=1, multiplier=1) {
-    // if inputs are out of order, swap them
-    let a = Math.min(start, end);
-    let n = Math.max(start, end);
-    
-    // adjusted gauss formula (n + a)(n - a + 1)/2
-    let count = n - a + 1;
-    let pair_val = a + n;
-    let sum = (count * pair_val) / 2;
-    
-    return sum * multiplier;
-  }
+  sumSequence(start, end, step=1, multiplier=1) {
+  // 1. Ensure the last term lines up perfectly with the step size
+  const count = Math.floor((end - start) / step) + 1;
+  const actualEnd = start + (count - 1) * step;
+
+  // 2. Apply the generalized arithmetic series formula
+  const sequenceSum = (count * (start + actualEnd)) / 2;
+
+  // 3. Apply the factored out multiplier
+  return sequenceSum * multiplier;
+}
+
+// Example: 40 * (10 + 15 + 20 + 25 + 30)
+console.log(sumCustomSequence(10, 30, 5, 40)); // 4000
+
 
 // Example matching your original logic: 40 * (5 + 6 + 7 + 8 + 9 + 10)
 console.log(sumRange(5, 10, 40)); // 1800
