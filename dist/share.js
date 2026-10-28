@@ -542,7 +542,7 @@ let m = {
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers starting from 1, where n is 
-  sumSequence(start, end, step=1, multiplier=1) {
+  sumSequence(start, end, step=1, multiplier=1, fix=false) {
     // check step size
     let count = Math.floor((end - start) / step) + 1;
 
