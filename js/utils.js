@@ -9,8 +9,8 @@ let m = {
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers starting from 1, where n is 
   gauss: (n) => n * (n + 1)) / 2,
-  
-  sumRange(start, end, multiplier=1) {
+  // sums a sequence of numbers 
+  sumRange(end, start=1, multiplier=1) {
     // if inputs are out of order, swap them
     let a = Math.min(start, end);
     let n = Math.max(start, end);
