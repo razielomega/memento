@@ -15,7 +15,7 @@ let m = {
     let a = Math.min(start, end);
     let n = Math.max(start, end);
     
-    // Adjusted Gauss formula 
+    // Adjusted Gauss formula (n + a)(n - a + 1)/2
     let count = n - a + 1;
     let pairValue = a + n;
     let sequentialSum = (count * pairValue) / 2;
