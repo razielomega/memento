@@ -543,16 +543,16 @@ let m = {
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers starting from 1, where n is 
   sumSequence(start, end, step=1, multiplier=1) {
-  // 1. Ensure the last term lines up perfectly with the step size
-  let count = Math.floor((end - start) / step) + 1;
-  let actualEnd = start + (count - 1) * step;
-
-  // 2. Apply the generalized arithmetic series formula
-  let sequenceSum = (count * (start + actualEnd)) / 2;
-
-  // 3. Apply the factored out multiplier
-  return sequenceSum * multiplier;
-}
+    // 1. Ensure the last term lines up perfectly with the step size
+    let count = Math.floor((end - start) / step) + 1;
+    let actualEnd = start + (count - 1) * step;
+  
+    // 2. Apply the generalized arithmetic series formula
+    let sequenceSum = (count * (start + actualEnd)) / 2;
+  
+    // 3. Apply the factored out multiplier
+    return sequenceSum * multiplier;
+  }
 };
 
 // note ────￫ Func <#C678FF>
