@@ -124,33 +124,44 @@ let color_pool = {
   gray: 4,
   green: 4,
   blue: 3,
-  purple: 2,
-  purple1: 0,
+  purple: 1,
+  purple1: 1,
   purple2: 1
 }
 
 let vars = getCombinations(color_pool, 4);
 let variations = vars.filter(v => v.includes("green"));
-let budget = 2684;
-let max_p = 0;
+let best_rate = 100000000;
 let max = {};
+let totals = {};
 
-// BOOSTERS
-
-let costumes = 2144;
-let boost_lvl = 4;
-
+let budget = 2678;
+let costume = 1144;
+let current_boost = 8;
 
 // loop thru variations
 variations.forEach((variation) => {
-  for (let bl = 1; bl < 20; bl++) {
-    nextStep(0, bl, variation);
+  for (let boost_level = current_boost; boost_level < 20; boost_level++) {
+    getSlot(0, boost_level, variation);
   }
 });
 
 console.log(JSON.stringify(max,null,4));
 
-
+function parseName(variation, boost_level) {
+  let name = ""
+  variation.forEach(str => {
+    switch(str) {
+      case "gray": name += "Gy"; break;
+      case "green": name += "Gn"; break;
+      case "blue": name += "B"; break;
+      case "purple": name += "P"; break;
+      case "purple1": name += "P1"; break;
+      case "purple2": name += "P2"; break;
+    }
+  });
+  return name += boost_level.toString();
+}
 /**
  * @param {[number, number, number][]} stats_list
  * @return {{[key:string]:{cost:number, percent:number}}}*/
@@ -208,14 +219,12 @@ function getCombinations(pool, slots) {
 }
 
 /** @param {number} v_index */
-function nextStep (v_index, boost_level, variation, curr_lvls=[0,0,0,0]) {
+function getSlot (v_index, boost_level, variation, curr_lvls=[0,0,0,0]) {
   let curr_color = colors[variation[v_index]];
 
   // get boost level calcs
   if (boost_level && curr_color) {    
-    Object.keys(curr_color)
-    .filter((c) => c !== "count")
-    .forEach(lvl => {
+    Object.keys(curr_color).forEach(lvl => {
       // increment current slot level
       curr_lvls[v_index] = +lvl;
 
@@ -223,20 +232,39 @@ function nextStep (v_index, boost_level, variation, curr_lvls=[0,0,0,0]) {
       if (v_index >= 3) {
         let curr_cost = 0;
         let curr_percent = 0;
+        let name = parseName(variation, boost_level);
         
         variation.forEach((slot, index) => {
           let current = colors[slot][curr_lvls[index]];
           curr_cost += current.cost;
           curr_percent += current.percent;
         });
-        if (curr_cost > budget) return;
+
+        let boost_cost = 0;
+        let boost = 2.0;
+        boost_cost = sumSequence(0, 40*(boost_level-1), 40, 1, true) - sumSequence(0, 40*(current_boost-1), 40, 1, true);
+        boost = 2.0 + 0.2 * boost_level;
+
+        curr_cost += boost_cost;
+        let total_percent = 2 * boost * (1 + costume + curr_percent);
         
-        if (curr_percent > max_p) {
+        //if (curr_cost > budget) return;
+//console.log(total_percent)
+        let rate = curr_cost / total_percent;
+        
+        totals[name] = { 
+          cost: curr_cost, 
+          percent: curr_percent, 
+          rate: curr_cost/curr_percent 
+        };
+        
+        if (best_rate > rate && rate !== 0 && curr_cost > budget - 5 && curr_cost < budget + 1) {
           variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index], curr_cost, curr_percent]);
-          max_p = curr_percent;
+          max.boost = boost_level;
+          best_rate = rate;
         }
       }
-      else { nextStep(v_index + 1, boost_level, variation, curr_lvls); }
+      else { getSlot(v_index + 1, boost_level, variation, curr_lvls); }
     });
   }
 }
@@ -246,14 +274,15 @@ function sumSequence(start, end, step=1, multiplier=1, fix=false) {
   let count = Math.floor((end - start) / step) + 1;
   
   if (end / step !== count) {
-    if (fix) {
+   // if (fix) {
       //nb.trace(`step ${step} does not match input range ${start} - ${end}, recalculating.`, line());
       end = start + (count - 1) * step;
-    }
-    else return;// nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
+  //  }
+   // else return;// nb.err(`step ${step} does not match input range ${start} - ${end}.`, line());
   }
   // generalized arithmetic series formula
   let sum = (count * (start + end)) / 2;
 
   return sum * multiplier;
 }
+
