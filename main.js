@@ -123,30 +123,32 @@ let colors = { gray, green, blue, purple, purple1, purple2 };
 let color_pool = {
   gray: 4,
   green: 4,
-  blue: 3,
+  blue: 4,
   purple: 1,
-  purple1: 1,
+  purple1: 3,
   purple2: 1
 }
 
 let vars = getCombinations(color_pool, 4);
 let variations = vars.filter(v => v.includes("green"));
-let best_rate = 100000000;
-let max = {};
+let max_p = 0;
 let totals = {};
+let max_count = 0;
+let max_rate = 1;
 
-let budget = 2678;
-let costume = 1144;
-let current_boost = 8;
+let budget = 2481 + 261 + 1400*3 + 1750*2;
+let costume = 1070 + 1082;
+let current_boost = 10;
 
 // loop thru variations
 variations.forEach((variation) => {
-  for (let boost_level = current_boost; boost_level < 20; boost_level++) {
+  for (let boost_level = current_boost; boost_level < 11; boost_level++) {
     getSlot(0, boost_level, variation);
   }
 });
 
-console.log(JSON.stringify(max,null,4));
+console.log(JSON.stringify(totals,null,4));
+console.log(`count: ${max_count}`)
 
 function parseName(variation, boost_level) {
   let name = ""
@@ -232,36 +234,34 @@ function getSlot (v_index, boost_level, variation, curr_lvls=[0,0,0,0]) {
       if (v_index >= 3) {
         let curr_cost = 0;
         let curr_percent = 0;
-        let name = parseName(variation, boost_level);
+        //let name = parseName(variation, boost_level);
         
         variation.forEach((slot, index) => {
           let current = colors[slot][curr_lvls[index]];
           curr_cost += current.cost;
           curr_percent += current.percent;
         });
-
-        let boost_cost = 0;
-        let boost = 2.0;
-        boost_cost = sumSequence(0, 40*(boost_level-1), 40, 1, true) - sumSequence(0, 40*(current_boost-1), 40, 1, true);
-        boost = 2.0 + 0.2 * boost_level;
-
+        
+        let boost_cost = sumSequence(0, 40*(boost_level-1), 40, 1, true) - sumSequence(0, 40*(current_boost-1), 40, 1, true) || 0;
+        let boost = 2.0 + 0.2 * boost_level;
+        
         curr_cost += boost_cost;
-        let total_percent = 2 * boost * (1 + costume + curr_percent);
+
+        if (curr_cost > budget) return;
+
+        let total_percent = 2 * boost * (100 + costume + curr_percent);
+        let rate = (curr_cost> 0) && total_percent / curr_cost;
         
-        //if (curr_cost > budget) return;
-//console.log(total_percent)
-        let rate = curr_cost / total_percent;
-        
-        totals[name] = { 
-          cost: curr_cost, 
-          percent: curr_percent, 
-          rate: curr_cost/curr_percent 
-        };
-        
-        if (best_rate > rate && rate !== 0 && curr_cost > budget - 5 && curr_cost < budget + 1) {
-          variation.forEach((slot, index) => max[index+1] = [slot, curr_lvls[index], curr_cost, curr_percent]);
-          max.boost = boost_level;
-          best_rate = rate;
+        if (total_percent > max_p) {          
+          variation.forEach((slot, index) => totals[index+1] = `${slot} ${curr_lvls[index]}`);
+          totals.boost = boost_level;
+          totals.cost = curr_cost;
+          totals.percent = total_percent;
+          totals.rate = rate;
+
+          max_count++;
+          max_p = total_percent;
+          max_rate = rate;
         }
       }
       else { getSlot(v_index + 1, boost_level, variation, curr_lvls); }
