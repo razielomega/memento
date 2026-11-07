@@ -153,8 +153,8 @@ let color_pool = {
   gray: 4,
   green: 4,
   blue: 4,
-  purple: 3,
-  purple1: 3,
+  purple: 1,
+  purple1: 1,
   purple2: 3
 }
 
@@ -165,7 +165,7 @@ let totals = {};
 let max_count = 0;
 let max_rate = 1;
 
-let budget = 5256;
+let budget = 4359;
 let costume = 1070 + 1240;
 let current_boost = 10;
 

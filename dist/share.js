@@ -2157,6 +2157,11 @@ let Control = {
 };
 let control = Control.entry;
 
+// fixme−−−⊣	takeSnapshot ⊢−−− // <orangered>
+function takeSnapshot(field_name) {
+  
+}
+
 // note ────￫ changelog <#C678FF>
 /* let changelog = {
   update(entry=ent) {
