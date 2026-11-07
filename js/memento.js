@@ -509,7 +509,7 @@ let Control = {
 let control = Control.entry;
 
 // fixme−−−⊣	takeSnapshot ⊢−−− // <orangered>
-function takeSnapshot(field_name) {
+function takeSnapshot(field_name, entry=ent, ) {
   let old = f.get()
 }
 
