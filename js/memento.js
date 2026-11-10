@@ -4,10 +4,7 @@
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
-
-/** @type Library */
 let libr = lib();
-/** @type Entry */
 let ent = entry();
 let uie = ui();
 
