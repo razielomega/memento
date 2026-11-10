@@ -160,7 +160,7 @@ let Colors = {
     mdblue: '#0099CB', // 𝄘𝄘𝄘 mdblue 𝄘𝄘𝄘 // <#0099CB>
     mdbluedark: '#224F60', // 𝄘𝄘𝄘 mdbluedark 𝄘𝄘𝄘 // <#224F60>
     mdbluedarkdark: '#394A51', // 𝄘𝄘𝄘 mdbluedarkdark 𝄘𝄘𝄘 // <#394A51>
-    mdbluegreen: '#83CAC4', // 𝄘𝄘𝄘 mdaquamarine 𝄘𝄘𝄘 // <#85EDBA>
+    mdbluegreen: '#86C8C2', // 𝄘𝄘𝄘 mdaquamarine 𝄘𝄘𝄘 // <#85EDBA>
     mdaquamarine: '#85EDBA', // 𝄘𝄘𝄘 mdaquamarine 𝄘𝄘𝄘 // <#85EDBA>
     mdgreen: '#6AAB73', // 𝄘𝄘𝄘 mdgreen 𝄘𝄘𝄘 // <#6AAB73>
     mdyellow: '#EEFF41',
