@@ -47,8 +47,8 @@ tasks.forEach((task, index) => {
     color_e = c.mdred;
   else if (index === highlight_green)
     setColor(c.mdgreen);
-  else if (index === highlight_orange) {
-     setColor(c.mdorange);
+  else if (index === highlight_orange)
+    setColor(c.mdorange);
   else if (index === highlight_yellow) 
     setColor(c.mdyellow);
   else {

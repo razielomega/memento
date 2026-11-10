@@ -46,7 +46,6 @@ function message(msg) { msg; }
 
 /** @return {Entry} */
 function entry() { return entry() }
-function ui() {}
 function dialog() {}
 
 // 𝄛𝄛𝄛𝄛𝄛𝄛 OBJECTS 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
@@ -291,3 +290,54 @@ Entry.prototype.attr = function(name) {
 Entry.prototype.setAttr = function(name, value) {
   return this.setAttr(name, value);
 }
+
+// note ────￫ ui <#C678FF>
+/** The ui() method is a JavaScript API provided by Memento Database that grants access to a framework of methods and objects for creating user interfaces (UIs) within Memento widget scripts or dialog boxes in other scripts.
+ * @class
+ */
+class Ui {
+  constructor(){}
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Creates a layout object. A script must return exactly one UI object<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {textUI[]} children </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>object</i></font> } — <i>An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {layoutUI} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>return void</i></font>*/
+  layout(children) { return this.layout(children)}
+}
+
+// note ────￫ layout <#C678FF>
+/** The layout object is used to group multiple UI objects together within a single view.
+ * @class
+ */
+class layoutUI {
+  constructor() {}
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * By default, the layout object arranges its children vertically in a single column. However, it is possible to display the children horizontally by calling the horizontal() method.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>return void</i></font>*/
+  horizontal() {}
+}
+
+class textUI {
+  constructor() {}
+  /** @return {fontUI} */
+  font() { return this.font()}
+}
+
+/** <font size=1>
+ * A dummy font ui object
+ * @class </font>*/
+class fontUI {
+  /** <font size=1>
+   * @param {string} color </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>hex formatted color string</i><b><font color="#5BAE98">
+   * @param {number} size </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the font size</i><b><font color="#5BAE98">
+   * @param {string} style </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>font style (bold or italic)</i></font> */
+  constructor(color, size, style){
+    this.color = color;
+    this.size = size;
+    this.style = style;
+  }
+}
+
+// fixme−−−⊣	ui ⊢−−− // <orangered>
+/** @return {Ui} */
+function ui() { return ui() }
+
