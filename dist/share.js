@@ -1661,7 +1661,6 @@ let libr = lib();
 let ent = entry();
 let uie = ui();
 
-uie.layout([t])
 // note ────￫ Ui <#C678FF>
 /*let  Ui = {
   // note ────￫ Ui.font <#C678FF>
