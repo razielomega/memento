@@ -63,6 +63,7 @@ tasks.forEach((task, index) => {
 
   // EDIT BOX
   let edit = uie.edit(rank)
+    /** @type editUI */
     .width(80)
     .font({ size: 15, color: color_e, style: style});
 
@@ -73,7 +74,6 @@ tasks.forEach((task, index) => {
   let getButton = (delta, img, bound) => { 
     return uie.button()
       .icon(`nova:data-${img}.png`)
-      .width(80)
       .action(function() {
         if (index === bound) return;
 
@@ -94,7 +94,9 @@ tasks.forEach((task, index) => {
         }
 
         return true;
-      });
+      })
+      .width(80)
+
   };
 
   // UP
@@ -146,8 +148,8 @@ lines.push(reset);
 
 // REFACTOR BUTTON
 let refactor_button = uie.button()
-  .icon('field_general_flat:refresh.png')
   .height(90)
+  .icon('field_general_flat:refresh.png')
   .action(function() {
     tasks.forEach((task, index) => {
       let e = Lib.getEntry({name:task[1]});
