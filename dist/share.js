@@ -1847,7 +1847,7 @@ let libs = {
   },
   personal: {
     products: {
-      amz_cat_ids: Lib.get({id:""})
+      amz_cat_ids: Lib.get({ id:"QFpDQzcxbFshJkwzeSFPQjJjQGU" })
     }
   }
 };
