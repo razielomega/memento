@@ -195,7 +195,11 @@ let libs = {
       skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" })
     }
   },
-  
+  personal: {
+    products: {
+      amz_cat_ids: Lib.get({id:""})
+    }
+  }
 };
 
 // note ────￫ Ent <#C678FF>
