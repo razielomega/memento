@@ -195,10 +195,8 @@ let libs = {
       skills: Lib.get({ id:"WGJza2JAamtHQSo2TVhibEsrYzk" })
     }
   },
-  personal: {
-    products: {
-      amz_cat_ids: Lib.get({ id:"QFpDQzcxbFshJkwzeSFPQjJjQGU" })
-    }
+  amz: {
+    cat_ids: Lib.get({ id:"QFpDQzcxbFshJkwzeSFPQjJjQGU" })
   }
 };
 
