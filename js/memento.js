@@ -196,7 +196,8 @@ let libs = {
     }
   },
   amz: {
-    cat_ids: Lib.get({ id:"QFpDQzcxbFshJkwzeSFPQjJjQGU" })
+    cat_ids: Lib.get({ id:"QFpDQzcxbFshJkwzeSFPQjJjQGU" }),
+    
   }
 };
 
