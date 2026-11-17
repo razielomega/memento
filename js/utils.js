@@ -453,7 +453,7 @@ function validate(variable, ...args) {
   else if (allow_udn && Type.isUDN(type)) return true;
   else return nb.trace(`Variable ${variable} does not exist`, line(), { return_val:false });
 }
-let val = validate;
+var val = validate;
 
 // note ────￫ Str <#C678FF>
 let Str = {
