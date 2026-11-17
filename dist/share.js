@@ -828,6 +828,7 @@ let Type = {
       // return based on value type
       if (Type.isPrimitive(type)) {
         if (type === "string") {
+          gen = "string";
           if (fn.includes("color") && REGEX.hex6.test(f_val)) { main_type = "color"; }
           else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) { main_type = "link"; }
           else if (fn.includes("password")) { main_type = "password"; }
@@ -835,6 +836,7 @@ let Type = {
           else if (fn.includes("phone")) { main_type = "phone"; }
         }
         else if (type === "number") {
+          gen = "number"
           if (fn.includes("rating") || fn.includes("scale")) main_type = "rating";
           else main_type = type;
         }
