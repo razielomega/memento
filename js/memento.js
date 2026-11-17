@@ -125,7 +125,7 @@ let Lib = {
       let count = 0;
       Lib.entries(library).forEach(e => {
         let fld = f.get(field_name, e);
-        let type = Type.
+        let type = Type.md.get(fld);
         Ent.set(field_name, fld.toLowerCase(), e);
         count++;
       });
