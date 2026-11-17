@@ -1790,6 +1790,7 @@ let Lib = {
               let f_new = {...f};
               let item = f.value;
               if (typeof item === "string") f_new.value = f.value.toLowerCase();
+              return f_new;
             });
           }
         }
