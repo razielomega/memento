@@ -282,7 +282,7 @@ let Type = {
       let type = Type.get(f_val);
       let main_type = type;
       let sub_type = null;
-      let gen = "";
+      let gen = null;
 
       // return based on value type
       if (Type.isPrimitive(type)) {
