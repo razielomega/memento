@@ -340,7 +340,7 @@ let Type = {
       else if (type === "jsgeolocation") main_type = "location";
       else if (type === "jscontact") main_type = "contact";
 
-      return { main: main_type, sub: sub_type };
+      return { main: main_type, sub: sub_type, gen: gen };
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
