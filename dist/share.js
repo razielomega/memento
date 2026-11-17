@@ -1787,6 +1787,7 @@ let Lib = {
           switch (mdtype) {
             case "string array": 
               output = fld.map(f => f.toLowerCase());
+              break;
           }
         }
         count++;
