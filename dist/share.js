@@ -1283,16 +1283,12 @@ let Sync = {
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
-  /**
-   * @param {number} time
-   * @return {number} milliseconds to minutes
-   */
+  /** @param {number} time
+   * @return {number} milliseconds to minutes */
   toMins: (time) => time / (1000 * 60),
   // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
-  /**
-   * @param {number} time
-   * @return {number} milliseconds to hours
-   */
+  /** @param {number} time
+   * @return {number} milliseconds to hours */
   toHrs: (time) => time / (1000 * 60 * 60),
   // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
   // ?────￫ now <#4695E4>
