@@ -68,7 +68,7 @@ var TYPES = {
   UDN: new Set(["undefined", "null"]),
   /** included types: boolean, number, string, symbol */
   PRIMITIVE: new Set(["boolean", "number", "string", "symbol"]),
-  /** included types: array */
+  /** included types: array, scriptablelist */
   ARRAY: new Set(["array", "scriptablelist"]),
   /** included types: string, array, scriptablelist */
   LEN: new Set(["string", "array", "scriptablelist"]),
@@ -77,7 +77,7 @@ var TYPES = {
   /** included types: map, set */
   SIZE: new Set(["map", "set"]),
 
-  /** included types: entry, library, scriptablelist, jsdialog, jslistitem, jsusers, jsgeolocation, jscontact*/
+  /** included types: entry, library, jsdialog, jslistitem, jsusers, jsgeolocation, jscontact*/
   MD: new Set(["entry", "library", "jsdialog", "jslistitem", "jsusers", "jsgeolocation", "jscontact"]),
   /** included TYPES: file, image, drawing */
   MD_FILES: new Set(["file", "image", "drawing"]),
