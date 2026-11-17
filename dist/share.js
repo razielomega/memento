@@ -1780,6 +1780,7 @@ let Lib = {
 
         if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
         else if (type === "array") {
+          
           fld.map(f => if (Type.get(f) === "string"))
         }
         count++;
