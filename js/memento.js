@@ -123,7 +123,8 @@ let Lib = {
      * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>no return</i></font>*/
     lower(field_name, library=libr) {
       let count = 0;
-      Lib.entries(library).forEach(e => {
+      let entrs = Lib.entries(library);
+      entrs.forEach(e => {
         let fld = f.get(field_name, e);
         let type = Type.get(fld);
 
