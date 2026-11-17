@@ -780,7 +780,9 @@ let Date_Time = {
   * @param {any} start
   * @param {any} end
   */
-  compare: (start, end=now()) => Math.abs(start - end)
+  compare(start, end=now()) {
+    Math.abs(start - end)
+  }
 };
 /** Date_Time.now */
 var now = Date_Time.now;
