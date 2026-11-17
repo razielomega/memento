@@ -807,7 +807,8 @@ let Type = {
      * @return {{main:string, sub:?string}} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, library=libr) {
       let output = {};
-      
+
+      output[STRING]
       // find the first valid entry in a library field
       let e = Lib.entries(library).find(entr => val(f.get(fn, entr)));
 
