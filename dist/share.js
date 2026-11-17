@@ -858,6 +858,7 @@ let Type = {
         else if (st === "object") {
           sub_type = "embedded_object";
           gen = "object array"
+        }
         else if (st === "jslistitem") {
           sub_type = "list_item";
           gen = "list array";
