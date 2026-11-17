@@ -1785,7 +1785,11 @@ let Lib = {
           let mdtype = Type.md.get(field_name, library).gen;
           let output;
           if (mdtype === "string array") output = fld.map(f => f.toLowerCase());
-          else if (mdtype === "list array") output = fld.map(f => )
+          else if (mdtype === "list array") {
+            output = fld.map(f => {
+              
+            });
+          }
         }
         count++;
       });
