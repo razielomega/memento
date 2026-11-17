@@ -750,7 +750,7 @@ let Date_Time = {
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
   /**
    * @param {number} time
-   * returns {type} description
+   * returns {number} description
    */
   toMins: (time) => time / (1000 * 60),
   // *−−−⊣  Date_Time.toHrs ⊢−−− // <#69D204>
