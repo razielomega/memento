@@ -785,7 +785,7 @@ let Date_Time = {
   }
 };
 /** Date_Time.now */
-var now = Date_Time.now;
+let now = Date_Time.now;
 /** Date_Time */
 let dt = Date_Time;
 
