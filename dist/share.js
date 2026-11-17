@@ -1787,7 +1787,7 @@ let Lib = {
           if (mdtype === "string array") output = fld.map(f => f.toLowerCase());
           else if (mdtype === "list array") {
             output = fld.map(f => {
-              f_new = f
+              f_new = {...f};
             });
           }
         }
