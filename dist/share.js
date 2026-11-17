@@ -1781,7 +1781,7 @@ let Lib = {
         let type = Type.get(fld);
 
         if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
-        else if (type === "array") {
+        else if (fld.isArray) {
           let mdtype = Type.md.get(field_name, library).gen;
           let output = [];
           switch (mdtype) {
