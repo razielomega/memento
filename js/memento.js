@@ -137,8 +137,7 @@ let Lib = {
             output = fld.map(f => {
               let f_new = {...f};
               let item = f.value;
-              if (typeof item === "string")
-              f_new.value = f.value.toLowerCase();
+              if (typeof item === "string") f_new.value = f.value.toLowerCase();
             });
           }
         }
