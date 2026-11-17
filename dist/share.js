@@ -1778,6 +1778,7 @@ let Lib = {
         let type = Type.get(fld);
 
         if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
+        else if (type === "array") 
         count++;
       });
       // @ts-ignore
