@@ -314,7 +314,7 @@ let Type = {
         let st = Type.get(subval);
       
         if (st === "string") {
-          
+          gen = "string array";
           if (subval.includes("file:///")) sub_type = "file";
           else if (fn.includes("tag")) sub_type = "tag";
           else if (fn.includes("tree")) sub_type = "hierarchy";
