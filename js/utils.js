@@ -779,6 +779,7 @@ let Date_Time = {
   /**
   * @param {any} start
   * @param {any} end
+  * @return {number}
   */
   compare(start, end=now()) {
     Math.abs(start - end)
