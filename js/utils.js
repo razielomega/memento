@@ -253,22 +253,13 @@ let Type = {
     else return nb.err(`update Type.getSub for type ${type}`, line(), { return_val:null });
   },
   // *−−−⊣ Type.isPrimitive ⊢−−− // <#69D204>
-  /**
-   * @param {*} type
-   *
-   */
+  /** @param {*} type */
   isPrimitive: (type) => TYPES.PRIMITIVE.has(type),
   // *−−−⊣ Type.isUDN ⊢−−− // <#69D204>
-  /**
-   * @param {*} type
-   *
-   */
+  /** @param {*} type */
   isUDN: (type) => TYPES.UDN.has(type),  
   // *−−−⊣ Type.isArray ⊢−−− // <#69D204>
-  /**
-   * @param {*} type
-   *
-   */
+  /** @param {*} type */
   isArray: (type) => TYPES.ARRAY.has(type),
   // note ────￫ md <#C678FF>
   md: {
