@@ -824,11 +824,11 @@ let Type = {
       if (Type.isPrimitive(type)) {
         if (type === "string") {
           gen = "string";
-          if (fn.includes("color") && REGEX.hex6.test(f_val)) { main_type = "color"; }
-          else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) { main_type = "link"; }
-          else if (fn.includes("password")) { main_type = "password"; }
-          else if (fn.includes("email") && f_val.includes("@")) { main_type = "email"; }
-          else if (fn.includes("phone")) { main_type = "phone"; }
+          if (fn.includes("color") && REGEX.hex6.test(f_val)) main_type = "color";
+          else if (fn.includes("link") && (f_val.startsWith("http:") || f_val.startsWith("www."))) main_type = "link";
+          else if (fn.includes("password")) main_type = "password";
+          else if (fn.includes("email") && f_val.includes("@")) main_type = "email";
+          else if (fn.includes("phone")) main_type = "phone"; 
         }
         else if (type === "number") {
           gen = "number"
