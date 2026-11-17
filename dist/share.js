@@ -806,6 +806,8 @@ let Type = {
      * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {{main:string, sub:?string}} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, library=libr) {
+      let output = {};
+      
       // find the first valid entry in a library field
       let e = Lib.entries(library).find(entr => val(f.get(fn, entr)));
 
