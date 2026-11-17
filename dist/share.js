@@ -1786,6 +1786,7 @@ let Lib = {
           let output = [];
           switch (mdtype) {
             case "string array": 
+              output = fld.map(f => )
           }
         }
         count++;
