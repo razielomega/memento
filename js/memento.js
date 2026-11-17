@@ -136,6 +136,7 @@ let Lib = {
           else if (mdtype === "list array") {
             output = fld.map(f => {
               f_new = {...f};
+              f_new.value = f.value.toLowerCase();
             });
           }
         }
