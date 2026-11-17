@@ -782,7 +782,7 @@ let Date_Time = {
   * @return {number}
   */
   compare(start, end=now()) {
-    Math.abs(start - end)
+    return Math.abs(start - end);
   }
 };
 /** Date_Time.now */
