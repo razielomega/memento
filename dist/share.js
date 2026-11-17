@@ -808,7 +808,7 @@ let Type = {
     get(fn, library=libr) {
       let output = {};
 
-      output[STRING]
+      output[STRING] = new Set()
       // find the first valid entry in a library field
       let e = Lib.entries(library).find(entr => val(f.get(fn, entr)));
 
