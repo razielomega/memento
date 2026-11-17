@@ -1782,7 +1782,7 @@ let Lib = {
 
         if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
         else if (type === "array") {
-          let mdtype = Type.md.get(field_name).gen;
+          let mdtype = Type.md.get(field_name, library).gen;
           fld.map(f => if (Type.get(f) === "string"))
         }
         count++;
