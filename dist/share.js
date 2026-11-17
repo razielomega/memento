@@ -1307,11 +1307,9 @@ let Date_Time = {
     return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
   },
   // *−−−⊣  compare ⊢−−− // <#69D204>
-  /**
-  * @param {any} start
+  /** @param {any} start
   * @param {any} end
-  * @return {number}
-  */
+  * @return {number} */
   compare(start, end=now()) {
     return Math.abs(start - end);
   }
