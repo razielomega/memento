@@ -544,6 +544,14 @@ let m = {
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * sums the values in a sequence<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {number} start </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the first value in the sorted sequence</i><b><font color="#5BAE98">
+   * @param {number} end </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the last value in the sorted sequence</i><b><font color="#5BAE98">
+   * @param {number} [step=1] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   sumSequence(start, end, step=1, multiplier=1, fix=false) {
     // check step size
     let count = Math.floor((end - start) / step) + 1;
