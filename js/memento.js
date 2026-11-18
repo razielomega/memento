@@ -151,6 +151,7 @@ let Lib = {
               let f_new = {};
               let item = f.value;
               if (typeof item === "string") f_new.value = f.value.toLowerCase();
+              
               return f_new;
             });
           }
