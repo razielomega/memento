@@ -1789,7 +1789,10 @@ let Lib = {
           let mdtype = Type.md.get(field_name, library);
           let output = [];
           
-          if (mdtype.gen === "string array") output = fld.map(f => f.toLowerCase());
+          if (mdtype.gen === "string array") {
+            output = fld.map(f => f.toLowerCase());
+            return;
+          }
           else if (mdtype.gen === "list array") {
             if (mdtype.main === "hierarchy") 
             output = fld.map(f => {
