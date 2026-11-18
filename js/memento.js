@@ -155,7 +155,6 @@ let Lib = {
               f => {
                 value: f.value.toLowerCase(),
                 checked: f.checked }
-          }
           Ent.set(field_name, output.join(), e);
         }
         count++;
