@@ -809,7 +809,7 @@ function getCombinations(pool, slots) {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {number} start_index </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>description</i><b><font color="#5BAE98">
-   * @param {type} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * @param {*[]} current </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*[]</i></font> } — <i>description</i><b><font color="#5BAE98">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    </i></font>*/
