@@ -1794,7 +1794,9 @@ let Lib = {
             return;
           }
           else if (mdtype.gen === "list array") {
-            if (mdtype.main === "hierarchy") 
+            if (mdtype.main === "hierarchy") {
+              
+            }
             output = fld.map(f => {
               let f_new = {...f};
               let item = f.value;
