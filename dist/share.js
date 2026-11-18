@@ -550,8 +550,7 @@ let m = {
    * @param {number} end </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the last value in the sorted sequence</i><b><font color="#5BAE98">
    * @param {number} [step=1] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">1</font>&nbsp;] — <i>optional step size between each value in the range</i><b><font color="#5BAE98">
    * @param {number} [multiplier=1] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>number</i></font> } [&nbsp;<font color="#75F4FF">1</font>&nbsp;] — <i>optional multiplier</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
-   </i></font>*/
+   * @return {number} </font></b>{ <font color="#FFB6D3"><i>number</i></font> } <i>the sequence sum</i></font>*/
   sumSequence(start, end, step=1, multiplier=1, fix=false) {
     // check step size
     let count = Math.floor((end - start) / step) + 1;
