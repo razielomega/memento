@@ -1814,7 +1814,7 @@ let Lib = {
               return f_new;
             });
           }
-          Ent.set(field_name, output, e);
+          Ent.set(field_name, output.join(), e);
         }
         count++;
       });
