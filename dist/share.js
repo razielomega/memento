@@ -1314,12 +1314,6 @@ let Date_Time = {
   /** @param {number} time
    * @return {number} milliseconds to hours */
   toHrs: (time) => time / (1000 * 60 * 60),
-  // *−−−⊣  Date_Time.now ⊢−−− // <#69D204>
-  // ?────￫ now <#4695E4>
-  /** @return {string} */
-  now() {
-    return dt.format(new Date());
-  },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /** @param {any} start
   * @param {any} end
