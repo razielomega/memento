@@ -130,10 +130,7 @@ let Lib = {
         let fld = f.get(field_name, e);
         let type = Type.get(fld);
 
-        if (type === "string") {
-          Ent.set(field_name, fld.toLowerCase(), e);
-          return;
-        }
+        if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
         else if (Type.isArray(fld)) {
           let mdtype = Type.md.get(field_name, library);
           let output = [];
