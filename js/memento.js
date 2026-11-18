@@ -154,7 +154,7 @@ let Lib = {
               /** @param {{value:string, checked:boolean}} f */
               f => {
                   value: f.value.toLowerCase(),
-                  checked: f.checked; }
+                  checked: f.checked }
           }
           Ent.set(field_name, output.join(), e);
         }
