@@ -142,7 +142,7 @@ let Lib = {
               return f_new;
             });
           }
-          Ent.set{field_name, }
+          Ent.set(field_name, Array.from(output))
         }
         count++;
       });
