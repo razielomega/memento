@@ -152,9 +152,7 @@ let Lib = {
           else if (mdtype.gen === "list array") {
             output = fld.map(
               /** @param {{value:string, checked:boolean}} f */
-              f => {
-                value: f.value.toLowerCase(),
-                checked: f.checked }
+              f => { value: f.value.toLowerCase(), checked: f.checked }
           }
           Ent.set(field_name, output.join(), e);
         }
