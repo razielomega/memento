@@ -1816,9 +1816,8 @@ let Lib = {
             output = fld.map(
               /** @param {{value:string, checked:boolean}} f */
               f => {
-                let f_new = {};
-                let item = f.value;
-                f_new.value = f.value.toLowerCase();
+                let f_new = {
+                  value: f.value.toLowerCase();
                 f_new.checked = f.checked;
                 return f_new;
             });
