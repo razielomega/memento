@@ -142,8 +142,7 @@ let Lib = {
             return;
           }
           else if (mdtype.gen === "list array") {
-            if (mdtype.main === "hierarchy") {
-              
+            if (mdtype.main === "hierarchy") { return nb.err("")
             }
             output = fld.map(f => {
               let f_new = {...f};
