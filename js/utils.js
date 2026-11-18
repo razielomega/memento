@@ -786,8 +786,6 @@ let Date_Time = {
     return Math.abs(start - end);
   }
 };
-/** Date_Time.now */
-let now = Date_Time.now;
 /** Date_Time */
 let dt = Date_Time;
 
