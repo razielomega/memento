@@ -1791,11 +1791,11 @@ let Lib = {
           let output = [];
           
           if (mdtype.gen === "string array") {
+            if (mdtype.main === "hierarchy") { 
             output = fld.map(f => f.toLowerCase());
             return;
           }
           else if (mdtype.gen === "list array") {
-            if (mdtype.main === "hierarchy") { 
             output = fld.map(f => {
               let f_new = {...f};
               let item = f.value;
