@@ -1297,7 +1297,7 @@ let Date_Time = {
   // *−−−⊣ format ⊢−−− // <#69D204>
   format(date) {
     
-  }
+  },
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
   /** @param {number} time
    * @return {number} milliseconds to minutes */
