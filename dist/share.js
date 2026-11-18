@@ -1295,7 +1295,7 @@ let Sync = {
 // note ────￫ Date_Time <#C678FF>
 let Date_Time = {
   // *−−−⊣ format ⊢−−− // <#69D204>
-  format() {
+  format(date) {
     
   }
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
