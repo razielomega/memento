@@ -12,7 +12,7 @@ let run = {
     // compare current time to last edit time
     let edit_time = f.get("edit_time_control", control);
     let compare = dt.compare(dt.format(edit_time));
-print(compare);
+
     // if its been more than an hour, run checks
     if (dt.toHrs(compare) > 1 || override) {
       // @ts-ignore
