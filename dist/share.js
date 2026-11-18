@@ -1808,7 +1808,7 @@ let Lib = {
           }
           else if (mdtype.gen === "list array") {
             output = fld.map(f => {
-              let f_new = {...f};
+              let f_new = {};
               let item = f.value;
               if (typeof item === "string") f_new.value = f.value.toLowerCase();
               return f_new;
