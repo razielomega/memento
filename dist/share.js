@@ -2221,20 +2221,6 @@ let Control = {
   }
 };
 let control = Control.entry;
-
-// fixme−−−⊣	takeSnapshot ⊢−−− // <orangered>
-function takeSnapshot(field_name, entry=ent) {
-  let old = f.get(field_name, entry);
-  old;
-}
-
-// note ────￫ changelog <#C678FF>
-/* let changelog = {
-  update(entry=ent) {
-    let old_chl = f.get("changelog", entry);
-    let time = `<font style=${Colors.getHex("iconaquadark")}>${now()}</font>`;
-  }
-};*/
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
