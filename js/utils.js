@@ -760,7 +760,7 @@ let Sync = {
 let Date_Time = {
   // *−−−⊣ format ⊢−−− // <#69D204>
   /** 
-  para
+  * @
   */
   format(date) {
     let year = date.getFullYear();               
