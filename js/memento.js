@@ -153,11 +153,8 @@ let Lib = {
             output = fld.map(
               /** @param {{value:string, checked:boolean}} f */
               f => {
-                let f_new = {
                   value: f.value.toLowerCase(),
                   checked: f.checked; }
-                return f_new;
-            });
           }
           Ent.set(field_name, output.join(), e);
         }
