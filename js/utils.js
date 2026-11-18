@@ -760,8 +760,8 @@ let Sync = {
 let Date_Time = {
   // *−−−⊣ format ⊢−−− // <#69D204>
   /** 
-  * @
-  */
+   * @param {*} date 
+   */
   format(date) {
     let year = date.getFullYear();               
     let month = String(date.getMonth() + 1).padStart(2, '0');  // january is 0
