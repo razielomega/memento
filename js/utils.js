@@ -788,7 +788,7 @@ let Date_Time = {
   /** @param {any} start
   * @param {any} end
   * @return {number} */
-  compare(start, end=now()) {
+  compare(start, end=new Date()) {
     return Math.abs(start - end);
   }
 };
