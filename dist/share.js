@@ -1797,7 +1797,6 @@ let Lib = {
               else nb.err("missing new path for hierarchy", line());
               return;
             }
-            return;
           }
           else if (mdtype.gen === "list array") {
             output = fld.map(f => {
