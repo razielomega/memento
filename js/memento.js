@@ -140,7 +140,10 @@ let Lib = {
           
           if (mdtype.gen === "string array") {
             output = fld.map(f => f.toLowerCase());
-            if (mdtype.main === "hierarchy") { 
+            if (mdtype.main === "hierarchy") {
+              Ent.set(new_path, output, e);
+              return;
+            }
             return;
           }
           else if (mdtype.gen === "list array") {
