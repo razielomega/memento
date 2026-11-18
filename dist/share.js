@@ -1817,8 +1817,8 @@ let Lib = {
               /** @param {{value:string, checked:boolean}} f */
               f => {
                 let f_new = {
-                  value: f.value.toLowerCase();
-                f_new.checked = f.checked;
+                  value: f.value.toLowerCase(),
+                  checked: f.checked; }
                 return f_new;
             });
           }
