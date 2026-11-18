@@ -150,12 +150,13 @@ let Lib = {
             }
           }
           else if (mdtype.gen === "list array") {
-            output = fld.map(f => {
-              let f_new = {};
-              let item = f.value;
-              if (typeof item === "string") f_new.value = f.value.toLowerCase();
-              f_new.checked = f.checked;
-              return f_new;
+            output = fld.map(
+              f => {
+                let f_new = {};
+                let item = f.value;
+                if (typeof item === "string") f_new.value = f.value.toLowerCase();
+                f_new.checked = f.checked;
+                return f_new;
             });
           }
           Ent.set(field_name, output.join(), e);
