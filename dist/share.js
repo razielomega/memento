@@ -1783,7 +1783,7 @@ let Lib = {
         if (type === "string") Ent.set(field_name, fld.toLowerCase(), e);
         else if (Array.isArray(fld)) {
           let mdtype = Type.md.get(field_name, library).gen;
-          let output;
+          let output = [];
           
           if (mdtype === "string array") output = fld.map(f => f.toLowerCase());
           else if (mdtype === "list array") {
