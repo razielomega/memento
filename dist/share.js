@@ -1802,6 +1802,9 @@ let Lib = {
           let output = [];
           
           if (mdtype.gen === "string array") {
+            /**
+            @param {string} f
+             */
             output = fld.map(f => f.toLowerCase());
             if (mdtype.main === "hierarchy" || new_path) {
               if (new_path) Ent.set(new_path, output.join(), e);
