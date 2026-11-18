@@ -782,9 +782,9 @@ let Date_Time = {
   // ?────￫ now <#4695E4>
   /** @return {string} */
   now() {
-    return this.
+    return this.format
 
-      },
+  },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /** @param {any} start
   * @param {any} end
