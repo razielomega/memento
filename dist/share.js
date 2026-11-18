@@ -2251,7 +2251,7 @@ let run = {
       Type.md.check(); // types check
       
       // set new edit time
-      Ent.set("edit_time_control", now(), control);
+      Ent.set("edit_time_control", new Date(), control);
     }
   }
 }
