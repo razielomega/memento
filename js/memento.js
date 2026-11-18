@@ -125,7 +125,7 @@ let Lib = {
       let count = 0;
       let entrs = Lib.entries(library);
       
-      entrs.forEach(e => {
+      entrs && entrs.forEach(e => {
         let fld = f.get(field_name, e);
         let type = Type.get(fld);
 
