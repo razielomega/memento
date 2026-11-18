@@ -1296,7 +1296,15 @@ let Sync = {
 let Date_Time = {
   // *−−−⊣ format ⊢−−− // <#69D204>
   format(date) {
+    let year = now.getFullYear();               
+    let month = String(now.getMonth() + 1).padStart(2, '0');  // january is 0
+    let day = String(now.getDate()).padStart(2, '0');
     
+    let hours = String(now.getHours()).padStart(2, '0');
+    let minutes = String(now.getMinutes()).padStart(2, '0');
+    let seconds = String(now.getSeconds()).padStart(2, '0');
+    
+    return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
   },
   // *−−−⊣  Date_Time.toMins ⊢−−− // <#69D204>
   /** @param {number} time
@@ -1312,16 +1320,7 @@ let Date_Time = {
   now() {
     let now = new Date();
 
-    let year = now.getFullYear();               
-    let month = String(now.getMonth() + 1).padStart(2, '0');  // january is 0
-    let day = String(now.getDate()).padStart(2, '0');
-    
-    let hours = String(now.getHours()).padStart(2, '0');
-    let minutes = String(now.getMinutes()).padStart(2, '0');
-    let seconds = String(now.getSeconds()).padStart(2, '0');
-    
-    return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-  },
+      },
   // *−−−⊣  compare ⊢−−− // <#69D204>
   /** @param {any} start
   * @param {any} end
