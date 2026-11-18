@@ -151,7 +151,7 @@ let Lib = {
           }
           else if (mdtype.gen === "list array") {
             output = fld.map(
-              /** @param {{value:string|number, checked:boolean}} f */
+              /** @param {{value:string, checked:boolean}} f */
               f => {
                 let f_new = {};
                 let item = f.value;
