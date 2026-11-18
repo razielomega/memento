@@ -1804,7 +1804,8 @@ let Lib = {
           if (mdtype.gen === "string array") {
             output = fld.map(
               /** @param {string} f */
-              f => f.toLowerCase());
+              f => f.toLowerCase()
+            );
             if (mdtype.main === "hierarchy" || new_path) {
               if (new_path) Ent.set(new_path, output.join(), e);
               else nb.err("missing new path for hierarchy", line());
