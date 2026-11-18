@@ -1794,7 +1794,7 @@ let Lib = {
             return;
           }
           else if (mdtype.gen === "list array") {
-            if (mdtype.main === "hierarchy") { return nb.err("")
+            if (mdtype.main === "hierarchy") { return nb.err("this lower function will not work on trees.")
             }
             output = fld.map(f => {
               let f_new = {...f};
