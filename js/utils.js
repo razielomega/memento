@@ -222,7 +222,6 @@ function getLineNumber() {
     output_msg = `⟣ ${output_msg} ⟢`;
     
     return { msg: output_msg, log: output_log };
-    else return nb.err(`Output "${output_msg}" is invalid.`, line());
   }
   else
     return nb.err(`Invalid stack.`, line());
