@@ -214,7 +214,7 @@ function getLineNumber() {
     });
 
     full = full.reverse();
-    
+
     let output = full.join("→\n");
     output = `⟣\n${output}\n⟢`;
     

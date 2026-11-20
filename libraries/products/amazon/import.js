@@ -7,11 +7,11 @@ if (!file_in.exists) print("error opening file");
 
 // loop thru file lines
 for (let i = 0; i < 38326; i++) {
-  let line = file_in.readLine();
+  let line_in = file_in.readLine();
   
-  if (!line || line.length === 0) continue;
+  if (!line_in || line_in.length === 0) continue;
   
-  let cells = line.split("\t");
+  let cells = line_in.split("\t");
   let path = cells[4].toLowerCase();
 
   // match library depth
@@ -24,22 +24,23 @@ for (let i = 0; i < 38326; i++) {
     let cat_id = cells[1];
     let category = cells[2].toLowerCase();
     let parent_id = cells[3];
+    let parent;
+    let error_color = null;
 
     // find entries in parent library that match parent_id
     let matches = Lib.entries(libs.amz.h1).filter(p => f.get("category_id", p) === parent_id);
   
-    if (!val(matches)) 
+    if (!val(matches)) error_color = c.darkred;
   
     if (matches.length === 1) parent = matches[0];
     // if parent cat_id has multiple links to, find the one that matches the current entries path
     else if (matches.length > 1) {
-      let path = f.get("group", e)[0];
-      let match_p = matches.filter(link => path.includes(f.get("group", link)[0]));
+      let match_p = matches.filter(match => path.includes(f.get("group", match)[0]));
   
-      if (!val(match_p)) return nb.err(`${name} has no possible parent hierarchies`, line());
+      if (!val(match_p)) error_color = nb.err(`${category} has no possible parent hierarchies`, line(), { return_val: c.darkorange });
       else if (match_p.length === 1) parent = match_p[0];
-      else if (match_p.length > 1) return nb.err(`${name} has multiple possible parent hierarchies`, line());
-      else return nb.err(`${name} parent hierarchies`, line());
+      else if (match_p.length > 1) nb.err(`${category} has multiple possible parent hierarchies`, line());
+      else nb.err(`${category} parent hierarchies`, line());
     }
 
 
