@@ -26,13 +26,6 @@ function libByName(name) { return libByName(name) };
  * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>?Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
 function libById(id) { return libById(id) };
 
-
-/** @class */
-// @ts-ignore
-class File {
-  constructor() {}
-}
-
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * write message to log<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>message to log</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -49,6 +42,55 @@ function message(msg) { msg; }
 /** @return {Entry} */
 function entry() { return entry() }
 function dialog() {}
+
+//? FILE
+/** @class */
+class File_md {
+  /**
+   * @param {string} name - Read-only file name or path used to open the file. For downloaded files, this is the full temporary path. Updated after rename().
+   * @param {boolean} exists - true if the file exists, false otherwise
+   * @param {number} length - Size of the file in bytes. Returns 0 if file doesn’t exist
+   */
+  constructor(name, exists, length) {
+    /** @type {string} Read-only file name or path used to open the file. For downloaded files, this is the full temporary path. Updated after rename(). */
+    this.name = name;
+    /** @type {boolean} true if the file exists, false otherwise  */
+    this.exists = exists;
+    /** @param {number} Size of the file in bytes. Returns 0 if file doesn’t exist */
+    this.length = length;
+  }
+ /** 
+  * Physically renames the file within its current directory and updates its name property.<br> → This method also supports files in the folder selected through the Android script permission dialog.<br> → Renaming requires file write permission.<br> → Open text streams are closed and pending writes are saved before the rename.<br> → An existing destination file is never overwritten.<br> → If renaming fails, an error is thrown and name retains its previous value.<br> → Renaming to the current name leaves the file unchanged.<br> → For a file returned by Http.download(url, headers), rename changes the temporary file itself. A later call to entry.set creates a separate copy in the library’s file storage.
+  * @param {string} newName - The new filename, including its extension, such as report.pdf. Must not be empty, . or .., or contain directory separators or a null character.
+  * @return {File_md} The same File object, allowing method chaining or direct use in Entry.set(name, value).
+  * @example
+  * ``` js
+  *  var result = http().download("https://example.com/report.pdf");
+  *  if (result.code >= 200 && result.code < 300) {
+  *    var document = result.file.rename("report.pdf");
+  *    log("Renamed file: " + document.name);
+  *      entry().set("Document", document);
+  *  }
+  *  ```
+  */
+  rename(newName) { return this.rename(newName) }
+  /**
+   * Reads the next line from the file stream.
+   * @return {string} Returns a string containing the next line.
+   */
+  readLine() { return this.readLine()}
+}
+
+ /** 
+  * Closes the file and saves any written content. The file must be closed after writing operations.
+  * @callback CloseFn
+  */
+
+/**
+ * @param {string} path 
+ * @returns {File_md} 
+ */
+function file(path) {return file(path)}
 
 // 𝄛𝄛𝄛𝄛𝄛𝄛 OBJECTS 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
 
@@ -294,11 +336,7 @@ Entry.prototype.setAttr = function(name, value) {
 }
 
 /** @typedef {Object} Ui
- * @property {}
- */
-/**
- * @typedef {}
- *
+ * 
  */
 
 /**

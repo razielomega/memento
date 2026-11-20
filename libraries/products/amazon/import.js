@@ -1,0 +1,61 @@
+// name, category_id, category, parent_id, path, depth, link
+let file_in = file("amz_cats.tsv");
+let count_new = 0;
+
+// @ts-ignore
+if (!file_in.exists) print("error opening file");
+
+// loop thru file lines
+for (let i = 0; i < 38326; i++) {
+  let line = file_in.readLine();
+  
+  if (!line || line.length === 0) continue;
+  
+  let cells = line.split("\t");
+  let path = cells[4].toLowerCase();
+
+  // match library depth
+  if (cells[5] === "3" && ! path.startsWith("beauty & personal care") && !path.startsWith("computers & accessories") && !path.startsWith("health & household") && !path.startsWith("industrial & scientific") && !path.startsWith("kitchen & dining") && !path.startsWith("office products") && !path.startsWith("patio + lawn & garden") && !path.startsWith("tools & home improvement") && !path.startsWith("electronics") && !path.startsWith("appliances") && !path.startsWith("home & kitchen") && !path.startsWith("arts + crafts & sewing")) {
+    // remove self from path for grouping
+    let group = path.split("/");
+    group.pop();
+    let groups = group.join("/");
+
+    let cat_id = cells[1];
+    let category = cells[2].toLowerCase();
+    let parent_id = cells[3];
+
+    // find entries in parent library that match parent_id
+    let matches = Lib.entries(libs.amz.h1).filter(p => f.get("category_id", p) === parent_id);
+  
+    if (!val(matches)) 
+  
+    if (matches.length === 1) parent = matches[0];
+    // if parent cat_id has multiple links to, find the one that matches the current entries path
+    else if (matches.length > 1) {
+      let path = f.get("group", e)[0];
+      let match_p = matches.filter(link => path.includes(f.get("group", link)[0]));
+  
+      if (!val(match_p)) return nb.err(`${name} has no possible parent hierarchies`, line());
+      else if (match_p.length === 1) parent = match_p[0];
+      else if (match_p.length > 1) return nb.err(`${name} has multiple possible parent hierarchies`, line());
+      else return nb.err(`${name} parent hierarchies`, line());
+    }
+
+
+    libr.create({
+      name: category,
+      category_id: cat_id,
+      category: category,
+      parent_id: parent_id,
+      path: [path],
+      group: [groups],
+      depth: cells[5],
+      link: cells[6],
+    });
+    count_new++;
+  }
+}
+
+//@ts-ignore
+print(`created ${count_new} entries`);
