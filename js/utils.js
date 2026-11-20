@@ -221,7 +221,7 @@ function getLineNumber() {
     let output_log = full.join(" → ");
     output_msg = `⟣ ${output_msg} ⟢`;
     
-    if (output_msg) return output_msg;
+    return { msg: output_msg, log: output_log };
     else return nb.err(`Output "${output_msg}" is invalid.`, line());
   }
   else
