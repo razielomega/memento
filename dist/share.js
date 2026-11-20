@@ -511,7 +511,7 @@ let nb = {
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
   /**
    * @param {string} msg 
-   * @param {string} lineno 
+   * @param {{msg:string, log:string}} lineno 
    * @param {*} return_val 
    * @param {string} error 
    * @param {number} toggle 
