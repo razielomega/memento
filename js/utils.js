@@ -215,11 +215,11 @@ function getLineNumber() {
 
     full = full.reverse();
 
-    let output = full.join("→\n");
-    output = `⟣\n${output}\n⟢`;
+    let output_msg = full.join("→\n");
+    output_msg = `⟣\n${output_msg}\n⟢`;
     
-    if (output) return output;
-    else return nb.err(`Output "${output}" is invalid.`, line());
+    if (output_msg) return output_msg;
+    else return nb.err(`Output "${output_msg}" is invalid.`, line());
   }
   else
     return nb.err(`Invalid stack.`, line());
