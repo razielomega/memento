@@ -496,7 +496,7 @@ let nb = {
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   /**
    * @param {string} [msg=""]
-   * @param {string} [lineno=""]
+   * @param {{msg:string, log:string}} [lineno=""]
    * @param {string} [error=""]
    */
   printFull(msg="", lineno="", error="") {
