@@ -557,7 +557,7 @@ function fnc({a, b}) {
 let opts;
  // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
 
-fnc()
+fnc(opts.a:)
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
