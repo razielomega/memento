@@ -125,5 +125,5 @@ let nnb = {
   info(test, boo) {}
 }
 
-
+/** @param {{a:number}} j */
 function jj({a=0}) {}
