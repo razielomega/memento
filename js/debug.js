@@ -128,7 +128,7 @@ nnb.info()
 
 
 /**
- * @param {string[]} items
+ * @param {string[]} 
  * @param {(item: string, index: number) => boolean} predicate
  */
 function func({a, b}) {
