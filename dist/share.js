@@ -545,6 +545,19 @@ let nnb = {
 }
 nnb.info()
 
+/**
+ * @param {Object} config
+ * @param {string} config.host
+ * @param {number} [config.port=8080]
+ * @param {boolean} [config.ssl=false]
+ */
+function createServer({ host, port = 8080, ssl = false }) {
+  // Typing `host.` inside here triggers string autocomplete
+}
+
+// Calling `createServer({ ` triggers autocomplete for host, port, and ssl
+createServer({})
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
