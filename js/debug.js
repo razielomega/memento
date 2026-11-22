@@ -124,4 +124,4 @@ let nnb = {
   */
   info(test, boo) {}
 }
-nnb.info()
+nnb.info("a", 9)
