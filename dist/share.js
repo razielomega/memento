@@ -441,7 +441,7 @@ let nb = {
    * @param {errArgs} args
    * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>returns a value if specified</i></font>*/
   err(msg, lineno, ...args) {
-    /** @type {{return_val?:?*, error:string, toggle:number}} */
+    /** @type {errArgs} */
     let defaults = { return_val: undefined, error: "", toggle: 1 };
     let { return_val, error, toggle } = pna(args, defaults);
    
