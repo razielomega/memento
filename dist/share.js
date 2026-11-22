@@ -534,7 +534,7 @@ function zeroCheck(input) {
   else return true;
 }   
 
-/** @typedef {type} name
+/** @typedef {Object} name
  */
 let nnb = {
   /** @param {1|2} test */
