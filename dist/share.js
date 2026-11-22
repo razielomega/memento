@@ -438,7 +438,7 @@ let nb = {
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
    * @param {{msg:string, log:string}} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
-   * @param {errArgs} args
+   * @param {errArgs[]} args
    * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>returns a value if specified</i></font>*/
   err(msg, lineno, ...args) {
     /** @type {errArgs} */
