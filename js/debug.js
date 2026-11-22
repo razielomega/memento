@@ -133,5 +133,3 @@ nnb.info()
 function func({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
-
-func({j:"", b:0})
