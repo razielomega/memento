@@ -543,7 +543,7 @@ let nnb = {
   */
   info(test, boo) {}
 }
-nnb.info("a", 9)
+nnb.info()
 
 // note ────￫ math <#C678FF>
 let m = {
