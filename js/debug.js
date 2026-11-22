@@ -115,10 +115,10 @@ function zeroCheck(input) {
   else return true;
 }   
 
-/** @typedef {0|1} test
+/** @typedef {0|1} Test
  */
 let nnb = {
-  /** @param {1|2} test */
+  /** @param {Test} test */
   info(test) {}
 }
 nnb.info()
