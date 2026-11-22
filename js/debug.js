@@ -126,4 +126,4 @@ let nnb = {
 }
 
 
-function jj({a:0}) {}
+function jj({a=0}) {}

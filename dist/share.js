@@ -545,7 +545,7 @@ let nnb = {
 }
 
 
-function jj({a:0}) {}
+function jj({a=0}) {}
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
