@@ -134,4 +134,4 @@ function func({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
 
-func({j:"", b:""})
+func({j:"", b:0})
