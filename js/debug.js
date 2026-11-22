@@ -133,3 +133,9 @@ nnb.info()
 function func({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
+
+/** @type {Parameters<typeof fnc>[0]} */
+const opts = {};
+opts. // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
+
+fnc(opts);
