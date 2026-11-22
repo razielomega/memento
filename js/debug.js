@@ -128,7 +128,7 @@ nnb.info()
 
 
 /**
- * @param {{a: string, b: number}}
+ * @param {{a: string, b: number}} p
  */
 function func({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
