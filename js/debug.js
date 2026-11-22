@@ -119,7 +119,9 @@ function zeroCheck(input) {
 /** @typedef {0|1} Test
  */
 let nnb = {
-  /** @param {Test} test */
-  info(test) {test}
+  /** @param {Test} test
+  * @param boo {0|1}
+  */
+  info(test, boo) {}
 }
 nnb.info()
