@@ -543,9 +543,9 @@ let nnb = {
   */
   info(test, boo) {}
 }
-nnb.info(0,1)
-nnb.info(t)
 
+
+function jj({a:0}) {}
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
