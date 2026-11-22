@@ -427,6 +427,7 @@ let c = Colors.names;
  * @property {0|1} toggle=1
  */
 
+nb.err("", "", {})
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
 /** NOTA BENE - collector for logs */
