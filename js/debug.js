@@ -126,16 +126,4 @@ let nnb = {
 }
 nnb.info()
 
-
-/**
- * @param {{a: string, b: number}} p
- */
-function fnc({a, b}) {
-  // Calling `predicate(` shows hints for `item` and `index`
-}
-
-/** @type {Parameters<typeof fnc>[0]} */
-let opts;
- // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
-
-fnc(opts.a:)
+pua()
