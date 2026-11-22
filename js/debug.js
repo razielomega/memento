@@ -128,3 +128,4 @@ let nnb = {
 /** @param {{a:number}} pl */
 function jj(pl) {}
 
+jj()
