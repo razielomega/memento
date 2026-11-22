@@ -553,7 +553,7 @@ function func({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
 
-predicate()
+func({j:"", b:""})
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
