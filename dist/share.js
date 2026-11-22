@@ -538,9 +538,9 @@ function zeroCheck(input) {
  */
 let nnb = {
   /** @param {Test} test */
-  info(test) {}
+  info(test) {test}
 }
-nnb.info(test)
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
