@@ -419,7 +419,7 @@ let Colors = {
 let c = Colors.names;
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
-nb.
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
