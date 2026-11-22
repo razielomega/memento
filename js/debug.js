@@ -1,7 +1,12 @@
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-
+/**
+ * @typedef {Object} errArgs
+ * @property {*} return_val
+ * @property {string} error
+ * @property {number} toggle
+ */
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>

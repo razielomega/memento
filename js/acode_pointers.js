@@ -349,3 +349,4 @@ Entry.prototype.setAttr = function(name, value) {
 // fixme−−−⊣	ui ⊢−−− // <orangered>
 /** @return {Ui} */
 function ui() { return ui() }
+
