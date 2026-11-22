@@ -3,7 +3,7 @@
 
 /**
  * @typedef {Object} errArgs
- * @property {*} return_val
+ * @property {*?} [return_val]
  * @property {string} error
  * @property {number} toggle
  */
