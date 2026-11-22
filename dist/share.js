@@ -550,7 +550,7 @@ nnb.info()
  * @param {string[]} items
  * @param {(item: string, index: number) => boolean} predicate
  */
-function customFilter(items, predicate) {
+function func({a}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
 

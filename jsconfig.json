@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
-    "module": "esnext",
-    "target": "esnext",
+    "module": "ES2022",
+    "target": "CommonJS",
     "moduleResolution": "node",
     "maxNodeModuleJsDepth": 0,
     "baseUrl": ".",
