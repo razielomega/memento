@@ -540,7 +540,7 @@ let nnb = {
   /** @param {Test} test */
   info(test) {}
 }
-nnb.info()
+nnb.info(test)
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
