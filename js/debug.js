@@ -4,7 +4,7 @@
 /**
  * @typedef {Object} errArgs
  * @property {*?} [return_val]
- * @property {string} error
+ * @property {string} [error=""]
  * @property {0|1} toggle=1
  */
 
