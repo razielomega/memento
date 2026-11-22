@@ -541,6 +541,7 @@ let nnb = {
   /** @param {Test} test */
   info(test) {test}
 }
+nnb.info()
 
 // note ────￫ math <#C678FF>
 let m = {

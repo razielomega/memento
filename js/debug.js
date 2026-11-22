@@ -122,3 +122,4 @@ let nnb = {
   /** @param {Test} test */
   info(test) {test}
 }
+nnb.info()
