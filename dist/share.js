@@ -545,7 +545,6 @@ let nnb = {
 }
 nnb.info()
 
-pua()
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
