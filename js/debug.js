@@ -138,3 +138,4 @@ function fnc({a, b}) {
 let opts;
  // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
 
+fnc()
