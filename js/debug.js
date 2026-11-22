@@ -114,3 +114,7 @@ function zeroCheck(input) {
   else if (!val(input)) return nb.trace("error: invalid input", line(), {return_val:false });
   else return true;
 }   
+
+let nnb = {
+  
+}

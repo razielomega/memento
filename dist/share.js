@@ -533,6 +533,10 @@ function zeroCheck(input) {
   else if (!val(input)) return nb.trace("error: invalid input", line(), {return_val:false });
   else return true;
 }   
+
+let nnb = {
+  
+}
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
