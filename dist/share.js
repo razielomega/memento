@@ -549,7 +549,7 @@ nnb.info()
 /**
  * @param {{a: string, b: number}} p
  */
-function func({a, b}) {
+function fnc({a, b}) {
   // Calling `predicate(` shows hints for `item` and `index`
 }
 
