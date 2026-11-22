@@ -555,9 +555,9 @@ function fnc({a, b}) {
 
 /** @type {Parameters<typeof fnc>[0]} */
 const opts = {};
-opts. // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
+ // <-- Typing '.' forces CodeMirror's LSP client to open the dropdown
 
-fnc(opts);
+
 
 // note ────￫ math <#C678FF>
 let m = {
