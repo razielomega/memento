@@ -544,8 +544,10 @@ let nnb = {
   info(test, boo) {}
 }
 
-/** @param {{a:number}} j */
+/** @param {{a:number}} pl */
 function jj({a=0}) {}
+
+jj(pl)
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
