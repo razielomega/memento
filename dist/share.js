@@ -544,6 +544,7 @@ let nnb = {
   info(test, boo) {}
 }
 nnb.info(0,1)
+nnb.info(test, )
 
 // note ────￫ math <#C678FF>
 let m = {
