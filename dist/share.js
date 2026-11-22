@@ -438,10 +438,7 @@ let nb = {
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
    * @param {{msg:string, log:string}} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
-   * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {?*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?*</i></font> } — <i>the value to return, if specified</i><b><font color="#D5BAEE">
-   * @param {string|unknown} [args[].error=""] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the thrown error if called from a try catch</i><b><font color="#D5BAEE">
-   * @param {0 | 1} [args[].toggle=1] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>enum</i></font> }《&nbsp;<font color="#FEC85B">0</font> | [&nbsp;<font color="#75F4FF">1</font>&nbsp;]&nbsp;》— <i>toggle whether the error logs</i></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font size=1><font color="#FFAC18">
+   * @param {errArgs} args
    * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>returns a value if specified</i></font>*/
   err(msg, lineno, ...args) {
     /** @type {{return_val?:?*, error:string, toggle:number}} */
