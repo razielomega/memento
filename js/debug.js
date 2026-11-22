@@ -116,6 +116,7 @@ function zeroCheck(input) {
 }   
 
 let nnb = {
-  /** @param {1|2} test
+  /** @param {1|2} test */
   info(test) {}
 }
+nnb.info()
