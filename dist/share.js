@@ -420,7 +420,7 @@ let c = Colors.names;
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
-* @typedef {type} name
+
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 DEBUG 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 // note ────￫ nb <#C678FF>
