@@ -523,7 +523,7 @@ let nb = {
     return return_val;
   }
 }
-nb.err("",{ })
+
 // fixme−−−⊣	zeroCheck ⊢−−− // <orangered>
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * a function that tests if the input is zero, undefined, null, or empty<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
@@ -544,10 +544,7 @@ let nnb = {
   info(test, boo) {}
 }
 
-/** @param {{a:number}} pl */
-function jj(pl) {}
 
-jj()
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
