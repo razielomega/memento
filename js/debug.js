@@ -125,4 +125,4 @@ let nnb = {
   info(test, boo) {}
 }
 
-nnb.info()
+nnb.info(0, ,)
