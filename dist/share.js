@@ -544,7 +544,7 @@ let nnb = {
   info(test, boo) {}
 }
 
-Lib.
+Library.
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
