@@ -125,4 +125,3 @@ let nnb = {
   info(test, boo) {}
 }
 
-libr.
