@@ -1679,8 +1679,6 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 */
 /* global lib */
 
-
-
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
