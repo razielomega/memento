@@ -124,3 +124,5 @@ let nnb = {
   */
   info(test, boo) {}
 }
+
+Lib.
