@@ -116,8 +116,7 @@ function zeroCheck(input) {
   else return true;
 }   
 
-/** @typedef {0|1} Test
- */
+
 let nnb = {
   /** @param {Test} test
   * @param boo {0|1}
