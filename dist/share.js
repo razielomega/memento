@@ -544,8 +544,7 @@ let nnb = {
   info(test, boo) {}
 }
 
-nb.err("", {"log"}
-})
+nnb.info()
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
