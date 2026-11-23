@@ -124,5 +124,3 @@ let nnb = {
   */
   info(test, boo) {}
 }
-
-nnb.info(0, ,)
