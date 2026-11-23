@@ -545,7 +545,7 @@ let nnb = {
 }
 
 nb.err("", {
-  
+  ""
 })
 // note ────￫ math <#C678FF>
 let m = {
