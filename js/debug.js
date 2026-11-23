@@ -125,3 +125,4 @@ let nnb = {
   info(test, boo) {}
 }
 
+nb.err("")
