@@ -104,7 +104,7 @@ let nb = {
     return return_val;
   }
 }
-
+nb.err("",{ })
 // fixme−−−⊣	zeroCheck ⊢−−− // <orangered>
 /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
  * a function that tests if the input is zero, undefined, null, or empty<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
