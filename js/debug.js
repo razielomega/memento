@@ -85,7 +85,7 @@ let nb = {
     if (error !== "") error = `⟦${error}⟧`;
 
     // @ts-ignore
-    print([msg, lineno, error]
+    print([msg, lineno.log, error]
       .filter(Boolean)
       .join("\n"));
   },
