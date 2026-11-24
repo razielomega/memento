@@ -766,7 +766,7 @@ function getLineNumber() {
     output_msg = `⟣\n${output_msg}\n⟢`;
     
     let output_log = full.join(" → ");
-    output_msg = `⟣ ${output_msg} ⟢`;
+    output_msg = `⟣ ${output_log} ⟢`;
     
     return { msg: output_msg, log: output_log };
   }
