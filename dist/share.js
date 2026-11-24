@@ -499,7 +499,7 @@ let nb = {
    * @param {{msg:string, log:string}} [lineno=""]
    * @param {string} [error=""]
    */
-  printFull(msg="", lineno="", error="") {
+  printFull(msg="", lineno, error="") {
     if (msg !== "") msg = `⸨${msg}⸩`;
     if (error !== "") error = `⟦${error}⟧`;
 
