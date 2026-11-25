@@ -127,7 +127,13 @@ let nnb = {
     fail(lineno, type, ) {}
   },
   parse: {
-    format(lineno,) {}
+    format(lineno,) {
+      for (const [varName, varValue] of Object.entries(varsObj)) {
+      const formattedValue =
+        typeof varValue === "object" && varValue !== null
+          ? JSON.stringify(varValue)
+          : varValue;
+    }
     
   }
 }
