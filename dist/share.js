@@ -542,7 +542,9 @@ let nnb = {
   info: {  },
   warn: {},
   error: {},
-  crit: {}
+  crit: {
+    fail()
+  }
 }
 
 
