@@ -127,7 +127,7 @@ let nnb = {
     fail(lineno, type, ) {}
   },
   parse: {
-    format()
+    format(lineno,) {}
   }
 }
 
