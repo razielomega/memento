@@ -754,10 +754,9 @@ function getLineNumber() {
         .replace("(", "⟝")
         .replace(")", "⟞")
         .replace("https://raw.githubusercontent.com/razielomega/memento/main/","GIT//")
-        .replace(":", "⬩")
         .trim();
       
-      if (s !== "") full.push(`［${line}］`);
+      if (s !== "") full.push(`[${line}]`);
     });
 
     full = full.reverse();
