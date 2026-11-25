@@ -548,11 +548,11 @@ let nnb = {
   parse: {
     format(lineno,) {
       for (const [varName, varValue] of Object.entries(varsObj)) {
-      const formattedValue =
-        typeof varValue === "object" && varValue !== null
-          ? JSON.stringify(varValue)
-          : varValue;
-    }
+        const formattedValue =
+          typeof varValue === "object" && varValue !== null
+            ? JSON.stringify(varValue)
+            : varValue;
+        }
     
   }
 }
