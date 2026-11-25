@@ -547,11 +547,11 @@ let nnb = {
   },
   parse: {
     format(lineno, vars) {
-      for (const [var_name, var_value] of Object.entries(vars)) {
+      for (const [varName, varValue] of Object.entries(vars)) {
         const formattedValue =
-          typeof var_value === "object" && var_value !== null
-            ? JSON.stringify(var_value)
-            : var_value;
+          typeof varValue === "object" && varValue !== null
+            ? JSON.stringify(varValue)
+            : varValue;
         }
     
   }
@@ -563,6 +563,21 @@ let nnb = {
  * @param {string} [customMessage] - Optional context or error description to display first.
  * @returns {void}
  */
+function logError(varsObj, customMessage) {
+  if (customMessage) {
+    console.error(`error: ${customMessage}`);
+  }
+
+  for (const [varName, varValue] of Object.entries(varsObj)) {
+    const formattedValue =
+      typeof varValue === "object" && varValue !== null
+        ? JSON.stringify(varValue)
+        : varValue;
+
+    console.error(`error: ${varName} has value ${formattedValue}`);
+  }
+}
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
