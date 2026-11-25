@@ -125,6 +125,9 @@ let nnb = {
   error: {},
   crit: {
     fail(lineno, type, ) {}
+  },
+  parse: {
+    
   }
 }
 
