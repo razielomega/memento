@@ -144,17 +144,3 @@ let nnb = {
  * @param {string} [customMessage] - Optional context or error description to display first.
  * @returns {void}
  */
-function logError(varsObj, customMessage) {
-  if (customMessage) {
-    console.error(`error: ${customMessage}`);
-  }
-
-  for (const [varName, varValue] of Object.entries(varsObj)) {
-    const formattedValue =
-      typeof varValue === "object" && varValue !== null
-        ? JSON.stringify(varValue)
-        : varValue;
-
-    console.error(`error: ${varName} has value ${formattedValue}`);
-  }
-}
