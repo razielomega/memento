@@ -124,7 +124,7 @@ let nnb = {
   warn: {},
   error: {},
   crit: {
-    fail() {}
+    fail(lineno) {}
   }
 }
 
