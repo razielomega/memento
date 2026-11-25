@@ -546,7 +546,7 @@ let nnb = {
    * crit fail<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number, call as line()</i><b><font color="#5BAE98">
    * @param {string} type </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>"failed to TYPE variable name..."</i><b><font color="#5BAE98">
-   * @param {Record<string, any>} vars </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Record<string, any></i></font> } — <i>description</i><b><font color="#5BAE98">
+   * @param {Record<string, any>} vars </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Record<string, any></i></font> } — <i>option variables</i><b><font color="#5BAE98">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>void</i></font>*/
   crit: {
