@@ -542,8 +542,16 @@ let nnb = {
   info: {  },
   warn: {},
   error: {},
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   crit: {
-    fail(lineno, type, ) {}
+    fail(lineno, type, ) {
+      
+    }
   },
   parse: {
     /**
