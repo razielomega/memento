@@ -87,7 +87,7 @@ let nb = {
     // @ts-ignore
     print([msg, lineno.log, error]
       .filter(Boolean)
-      .join("\n"));
+      .join(" ✦ "));
   },
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
   /**
