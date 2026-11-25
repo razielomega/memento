@@ -213,14 +213,11 @@ function getLineNumber() {
     });
 
     full = full.reverse();
-
-    let output_msg = full.join(" →\n");
-    output_msg = `⟣\n${output_msg}\n⟢`;
     
-    let output_log = full.join(" → ");
-    output_msg = `⟣ ${output_log} ⟢`;
+    let output = full.join(" → ");
+    output  = `⟣ ${output} ⟢`;
     
-    return { msg: output_msg, log: output_log };
+    return output;
   }
   else
     return nb.err(`Invalid stack.`, line());
