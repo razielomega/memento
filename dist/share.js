@@ -543,7 +543,7 @@ let nnb = {
   warn: {},
   error: {},
   crit: {
-    fail(lineno) {}
+    fail(lineno, ) {}
   }
 }
 
