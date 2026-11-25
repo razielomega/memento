@@ -540,7 +540,7 @@ let nnb = {
   /** 
   */
   info: {  },
-  
+  error: {}
 }
 
 

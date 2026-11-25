@@ -121,6 +121,6 @@ let nnb = {
   /** 
   */
   info: {  },
-  
+  error: {}
 }
 
