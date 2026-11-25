@@ -432,7 +432,7 @@ let nb = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
-   * @param {{msg:string, log:string}} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
+   * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {?*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?*</i></font> } — <i>the value to return, if specified</i><b><font color="#D5BAEE">
    * @param {string|unknown} [args[].error=""] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the thrown error if called from a try catch</i><b><font color="#D5BAEE">
@@ -449,7 +449,7 @@ let nb = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * only prints when tracing set to true<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the message to prijt</i><b><font color="#5BAE98">
-   * @param {{msg:string, log:string}} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number of the error</i><b><font color="#5BAE98">
+   * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number of the error</i><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {*} [args[].return_val] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>optional return value</i><b><font color="#D5BAEE">
    * @param {string} [args[].error] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>try catch error</i><b><font color="#D5BAEE">
@@ -465,7 +465,7 @@ let nb = {
       return return_val;
   },
   /**
-   * @param {{msg:string, log:string}} lineno 
+   * @param {string} lineno 
    * @param {*} return_val 
    * @return void
    */
@@ -496,7 +496,7 @@ let nb = {
   // *−−−⊣ nb.printFull ⊢−−− // <#69D204>
   /**
    * @param {string} [msg=""]
-   * @param {{msg:string, log:string}} [lineno=""]
+   * @param {string} [lineno=""]
    * @param {string} [error=""]
    */
   printFull(msg="", lineno, error="") {
@@ -511,7 +511,7 @@ let nb = {
   // *−−−⊣ nb.parse ⊢−−− // <#69D204>
   /**
    * @param {string} msg 
-   * @param {{msg:string, log:string}} lineno 
+   * @param {string} lineno 
    * @param {*} return_val 
    * @param {string} error 
    * @param {number} toggle 
