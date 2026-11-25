@@ -547,7 +547,7 @@ let nnb = {
   },
   parse: {
     format(lineno, vars) {
-      for (const [varName, varValue] of Object.entries(vars)) {
+      for (const [var_name, varValue] of Object.entries(vars)) {
         const formattedValue =
           typeof varValue === "object" && varValue !== null
             ? JSON.stringify(varValue)
