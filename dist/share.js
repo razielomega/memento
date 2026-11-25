@@ -761,7 +761,7 @@ function getLineNumber() {
 
     full = full.reverse();
 
-    let output_msg = full.join("→\n");
+    let output_msg = full.join(" →\n");
     output_msg = `⟣\n${output_msg}\n⟢`;
     
     let output_log = full.join(" → ");
