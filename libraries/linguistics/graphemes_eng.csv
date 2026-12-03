@@ -1,0 +1,411 @@
+Grapheme,Grapheme_Name,Grapheme_Type,Phoneme_IPA,Phoneme_Plain_Text,Phoneme_Name,Rarity,Notes,Beginning_Example,Middle_Example,End_Example
+a,letter a,Monograph,/æ/,short a,near-open front unrounded vowel,Common,Default short a in closed syllables,apple,cat,none (illegal)
+a,letter a,Monograph,/eɪ/,long a,close-mid front unrounded diphthong,Common,Long a in open syllables,acorn,paper,none (legal)
+a,letter a,Monograph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed schwa,about,banana,sofa
+a,letter a,Monograph,/ɑ/,short o,open back unrounded vowel,Alternative,Broad a or after w,none (legal),father,none (legal)
+a,letter a,Monograph,/ɔ/,aw,open-mid back rounded vowel,Alternative,Before l or after w in unmerged dialects,all,water,none (legal)
+a,letter a,Monograph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular short e,none (legal),many,none (legal)
+a,letter a,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Reduced unstressed suffix -age/-ate,none (legal),village,senate
+a_e,split digraph a-e (magic e),Split Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Common,Silent-e long a pattern,none (illegal),cake,none (legal)
+a_e,split digraph a-e (magic e),Split Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Alternative,Unstressed -ate/-ace endings,none (illegal),climate,none (legal)
+a_e,split digraph a-e (magic e),Split Digraph,/æ/,short a,near-open front unrounded vowel,Rare,Irregular short a with silent e,none (illegal),have,none (legal)
+a_e,split digraph a-e (magic e),Split Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Standard US is /eɪ/,none (illegal),ate,none (legal)
+aa,aa digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Rare,Loanword long/broad a,aardvark,bazaar,none (legal)
+aar,aar trigraph,R-Controlled Trigraph,/ɑr/,ar,r-colored open back vowel,Rare,R-controlled aa,aardvark,bazaar,none (legal)
+ae,ash ligature / ae digraph,Digraph,/iː/,long e,close front unrounded vowel,Rare,Classical Greek/Latin digraph,aegis,Caesar,algae
+ae,ash ligature / ae digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Classical Greek/Latin short e,aesthetic,haemorrhage,none (legal)
+ae,ash ligature / ae digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Rare,Loanwords and proper nouns,none (legal),Gaelic,sundae
+ai,ai digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Common,Medial long a,aim,rain,none (legal)
+ai,ai digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular short e,none (legal),said,none (legal)
+ai,ai digraph,Digraph,/æ/,short a,near-open front unrounded vowel,Rare,Irregular short a,none (legal),plaid,none (legal)
+ai,ai digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Silent s or loanwords,aisle,none (legal),chai
+ai,ai digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Alternative,Unstressed -tain ending,none (legal),mountain,none (legal)
+ai,ai digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Alternative,Unstressed -ain/-ait ending,none (legal),bargain,none (legal)
+air,air trigraph,R-Controlled Trigraph,/ɛr/,air,r-colored open-mid front vowel,Common,Standard r-controlled air,airy,chair,fair
+al,al digraph,Digraph,/ɔ/,aw,open-mid back rounded vowel,Alternative,Silent l before k,none (legal),walk,none (legal)
+al,al digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Alternative,Silent l before m,almond,calm,none (legal)
+al,al digraph,Digraph,/æ/,short a,near-open front unrounded vowel,Rare,Silent l,none (legal),salmon,none (legal)
+al,al digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Alternative,Syllabic /əl/ in unstressed endings,none (legal),none (legal),metal
+aou,aou trigraph,Trigraph,/aʊ/,ow,open front to near-close back diphthong,Rare,French/Quechua loanword,none (legal),caoutchouc,none (legal)
+ar,ar digraph,R-Controlled Digraph,/ɑr/,ar,r-colored open back vowel,Common,Primary ar sound,arm,park,car
+ar,ar digraph,R-Controlled Digraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Common,Unstressed -ar ending,none (legal),none (legal),dollar
+ar,ar digraph,R-Controlled Digraph,/ɔr/,or,r-colored open-mid back rounded vowel,Alternative,After w,none (legal),quarter,war
+ar,ar digraph,R-Controlled Digraph,/ɛr/,air,r-colored open-mid front vowel,Alternative,Before a vowel,area,canary,none (legal)
+are,are trigraph,R-Controlled Trigraph,/ɛr/,air,r-colored open-mid front vowel,Common,Silent-e r-controlled air,are,care,care
+are,are trigraph,R-Controlled Trigraph,/ɑr/,ar,r-colored open back vowel,Rare,High-frequency irregular word,are,none (legal),are
+arre,arre tetragraph,R-Controlled Tetragraph,/ɑr/,ar,r-colored open back vowel,Rare,French loanword,none (illegal),none (legal),bizarre
+au,au digraph,Digraph,/ɔ/,aw,open-mid back rounded vowel,Common,Primary au sound,author,pause,none (legal)
+au,au digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Alternative,Cot-caught merged dialects,August,caught,none (legal)
+au,au digraph,Digraph,/æ/,short a,near-open front unrounded vowel,Rare,Before gh/nt,aunt,laugh,none (legal)
+au,au digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Rare,Irregular spelling,none (legal),gauge,none (legal)
+au,au digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Rare,French loanwords,none (legal),chauffeur,mauve
+au,au digraph,Digraph,/aʊ/,ow,open front to near-close back diphthong,Rare,German loanwords,none (legal),sauerkraut,none (legal)
+augh,augh tetragraph,Tetragraph,/ɔ/,aw,open-mid back rounded vowel,Alternative,Silent gh,none (legal),caught,none (legal)
+augh,augh tetragraph,Tetragraph,/ɑ/,short o,open back unrounded vowel,Alternative,Cot-caught merged US pronunciation,none (legal),caught,none (legal)
+aur,aur trigraph,R-Controlled Trigraph,/ɔr/,or,r-colored open-mid back rounded vowel,Rare,R-controlled au,aura,dinosaur,centaur
+aw,aw digraph,Digraph,/ɔ/,aw,open-mid back rounded vowel,Common,Final/pre-consonantal aw,awful,lawn,saw
+aw,aw digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Alternative,Cot-caught merged US pronunciation,awful,lawn,saw
+ay,ay digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Common,Final long a,none (legal),player,day
+ay,ay digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular third-person verb,none (legal),says,none (legal)
+ay,ay digraph,Digraph,/iː/,long e,close front unrounded vowel,Rare,Irregular nautical term,none (legal),none (legal),quay
+ay,ay digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Alternative,Unstressed -day in rapid speech,none (legal),none (legal),Sunday
+aye,aye trigraph,Trigraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Affirmative vote,aye,none (legal),aye
+b,letter b,Monograph,/b/,b,voiced bilabial plosive,Common,Standard b,bat,cabin,web
+bb,bb digraph,Digraph,/b/,b,voiced bilabial plosive,Common,Doubled b after short vowel,none (illegal),rabbit,ebb
+bd,bd digraph,Digraph,/d/,d,voiced alveolar plosive,Rare,Silent initial b (Greek),bdellium,none (legal),none (legal)
+be,be digraph,Digraph,/b/,b,voiced bilabial plosive,Alternative,Word-final b with silent e,none (illegal),describe,globe
+bh,bh digraph,Digraph,/b/,b,voiced bilabial plosive,Rare,South Asian loanwords,bhaji,none (legal),none (legal)
+bt,bt digraph,Digraph,/t/,t,voiceless alveolar plosive,Rare,Silent etymological b,none (illegal),subtle,doubt
+c,letter c,Monograph,/k/,k,voiceless velar plosive,Common,Hard c before a / o / u or consonant,cat,music,none (legal)
+c,letter c,Monograph,/s/,s,voiceless alveolar fricative,Common,Soft c before e  i / y,city,pencil,none (legal)
+c,letter c,Monograph,/ʃ/,sh,voiceless postalveolar fricative,Alternative,Palatalized before ia/io/ea,none (legal),special,none (legal)
+c,letter c,Monograph,/tʃ/,ch,voiceless postalveolar affricate,Rare,Italian loanwords before e/i,cello,concerto,none (legal)
+c,letter c,Monograph,/ɡ/,g,voiced velar plosive,Rare,Voiced variant in unstressed syllable,none (legal),second,none (legal)
+cc,cc digraph,Digraph,/k/,k,voiceless velar plosive,Common,Hard cc,none (illegal),soccer,none (legal)
+cc,cc digraph,Digraph,/k/ + /s/,k + s,voiceless velar plosive + voiceless alveolar fricative cluster,Alternative,Hard c + soft c before e/i,none (illegal),accept,none (legal)
+cc,cc digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Rare,Italian loanwords,none (illegal),cappuccino,none (legal)
+ce,ce digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Word-final soft c with silent e,none (illegal),license,face
+ce,ce digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,Palatalized before a,none (illegal),ocean,none (legal)
+ch,ch digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Common,Native English ch,chip,teacher,much
+ch,ch digraph,Digraph,/k/,k,voiceless velar plosive,Common,Greek loanwords,chorus,school,stomach
+ch,ch digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Alternative,French loanwords,chef,machine,none (legal)
+ch,ch digraph,Digraph,/h/,h,voiceless glottal fricative,Rare,Hebrew/Yiddish loanword variant,chutzpah,none (legal),none (legal)
+ch,ch digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Rare,Voiced variant in unstressed endings,none (legal),none (legal),spinach
+che,che trigraph,Trigraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,French loanword final ch + silent e,none (illegal),none (legal),quiche
+chm,chm trigraph,Trigraph,/m/,m,voiced bilabial nasal,Rare,Silent ch,none (illegal),none (legal),drachm
+cht,cht trigraph,Trigraph,/t/,t,voiceless alveolar plosive,Rare,Silent ch (Dutch loanword),none (illegal),none (legal),yacht
+chth,chth tetragraph,Tetragraph,/θ/,th (unvoiced),voiceless dental fricative,Rare,Silent initial ch (Greek),chthonic,none (legal),none (legal)
+ci,ci digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Soft c before i,city,pencil,none (legal)
+ci,ci digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Common,Palatalized suffix -cial/-cian/-cient,none (legal),special,none (legal)
+ck,ck digraph,Digraph,/k/,k,voiceless velar plosive,Common,After single short vowel,none (illegal),pocket,duck
+ck,ck digraph,Digraph,/ɡ/,g,voiced velar plosive,Rare,Assimilated voiced cluster,none (illegal),blackguard,none (legal)
+cq,cq digraph,Digraph,/k/,k,voiceless velar plosive,Rare,Latin prefix ad- assimilated,none (illegal),acquire,none (legal)
+cqu,cqu trigraph,Trigraph,/k/,k,voiceless velar plosive,Rare,Silent c + qu as /k/,none (illegal),lacquer,none (legal)
+ct,ct digraph,Digraph,/t/,t,voiceless alveolar plosive,Rare,Silent etymological c,none (illegal),indict,none (legal)
+cy,cy digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Soft c before y,cycle,fancy,none (legal)
+cz,cz digraph,Digraph,/z/,z,voiced alveolar fricative,Rare,Slavic loanword,czar,czarina,none (legal)
+cz,cz digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Rare,West Slavic digraph,none (legal),none (legal),Czech
+d,letter d,Monograph,/d/,d,voiced alveolar plosive,Common,Standard d,dog,ladder,bed
+d,letter d,Monograph,/t/,t,voiceless alveolar plosive,Alternative,Rare root-final devoicing,none (legal),none (legal),iced
+dd,dd digraph,Digraph,/d/,d,voiced alveolar plosive,Common,Doubled d,none (illegal),ladder,add
+de,de digraph,Digraph,/d/,d,voiced alveolar plosive,Alternative,Word-final d with silent e,none (illegal),inside,code
+de,de digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Rare,Palatalized before u,none (illegal),grandeur,none (legal)
+dg,dg digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Alternative,Before consonant/suffix,none (illegal),judgment,none (legal)
+dge,dge trigraph,Trigraph,/dʒ/,j,voiced postalveolar affricate,Common,After short vowel at word end,none (illegal),none (legal),bridge
+dh,dh digraph,Digraph,/d/,d,voiced alveolar plosive,Rare,South Asian loanwords,dharma,none (legal),none (legal)
+di,di digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Rare,Palatalized d before i,none (legal),soldier,none (legal)
+dj,dj digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Rare,Latin prefix ad- + j,none (legal),adjacent,none (legal)
+e,letter e,Monograph,/ɛ/,short e,open-mid front unrounded vowel,Common,Short e in closed syllables,egg,bed,none (legal)
+e,letter e,Monograph,/iː/,long e,close front unrounded vowel,Common,Long e in open syllables,equal,none (legal),me
+e,letter e,Monograph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed schwa,none (legal),taken,none (legal)
+e,letter e,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Alternative,Raised short e,English,pretty,none (legal)
+e,letter e,Monograph,/j/,y,voiced palatal approximant,Rare,Initial glide in eu,none (legal),feud,none (legal)
+e_e,split digraph e-e (magic e),Split Digraph,/iː/,long e,close front unrounded vowel,Common,Silent-e long e pattern,none (illegal),these,none (legal)
+e_e,split digraph e-e (magic e),Split Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular r-colored or lax e,none (illegal),were,none (legal)
+é,e-acute,Monograph,/eɪ/,long a,close-mid front unrounded diphthong,Rare,French acute accent,none (legal),fiancé,café
+ea,ea digraph,Digraph,/iː/,long e,close front unrounded vowel,Common,Primary ea sound,eat,dream,sea
+ea,ea digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Common,Short e ea,none (legal),bread,none (legal)
+ea,ea digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Rare,Long a ea,none (legal),great,none (legal)
+ea,ea digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Rare,Unstressed schwa,none (legal),ocean,none (legal)
+ear,ear trigraph,R-Controlled Trigraph,/ɪr/,ear,r-colored near-close front vowel,Common,Primary ear sound,ear,hear,none (legal)
+ear,ear trigraph,R-Controlled Trigraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Alternative,R-controlled ur sound,earth,learn,none (legal)
+ear,ear trigraph,R-Controlled Trigraph,/ɛr/,air,r-colored open-mid front vowel,Rare,R-controlled air sound,none (legal),bear,none (legal)
+ear,ear trigraph,R-Controlled Trigraph,/ɑr/,ar,r-colored open back vowel,Rare,R-controlled ar sound,none (legal),heart,none (legal)
+eau,eau trigraph,Trigraph,/oʊ/,long o,close-mid back rounded diphthong,Rare,French loanword long o,none (legal),none (legal),plateau
+eau,eau trigraph,Trigraph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Rare,French loanword long u,none (legal),beauty,none (legal)
+ed,ed digraph,Digraph,/d/,d,voiced alveolar plosive,Common,Past tense after voiced sounds,none (legal),none (legal),played
+ed,ed digraph,Digraph,/t/,t,voiceless alveolar plosive,Common,Past tense after voiceless sounds,none (legal),none (legal),walked
+ee,ee digraph,Digraph,/iː/,long e,close front unrounded vowel,Common,Primary ee sound,eel,green,tree
+ee,ee digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Shortened vowel in US speech,none (legal),been,none (legal)
+ee,ee digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Rare,Unaccented French -ée,none (legal),none (legal),puree
+eer,eer trigraph,R-Controlled Trigraph,/ɪr/,ear,r-colored near-close front vowel,Common,R-controlled ee,eerie,career,deer
+ei,ei digraph,Digraph,/iː/,long e,close front unrounded vowel,Alternative,After c or in open syllables,none (legal),receive,none (legal)
+ei,ei digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Alternative,Long a ei,none (legal),vein,none (legal)
+ei,ei digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,German loanwords or variants,either,stein,none (legal)
+ei,ei digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Short e ei,none (legal),heifer,none (legal)
+ei,ei digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Unstressed -feit/-eign,none (legal),forfeit,none (legal)
+ei,ei digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Rare,Reduced schwa in unstressed syllable,none (legal),foreign,none (legal)
+eigh,eigh tetragraph,Tetragraph,/eɪ/,long a,close-mid front unrounded diphthong,Alternative,Silent gh long a,eight,weight,none (legal)
+eigh,eigh tetragraph,Tetragraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Silent gh long i,none (legal),height,none (legal)
+eir,eir trigraph,R-Controlled Trigraph,/ɛr/,air,r-colored open-mid front vowel,Rare,R-controlled air,none (legal),their,none (legal)
+eir,eir trigraph,R-Controlled Trigraph,/ɪr/,ear,r-colored near-close front vowel,Rare,R-controlled ear,none (legal),weird,none (legal)
+el,el digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Alternative,Syllabic /əl/ in unstressed endings,none (legal),none (legal),camel
+eo,eo digraph,Digraph,/iː/,long e,close front unrounded vowel,Rare,Irregular long e,none (legal),people,none (legal)
+eo,eo digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular short e,none (legal),leopard,none (legal)
+eo,eo digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Rare,Irregular long o,none (legal),yeoman,none (legal)
+eo,eo digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Alternative,Unstressed -geon/-cheon,none (legal),pigeon,none (legal)
+er,er digraph,R-Controlled Digraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Common,Stressed r-controlled er,err,person,her
+er,er digraph,R-Controlled Digraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Common,Unstressed schwar,none (legal),none (legal),water
+er,er digraph,R-Controlled Digraph,/ɑr/,ar,r-colored open back vowel,Rare,US sergeant uses /ɑr/,none (legal),sergeant,clerk
+ere,ere trigraph,R-Controlled Trigraph,/ɪr/,ear,r-colored near-close front vowel,Alternative,Silent-e ear sound,ere,here,here
+ere,ere trigraph,R-Controlled Trigraph,/ɛr/,air,r-colored open-mid front vowel,Alternative,Silent-e air sound,none (legal),there,there
+ere,ere trigraph,R-Controlled Trigraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Rare,Irregular stressed form,none (legal),were,were
+err,err trigraph,R-Controlled Trigraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Rare,Doubled r,err,none (legal),err
+es,es digraph,Digraph,/z/,z,voiced alveolar fricative,Common,Plural/verb ending after voiced sounds,none (legal),none (legal),dogs
+eu,eu digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Alternative,Long oo eu,none (legal),sleuth,none (legal)
+eu,eu digraph,Digraph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Alternative,Yoo-sound eu,Europe,feud,none (legal)
+eu,eu digraph,Digraph,/ɔɪ/,oy,open-mid back rounded to near-close front diphthong,Rare,German loanword,eustachian,Freud,none (legal)
+eur,eur trigraph,R-Controlled Trigraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Rare,French -eur ending,none (legal),none (legal),masseur
+ew,ew digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Common,Final long oo,none (legal),grew,new
+ew,ew digraph,Digraph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Common,Final yoo-sound,ewe,curfew,few
+ew,ew digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Rare,Irregular long o,none (legal),none (legal),sew
+ey,ey digraph,Digraph,/iː/,long e,close front unrounded vowel,Common,Unstressed final long e,none (legal),none (legal),monkey
+ey,ey digraph,Digraph,/eɪ/,long a,close-mid front unrounded diphthong,Alternative,Stressed final long a,eyrie,obey,they
+ey,ey digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Irregular long i,eye,geyser,none (legal)
+f,letter f,Monograph,/f/,f,voiceless labiodental fricative,Common,Standard f,fan,after,leaf
+f,letter f,Monograph,/v/,v,voiced labiodental fricative,Rare,High-frequency function word,none (legal),none (legal),of
+ff,ff digraph,Digraph,/f/,f,voiceless labiodental fricative,Common,Doubled f,none (illegal),coffee,cliff
+ft,ft digraph,Digraph,/f/,f,voiceless labiodental fricative,Rare,Silent t after f,none (illegal),soften,none (legal)
+g,letter g,Monograph,/ɡ/,g,voiced velar plosive,Common,Hard g,go,tiger,bag
+g,letter g,Monograph,/dʒ/,j,voiced postalveolar affricate,Common,Soft g before e / i / y,gem,magic,none (legal)
+g,letter g,Monograph,/ʒ/,zh,voiced postalveolar fricative,Rare,French loanword soft g,genre,regime,none (legal)
+ge,ge digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Common,Word-final soft g with silent e,none (illegal),pigeon,cage
+ge,ge digraph,Digraph,/ʒ/,zh,voiced postalveolar fricative,Rare,French loanword final ge,none (illegal),none (legal),beige
+gg,gg digraph,Digraph,/ɡ/,g,voiced velar plosive,Common,Doubled hard g,none (illegal),bigger,egg
+gg,gg digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Rare,Soft g before e,none (illegal),suggest,none (legal)
+gh,yogh / gh digraph,Digraph,/ɡ/,g,voiced velar plosive,Alternative,Initial hard g,ghost,none (legal),none (legal)
+gh,yogh / gh digraph,Digraph,/f/,f,voiceless labiodental fricative,Alternative,Word-final f sound,none (legal),none (legal),laugh
+gh,yogh / gh digraph,Digraph,/p/,p,voiceless bilabial plosive,Rare,Archaic variant of hiccup,none (legal),hiccough,none (legal)
+gi,gi digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Common,Soft g before i,giant,religion,none (legal)
+gl,gl digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Rare,Italian silent g before l,none (legal),intaglio,none (legal)
+gm,gm digraph,Digraph,/m/,m,voiced bilabial nasal,Rare,Silent g before final m,none (legal),diaphragm,phlegm
+gn,gn digraph,Digraph,/n/,n,voiced alveolar nasal,Alternative,Silent g before n,gnat,design,sign
+gu,gu digraph,Digraph,/ɡ/,g,voiced velar plosive,Alternative,Hard g with silent u,guard,guide,none (legal)
+gue,gue trigraph,Trigraph,/ɡ/,g,voiced velar plosive,Alternative,Final hard g with silent ue,none (illegal),none (legal),league
+gy,gy digraph,Digraph,/dʒ/,j,voiced postalveolar affricate,Common,Soft g before y,gym,energy,allergy
+h,letter h,Monograph,/h/,h,voiceless glottal fricative,Common,Standard h,hat,behind,none (legal)
+ho,ho digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Rare,Silent initial h + short o,honest,dishonest,none (legal)
+i,letter i,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Common,Short i in closed syllables,in,pig,none (legal)
+i,letter i,Monograph,/aɪ/,long i,open front to near-close front diphthong,Common,Long i in open syllables or before ld/nd,item,tiger,none (legal)
+i,letter i,Monograph,/iː/,long e,close front unrounded vowel,Alternative,Loanword long e,none (legal),machine,ski
+i,letter i,Monograph,/ə/,schwa,mid central unrounded vowel,Alternative,Unstressed schwa,none (legal),pencil,none (legal)
+i,letter i,Monograph,/j/,y,voiced palatal approximant,Alternative,Y-glide before another vowel,none (legal),onion,none (legal)
+i,letter i,Monograph,/æ/,short a,near-open front unrounded vowel,Rare,French spelling quirk,none (legal),meringue,none (legal)
+i_e,split digraph i-e (magic e),Split Digraph,/aɪ/,long i,open front to near-close front diphthong,Common,Silent-e long i pattern,none (illegal),bike,none (legal)
+i_e,split digraph i-e (magic e),Split Digraph,/iː/,long e,close front unrounded vowel,Alternative,French loanword -ine/-ique,none (illegal),police,none (legal)
+i_e,split digraph i-e (magic e),Split Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Alternative,Word-final v + silent e or -ive suffix,none (illegal),give,none (legal)
+ia,ia digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Unstressed -riage ending,none (legal),marriage,none (legal)
+ie,ie digraph,Digraph,/iː/,long e,close front unrounded vowel,Common,Medial long e,none (legal),field,none (legal)
+ie,ie digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Common,Final long i,none (legal),none (legal),pie
+ie,ie digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular short e,none (legal),friend,none (legal)
+ie,ie digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Irregular short i,none (legal),mischief,sieve
+ier,ier trigraph,R-Controlled Trigraph,/ɪr/,ear,r-colored near-close front vowel,Alternative,R-controlled ie,none (legal),fierce,pier
+ieu,ieu trigraph,Trigraph,/uː/,long u / oo,close back rounded vowel,Rare,French loanword,none (legal),lieutenant,lieu
+igh,igh trigraph,Trigraph,/aɪ/,long i,open front to near-close front diphthong,Common,Silent gh long i,none (legal),night,high
+il,il digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Alternative,Syllabic /əl/ in unstressed endings,none (legal),none (legal),pencil
+io,io digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed -tion/-sion schwa,none (legal),nation,none (legal)
+ir,ir digraph,R-Controlled Digraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Common,Stressed r-controlled ir,irk,bird,fir
+ire,ire trigraph,R-Controlled Trigraph,/aɪ/ + /ər/,aɪ/ + /ər,phoneme,Common,Triphthong/disyllabic r-controlled i,ire,tire,fire
+is,is digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Silent etymological s,island,none (legal),none (legal)
+j,letter j,Monograph,/dʒ/,j,voiced postalveolar affricate,Common,Standard English j,jam,major,none (legal)
+j,letter j,Monograph,/h/,h,voiceless glottal fricative,Rare,Spanish loanwords,jalapeño,fajita,none (legal)
+j,letter j,Monograph,/j/,y,voiced palatal approximant,Rare,Germanic/Hebrew loanwords,none (legal),hallelujah,none (legal)
+j,letter j,Monograph,/ʒ/,zh,voiced postalveolar fricative,Rare,French loanwords,none (legal),bijou,none (legal)
+ju,ju digraph,Digraph,/w/,w,voiced labial-velar approximant,Rare,Spanish j + u glide,none (legal),marijuana,none (legal)
+k,letter k,Monograph,/k/,k,voiceless velar plosive,Common,Standard k,kite,baker,milk
+kh,kh digraph,Digraph,/k/,k,voiceless velar plosive,Rare,South/Central Asian loanwords,khaki,none (legal),none (legal)
+kn,kn digraph,Digraph,/n/,n,voiced alveolar nasal,Common,Silent initial k before n,knee,acknowledge,none (legal)
+l,letter l,Monograph,/l/,l,voiced alveolar lateral approximant,Common,Standard l,leg,help,none (legal)
+ld,ld digraph,Digraph,/d/,d,voiced alveolar plosive,Rare,Silent l in modal verbs,none (illegal),none (legal),would
+le,le digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Common,Consonant + le syllabic ending,none (illegal),none (legal),table
+lf,lf digraph,Digraph,/f/,f,voiceless labiodental fricative,Rare,Silent l before f,none (illegal),none (legal),half
+lk,lk digraph,Digraph,/k/,k,voiceless velar plosive,Rare,Silent l before k,none (illegal),none (legal),walk
+ll,ll digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Common,Doubled l,none (illegal),yellow,bell
+ll,ll digraph,Digraph,/j/,y,voiced palatal approximant,Rare,Spanish double-l,llama,tortilla,none (legal)
+lm,lm digraph,Digraph,/m/,m,voiced bilabial nasal,Rare,Silent l before m,none (illegal),salmon,calm
+ln,ln digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Silent l before n,none (illegal),none (legal),kiln
+lv,lv digraph,Digraph,/v/,v,voiced labiodental fricative,Rare,Silent l before v,none (illegal),halves,salve
+m,letter m,Monograph,/m/,m,voiced bilabial nasal,Common,Standard m,man,hammer,swim
+mb,mb digraph,Digraph,/m/,m,voiced bilabial nasal,Alternative,Silent b after m,none (illegal),climbing,lamb
+me,me digraph,Digraph,/m/,m,voiced bilabial nasal,Alternative,Word-final m with silent e,none (illegal),none (legal),home
+mm,mm digraph,Digraph,/m/,m,voiced bilabial nasal,Common,Doubled m,none (illegal),hammer,none (legal)
+mn,mn digraph,Digraph,/m/,m,voiced bilabial nasal,Rare,Word-final silent n after m,none (illegal),autumnal,hymn
+mn,mn digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Word-initial silent m before n,mnemonic,none (legal),none (legal)
+mp,mp digraph,Digraph,/m/,m,voiced bilabial nasal,Rare,Archaic spelling of controller,none (illegal),comptroller,none (legal)
+n,letter n,Monograph,/n/,n,voiced alveolar nasal,Common,Standard n,no,sunlight,sun
+n,letter n,Monograph,/ŋ/,ng,voiced velar nasal,Common,Velar nasal before k or hard g,none (illegal),sink,none (legal)
+nd,nd digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Silent d in consonant cluster,none (illegal),handsome,none (legal)
+nd,nd digraph,Digraph,/ŋ/,ng,voiced velar nasal,Rare,Assimilated velar nasal + silent d,none (illegal),handkerchief,none (legal)
+ne,ne digraph,Digraph,/n/,n,voiced alveolar nasal,Alternative,Word-final n with silent e,none (illegal),none (legal),stone
+ng,engma / ng digraph,Digraph,/ŋ/,ng,voiced velar nasal,Common,Standard ng digraph,none (illegal),singer,sing
+ngue,ngue tetragraph,Tetragraph,/ŋ/,ng,voiced velar nasal,Rare,Final ng with silent ue,none (illegal),none (legal),tongue
+nh,nh digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Portuguese palatal nasal adapted,none (illegal),piranha,none (legal)
+nn,nn digraph,Digraph,/n/,n,voiced alveolar nasal,Common,Doubled n,none (illegal),dinner,inn
+o,letter o,Monograph,/ɑ/,short o,open back unrounded vowel,Common,Short o in closed syllables,hot,stop,none (legal)
+o,letter o,Monograph,/oʊ/,long o,close-mid back rounded diphthong,Common,Long o in open syllables,open,over,go
+o,letter o,Monograph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed schwa,none (legal),lemon,none (legal)
+o,letter o,Monograph,/ʌ/,short u,open-mid back unrounded vowel,Common,Short u sound (often near m / n / v /th),other,mother,none (legal)
+o,letter o,Monograph,/uː/,long u / oo,close back rounded vowel,Alternative,Long oo in high-frequency words,none (legal),none (legal),do
+o,letter o,Monograph,/ʊ/,short oo,near-close near-back rounded vowel,Rare,Short oo sound,none (legal),woman,none (legal)
+o,letter o,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Irregular plural vowel,none (legal),women,none (legal)
+o,letter o,Monograph,/w/ + /ʌ/,w + short u,voiced labial-velar approximant + open-mid back unrounded vowel,Rare,Initial w-glide + short u,one,everyone,none (legal)
+o_e,split digraph o-e (magic e),Split Digraph,/oʊ/,long o,close-mid back rounded diphthong,Common,Silent-e long o pattern,none (illegal),home,none (legal)
+o_e,split digraph o-e (magic e),Split Digraph,/ʌ/,short u,open-mid back unrounded vowel,Alternative,Word-final v/m/n + silent e,none (illegal),come,none (legal)
+o_e,split digraph o-e (magic e),Split Digraph,/uː/,long u / oo,close back rounded vowel,Rare,Irregular long oo,none (illegal),move,none (legal)
+oa,oa digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Common,Medial long o,oat,boat,none (legal)
+oa,oa digraph,Digraph,/ɔ/,aw,open-mid back rounded vowel,Rare,Irregular aw sound,none (legal),broad,none (legal)
+oar,oar trigraph,R-Controlled Trigraph,/ɔr/,or,r-colored open-mid back rounded vowel,Common,R-controlled oa,oar,board,roar
+oe,ethel ligature / oe digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Common,Final long o,none (legal),goes,toe
+oe,ethel ligature / oe digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Rare,Irregular long oo,none (legal),none (legal),shoe
+oe,ethel ligature / oe digraph,Digraph,/ʌ/,short u,open-mid back unrounded vowel,Rare,Irregular short u,none (legal),does,none (legal)
+oe,ethel ligature / oe digraph,Digraph,/iː/,long e,close front unrounded vowel,Rare,Classical Greek/Latin oe,none (legal),phoenix,none (legal)
+oe,ethel ligature / oe digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Classical short e,oestrogen,foetid,none (legal)
+oi,oi digraph,Digraph,/ɔɪ/,oy,open-mid back rounded to near-close front diphthong,Common,Medial oy diphthong,oil,coin,none (legal)
+ol,ol digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Alternative,Syllabic /əl/ in unstressed endings,none (legal),none (legal),carol
+oo,oo digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Common,Long oo,ooze,moon,none (legal)
+oo,oo digraph,Digraph,/ʊ/,short oo,near-close near-back rounded vowel,Common,Short oo,none (legal),book,none (legal)
+oo,oo digraph,Digraph,/ʌ/,short u,open-mid back unrounded vowel,Rare,Irregular short u,none (legal),blood,none (legal)
+oo,oo digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Rare,Irregular long o,none (legal),brooch,none (legal)
+oor,oor trigraph,R-Controlled Trigraph,/ɔr/,or,r-colored open-mid back rounded vowel,Alternative,R-controlled long o,none (legal),none (legal),door
+oor,oor trigraph,R-Controlled Trigraph,/ʊr/,oor / ure,r-colored near-close back vowel,Alternative,R-controlled short oo,none (legal),none (legal),poor
+or,or digraph,R-Controlled Digraph,/ɔr/,or,r-colored open-mid back rounded vowel,Common,Stressed r-controlled or,orbit,fork,for
+or,or digraph,R-Controlled Digraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Common,Unstressed schwar,none (legal),none (legal),doctor
+or,or digraph,R-Controlled Digraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Alternative,After w,none (legal),word,none (legal)
+ore,ore trigraph,R-Controlled Trigraph,/ɔr/,or,r-colored open-mid back rounded vowel,Common,Silent-e r-controlled or,ore,store,more
+ou,ou digraph,Digraph,/aʊ/,ow,open front to near-close back diphthong,Common,Primary ou diphthong,out,cloud,none (legal)
+ou,ou digraph,Digraph,/ʌ/,short u,open-mid back unrounded vowel,Alternative,Short u ou,none (legal),touch,none (legal)
+ou,ou digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Alternative,French loanword long oo,none (legal),soup,none (legal)
+ou,ou digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Alternative,Long o ou,none (legal),soul,none (legal)
+ou,ou digraph,Digraph,/ʊ/,short oo,near-close near-back rounded vowel,Rare,Short oo in modal verbs,none (legal),could,none (legal)
+ou,ou digraph,Digraph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed -ous suffix,none (legal),famous,none (legal)
+ou,ou digraph,Digraph,/w/,w,voiced labial-velar approximant,Rare,French/German loanword,ouija,none (legal),none (legal)
+ough,ough tetragraph,Tetragraph,/oʊ/,long o,close-mid back rounded diphthong,Alternative,Silent gh long o,none (legal),none (legal),though
+ough,ough tetragraph,Tetragraph,/uː/,long u / oo,close back rounded vowel,Alternative,Silent gh long oo,none (legal),none (legal),through
+ough,ough tetragraph,Tetragraph,/ɔ/,aw,open-mid back rounded vowel,Alternative,Silent gh aw sound,none (legal),thought,none (legal)
+ough,ough tetragraph,Tetragraph,/ɑ/,short o,open back unrounded vowel,Alternative,Cot-caught merged US pronunciation,none (legal),thought,none (legal)
+ough,ough tetragraph,Tetragraph,/aʊ/,ow,open front to near-close back diphthong,Alternative,Silent gh ow diphthong,none (legal),drought,bough
+oul,oul trigraph,Trigraph,/ʊ/,short oo,near-close near-back rounded vowel,Rare,Silent l in modal verbs,none (legal),would,none (legal)
+our,our trigraph,R-Controlled Trigraph,/ɔr/,or,r-colored open-mid back rounded vowel,Alternative,R-controlled long o,none (legal),court,four
+our,our trigraph,R-Controlled Trigraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Alternative,Stressed r-controlled ur,none (legal),journey,none (legal)
+our,our trigraph,R-Controlled Trigraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Alternative,Unstressed schwar,none (legal),none (legal),colour
+our,our trigraph,R-Controlled Trigraph,/aʊ/ + /ər/,aʊ/ + /ər,phoneme,Common,Triphthong/disyllabic r-controlled ou,our,none (legal),sour
+ow,ow digraph,Digraph,/aʊ/,ow,open front to near-close back diphthong,Common,Ow diphthong,owl,brown,cow
+ow,ow digraph,Digraph,/oʊ/,long o,close-mid back rounded diphthong,Common,Long o ow,own,window,snow
+ow,ow digraph,Digraph,/ɑ/,short o,open back unrounded vowel,Rare,Shortened vowel in derived form,none (legal),knowledge,none (legal)
+oy,oy digraph,Digraph,/ɔɪ/,oy,open-mid back rounded to near-close front diphthong,Common,Final oy diphthong,oyster,royal,boy
+oye,oye trigraph,Trigraph,/ɔɪ/,oy,open-mid back rounded to near-close front diphthong,Rare,Archaic final e,none (illegal),none (legal),gargoyle
+p,letter p,Monograph,/p/,p,voiceless bilabial plosive,Common,Standard p,pen,happy,top
+pb,pb digraph,Digraph,/b/,b,voiced bilabial plosive,Rare,Silent p before voiced b,none (illegal),cupboard,none (legal)
+pe,pe digraph,Digraph,/p/,p,voiceless bilabial plosive,Alternative,Word-final p with silent e,none (illegal),none (legal),hope
+ph,phi / ph digraph,Digraph,/f/,f,voiceless labiodental fricative,Common,Greek phi loanwords,phone,photo,graph
+ph,phi / ph digraph,Digraph,/v/,v,voiced labiodental fricative,Rare,Voiced variant of ph,none (legal),Stephen,none (legal)
+ph,phi / ph digraph,Digraph,/p/,p,voiceless bilabial plosive,Rare,Compound sheep + herd,none (legal),shepherd,none (legal)
+phth,phth tetragraph,Tetragraph,/θ/,th (unvoiced),voiceless dental fricative,Rare,Silent ph before th (Greek),phthisis,diphthong,none (legal)
+pn,pn digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Silent initial p before n (Greek),pneumonia,none (legal),none (legal)
+pp,pp digraph,Digraph,/p/,p,voiceless bilabial plosive,Common,Doubled p,none (illegal),happy,none (legal)
+pph,pph trigraph,Trigraph,/f/,f,voiceless labiodental fricative,Rare,Doubled ph,none (illegal),sapphire,none (legal)
+ps,ps digraph,Digraph,/s/,s,voiceless alveolar fricative,Rare,Silent initial p before s (Greek),psalm,none (legal),none (legal)
+psh,psh trigraph,Trigraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,Interjection with silent p,pshaw,none (legal),none (legal)
+pt,pt digraph,Digraph,/t/,t,voiceless alveolar plosive,Rare,Silent p before t,pterodactyl,receipt,none (legal)
+q,letter q,Monograph,/k/,k,voiceless velar plosive,Rare,Loanword q without u,Qantas,none (legal),Iraq
+qu,qu digraph,Digraph,/k/ + /w/,k + w,voiceless velar plosive + voiced labial-velar approximant cluster,Common,Standard English qu cluster,queen,quiet,none (legal)
+qu,qu digraph,Digraph,/k/,k,voiceless velar plosive,Alternative,French/Spanish loanwords,quiche,mosquito,none (legal)
+que,que trigraph,Trigraph,/k/,k,voiceless velar plosive,Alternative,Word-final French -que,none (illegal),none (legal),unique
+r,letter r,Monograph,/r/,r,voiced postalveolar approximant,Common,Standard r,red,star,none (legal)
+re,re digraph,Digraph,/r/,r,voiced postalveolar approximant,Alternative,Word-final r with silent e,none (illegal),none (legal),care
+rh,rh digraph,Digraph,/r/,r,voiced postalveolar approximant,Rare,Greek rho loanwords,rhyme,myrrh,myrrh
+rps,rps trigraph,Trigraph,/r/,r,voiced postalveolar approximant,Rare,Silent ps (French loanword),none (illegal),none (legal),corps
+rr,rr digraph,Digraph,/r/,r,voiced postalveolar approximant,Common,Doubled r,none (illegal),carrot,purr
+rrh,rrh digraph,Digraph,/r/,r,voiced postalveolar approximant,Rare,Greek doubled rho,none (illegal),diarrhea,myrrh
+rt,rt digraph,Digraph,/r/,r,voiced postalveolar approximant,Rare,Silent t in compound,none (illegal),mortgage,none (legal)
+s,letter s,Monograph,/s/,s,voiceless alveolar fricative,Common,Voiceless s,sun,listen,bus
+s,letter s,Monograph,/z/,z,voiced alveolar fricative,Common,Voiced s between vowels or after voiced sounds,none (legal),rose,is
+s,letter s,Monograph,/ʃ/,sh,voiceless postalveolar fricative,Alternative,Palatalized s,sure,sugar,none (legal)
+s,letter s,Monograph,/ʒ/,zh,voiced postalveolar fricative,Alternative,Voiced palatalized s,none (legal),measure,none (legal)
+sc,sc digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Silent c before e/i,science,muscle,none (legal)
+sc,sc digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,Palatalized sc,none (legal),fascist,none (legal)
+sc,sc digraph,Digraph,/z/,z,voiced alveolar fricative,Rare,Voiced variant,none (legal),discern,none (legal)
+sch,sch trigraph,Trigraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,German/Yiddish loanwords,schwa,none (legal),none (legal)
+sch,sch trigraph,Trigraph,/s/,s,voiceless alveolar fricative,Rare,Silent ch variant,schism,none (legal),none (legal)
+se,se digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Voiceless s with silent e,none (illegal),none (legal),house
+se,se digraph,Digraph,/z/,z,voiced alveolar fricative,Common,Voiced s with silent e,none (illegal),none (legal),please
+sh,esh digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Common,Standard sh digraph,ship,fisher,fish
+si,si digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Common,Palatalized -sion after consonant,none (legal),mansion,none (legal)
+si,si digraph,Digraph,/ʒ/,zh,voiced postalveolar fricative,Common,Voiced -sion after vowel,none (legal),vision,none (legal)
+sl,sl digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Rare,Silent s before l,none (illegal),island,none (legal)
+sn,sn digraph,Digraph,/n/,n,voiced alveolar nasal,Rare,Archaic legal term with silent s,none (illegal),puisne,none (legal)
+sp,sp digraph,Digraph,/z/,z,voiced alveolar fricative,Rare,Voiced s + silent p,none (illegal),raspberry,none (legal)
+ss,ss digraph,Digraph,/s/,s,voiceless alveolar fricative,Common,Doubled voiceless s,none (illegal),lesson,miss
+ss,ss digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Common,Palatalized ss,none (illegal),mission,none (legal)
+ss,ss digraph,Digraph,/z/,z,voiced alveolar fricative,Rare,Voiced doubled s,none (illegal),dessert,possess
+st,st digraph,Digraph,/s/,s,voiceless alveolar fricative,Alternative,Silent t after s,none (illegal),listen,none (legal)
+sth,sth trigraph,Trigraph,/z/,z,voiced alveolar fricative,Rare,Voiced s + silent th,none (illegal),asthma,none (legal)
+sw,sw digraph,Digraph,/s/,s,voiceless alveolar fricative,Rare,Silent w after s,sword,answer,none (legal)
+t,letter t,Monograph,/t/,t,voiceless alveolar plosive,Common,Standard t,top,water,cat
+tch,tch trigraph,Trigraph,/tʃ/,ch,voiceless postalveolar affricate,Common,After single short vowel,none (illegal),kitchen,catch
+te,te digraph,Digraph,/t/,t,voiceless alveolar plosive,Alternative,Word-final t with silent e,none (illegal),none (legal),kite
+te,te digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Rare,Palatalized t before eous,none (illegal),righteous,none (legal)
+th,thorn / eth digraph,Digraph,/θ/,th (unvoiced),voiceless dental fricative,Common,Unvoiced dental fricative,think,ether,bath
+th,thorn / eth digraph,Digraph,/ð/,th (voiced),voiced dental fricative,Common,Voiced dental fricative,this,mother,none (legal)
+th,thorn / eth digraph,Digraph,/t/,t,voiceless alveolar plosive,Rare,Proper nouns and herbs,thyme,none (legal),none (legal)
+the,the trigraph,Trigraph,/ð/,th (voiced),voiced dental fricative,Common,Voiced th with silent e,none (illegal),none (legal),breathe
+the,the trigraph,Trigraph,/θ/,th (unvoiced),voiceless dental fricative,Rare,Unvoiced th with silent e,none (illegal),none (legal),absinthe
+ti,ti digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Common,Palatalized -tion/-tial/-tient,none (legal),nation,none (legal)
+ti,ti digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Rare,After s,none (legal),question,none (legal)
+ti,ti digraph,Digraph,/ʒ/,zh,voiced postalveolar fricative,Rare,Voiced variant after vowel,none (legal),equation,none (legal)
+tm,tm digraph,Digraph,/m/,m,voiced bilabial nasal,Rare,Silent initial t (Greek),tmesis,none (legal),none (legal)
+tsch,tsch tetragraph,Tetragraph,/tʃ/,ch,voiceless postalveolar affricate,Rare,German loanwords,none (illegal),none (legal),kitsch
+tsw,tsw trigraph,Trigraph,/s/,s,voiceless alveolar fricative,Rare,Nautical contraction (bosun),none (illegal),boatswain,none (legal)
+tt,tt digraph,Digraph,/t/,t,voiceless alveolar plosive,Common,Doubled t,none (illegal),letter,none (legal)
+tu,tu digraph,Digraph,/tʃ/,ch,voiceless postalveolar affricate,Common,Palatalized t before u,tuna,nature,none (legal)
+tw,tw digraph,Digraph,/t/,t,voiceless alveolar plosive,Rare,Silent w after t,two,none (legal),none (legal)
+u,letter u,Monograph,/ʌ/,short u,open-mid back unrounded vowel,Common,Short u in closed syllables,up,cup,none (legal)
+u,letter u,Monograph,/uː/,long u / oo,close back rounded vowel,Common,Long oo in open syllables,none (legal),super,flu
+u,letter u,Monograph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Common,Yoo-sound in open syllables,unit,music,none (legal)
+u,letter u,Monograph,/ʊ/,short oo,near-close near-back rounded vowel,Alternative,Short oo sound,none (legal),put,none (legal)
+u,letter u,Monograph,/ə/,schwa,mid central unrounded vowel,Common,Unstressed schwa,none (legal),support,none (legal)
+u,letter u,Monograph,/w/,w,voiced labial-velar approximant,Alternative,W-glide after q or g,none (legal),quick,none (legal)
+u,letter u,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Irregular short i,none (legal),busy,none (legal)
+u,letter u,Monograph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Irregular short e,none (legal),bury,none (legal)
+u_e,split digraph u-e (magic e),Split Digraph,/uː/,long u / oo,close back rounded vowel,Common,Silent-e long oo pattern,none (illegal),rule,none (legal)
+u_e,split digraph u-e (magic e),Split Digraph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Common,Silent-e yoo-sound,none (illegal),cute,none (legal)
+ue,ue digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Common,Final long oo,none (legal),none (legal),blue
+ue,ue digraph,Digraph,/j/ + /uː/,y + long u,voiced palatal approximant + close back rounded vowel,Alternative,Final yoo-sound,none (legal),none (legal),cue
+ue,ue digraph,Digraph,/ɛ/,short e,open-mid front unrounded vowel,Rare,Silent u + short e,none (legal),guess,none (legal)
+ui,ui digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Alternative,Medial long oo,none (legal),fruit,none (legal)
+ui,ui digraph,Digraph,/ɪ/,short i,near-close near-front unrounded vowel,Rare,Silent u + short i,none (legal),build,none (legal)
+ui,ui digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Silent u + long i,none (legal),guide,none (legal)
+ul,ul digraph,Digraph,/l/,l,voiced alveolar lateral approximant,Alternative,Syllabic /əl/ in unstressed endings,none (legal),none (legal),consul
+uoy,uoy trigraph,Trigraph,/ɔɪ/,oy,open-mid back rounded to near-close front diphthong,Rare,Silent u + oy,none (legal),buoyant,buoy
+ur,ur digraph,R-Controlled Digraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Common,Stressed r-controlled ur,urn,turn,fur
+ur,ur digraph,R-Controlled Digraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Alternative,Unstressed schwar,none (legal),surprise,none (legal)
+ure,ure trigraph,R-Controlled Trigraph,/ʊr/,oor / ure,r-colored near-close back vowel,Alternative,R-controlled u,none (legal),none (legal),cure
+ure,ure trigraph,R-Controlled Trigraph,/ər/,unstressed er (schwar),r-colored mid central vowel,Common,Unstressed -ture/-sure ending,none (legal),none (legal),nature
+uy,uy digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Irregular long i,none (legal),none (legal),buy
+v,letter v,Monograph,/v/,v,voiced labiodental fricative,Common,Standard v,van,seven,none (legal)
+ve,ve digraph,Digraph,/v/,v,voiced labiodental fricative,Common,English words rarely end in bare v,none (illegal),none (legal),love
+w,letter w,Monograph,/w/,w,voiced labial-velar approximant,Common,Standard w,wet,swim,none (legal)
+wh,hw / wh digraph,Digraph,/w/,w,voiced labial-velar approximant,Common,Standard US wh,when,while,none (legal)
+wh,hw / wh digraph,Digraph,/h/,h,voiceless glottal fricative,Alternative,Silent w before o,who,none (legal),none (legal)
+wo,wo digraph,Digraph,/uː/,long u / oo,close back rounded vowel,Rare,Silent w + long oo,two,none (legal),two
+wo,wo digraph,Digraph,/ʌ/,short u,open-mid back unrounded vowel,Rare,Silent w + short u,none (legal),twopence,none (legal)
+wr,wr digraph,Digraph,/r/,r,voiced postalveolar approximant,Common,Silent initial w before r,write,rewritten,none (legal)
+x,letter x,Monograph,/k/ + /s/,k + s,voiceless velar plosive + voiceless alveolar fricative cluster,Common,Voiceless x cluster,none (legal),exit,box
+x,letter x,Monograph,/ɡ/ + /z/,g + z,voiced velar plosive + voiced alveolar fricative cluster,Alternative,Voiced x between unstressed and stressed vowels,none (legal),exam,none (legal)
+x,letter x,Monograph,/z/,z,voiced alveolar fricative,Rare,Word-initial Greek x,xylophone,none (legal),none (legal)
+x,letter x,Monograph,/k/ + /ʃ/,k + sh,voiceless velar plosive + voiceless postalveolar fricative cluster,Rare,Palatalized voiceless cluster,none (legal),anxious,none (legal)
+x,letter x,Monograph,/ɡ/ + /ʒ/,g + zh,voiced velar plosive + voiced postalveolar fricative cluster,Rare,Palatalized voiced cluster,none (legal),luxurious,none (legal)
+xi,xi digraph,Digraph,/ʃ/,sh,voiceless postalveolar fricative,Rare,Palatalized x before i,none (legal),anxious,none (legal)
+y,letter y,Monograph,/j/,y,voiced palatal approximant,Common,Consonant y at start of syllable,yes,beyond,none (legal)
+y,letter y,Monograph,/iː/,long e,close front unrounded vowel,Common,Unstressed word-final long e,none (legal),none (legal),happy
+y,letter y,Monograph,/aɪ/,long i,open front to near-close front diphthong,Common,Stressed open-syllable or final long i,none (legal),none (legal),fly
+y,letter y,Monograph,/ɪ/,short i,near-close near-front unrounded vowel,Common,Short i in closed syllables,none (legal),gym,none (legal)
+y,letter y,Monograph,/ə/,schwa,mid central unrounded vowel,Rare,Unstressed schwa,none (legal),syringe,none (legal)
+y_e,split digraph y-e (magic e),Split Digraph,/aɪ/,long i,open front to near-close front diphthong,Alternative,Silent-e long i with y,none (illegal),type,none (legal)
+ye,ye digraph,Digraph,/aɪ/,long i,open front to near-close front diphthong,Rare,Final long i,none (illegal),none (legal),bye
+yr,yr digraph,R-Controlled Digraph,/ɜr/,er / ir / ur,r-colored open-mid central vowel,Rare,R-controlled y,none (legal),myrtle,none (legal)
+z,letter z,Monograph,/z/,z,voiced alveolar fricative,Common,Standard z,zoo,lazy,none (legal)
+z,letter z,Monograph,/ʒ/,zh,voiced postalveolar fricative,Rare,Palatalized z,none (legal),azure,none (legal)
+z,letter z,Monograph,/s/,s,voiceless alveolar fricative,Rare,Devoiced after t,none (legal),none (legal),waltz
+ze,ze digraph,Digraph,/z/,z,voiced alveolar fricative,Common,Word-final z with silent e,none (illegal),none (legal),breeze
+zi,zi digraph,Digraph,/ʒ/,zh,voiced postalveolar fricative,Rare,Palatalized z before i,none (legal),brazier,none (legal)
+zv,zv digraph,Digraph,/v/,v,voiced labiodental fricative,Rare,Silent z (French loanword),none (illegal),none (legal),rendezvous
+zz,zz digraph,Digraph,/z/,z,voiced alveolar fricative,Common,Doubled z,none (illegal),fuzzy,buzz
+zz,zz digraph,Digraph,/t/ + /s/,t/ + /s,phoneme,Rare,Italian doubled z,none (illegal),pizza,none (legal)
+
+ts,ts digraph,Digraph,/t/ + /s/,t + s,voiceless alveolar plosive + voiceless alveolar fricative cluster,Rare,,tsunami,tsetse,none (illegal)
+tz,tz digraph,Digraph,/t/ + /s/,t + s,voiceless alveolar plosive + voiceless alveolar fricative cluster,Alternative,Germanic loanwords and anglicized names,none (legal),pretzel,waltz
+fj,fj digraph,Digraph,/f/ + /j/,f + y,voiceless labiodental fricative + voiced palatal approximant,Rare,Scandinavian loanwords,fjord,none (illegal),none (illegal)
+ny,ny digraph,Digraph,/n/ + /j/,n + y,voiced alveolar nasal + voiced palatal approximant,Alternative,Medial nasal + y-glide ,none (legal),canyon,none (illegal)
+xc,xc digraph,Digraph,/k/ + /s/,k + s,voiceless velar plosive + voiceless alveolar fricative cluster,Alternative,Standard English xc digraph before front vowels (e / i),none (illegal),except,none (illegal)
+xh,xh digraph,Digraph,/k/ + /s/,k + s,voiceless velar plosive + voiceless alveolar fricative cluster,Rare,Standard English prefix ex- before silent h,none (illegal),exhale,none (illegal)

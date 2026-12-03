@@ -1,0 +1,55 @@
+Numeric
+  - Integer
+  - SmallInt
+  - Bigint
+  - Decimal
+  - Double precision
+  - Real (float4)
+  - money
+  - Numeric
+  - Serial
+  - Smallserial
+  - Bigserial
+Character/String
+  - Char
+  - Varchar
+  - Text
+  - character
+Boolean
+  - Boolean
+Date/Time
+  - TimeStamp
+  - TIMESTAMPTZ
+  - Date
+  - Time
+  - INTERVAL
+Binary
+  - bytea
+Miscellaneous
+  - XML
+  - JSON
+  - JSONb
+UUID
+  - UUID
+Network Address
+  - CIDR
+  - INET
+  - MACADDR
+  - macaddr8
+Geometry
+  - Point
+  - LINE
+  - LSEG
+  - BOX
+  - PATH
+  - Polygon
+  - CIRCLE
+Others
+  - Enum
+  - Bit
+  - BIT VARYING
+  - TsQuery
+  - TsVector
+  - pg_lsn
+  - pg_snapshot
+  - txid_snapshot
