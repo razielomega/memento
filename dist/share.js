@@ -90,7 +90,7 @@ var TYPES = {
   HSL: new Set(["hsl", "hls", "shl", "slh", "lhs", "lsh"])
 }
 
-// !𝄛𝄛𝄛𝄛𝄛𝄛 header1 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
+// !𝄛𝄛𝄛𝄛𝄛𝄛 ERRORLOG 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
 let ERROR = "ERROR";
 let INVALID = "INVALID";
 let MISSING = "MISSING";
