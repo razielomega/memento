@@ -116,7 +116,7 @@ function zeroCheck(input) {
   else return true;
 }   
 
-/** @type type */
+/** @enum {number} */
 let fail_types = {
   0: "open"
 };
