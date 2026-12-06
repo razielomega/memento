@@ -535,6 +535,13 @@ function zeroCheck(input) {
   else return true;
 }   
 
+/**
+ * description
+ *
+ */
+let fail_types = {
+  0: "open"
+};
 
 let nnb = {
   /** 
