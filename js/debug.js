@@ -138,7 +138,7 @@ let nnb = {
    * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>void</i></font>*/
   crit: {
     fail(lineno, type, ) {
-      
+      type.
     }
   },
   parse: {
