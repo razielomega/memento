@@ -562,11 +562,11 @@ let nnb = {
    * @returns {void}
    */
     format(lineno, vars) {
-      for (const [var_name, varValue] of Object.entries(vars)) {
+      for (const [var_name, var_val] of Object.entries(vars)) {
         const formattedValue =
-          typeof varValue === "object" && varValue !== null
-            ? JSON.stringify(varValue)
-            : varValue;
+          typeof var_val === "object" && var_val !== null
+            ? JSON.stringify(var_val)
+            : var_val;
         }
     
   }
