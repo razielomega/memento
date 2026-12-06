@@ -557,7 +557,7 @@ let nnb = {
    * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>void</i></font>*/
   crit: {
     fail(lineno, type, ) {
-      type.
+      
     }
   },
   parse: {
@@ -573,10 +573,11 @@ let nnb = {
           typeof var_val === "object" && var_val !== null
             ? JSON.stringify(var_val)
             : var_val;
-        }
-    
+        
   }
 }
+
+  nbb
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
