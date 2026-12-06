@@ -158,4 +158,4 @@ let nnb = {
   }
 }
 }
-nbb
+nnb.error()
