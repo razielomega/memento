@@ -536,8 +536,7 @@ function zeroCheck(input) {
 }   
 
 /**
- /** description
-  * @type type */
+ * @param {type} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type</i></font> } — <i>description</i><b><font color="#5BAE98">
  */
 let fail_types = {
   0: "open"
