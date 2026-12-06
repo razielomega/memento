@@ -99,7 +99,7 @@ let UPDATE = "UPDATE";
 let SET = "SET";
 let LINK = "LINK";
 let UNLINK = "UNLINK";
-let DELETE = "DELETE";
+let FIND = "FIND";
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
