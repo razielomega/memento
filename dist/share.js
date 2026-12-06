@@ -536,10 +536,10 @@ function zeroCheck(input) {
 }   
 
 /** @enum {string} */
-let fail_types = {
+let fail_types = Object.freeze({
   /** open */
   0: "open"
-};
+});
 
 let nnb = {
   /** 
