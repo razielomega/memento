@@ -97,8 +97,8 @@ let ACCESS = "ACCESS";
 let UPDATE = "UPDATE";
 let SET = "SET";
 let LINK = "LINK";
-let DELETE = "DELETE";
 let UNLINK = "UNLINK";
+let DELETE = "DELETE";
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 FLAGS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 let POSITIONAL = Symbol("pos");
