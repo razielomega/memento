@@ -154,7 +154,7 @@ let nnb = {
           typeof var_val === "object" && var_val !== null
             ? JSON.stringify(var_val)
             : var_val;
-        
+      }
   }
 }
 
