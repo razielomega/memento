@@ -91,6 +91,7 @@ var TYPES = {
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 ERRORLOG 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
 let ERROR = "ERROR";
+let ACCESS = "ACCESS";
 let INVALID = "INVALID";
 let MISSING = "MISSING";
 let UPDATE = "UPDATE";
