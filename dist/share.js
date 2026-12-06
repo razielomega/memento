@@ -536,8 +536,8 @@ function zeroCheck(input) {
 }   
 
 /**
- * description
- *
+ /** description
+  * @type type */
  */
 let fail_types = {
   0: "open"
