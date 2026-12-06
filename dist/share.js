@@ -537,6 +537,7 @@ function zeroCheck(input) {
 
 /** @enum {string} */
 let fail_types = {
+  /** open */
   0: "open"
 };
 
