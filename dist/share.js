@@ -577,7 +577,7 @@ let nnb = {
   }
 }
 }
-nnb.crit.fail()
+nnb.crit.fail("a", 0)
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
