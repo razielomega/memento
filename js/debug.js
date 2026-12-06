@@ -116,11 +116,12 @@ function zeroCheck(input) {
   else return true;
 }   
 
-/** @enum {string} */
 let fail_types = Object.freeze({
   /** open */
   0: "open"
 });
+
+/** @typedef {keyof typeof fail_types} fail_key */
 
 let nnb = {
   /** 
