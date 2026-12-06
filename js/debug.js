@@ -158,4 +158,4 @@ let nnb = {
   }
 }
 }
-nnb.error()
+nnb.crit.
