@@ -1,17 +1,17 @@
 {
+  "author": "razielomega",
+  "name": "Memento JSON Sync",
+  "description": "Recursively exports a focused Rem tree to a personal JSON endpoint.",
+  "enableOnMobile": true,
+  "id": "razielomega-memento-sync",
   "manifestVersion": 1,
-  "id": "plugin_template",
-  "name": "Plugin Template",
-  "author": "remnote",
-  "repoUrl": "",
+  "repoUrl": "https://github.com/razielomega/memento",
   "version": {
     "major": 0,
     "minor": 0,
-    "patch": 1
+    "patch": 2
   },
-  "theme": [],
-  "enableOnMobile": false,
-  "description": "",
+  "unlisted": true,
   "requestNative": false,
   "requiredScopes": [
     {
