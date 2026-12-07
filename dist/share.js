@@ -4,6 +4,8 @@
 let is_MD = lib() === undefined ? false : true;
 
 
+
+
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 /**
  * class for acquiring various character forms
