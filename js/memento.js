@@ -4,6 +4,7 @@
 let libr = lib();
 if (Type.isUDN(libr)) print("CRITICAL: failed to access lib(). Check permissions.")
 let ent = entry();
+if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Check permissions.")
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
