@@ -273,7 +273,8 @@ let Ent = {
         let fld = entry.field(field_name);
   
         if (Type.get(fld) === "scriptablelist" && fix === true) {
-          if (Type.get(fld[0]) === "entry") print("Caution: converting a scriptablelist of entries to a true array. ")
+          // @ts-ignore
+          if (Type.get(fld[0]) === "entry") print("Caution: converting a scriptablelist of entries to a true array. Certain actions may not work.")
           
           return Array.from(fld);
         }
