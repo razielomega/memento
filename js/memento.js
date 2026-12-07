@@ -2,9 +2,13 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
+// @ts-ignore
 if (Type.isUDN(libr)) print("CRITICAL: failed to access lib(). Check permissions.")
+
 let ent = entry();
-if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Check permissions.")
+// @ts-ignore
+if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have zero entries, or check permissions.")
+
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
