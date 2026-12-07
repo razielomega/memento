@@ -1707,7 +1707,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
-if (Type.isUDN(libr)) 
+if (Type.isUDN(libr)) print()
 let ent = entry();
 let uie = ui();
 

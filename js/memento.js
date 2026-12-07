@@ -2,7 +2,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
-if (Type.isUDN(libr)) 
+if (Type.isUDN(libr)) print()
 let ent = entry();
 let uie = ui();
 
