@@ -5,7 +5,7 @@ let is_MD = lib() === undefined ? false : true;
 let scope;
 
 // fixme−−−⊣	setScope ⊢−−− // <orangered>
-function setScope() {
+function setScope(scope) {
   
 }
 
