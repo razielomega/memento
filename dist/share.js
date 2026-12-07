@@ -3,9 +3,7 @@
 
 let is_MD = lib() === undefined ? false : true;
 
-let trigger = {
-  
-}
+let scope = 
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
