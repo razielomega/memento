@@ -1,7 +1,7 @@
 
 //
 
-let is_MD = library() 
+let is_MD = library() === undefined ? false : true;
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
