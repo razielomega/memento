@@ -41,6 +41,12 @@ function message(msg) { msg; }
 
 /** @return {Entry} */
 function entry() { return entry() }
+
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+ * Bulk Context: Use to access selected entries<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>returns array of selected entries</i></font>*/
+function selectedEntries() { return selectedEntries() }
+
 function dialog() {}
 
 //? FILE

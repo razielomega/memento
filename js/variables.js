@@ -2,7 +2,9 @@
 
 let is_MD = lib() === undefined ? false : true;
 
-
+let trigger = {
+  
+}
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
