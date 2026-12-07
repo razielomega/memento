@@ -1973,6 +1973,7 @@ let Ent = {
   /** Entry functions that work with a specific field(s) */
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
+    hea
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * gets an entry field with a given input fieldname<br>→ if the field is a scriptablelist, returns a real array<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
