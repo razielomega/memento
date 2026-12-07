@@ -1965,7 +1965,7 @@ let Ent = {
      * gets an entry field with a given input fieldname<br>→ if the field is a scriptablelist, returns a real array<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
      * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><b><font color="#5BAE98">
-     * @param {boolean} [fix=true] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle to manually turn off array scriptablelist fixing</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {boolean} [fix=true] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle to manually turn off array scriptablelist fixing</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {any} </font></b>{ <font color="#FFB6D3"><i>any</i></font> } <i>the field value</i></font>*/
     get(field_name, entry=ent, fix=true) {      
       try {
