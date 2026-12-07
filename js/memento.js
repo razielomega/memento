@@ -3,6 +3,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
+if ()
 let ent = entry();
 let uie = ui();
 
