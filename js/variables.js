@@ -2,7 +2,7 @@
 
 let is_MD = lib() === undefined ? false : true;
 
-let scope = 
+let scope;
 
 
 // !𝄛𝄛𝄛𝄛𝄛𝄛 CHARS 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
