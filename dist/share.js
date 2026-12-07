@@ -553,8 +553,8 @@ let nnb = {
    * @param {ACCESS|SET|CREATE|LINK|UNLINK|FIND} type </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>"failed to TYPE variable name..."</i><b><font color="#5BAE98">
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number, call as line()</i><b><font color="#5BAE98">
    * @param {Record<string, any>} vars </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Record<string, any></i></font> } — <i>option variables</i><b><font color="#5BAE98">
-   para
-   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><b><font color="#5BAE98">
+   * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {void} </font></b>{ <font color="#FFB6D3"><i>void</i></font> } <i>void</i></font>*/
     fail(type, lineno, error, entry=ent, library=libr) {
       let message = `Failed to ${type.toLowerCase()}`
