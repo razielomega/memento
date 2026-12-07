@@ -2,7 +2,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
-if (Type.isUDN(libr)) print("CRITICAL: failed to access lib()")
+if (Type.isUDN(libr)) print("CRITICAL: failed to access lib(). Check permissions.")
 let ent = entry();
 let uie = ui();
 
