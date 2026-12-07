@@ -3,7 +3,7 @@
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
-let ent = (entry() === undefined) ;
+let ent = entry();
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>

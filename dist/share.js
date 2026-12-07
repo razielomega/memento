@@ -1708,7 +1708,7 @@ function getMidContrast(cr=4.5, light="#FFFFFF", dark="#000000") {
 // !𝄛𝄛𝄛𝄛𝄛𝄛 MEMENTO 𝄛𝄛𝄛𝄛𝄛𝄛 // <red>
 
 let libr = lib();
-let ent = (entry() === undefined) ;
+let ent = entry();
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
