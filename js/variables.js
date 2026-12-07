@@ -93,8 +93,10 @@ var TYPES = {
 let ERROR = "ERROR";
 let INVALID = "INVALID";
 let MISSING = "MISSING";
+
 let ACCESS = "ACCESS";
 let UPDATE = "UPDATE";
+let CREATE = "CREATE";
 let SET = "SET";
 let LINK = "LINK";
 let UNLINK = "UNLINK";
