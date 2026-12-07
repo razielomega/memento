@@ -272,8 +272,8 @@ let Ent = {
       try {
         let fld = entry.field(field_name);
   
-        if (Type.get(fld) === "scriptablelist") {
-          if (Type.get(fld[0]) === "entry" && fix === false) return fld;
+        if (Type.get(fld) === "scriptablelist" && fix === true) {
+          if (Type.get(fld[0]) === "entry") return fld;
           else return Array.from(fld);
         }
         else return fld;
