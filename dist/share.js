@@ -2295,7 +2295,7 @@ let control = Control.entry;
 
 
 // @ts-ignore
-print("v2.525")
+print("v2.526")
 
 // note ────￫ run <#C678FF>
 let run = {
