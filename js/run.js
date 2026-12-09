@@ -3,7 +3,7 @@
 
 
 // @ts-ignore
-print("v2.526")
+print("v2.527")
 
 // note ────￫ run <#C678FF>
 let run = {
