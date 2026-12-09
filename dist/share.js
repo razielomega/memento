@@ -622,7 +622,7 @@ let m = {
 
 // note ────￫ Sort <#C678FF>
 let Sort = {
-  
+  num()
 };
 
 // note ────￫ Func <#C678FF>
