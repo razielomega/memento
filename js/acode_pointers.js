@@ -217,7 +217,7 @@ class Entry {
      * @type {string} */
     this.id = id;
     /** <font size=1>Date and time of last modification
-     * @type {string}</font> */
+     * @type {object}</font> */
     this.lastModifiedTime = lastModifiedTime;
     /** <font size=1>Entry name
      * @type {string}</font> */

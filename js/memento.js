@@ -257,6 +257,19 @@ let libs = {
 
 // note ────￫ Ent <#C678FF>
 let Ent = {
+  // *−−−⊣ Ent.lastMod ⊢−−− // <#69D204>
+  // ?────￫ lm <#4695E4>
+  lastModified(entry=ent) {
+    try {
+      let last = ent.lastModifiedTime;
+      
+      if (last) return last.getTime();
+      else return nb.err("Failed to access lastModifiedTime", line());
+    }
+    catch(error) {
+      return nb.err("Failed to access lastModifiedTime", line(), { error:error });
+    }
+  },
   // *−−−⊣ Ent.field ⊢−−− // <#69D204>
   /** Entry functions that work with a specific field(s) */
   field: {
@@ -548,6 +561,7 @@ let Ent = {
   }
 };
 let f = Ent.field;
+let lm = Ent.lastModified;
 
 let Control = {
   /** @return {Library} */
