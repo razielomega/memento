@@ -36,7 +36,13 @@ let m = {
 // note ────￫ Sort <#C678FF>
 let Sort = {
   num_asc: (array) => array.sort((a,b) => a - b),
-  time_asc: (array) => array.sort((a,b) => )
+  time_asc(array) {
+    array.sort((a,b) => {
+      let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
+      let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
+      return timeB - timeA; // Newest first
+    })
+  }
 };
 
 // note ────￫ Func <#C678FF>
