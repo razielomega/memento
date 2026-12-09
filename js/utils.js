@@ -36,7 +36,7 @@ let m = {
 // note ────￫ Sort <#C678FF>
 let Sort = {
   num_asc: (array) => array.sort((a,b) => a - b),
-  time_newest: (a)
+  time_asc: (array) => array.sort((a,b) => )
 };
 
 // note ────￫ Func <#C678FF>
