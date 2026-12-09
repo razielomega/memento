@@ -261,9 +261,9 @@ let Ent = {
   // ?────￫ lm <#4695E4>
   lastModified(entry=ent) {
     try {
-      let last = entry.lastModifiedTime;
+      let last_mod = entry.lastModifiedTime;
       
-      if (last) return last.getTime();
+      if (last_mod) return last_mod.getTime();
       else return nb.err("Failed to access lastModifiedTime", line());
     }
     catch(error) {
