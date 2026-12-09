@@ -36,7 +36,7 @@ let m = {
 // note ────￫ Sort <#C678FF>
 let Sort = {
   
-}
+};
 
 // note ────￫ Func <#C678FF>
 let Func = {
