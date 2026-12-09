@@ -623,7 +623,7 @@ let m = {
 // note ────￫ Sort <#C678FF>
 let Sort = {
   num: (array) => array.sort((a,b) => a - b),
-  time: (k)
+  time_newest: (a)
 };
 
 // note ────￫ Func <#C678FF>
