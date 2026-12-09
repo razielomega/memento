@@ -35,7 +35,7 @@ let m = {
 
 // note ────￫ Sort <#C678FF>
 let Sort = {
-  num()
+  num(array) 
 };
 
 // note ────￫ Func <#C678FF>
