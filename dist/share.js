@@ -622,7 +622,7 @@ let m = {
 
 // note ────￫ Sort <#C678FF>
 let Sort = {
-  num(array) 
+  num(array) array.sort((a,b) => a - b)
 };
 
 // note ────￫ Func <#C678FF>
