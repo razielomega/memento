@@ -149,7 +149,6 @@ let nnb = {
             ? JSON.stringify(var_val)
             : var_val;
       }
+    }
   }
 }
-}
-nnb.crit.fail("a", 0)

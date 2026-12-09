@@ -581,10 +581,10 @@ let nnb = {
             ? JSON.stringify(var_val)
             : var_val;
       }
+    }
   }
 }
-}
-nnb.crit.fail("a", 0)
+
 // note ────￫ math <#C678FF>
 let m = {
   // *−−−⊣  math.round ⊢−−− // <#69D204>
