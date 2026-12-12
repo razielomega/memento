@@ -287,7 +287,7 @@ let Ent = {
   
         if (Type.get(fld) === "scriptablelist" && fix === true) {
           // @ts-ignore
-          if (Type.get(fld[0]) === "entry") print("Caution: converting a scriptablelist of entries to a true array. Certain actions may not work.")
+          if (Type.get(fld[0]) === "entry") return fld;//print("Caution: converting a scriptablelist of entries to a true array. Certain actions may not work.")
           
           return Array.from(fld);
         }
