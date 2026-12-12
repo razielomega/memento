@@ -1928,7 +1928,7 @@ let Lib = {
   find(query, ...args) {
     let defaults = { exclude_id: null, field_name: null, library: libr };
     /** @type {{exclude_id:null|string, library:Library}} */
-    let { exclude_id, library } = pna(args, defaults);
+    let { exclude_id, field_name, library } = pna(args, defaults);
     
     try {
       /** @type Entry[] */
