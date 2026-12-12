@@ -1929,7 +1929,10 @@ let Lib = {
     let defaults = { exclude_id: null, field_name: null, library: libr };
     /** @type {{exclude_id?:string, field_name?:string, library:Library}} */
     let { exclude_id, field_name, library } = pna(args, defaults);
-    
+
+    if (field_name) {
+      
+    }
     try {
       /** @type Entry[] */
       let q = library.find(query).filter(Boolean);
