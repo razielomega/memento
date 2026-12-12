@@ -1925,7 +1925,7 @@ let Lib = {
    * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b><i>array of entries that contain the search query</i></font>*/
   find(query, ...args) {
-    let defaults = { exclude_id: null, library: libr };
+    let defaults = { exclude_id: null, field_name: null, library: libr };
     /** @type {{exclude_id:null|string, library:Library}} */
     let { exclude_id, library } = pna(args, defaults);
     
