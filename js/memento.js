@@ -212,7 +212,7 @@ let Lib = {
       else return q;
     }
     catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { return_val:[], error:error }); }
-  }, 
+  },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
    * @param {string} tree_field_name 
