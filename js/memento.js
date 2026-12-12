@@ -588,6 +588,7 @@ let fl = {
     try { return file(file_name); }
     catch(error) { return nb.err(`Failed to access file ${file_name}`, line(), { error:error, return_val:null }) }
   },
+  /** @param {*} file */
   close(file) {
     try { file.close() }
     catch(error) { nb.err(`Failed to close file ${file_name}`, line(), { error:error }) }
