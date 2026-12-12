@@ -2317,7 +2317,8 @@ let fl = {
     try { file.close() }
     catch(error) { nb.err(`Failed to close file ${file_name}`, line(), { error:error }) }
   },
-  /** @return {*[]} */
+  /**  @param {*} file
+  * @return {*[]} */
   readAll(file) {
     if (file) {
       try { return file.readAll() }
