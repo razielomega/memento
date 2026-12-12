@@ -51,7 +51,7 @@ function dialog() {}
 
 //? FILE
 /** @class */
-class File_md {
+class FileMD {
   /**
    * @param {string} name - Read-only file name or path used to open the file. For downloaded files, this is the full temporary path. Updated after rename().
    * @param {boolean} exists - true if the file exists, false otherwise
@@ -68,7 +68,7 @@ class File_md {
  /** 
   * Physically renames the file within its current directory and updates its name property.<br> → This method also supports files in the folder selected through the Android script permission dialog.<br> → Renaming requires file write permission.<br> → Open text streams are closed and pending writes are saved before the rename.<br> → An existing destination file is never overwritten.<br> → If renaming fails, an error is thrown and name retains its previous value.<br> → Renaming to the current name leaves the file unchanged.<br> → For a file returned by Http.download(url, headers), rename changes the temporary file itself. A later call to entry.set creates a separate copy in the library’s file storage.
   * @param {string} newName - The new filename, including its extension, such as report.pdf. Must not be empty, . or .., or contain directory separators or a null character.
-  * @return {File_md} The same File object, allowing method chaining or direct use in Entry.set(name, value).
+  * @return {FileMD} The same File object, allowing method chaining or direct use in Entry.set(name, value).
   * @example
   * ``` js
   *  var result = http().download("https://example.com/report.pdf");
@@ -80,11 +80,18 @@ class File_md {
   *  ```
   */
   rename(newName) { return this.rename(newName) }
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Closes the file and saves any written content. The file must be closed after writing operations.</font>*/
+  close() {}
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * Reads all lines from the file and automatically closes it.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>Returns an array containing all lines from the file.</i></font>*/
+  readAll() { return this.readAll() }
   /**
    * Reads the next line from the file stream.
    * @return {string} Returns a string containing the next line.
    */
-  readLine() { return this.readLine()}
+  readLine() { return this.readLine() }
 }
 
  /** 
@@ -94,7 +101,7 @@ class File_md {
 
 /**
  * @param {string} path 
- * @returns {File_md} 
+ * @returns {FileMD} 
  */
 function file(path) {return file(path)}
 

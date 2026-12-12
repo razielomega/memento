@@ -2302,6 +2302,48 @@ let Control = {
   }
 };
 let control = Control.entry;
+
+let fl = {
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * opens a file<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {string} file_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the file name</i><b><font color="#5BAE98"><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {FileMD?} </font></b>{ <font color="#FFB6D3"><i>FileMD?</i></font> } <i>the opened file</i></font>*/
+  open(file_name) {
+    try { return file(file_name); }
+    catch(error) { return nb.err(`Failed to access file ${file_name}`, line(), { error:error, return_val:null }) }
+  },
+  close(file) {
+    try { file.close() }
+    catch(error) { nb.err(`Failed to close file ${file_name}`, line(), { error:error }) }
+  },
+  /** @return {*[]} */
+  readAll(file) {
+    if (file) {
+      try { return file.readAll() }
+      catch(error) { return nb.err(`Failed to read file ${file}`, line(), { error:error, return_val:[] }) }
+    }
+    else return nb.err("Failed to read file, file is null", line(), { return_val:[] });
+  },
+  readLine(file) {
+    if (file) {
+      try { return file.readLine() }
+      catch(error) { return nb.err(`Failed to read file ${file} line`, line(), { error:error, return_val:"" }) }
+    }
+    else return nb.err("Failed to read file line, file is null", line(), { return_val:"" });
+  },
+  /**
+   * @param {string} file_name the file name
+   * @return {number} the line count of the file
+   */
+  getLineCount(file_name) {
+    let file = this.open(file_name);
+    
+    if (!file || !file.exists) return nb.err(`Failed to access file ${file_name}`, line(), { return_val:0 });
+    
+    let f_lines = this.readAll(file);
+    return f_lines.length;
+  }
+}
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 

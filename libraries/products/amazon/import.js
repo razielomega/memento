@@ -57,6 +57,6 @@ for (let i = 0; i < 38326; i++) {
     count_new++;
   }
 }
-
+file_in.close();
 //@ts-ignore
 print(`created ${count_new} entries`);
