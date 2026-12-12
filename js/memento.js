@@ -202,7 +202,7 @@ let Lib = {
    * @return {Entry[]} </font></b><i>array of entries that contain the search query</i></font>*/
   find(query, ...args) {
     let defaults = { exclude_id: null, library: libr };
-    /** type {{exclude_id:null|string, library:Library}} */
+    /** @type {{exclude_id:null|string, library:Library}} */
     let { exclude_id, library } = pna(args, defaults);
     
     try {
