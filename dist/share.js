@@ -1197,7 +1197,7 @@ let Arr = {
    *
    */
   getUnique(input) { 
-    return [...new Set(input)] }
+    if (input && input.length > 0) return [...new Set(input)] }
 };
 
 // note ────￫ Obj <#C678FF>
