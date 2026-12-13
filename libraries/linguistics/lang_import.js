@@ -21,9 +21,14 @@ else {
     // check if name and invert exist already
     // if name and invert are not the same, link each other
     let checkNames = (input, alternate) => {
-      let match = Lib.find(input, { field_name:"name" });
+      let match_name = Lib.find(input, { field_name:"name" });
 
-      if (match.length === 0) {
+      if (match_name.length === 0) {
+        let match_alpha = Lib.find(alpha, { field_name:"iso_639-3" });
+
+        if (!val(match_alpha)) {
+          nb.err(``)
+        }
         let creation = {
           name: input,
           "iso_639-3": alpha
@@ -33,14 +38,17 @@ else {
       }
       else {
         if (alt) {
-          let current_alts = f.get("alternate_names", match[0]);
+          let current_alts = f.get("alternate_names", match_name[0]);
           current_alts.push(alternate);
           
           let updated_alts = Arr.getUnique(current_alts);
-          updated_alts && Ent.set("alternate_names", updated_alts, match[0]);
+          updated_alts && Ent.set("alternate_names", updated_alts, match_name[0]);
         }
       }
-    };    
+    };   
+
+    checkNames(name, invert);
+    checkNames(invert, name);
   }
   fl.close(file_index);
 }
