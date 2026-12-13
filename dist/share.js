@@ -1829,7 +1829,7 @@ let Lib = {
     /** @type {{unique:boolean, library:libr }} */
     let { unique, library } = pna(args, defaults);
 
-    
+    let entrs = Lib.entries(library);
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
