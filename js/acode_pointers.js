@@ -7,32 +7,32 @@ let _initWidget = true;
 // 𝄚𝄚𝄚𝄚𝄚 LIBRARY 𝄚𝄚𝄚𝄚𝄚 // <#1E90FF>
 
 // fixme−−−⊣	lib ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Get the Library object of the current event.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the current library</i></font>*/
 function lib() { return lib() }
 
 // fixme−−−⊣	libByName ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Find a library by its name. Requires appropriate security permissions to access the library.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The name of the library to find</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>?Library</i></font> } <i>the library with the specified name if found. null if library not found or permissions are insufficient.</i></font>*/
 function libByName(name) { return libByName(name) };
 
 // fixme−−−⊣	libById ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Find a library by its ID. Requires appropriate security permissions to access the library. More reliable than libByName() as IDs don’t change when libraries are renamed.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The ID of the library to find</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>?Library</i></font> } <i>the library with the specified ID if found. null if library not found or permissions are insufficient.</i></font>*/
 function libById(id) { return libById(id) };
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * write message to log<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>message to log</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {void} </font></b>{ <font color="#c1b6ff"><i>void</i></font> }</font>*/
 function log(msg) { msg; }
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * print message notification<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>message to print</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {void} </font></b>{ <font color="#c1b6ff"><i>void</i></font> }</font>*/
@@ -42,7 +42,7 @@ function message(msg) { msg; }
 /** @return {Entry} */
 function entry() { return entry() }
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Bulk Context: Use to access selected entries<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>returns array of selected entries</i></font>*/
 function selectedEntries() { return selectedEntries() }
@@ -80,10 +80,10 @@ class FileMD {
   *  ```
   */
   rename(newName) { return this.rename(newName) }
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Closes the file and saves any written content. The file must be closed after writing operations.</font>*/
   close() {}
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Reads all lines from the file and automatically closes it.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>Returns an array containing all lines from the file.</i></font>*/
   readAll() { return this.readAll() }
@@ -137,51 +137,51 @@ class Library {
   }
 
   // *−−−⊣ Library.create ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Create a new entry in the library with specified field values.
    * @param {object} values key-value pairs corresponding to new fieldname-field value pairs
    * @return {Entry} returns the newly created entry</font>*/
   create(values) { return lib().create(values) }
   // *−−−⊣ Library.entries ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Get all entries in the library.
    * @return {Entry[]} returns an array of all library entries sorted by creation time (newest first)</font>*/
   entries() { return lib().entries() }
   // *−−−⊣ Library.lastEntry ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Get the most recently created entry.
    * @return {?Entry} returns the newest entry or null if library is empty</font>*/
   lastEntry() { return lib().lastEntry() }
   // *−−−⊣ Library.firstEntry ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Get the oldest entry in the library.
    * @return {?Entry} returns the oldest entry or null if library is empty</font>*/
   firstEntry() { return lib().firstEntry() }
   // *−−−⊣ Library.fields ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Get field names defined in the library.
    * @return {string[]} returns an array of field names in definition order</i></font>*/
   fields() { return lib().fields() }
   // *−−−⊣ Library.find ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Search for entries matching the given query. Performs a search similar to the Memento user interface search. Returns entries sorted by creation time, from newest to oldest.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} query </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The search query string</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>Array of Entry objects - entries matching the search criteria</i></font>*/
   find(query) { return lib().find(query) }
   // *−−−⊣ Library.findById ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Find an entry by its unique ID.<br><br>Searches for an entry using its unique identifier. This is the most reliable way to find a specific entry.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} id </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The unique identifier of the entry</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>the entry with the specified ID if found</i></font>*/
   findById(id) { return lib().findById(id) }
   // *−−−⊣ Library.findByKey ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Find an entry by its name field value.<br><br>Searches for an entry using the entry name. The library must be configured to use unique entry names for this method to work reliably.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The value of the Entry name field</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>the entry with the specified name if found</i></font>*/
   findByKey(name) { return this.findByKey(name) }
   // *−−−⊣ Library.linksTo ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Find entries that contain links to the specified entry.<br>Searches for entries that have a link to the specified entry in any of their Link to Entry fields.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Entry} entry </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } — <i>The entry to search for links to</i><b><font color="#5BAE98"><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>entries that link to the specified entry</i></font>*/
@@ -235,13 +235,13 @@ class Entry {
   }
   // 𐄑𐄒𐄗𐄗𐄗 METHODS 𐄗𐄗𐄗𐄒𐄑
   // *−−−⊣ Entry.field ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Get the value of a specified field.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>Name of the field to retrieve</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>The field value in its appropriate type</i></font>*/
   field(name) { return this.field(name) }
   // *−−−⊣ Entry.set ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Set the value of a specified field.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>Name of the field to update</i><b><font color="#5BAE98">
    * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>Value to set (type must match field type)</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -308,7 +308,7 @@ class HttpResult {
      * @type number */
     this.code = code;
   }
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * Retrieves a specific header from the response.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><br><b><font color="#5BAE98">
    * @param {string} tag </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>The name of the header to retrieve</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>The value of the specified header</i></font>*/
@@ -321,18 +321,18 @@ class HttpResult {
 // 𝄙𝄙𝄙𝄙 ─⟢ after save 𝄙𝄙𝄙𝄙 // <#9370DB>
 
 // fixme−−−⊣	masterLib ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Returns the library from which the current record was referenced.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {Library} </font></b>{ <font color="#FFB6D3"><i>Library</i></font> } <i>the library from which the current record was referenced.</i></font>*/
 function masterLib() { return masterLib() }
 
 // fixme−−−⊣	masterEntry ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Returns the entry from which the current record was referenced.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {Entry} </font></b>{ <font color="#FFB6D3"><i>Entry</i></font> } <i>the entry from which the current record was referenced.</i></font>*/
 function masterEntry() { return masterEntry() }
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Get the value of the attribute for the current reference.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>attribute name</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {*} </font></b>{ <font color="#FFB6D3"><i>*</i></font> } <i>the link attribute value</i></font>*/
@@ -340,7 +340,7 @@ Entry.prototype.attr = function(name) {
   return this.attr(name);
 }
 
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * Set the value of the attribute for the current reference.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the attribute name</i><b><font color="#5BAE98">
  * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the value to set</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
