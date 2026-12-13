@@ -68,7 +68,7 @@ let uie = ui();
 // note ────￫ Lib <#C678FF>
 let Lib = {
   // *−−−⊣ Lib.get ⊢−−− // <#69D204>
-  /** <font size=1>――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get a library by name or id<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {object[]} args </font></b> { <font color="#FFB6D3"><i>object[]</i></font> } — <i>enter either id or name</i><b><font color="#D5BAEE">
    * @param {?string} [args[].name=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>name of library</i><b><font color="#D5BAEE">
@@ -91,7 +91,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to access</i><b><font color="#5BAE98">
    * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
@@ -103,7 +103,7 @@ let Lib = {
     let { unique, library } = pna(args, defaults);
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get an array of entry objects in a library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {?Library} [library=libr] </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
@@ -113,7 +113,7 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * gets the most recently created entry from a specified library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Library} library=libr </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>returns the most recently created entry</i></font>*/
@@ -122,7 +122,7 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library.name}" lastEntry.`, line(), { return_val:null, error:error }); }
   },
   // *−−−⊣ Lib.fields ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get all fields in a library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>returns an array of field mames, or an empty array if there are none</i></font>*/
@@ -131,7 +131,7 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library.name}" fields.`, line(), { return_val:[], error:error }); }
   },
   toCase: {
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * updates a field in a library to lowercase<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to uodatw</i><b><font color="#5BAE98">
      * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><b><font color="#5BAE98">
@@ -180,7 +180,7 @@ let Lib = {
     }
   },
   // *−−−⊣ Lib.getEntry ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get a library entry<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {?string} [args[].id=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>entry id</i><b><font color="#D5BAEE">
@@ -293,7 +293,7 @@ let Ent = {
   field: {
     // *−−−⊣ Ent.field.get ⊢−−− // <#69D204>
     // ?────￫ f.get <#4695E4>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * gets an entry field with a given input fieldname<br>→ if the field is a scriptablelist, returns a real array<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
      * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><b><font color="#5BAE98">
@@ -314,7 +314,7 @@ let Ent = {
       catch (error) { return nb.err(`Error accessing entry "${entry}" field "${field_name}".`, line(), { return_val:[], error:error }); }
     },
     // *−−−⊣ Ent.field.join ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * concat a field of any type into a single string value. entries concat by name.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the input field</i><b><font color="#5BAE98">
      * @param {string} delim </font></b> { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -341,7 +341,7 @@ let Ent = {
         : nb.err(`invalid full`,line());
     },
     // *−−−⊣  Ent.field.subJoin ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} main </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>description</i><b><font color="#5BAE98">
      * @param {string} sub </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -413,7 +413,7 @@ let Ent = {
       }
     },*/
     // *−−−⊣ Ent.field.valIsUnique ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>description</i><b><font color="#5BAE98">
      * @param {string} [field_name] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
@@ -443,7 +443,7 @@ let Ent = {
       }
     },
     // *−−−⊣ Ent.link.names ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {Entry[]} link_field </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry[]</i></font> } — <i>description</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>description</i></font>*/
@@ -477,7 +477,7 @@ let Ent = {
     }
   },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * set an entry field to a specified value<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to set</i><b><font color="#5BAE98">
    * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the value to set the field to</i><b><font color="#5BAE98">
@@ -488,7 +488,7 @@ let Ent = {
     catch (error) { nb.err(`Failed to set entry field ${field_name} to ${value}`, line(), { error:error }); }
   },
   // *−−−⊣  Ent.differentiateNames ⊢−−− // <#69D204>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * (re)names an entry based on uniqueness and related values<br>→ include desired spacing in delims<br>→ called on a specific entry
   <br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {string} main_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the main entry field to base name update on</i><b><font color="#5BAE98">
@@ -598,7 +598,7 @@ let Control = {
 let control = Control.entry;
 
 let fl = {
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * opens a file<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} file_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the file name</i><b><font color="#5BAE98"><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {FileMD?} </font></b>{ <font color="#FFB6D3"><i>FileMD?</i></font> } <i>the opened file</i></font>*/
