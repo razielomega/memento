@@ -1819,7 +1819,7 @@ let Lib = {
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to access</i><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {boolean} args[].unique </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>description</i><b><font color="#D5BAEE">
+   * @param {boolean} args[].unique </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle whether to filter the output array for duplicates</i><b><font color="#D5BAEE">
    * @param {type2} args[].name2 </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>type2</i></font> } — <i>description</i><b><font color="#D5BAEE">
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
