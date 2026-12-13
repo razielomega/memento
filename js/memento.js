@@ -72,7 +72,7 @@ let Lib = {
    * get a library by name or id<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {object[]} args </font></b> { <font color="#FFB6D3"><i>object[]</i></font> } — <i>enter either id or name</i><b><font color="#D5BAEE">
    * @param {?string} [args[].name=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>name of library</i><b><font color="#D5BAEE">
-   * @param {?string} [args[].id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>id of library</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {?string} [args[].id=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>id of library</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Library} </font></b>{ <font color="#FFB6D3"><i>Library|null</i></font> } <i>returns librar if found</i></font>*/
   get(...args) {
     /** default values
@@ -94,8 +94,8 @@ let Lib = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to access</i><b><font color="#5BAE98">
-   * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {boolean} [args[].unique=true] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle whether to filter the output array for duplicates</i><b><font color="#D5BAEE">
+   * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
+   * @param {boolean} [args[].unique=true] </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle whether to filter the output array for duplicates</i><b><font color="#D5BAEE">
    * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
   getField(field_name, ...args) {
@@ -105,7 +105,7 @@ let Lib = {
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get an array of entry objects in a library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {?Library} [library=libr] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {?Library} [library=libr] </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
   entries(library=libr) {    
     if (library === null) library = libr;
@@ -115,7 +115,7 @@ let Lib = {
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * gets the most recently created entry from a specified library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Library} library=libr </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {Library} library=libr </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>returns the most recently created entry</i></font>*/
   lastEntry(library=libr) {
     try { return library.lastEntry(); }
@@ -183,8 +183,8 @@ let Lib = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
    * get a library entry<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {?string} [args[].id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>entry id</i><b><font color="#D5BAEE">
-   * @param {?string} [args[].name=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>entry name</i><b><font color="#D5BAEE">
+   * @param {?string} [args[].id=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>entry id</i><b><font color="#D5BAEE">
+   * @param {?string} [args[].name=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>entry name</i><b><font color="#D5BAEE">
    * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>library to access</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {?Entry} </font></b>{ <font color="#FFB6D3"><i>?Entry</i></font> } <i>returns entry if found, else null</i></font>*/
   getEntry(...args) {
@@ -207,9 +207,9 @@ let Lib = {
   /** <font size=1>search a Library for a string term
    * ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯<b><font color="#6BC6FF">
    * @param {string} query </font></b><font color="#EDDEAA">✦</font> — <i>term to search for</i><b><font color="#6BC6FF">
-   * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {string} [args[].exclude_id=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>an id to exclude from the search</i><b><font color="#D5BAEE">
-   * @param {string} [args[].field_name=null] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>a specific field in the library to search</i><b><font color="#D5BAEE">
+   * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
+   * @param {string} [args[].exclude_id=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>an id to exclude from the search</i><b><font color="#D5BAEE">
+   * @param {string} [args[].field_name=null] </font></b> { <font color="#FFB6D3"><i>?string</i></font> } [&nbsp;<font color="#75F4FF">null</font>&nbsp;] — <i>a specific field in the library to search</i><b><font color="#D5BAEE">
    * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><font color="#696C75"><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b><i>array of entries that contain the search query</i></font>*/
   find(query, ...args) {
@@ -297,7 +297,7 @@ let Ent = {
      * gets an entry field with a given input fieldname<br>→ if the field is a scriptablelist, returns a real array<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name to access</i><b><font color="#5BAE98">
      * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><b><font color="#5BAE98">
-     * @param {boolean} [fix=true] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle to manually turn off array scriptablelist fixing</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {boolean} [fix=true] </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle to manually turn off array scriptablelist fixing</i><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {any} </font></b>{ <font color="#FFB6D3"><i>any</i></font> } <i>the field value</i></font>*/
     get(field_name, entry=ent, fix=true) {      
       try {
@@ -317,7 +317,7 @@ let Ent = {
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * concat a field of any type into a single string value. entries concat by name.<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the input field</i><b><font color="#5BAE98">
-     * @param {string} delim </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+     * @param {string} delim </font></b> { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining elements</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the joined string</i></font>*/
     join(fn, delim=" ⎪ ", entry=ent) {
       if (!val(fn)) { return nb.err(`invalid field ${fn}`,line()); }
@@ -416,7 +416,7 @@ let Ent = {
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
      * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {*} value </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>description</i><b><font color="#5BAE98">
-     * @param {string} [field_name] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+     * @param {string} [field_name] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
      * @param {Entry} [entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>the entry to access</i><b><font color="#5BAE98">
      * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {boolean} </font></b>{ <font color="#FFB6D3"><i>boolean</i></font> } <i>description</i></font>*/
@@ -494,12 +494,12 @@ let Ent = {
  * @param {string} main_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the main entry field to base name update on</i><b><font color="#5BAE98">
  * @param {string} diff_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>field to use when adding to main name to differentiate between identical values</i><b><font color="#5BAE98">
  * @param {string} name_fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to use when setting the updated name</i><b><font color="#5BAE98">
- * @param {Object[]} args </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
+ * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
  * @param {Entry} [args[].entry=ent] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Entry</i></font> } [&nbsp;<font color="#75F4FF">ent</font>&nbsp;] — <i>entry to access</i><b><font color="#D5BAEE">
- * @param {string} [args[].main_delim] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining the main field items</i><b><font color="#D5BAEE">
- * @param {string[]} [args[].diff_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">[" (", ")"]</font>&nbsp;] — <i>the two delimiters to place on either end of the differentiation field<br>→ include spacing between main and diff here</i><b><font color="#D5BAEE">
- * @param {string[]} [args[].diff_only_delims] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">["",""]</font>&nbsp;] — <i>the delimiters to use when main does not exist and only diff is displayed</i><b><font color="#D5BAEE">
- * @param {string} [args[].generic_name] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">"generic"</font>&nbsp;] — <i>the term to add when either main or diff is missing</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+ * @param {string} [args[].main_delim] </font></b> { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">" | "</font>&nbsp;] — <i>the delimiter to use when joining the main field items</i><b><font color="#D5BAEE">
+ * @param {string[]} [args[].diff_delims] </font></b> { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">[" (", ")"]</font>&nbsp;] — <i>the two delimiters to place on either end of the differentiation field<br>→ include spacing between main and diff here</i><b><font color="#D5BAEE">
+ * @param {string[]} [args[].diff_only_delims] </font></b> { <font color="#FFB6D3"><i>string[]</i></font> } [&nbsp;<font color="#75F4FF">["",""]</font>&nbsp;] — <i>the delimiters to use when main does not exist and only diff is displayed</i><b><font color="#D5BAEE">
+ * @param {string} [args[].generic_name] </font></b> { <font color="#FFB6D3"><i>string</i></font> } [&nbsp;<font color="#75F4FF">"generic"</font>&nbsp;] — <i>the term to add when either main or diff is missing</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {void} </font></b>{ <font color="#c1b6ff"><i>void</i></font> }</font>*/
   differentiateNames(main_fn, diff_fn, name_fn, ...args) {
     let defaults = {
