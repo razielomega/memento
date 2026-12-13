@@ -208,7 +208,9 @@ let Lib = {
     let q = [];
     
     if (field_name) {
-      ents.forEach(e => { if (f.get(field_name, e) === query) q.push(e) });
+      ents.forEach(e => { 
+        if (f.get(field_name, e) === query) q.push(e);
+      });
     }
     else {
       try {
