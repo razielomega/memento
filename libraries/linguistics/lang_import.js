@@ -17,7 +17,8 @@ else {
     let name = cells[1];
     let invert = cells[2];
 
-    // 
+    // check if name exists already
+    
   }
   fl.close(file_index);
 }
