@@ -595,7 +595,7 @@ let m = {
    */
   round: (input, places) => Math.round(input * Math.pow(10, places)) / Math.pow(10, places),
   // adds a sequence of numbers
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * sums the values in a sequence<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {number} start </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the first value in the sorted sequence</i><b><font color="#5BAE98">
    * @param {number} end </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the last value in the sorted sequence</i><b><font color="#5BAE98">
@@ -642,7 +642,7 @@ let Func = {
 let Params = {
   // *−−−⊣  parseNamedArgs ⊢−−− // <#69D204>
   // ?────￫ pna <#4695E4>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * parses functions with args parameters that are known akd named<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any[]} args_arr </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>args array</i><b><font color="#5BAE98">
    * @param {object} def_obj </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>object</i></font> } — <i>defaults object</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -674,7 +674,7 @@ let Params = {
     return results;
   },
   // ?────￫ pua <#4695E4>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * parses an unspecified number of unnamed and optional named arguments<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any[]} args </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>array of input arguments</i><b><font color="#5BAE98">
    * @param {Object} defaults </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Object</i></font> } [&nbsp;<font color="#75F4FF">{}</font>&nbsp;]— <i>optional sets of default values</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -868,7 +868,7 @@ let Type = {
   // note ────￫ md <#C678FF>
   md: {
     // *−−−⊣ Type.md.get ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * get the md type of an input value<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name</i><b><font color="#5BAE98">
      * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -1020,7 +1020,7 @@ let Type = {
 
 // fixme−−−⊣ validate ⊢−−− // <orangered>
 // ?────￫ val <#4695E4>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * validate an input (exists and has length)
  * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {any} variable</font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any</i></font> } <i>any input to test for validity</i><b><font color="#5BAE98">
@@ -1163,7 +1163,7 @@ let Arr = {
     else return array.join(delim);
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * for use with Obj.getTrie
    * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {any[]} arrays </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>any[]</i></font> } — <i>an array(s) to be converted into a trie object</i><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -1201,7 +1201,7 @@ let Arr = {
 
 // note ────￫ Obj <#C678FF>
 let Obj = {
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * merge two objects with nested values<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object} base </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>the base object to be added to</i><b><font color="#5BAE98">
    * @param {Object} insert </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object</i></font> } — <i>the object to insert into the base, takes overwrite priority</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -1269,7 +1269,7 @@ let Obj = {
       return this.parse(trie, duplicate).tree_lines;
     },
     // *−−−⊣  Obj.trie.parse ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
      * input trie must be formatted as a nested object using is_item<br>→use Arr.getTrie to properly format input arrays
      * <font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string[]} trie </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>inout formatted trie</i><b><font color="#5BAE98">
@@ -1390,7 +1390,7 @@ let Date_Time = {
 let dt = Date_Time;
 
 // fixme−−−⊣	getCombinations ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * get all variations to fill an input number of slots from a pool of items with varying counts. Order does not matter.<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {Object<string, number>} pool </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Object<string, number></i></font> } — <i>the pool of itwms and their respective counts</i><b><font color="#5BAE98">
  * @param {number} slots </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>the number 9f slots to fill</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -1400,7 +1400,7 @@ function getCombinations(pool, slots) {
   let results = [];
   let items = Object.entries(pool);
 
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {number} start_index </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>number</i></font> } — <i>description</i><b><font color="#5BAE98">
    * @param {*[]} current </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*[]</i></font> } — <i>description</i><b><font color="#5BAE98">
