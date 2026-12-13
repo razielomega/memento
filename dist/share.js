@@ -1815,6 +1815,7 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
+  // *−−−⊣ Lib.getFullField ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to access</i><b><font color="#5BAE98">
@@ -1822,7 +1823,7 @@ let Lib = {
    * @param {boolean} [args[].unique=true] </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } [&nbsp;<font color="#75F4FF">true</font>&nbsp;] — <i>toggle whether to filter the output array for duplicates</i><b><font color="#D5BAEE">
    * @param {Library} [args[].library=libr] </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
-  getField(field_name, ...args) {
+  getFullField(field_name, ...args) {
     /** default values
      * @type {{unique:boolean, library:libr }} */
     let defaults = { unique: true, library: libr };
