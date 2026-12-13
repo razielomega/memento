@@ -442,7 +442,7 @@ let nb = {
   /** default is false, set true for debug */
   tracing: false,
   // *−−−⊣ nb.err ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * logs an error<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the error message</i><b><font color="#5BAE98">
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number</i><b><font color="#5BAE98">
@@ -459,7 +459,7 @@ let nb = {
     return this.parse(msg, lineno, return_val, error, toggle);
   },
   // *−−−⊣ nb.trace ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * only prints when tracing set to true<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} msg </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the message to prijt</i><b><font color="#5BAE98">
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number of the error</i><b><font color="#5BAE98">
@@ -538,7 +538,7 @@ let nb = {
 }
 
 // fixme−−−⊣	zeroCheck ⊢−−− // <orangered>
-/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+/** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
  * a function that tests if the input is zero, undefined, null, or empty<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
  * @param {*} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>*</i></font> } — <i>the input to test</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
  * @return {boolean} </font></b>{ <font color="#FFB6D3"><i>boolean</i></font> } <i>whether the input passes or not</i></font>*/
@@ -555,7 +555,7 @@ let nnb = {
   warn: {},
   error: {},
   crit: {
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * crit fail<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {ACCESS|SET|CREATE|LINK|UNLINK|FIND} type </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>"failed to TYPE variable name..."</i><b><font color="#5BAE98">
    * @param {string} lineno </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the line number, call as line()</i><b><font color="#5BAE98">
