@@ -1824,7 +1824,7 @@ let Lib = {
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
   getField(field_name, ...args) {
     /** default values
-    */
+     * @type {{unique:boolean, library:libr }} */
     let defaults = { unique: true, library: libr };
     let { unique, library } = pna(args, defaults);
   },
