@@ -104,7 +104,6 @@ let Lib = {
     let defaults = { unique: true, library: libr };
     /** @type {{unique:boolean, library:libr }} */
     let { unique, library } = pna(args, defaults);
-
     let entrs = Lib.entries(library);
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
