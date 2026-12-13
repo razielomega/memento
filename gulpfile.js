@@ -33,7 +33,7 @@ function gitPush(cb) {
 // set up file watch
 function watchFiles() {
   // when files change, run buildJS first, then run gitpush automatically
-  gulp.watch(['*/libraries'], { usePolling: true, interval: 1000 }, gulp.series(buildJS, gitPush));
+  gulp.watch(['*/libraries/', '*/js/', '*/resources/'], { usePolling: true, interval: 1000 }, gulp.series(buildJS, gitPush));
 }
 
 // export the default runner
