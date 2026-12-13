@@ -81,13 +81,13 @@ let Lib = {
     /** @type {{name?:?string, id?:?string}} */
     let { name, id } = pna(args, defaults);
 
-    if (name) {
-      try { return libByName(name); }
-      catch (error) { return nb.err(`error accessing library ${name}`, line(), { return_val:null, error:error} ); }
-    }
-    else if (id) {
+    if (id) {
       try { return libById(id); }
       catch (error) { return nb.err(`error accessing library ${id}`, line(), { return_val:null, error:error }); }
+    }
+    else if (name) {
+      try { return libByName(name); }
+      catch (error) { return nb.err(`error accessing library ${name}`, line(), { return_val:null, error:error} ); }
     }
     else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
