@@ -1,9 +1,24 @@
 let file_name = "sil_iso-639-3_lang_name_index.tab"
 let file_index = fl.open(file_name);
+let len = 0;
+let langs = {};
 
 if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
 else {
-  let len = fl.getLineCount(file_name);
+  let f_lines = fl.readAll(file_index);
+  len = f_lines.length; 
+
+  f_lines && f_lines.forEach(f_line => {
+    if (f_line.length > 0 && f_line[0] !== "#") {
+      let cells = f_line.split("\t");
+      langs[cells[0]] = { alpha: cells[1], invert: cells[2]};
+    }
+  })
+}
+
+file_index = fl.open(file_name);
+if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
+else {
   
   // loop thru file lines
   for (let i = 0; i < len; i++) {
@@ -17,38 +32,47 @@ else {
     let name = cells[1];
     let invert = cells[2];
 
-    // check if name and invert exist already
-    // if name and invert are not the same, link each other
-    let match_name = Lib.find(name, { field_name:"name" }) ?? [];
-    let match_alpha = Lib.find(alpha, { field_name:"iso_639-3" }) ?? [];
-    let creation = {};
+    // 1. collect all related names from entries and file with same alpha
     let alternates = [];
-
+    
     // add invert if not same as name
     if (name !== invert) alternates.push(invert);
 
-    if (match_alpha.length > 0) match_alpha.forEach(ma => alternates.push(f.get("iso_639-3", ma)));
-    
-    if (match_name.length === 0) {
-      creation.name = name;
-      creation["iso_639-3"] = alpha;
+    // 1a. get matching alphas from entries
+    let match_alpha_lib = Lib.find(alpha, { field_name:"iso_639-3" }) ?? [];    
 
-      
+    // collect all names from matching entry alphas
+    if (match_alpha_lib.length > 0) match_alpha_lib.forEach(ma => {
+      alternates.push(f.get("name", ma));
 
-      let clean_alts = Arr.getUnique(alternates.filter(Boolean));
-    
-      creation.alternate_names = Array.from(alternates);
-      
-      libr.create(creation);
+      // get alts from alpha matches
+      let alpha_alts = f.get("alternate_names", ma);
+      if (val(alpha_alts)) alpha_alts.forEach(aa => alternates.push(aa.name));
+      alternates = Arr.getUnique(alternates.filter(Boolean));
+    });
+
+    // add new alts to matching existing alpha entries
+    if (match_alpha_lib.length > 0) match_alpha_lib.forEach(ma => {
+      let alpha_alts = f.get("alternate_names", ma) ?? [];
+      // merge existing alts with collected alts
+      let merged_alts = Arr.merge(alpha_alts, alternates);
+      // filter entries for self and set
+      Ent.set("alternate_names", merged_alts.filter(merged_alt => merged_alt.id !== ma.id) , ma);
+    });
+
+    // 2. check if name exists in entries
+    let match_name_lib = Lib.find(name, { field_name:"name" }) ?? [];
+    // if name doens't exist, create it
+    if (match_name_lib.length === 0) { 
+      libr.create({
+        name: name,
+        "iso_639-3": alpha,
+        alternate_names: Array.from(alternates)
+      });
     }
     else {
-      if (alt) {
-        let current_alts = f.get("alternate_names", match_name[0]);
-        current_alts.push(alternate);
-        
-        let updated_alts = Arr.getUnique(current_alts);
-        updated_alts && Ent.set("alternate_names", updated_alts, match_name[0]);
-      }
+
     }
+  }
   fl.close(file_index);
 }
