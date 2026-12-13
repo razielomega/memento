@@ -214,8 +214,7 @@ let Lib = {
     }
     else {
       try {
-        /** @type Entry[] */
-        let q = library.find(query).filter(Boolean);
+        q = library.find(query).filter(Boolean);
         
         if (exclude_id) return q.filter(match => match.id !== exclude_id); 
         else return q;
