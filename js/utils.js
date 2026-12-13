@@ -612,7 +612,8 @@ let Arr = {
   getUnique(input) { 
     if (input && input.length > 0) return [...new Set(input)];
     else return [];
-  }
+  },
+  merge()
 };
 
 // note ────￫ Obj <#C678FF>
