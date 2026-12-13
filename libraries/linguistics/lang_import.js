@@ -21,13 +21,12 @@ else {
     // check if name and invert exist already
     // if name and invert are not the same, link each other
     let checkNames = (input, alternate) => {
-      let match_name = Lib.find(input, { field_name:"name" });
+      let match_name = Lib.find(input, { field_name:"name" }) ?? [];
+      let match_alpha = Lib.find(alpha, { field_name:"iso_639-3" }) ?? [];
 
       if (match_name.length === 0) {
-        let match_alpha = Lib.find(alpha, { field_name:"iso_639-3" });
-
-        if (!val(match_alpha)) {
-          nb.err(``)
+        if (match_alpha) {
+          if nb.err(``)
         }
         let creation = {
           name: input,
