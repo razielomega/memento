@@ -614,7 +614,9 @@ let Arr = {
     else return [];
   },
   merge(arr1, arr2, unique=true) {
-    
+    let output = [...arr1, ...arr2].filter(Boolean);
+    if (unique) return this.getUnique(output);
+    else return output;
   }
 };
 
