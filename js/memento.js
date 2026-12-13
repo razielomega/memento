@@ -91,6 +91,12 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+   * get all field values from the full entry list<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   getField(field_name, library=libr, unique=true)
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
