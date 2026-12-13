@@ -1940,6 +1940,9 @@ let Lib = {
       try { q = library.find(query).filter(Boolean); }
       catch (error) { nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
     }
+    
+    if (exclude_id) return q.filter(match => match.id !== exclude_id); 
+    else return q;
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
