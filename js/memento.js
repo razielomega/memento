@@ -213,13 +213,8 @@ let Lib = {
       });
     }
     else {
-      try {
-        q = library.find(query).filter(Boolean);
-        
-        if (exclude_id) return q.filter(match => match.id !== exclude_id); 
-        else return q;
-      }
-      catch (error) { return nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { return_val:[], error:error }); }
+      try { q = library.find(query).filter(Boolean); }
+      catch (error) { nb.err(`Error querying library "${library.name}" for "${query}".`, line(), { error:error }); }
     }
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
