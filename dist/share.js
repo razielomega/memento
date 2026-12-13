@@ -124,7 +124,7 @@ let REGEX = {
   /** whitespace excluding newline*/
   ws_x_nl: /[^\S\r\n]+/,
   // *−−−⊣ REGEX.flag ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * takes an input regex and adds additional flags<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {RegExp} regex </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>regex</i></font> } — <i>the source regex to append flags to</i><b><font color="#5BAE98">
    * @param {string} new_flags </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the new flags to append. multiple flags can be added consecutively, e.g. "gi"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
@@ -412,7 +412,7 @@ let Colors = {
     pink_reds: [346, 355]
   },
   // *−−−⊣  Colors.getHex ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get a hex formatted color from a hex number or named color<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} input </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the hex or named color</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>hex formatted color</i></font>*/
