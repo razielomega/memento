@@ -1830,7 +1830,7 @@ let Lib = {
     let { unique, library } = pna(args, defaults);
     let entrs = Lib.entries(library);
 
-    if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no enries`)
+    if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
