@@ -205,7 +205,8 @@ let Lib = {
     let defaults = { exclude_id: null, field_name: null, library: libr };
     /** @type {{exclude_id?:string, field_name?:string, library:Library}} */
     let { exclude_id, field_name, library } = pna(args, defaults);
-
+    let q = [];
+    
     if (field_name) {
       ents.forEach(e => if (f.get(field_name, e) === query))
     }
