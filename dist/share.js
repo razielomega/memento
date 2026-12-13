@@ -1931,7 +1931,7 @@ let Lib = {
     let { exclude_id, field_name, library } = pna(args, defaults);
 
     if (field_name) {
-      
+      ents.forEach(e => )
     }
     else {
       try {
