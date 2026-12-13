@@ -94,7 +94,7 @@ let Lib = {
   /**
    * @typedef {Object} args_getField
    * @property {boolean} unique=true
-   * @property {Library} library=libr
+   * 
    */
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
@@ -105,9 +105,8 @@ let Lib = {
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
   getField(field_name, ...args) {
     /** default values
-     * @type args_getField */
+     * @type {{unique:boolean, library:libr }} */
     let defaults = { unique: true, library: libr };
-
     /** @type {{unique:boolean, library:libr }} */
     let { unique, library } = pna(args, defaults);
   },
