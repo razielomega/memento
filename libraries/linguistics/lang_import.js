@@ -20,19 +20,24 @@ else {
 
     // check if name and invert exist already
     // if name and invert are not the same, link each other
-    let checkNames = (input, alternate) => {
-      let match_name = Lib.find(input, { field_name:"name" }) ?? [];
+    let checkNames = (main, alternate) => {
+      let match_name = Lib.find(main, { field_name:"name" }) ?? [];
       let match_alpha = Lib.find(alpha, { field_name:"iso_639-3" }) ?? [];
-
+      let creation = {};
+      
       if (match_name.length === 0) {
-        if (match_alpha) {
-          if nb.err(``)
-        }
-        let creation = {
-          name: input,
-          "iso_639-3": alpha
-        };
-        if (alt) creation.alternate_names = alternate
+        creation.name = main;
+        creation["iso_639-3"] = alpha;
+
+        let alternates = [];
+        if (alt) alternates.push(alternate);
+        if (match_alpha.length > 0) match_alpha.forEach(ma => {
+          alternates.push(f.get("iso_639-3", ma));
+          
+        });
+      
+        creation.alternate_names = Array.from(alternates);
+        
         libr.create(creation);
       }
       else {
