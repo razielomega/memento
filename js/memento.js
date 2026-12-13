@@ -622,7 +622,7 @@ let fl = {
   * @return {*[]} */
   readAll(file) {
     if (file) {
-      try { return file.readAll() }
+      try { return Array.from(file.readAll()) }
       catch(error) { return nb.err(`Failed to read file ${file}`, line(), { error:error, return_val:[] }) }
     }
     else return nb.err("Failed to read file, file is null", line(), { return_val:[] });
