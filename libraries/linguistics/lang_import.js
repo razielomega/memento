@@ -16,9 +16,31 @@ else {
     let alpha = cells[0];
     let name = cells[1];
     let invert = cells[2];
+    let alt = (name !== invert) ? true : false;
 
-    // check if name exists already
-    
+    // check if name and invert exist already
+    // if name and invert are not the same, link each other
+    let checkNames = (input, alternate) => {
+      let match = Lib.find(input, { field_name:"name" });
+
+      if (match.length === 0) {
+        let creation = {
+          name: input,
+          "iso_639-3": alpha
+        };
+        if (alt) creation.alternate_names = alternate
+        libr.create(creation);
+      }
+      else {
+        if (alt) {
+          let current_alts = f.get("alternate_names", match[0]);
+          current_alts.push(alternate);
+          
+          let updated_alts = Arr.getUnique(current_alts);
+          updated_alts && Ent.set("alternate_names", updated_alts, match[0]);
+        }
+      }
+    };    
   }
   fl.close(file_index);
 }
