@@ -29,12 +29,14 @@ else {
         creation.name = main;
         creation["iso_639-3"] = alpha;
 
+        // alternate names
         let alternates = [];
+        // add invert if not same as name
         if (alt) alternates.push(alternate);
-        if (match_alpha.length > 0) match_alpha.forEach(ma => {
-          alternates.push(f.get("iso_639-3", ma));
-          
-        });
+        // if existing entries have same alpha, add their names to alternates
+        if (match_alpha.length > 0) match_alpha.forEach(ma => alternates.push(f.get("iso_639-3", ma)));
+
+        let clean_alts = Arr.getUnique(alternates.filter(Boolean));
       
         creation.alternate_names = Array.from(alternates);
         
