@@ -1,32 +1,34 @@
-let file_name = "sil_iso-639-3_lang_name_index.tab"
+let file_name = "sil_iso-639-3_lang_name_index.txt"
 let file_index = fl.open(file_name);
-let len = 0;
 let langs = {};
+let update_count = 0;
+let create_count = 0;
 
+file_index = fl.open(file_name);
 if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
 else {
-  let f_lines = fl.readAll(file_index);
-  len = f_lines.length; 
-
-  f_lines && f_lines.forEach(f_line => {
-    if (f_line.length > 0 && f_line[0] !== "#") {
-      let cells = f_line.split("\t");
-      if (langs.hasOwnProperty(cells[0])) nb.err(`Import error: duplicate of ${cells[0]} exists`, line());
-      langs[cells[0]] = { alpha: cells[1], invert: cells[2]};
-    }
-  })
+  // loop thru file lines
+  for (let i = 0; i < 8375; i++) {
+    let line_in = fl.readLine(file_index);
+    if (!line_in || line_in.length === 0 || line_in[0] === "#") continue;
+  
+    let cells = line_in.split(";");
+    if (!val(cells)) continue;
+  
+    if (langs.hasOwnProperty(cells[1])) nb.err(`Import error: duplicate of ${cells[1]} exists`, line());
+    langs[cells[1]] = { alpha: cells[0], invert: cells[2] };
+  }
 }
 
 file_index = fl.open(file_name);
 if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
 else {
-  
   // loop thru file lines
-  for (let i = 0; i < len; i++) {
+  for (let i = 0; i < 8375; i++) {
     let line_in = fl.readLine(file_index);
     if (!line_in || line_in.length === 0 || line_in[0] === "#") continue;
   
-    let cells = line_in.split("\t");
+    let cells = line_in.split(";");
     if (!val(cells)) continue;
 
     let alpha = cells[0];
@@ -52,8 +54,8 @@ else {
     });
 
     // 1b. get matching alphas from file
-    langs.forEach(lang => {
-      if (lang.alpha === alpha) alternates.push(lang.alpha);
+    Object.keys(langs).forEach(key => {
+      if (langs[key].alpha === alpha) alternates.push(langs[key].alpha);
     });
 
     // get unique alternates
@@ -66,6 +68,7 @@ else {
       let merged_alts = Arr.merge(alpha_alts, alternates);
       // filter entries for self and set
       Ent.set("alternate_names", merged_alts.filter(merged_alt => merged_alt.id !== ma.id) , ma);
+      update_count++;
     });
 
     // 3. check if name exists in entries
@@ -77,7 +80,12 @@ else {
         "iso_639-3": alpha,
         alternate_names: Array.from(alternates)
       });
+      create_count++;
+      // @ts-ignore
+      print(`created entry ${name}`);
     }
   }
   fl.close(file_index);
+  // @ts-ignore
+  print(`Updated ${update_count} entries and created ${create_count} entries`)
 }
