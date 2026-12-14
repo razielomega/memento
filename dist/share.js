@@ -1981,10 +1981,10 @@ let Lib = {
    */
   syncFields(match_fn_src, match_fn_tgt, sync_fn_source, sync_fn_target, sync_type=0, lib_src=libr, lib_target=libr) {
     Lib.entries(lib_src).forEach(e_src => {
-      let match_source = f.get(match_fn_src, e_src);
+      let match_src = f.get(match_fn_src, e_src);
       Lib.entries(lib_target).forEach(e_target => {
         let match_target = f.get(match_fn_tgt, e_target);
-        if (match_source === match_target)
+        if (match_src === match_target)
       });
     });
   },
