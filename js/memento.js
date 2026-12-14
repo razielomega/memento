@@ -238,7 +238,11 @@ let Lib = {
     if (exclude_id) return q.filter(match => match.id !== exclude_id); 
     else return q;
   },
-  syncFields(match_fn_source, match_fn_target, lib_source=libr, lib_target=libr) {
+  /**
+   * syncs fields between entries
+   * @par
+   */
+  syncFields(match_fn_source, match_fn_target, sync_type, lib_source=libr, lib_target=libr) {
     Lib.entries(lib_source).forEach(e_source => {
       let match_source = f.get(match_fn_source, e_source);
       Lib.entries(lib_target).forEach(e_target => {
