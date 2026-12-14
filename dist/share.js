@@ -634,7 +634,7 @@ let Sort = {
     else return array.sort((a,b) => b - a);
   },
   // *−−−⊣ Sort.time_asc ⊢−−− // <#69D204>
-  lastModifiedTime(array) {
+  lastModTime(array) {
     array.sort((a,b) => {
       let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
