@@ -1971,7 +1971,9 @@ let Lib = {
     else return q;
   },
   syncFields(library=libr) {
-    
+    Lib.entries(library).forEach(e => {
+      
+    });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
