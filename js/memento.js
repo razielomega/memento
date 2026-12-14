@@ -255,7 +255,7 @@ let Lib = {
     
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
-      if (!val(match_src)) continue;
+      if (!val(match_src)) return;
       
       Lib.entries(lib_tgt).forEach(e_tgt => {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
