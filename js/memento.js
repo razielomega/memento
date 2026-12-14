@@ -251,8 +251,8 @@ let Lib = {
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       Lib.entries(lib_tgt).forEach(e_tgt => {
-        let match_target = f.get(match_fn_tgt, e_tgt);
-        if (match_src === match_target)
+        let match_tgt = f.get(match_fn_tgt, e_tgt);
+        if (match_src === match_tgt)
       });
     });
   },
