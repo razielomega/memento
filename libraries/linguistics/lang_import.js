@@ -18,11 +18,7 @@ else {
     if (langs.hasOwnProperty(cells[1])) nb.err(`Import error: duplicate of ${cells[1]} exists`, line());
     langs[cells[1]] = { alpha: cells[0], invert: cells[2] };
   }
-}
 
-file_index = fl.open(file_name);
-if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
-else {
   // loop thru file lines
   for (let i = 0; i < 8375; i++) {
     let line_in = fl.readLine(file_index);
@@ -83,6 +79,22 @@ else {
       create_count++;
       // @ts-ignore
       print(`created entry ${name}`);
+    }
+    
+    // 4. check if invert exists in entries
+    if (name !== invert) {
+      let match_inv_lib = Lib.find(name, { field_name:"name" }) ?? [];
+      // if name doens't exist, create it
+      if (match_inv_lib.length === 0) { 
+        libr.create({
+          name: invert,
+          "iso_639-3": alpha,
+          alternate_names: Array.from(alternates)
+        });
+        create_count++;
+        // @ts-ignore
+        print(`created entry ${name}`);
+      }
     }
   }
   fl.close(file_index);
