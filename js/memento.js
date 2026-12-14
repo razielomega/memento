@@ -238,7 +238,7 @@ let Lib = {
     if (exclude_id) return q.filter(match => match.id !== exclude_id); 
     else return q;
   },
-  syncFields() {
+  syncFields(library=libr) {
     
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
