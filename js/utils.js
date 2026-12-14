@@ -53,7 +53,7 @@ let Sort = {
    * @param {boolean} asc=true </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>if true, sort newest entry first. else sort oldest entry first</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>returns a sorted entry array /i></font>*/
   lastModTime(array, asc=true) {
-    array.sort((a,b) => {
+    return array.sort((a,b) => {
       let time_a = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let time_b = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
       if (asc) return time_b - time_a; // Newest first
