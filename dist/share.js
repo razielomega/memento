@@ -1979,11 +1979,11 @@ let Lib = {
    *    3: target overwrites source<br>
    *    4: target merge into existing source<br>
    */
-  syncFields(match_fn_src, match_fn_target, sync_fn_source, sync_fn_target, sync_type=0, lib_source=libr, lib_target=libr) {
+  syncFields(match_fn_src, match_fn_tgt, sync_fn_source, sync_fn_target, sync_type=0, lib_source=libr, lib_target=libr) {
     Lib.entries(lib_source).forEach(e_source => {
       let match_source = f.get(match_fn_src, e_source);
       Lib.entries(lib_target).forEach(e_target => {
-        let match_target = f.get(match_fn_target, e_target);
+        let match_target = f.get(match_fn_tgt, e_target);
         if (match_source === match_target)
       });
     });
