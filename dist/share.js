@@ -637,8 +637,7 @@ let Sort = {
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * sorts an entry array by last modified time in ascending or descending order<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Entry[]} array </font></b> { <font color="#FFB6D3"><i>Entry[]</i></font> } — <i>the entry array to sort</i><b><font color="#5BAE98">
-   * @param {boolean} asc=true </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>if true, sort newest entry first. else sort oldest entry first</i>
-   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {boolean} asc=true </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>if true, sort newest entry first. else sort oldest entry first</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    </i></font>*/
   lastModTime(array, asc=true) {
