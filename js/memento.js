@@ -240,7 +240,7 @@ let Lib = {
   },
   /**
    * syncs fields between entries
-   * @param {} [sync_type="full_sync"] the method of sync to use:<br>
+   * @param {0|1|2|3|4} [sync_type="full_sync"] the method of sync to use:<br>
    *    0: full sync<br>
    *    1: source overwrites target<br>
    *    2: source merge into existing target<br>
