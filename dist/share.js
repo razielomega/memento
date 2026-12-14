@@ -943,7 +943,7 @@ let Type = {
       else if (type === "jsusers") main_type = "user";
       else if (type === "jsgeolocation") main_type = "location";
       else if (type === "jscontact") main_type = "contact";
-
+      else nb.err(`update Type.md.get for type ${type}`, line());
       return { main: main_type, sub: sub_type, gen: gen };
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
