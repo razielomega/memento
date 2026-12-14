@@ -1973,7 +1973,7 @@ let Lib = {
   /**
    * syncs fields between entries
    * @param {0|1|2|3|4} [sync_type=0] the method of sync to use:<br>
-   *    0: full sync (for<br>
+   *    0: full sync (for objects and arrays only)<br>
    *    1: source overwrites target<br>
    *    2: source merge into existing target<br>
    *    3: target overwrites source<br>
@@ -1984,7 +1984,7 @@ let Lib = {
     if (match_fn_tgt === "") return nb.err("Missing match target field name", line());
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
     if (sync_fn_tgt === "") return nb.err("Missing sync target field name", line());
-    
+
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       if (!val(match_src)) return;
