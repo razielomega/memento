@@ -40,7 +40,7 @@ let Sort = {
    * sorts an array numerically in ascending order<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {number[]} array </font></b> { <font color="#FFB6D3"><i>number[]</i></font> } — <i>an array of numbers to sort</i>
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
+   * @return {number[]} </font></b>{ <font color="#FFB6D3"><i>number[]</i></font> } <i>a sorted array of numbers
    </i></font>*/
   num_asc: (array) => array.sort((a,b) => a - b),
   time_asc(array) {
