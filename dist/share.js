@@ -1978,7 +1978,7 @@ let Lib = {
     Lib.entries(lib_source).forEach(e_source => {
       let match_source = f.get(match_fn_source, e_source);
       Lib.entries(lib_target).forEach(e_target => {
-        let match_target = f.get(mat)
+        let match_target = f.get(match_fn_target, e_target);
       });
     });
   },
