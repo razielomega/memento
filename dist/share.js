@@ -1974,8 +1974,7 @@ let Lib = {
     Lib.entries(lib_source).forEach(e => {
       // find matchign values between source and target field
       let match_source = f.get(match_fn_source, e);
-      let match_target;
-      if (lib_source.id === lib_target.id) match_target = f.get(match_fn_target, e)
+
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
