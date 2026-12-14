@@ -261,7 +261,9 @@ let Lib = {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
         // if entries match, sync specified fields
         if (match_src === match_tgt) {
-          let 
+          let sync_val_src = f.get(sync_fn_src, e_src);
+          let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
+          
           switch (sync_type) {
             case 0: 
           }
