@@ -638,7 +638,7 @@ let Sort = {
     array.sort((a,b) => {
       let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
-      return timeB - timeA; // Newest first
+      if (asc) return timeB - timeA; // Newest first
     })
   }
 };
