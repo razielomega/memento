@@ -1226,6 +1226,15 @@ let Arr = {
     if (input && input.length > 0) return [...new Set(input)];
     else return [];
   },
+  // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * merges 2 arrays into 1<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {*[]} arr1 </font></b> { <font color="#FFB6D3"><i>*[]</i></font> } — <i>the first array to merge</i><b><font color="#5BAE98">
+   * @param {*[]} arr2 </font></b> { <font color="#FFB6D3"><i>*[]</i></font> } — <i>the second array to merge</i><b><font color="#5BAE98">
+   * @param {boolean} unique=true </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   merge(arr1, arr2, unique=true) {
     let output = [...arr1, ...arr2].filter(Boolean);
     if (unique) return this.getUnique(output);
