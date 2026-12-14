@@ -264,6 +264,7 @@ let Lib = {
           let sync_val_src = f.get(sync_fn_src, e_src);
           let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
           let type_sync_val_src = Type.md.get(sync_fn_src).main;
+          let type_sync_val_tgt = Type.md.get(sync_fn_tgt).main;
           
           switch (sync_type) {
             case 0: 
