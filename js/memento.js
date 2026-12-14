@@ -252,7 +252,10 @@ let Lib = {
       let match_src = f.get(match_fn_src, e_src);
       Lib.entries(lib_tgt).forEach(e_tgt => {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
-        if (match_src === match_tgt)
+        // if entries match, sync specified fields
+        if (match_src === match_tgt) {
+          
+        }
       });
     });
   },
