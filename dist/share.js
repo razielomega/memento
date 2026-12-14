@@ -636,10 +636,10 @@ let Sort = {
   // *−−−⊣ Sort.lastModTime ⊢−−− // <#69D204>
   lastModTime(array, asc=true) {
     array.sort((a,b) => {
-      let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
+      let time_a = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
-      if (asc) return timeB - timeA; // Newest first
-      else return timeA - timeB
+      if (asc) return timeB - time_a; // Newest first
+      else return time_a - timeB
     })
   }
 };
