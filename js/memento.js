@@ -263,7 +263,7 @@ let Lib = {
         if (match_src === match_tgt) {
           let sync_val_src = f.get(sync_fn_src, e_src);
           let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
-          let type_sync_val_src = Type.md.get()
+          let type_sync_val_src = Type.md.get(sync_fn_src).;
           
           switch (sync_type) {
             case 0: 
