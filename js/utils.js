@@ -642,7 +642,7 @@ let Arr = {
   // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * merges 2 arrays into 1<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {s[]} arr1 </font></b> { <font color="#FFB6D3"><i>*[]</i></font> } — <i>the first array to merge</i><b><font color="#5BAE98">
+   * @param {*[]} arr1 </font></b> { <font color="#FFB6D3"><i>*[]</i></font> } — <i>the first array to merge</i><b><font color="#5BAE98">
    * @param {*[]} arr2 </font></b> { <font color="#FFB6D3"><i>*[]</i></font> } — <i>the second array to merge</i><b><font color="#5BAE98">
    * @param {boolean} unique=true </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>toggle for uniqueness, if true remove duplicate values from the output array, if false keep all values</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>merged array </i></font>*/
