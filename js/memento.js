@@ -238,21 +238,8 @@ let Lib = {
     if (exclude_id) return q.filter(match => match.id !== exclude_id); 
     else return q;
   },
-  // *−−−⊣ syncFields ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-   * syncs 2 fields within or between entries<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {type1} args[].param1 </font></b> { <font color="#FFB6D3"><i>type1</i></font> } [&nbsp;<font color="#75F4FF">default_val1</font>&nbsp;] — <i>description</i><b><font color="#D5BAEE">
-   * @param {type2} args[].param2 </font></b> { <font color="#FFB6D3"><i>type2</i></font> } [&nbsp;<font color="#75F4FF">default_val2</font>&nbsp;] — <i>description</i><b><font color="#D5BAEE">
-   * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
-   </i></font>*/
-  syncFields(...args) {
-    /** default values
-     * @type {{param1:type1, param2:type2}} */
-    let defaults = { param1:default_val1, param2:default_val2 };
-    /** @type {{param1:type1, param2:type2}} */
-    let { param1, param2 } = pna(args, defaults);
+  syncFields() {
+    
   }
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
