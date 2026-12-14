@@ -248,7 +248,7 @@ let Lib = {
    *    4: target merge into existing source<br>
    */
   syncFields(match_fn_src="", match_fn_tgt="", sync_fn_src="", sync_fn_tgt="", sync_type=0, lib_src=libr, lib_tgt=libr) {
-    if (match_fn_src === "") return nb.err("Missing match source field", line());
+    if (match_fn_src === "") return nb.err("Missing match source field name", line());
     if (match_fn_tgt === "") return nb.err("Missing match target field", line());
     if (sync_fn_src === "") return nb.err("Missing sync source field", line());
     if (sync_fn_tgt === "") return nb.err("Missing sync target field", line());
