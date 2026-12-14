@@ -240,7 +240,7 @@ let Lib = {
   },
   // *−−−⊣ syncFields ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-   * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * syncs 2 fields within or between entries<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @param {type1} args[].param1 </font></b> { <font color="#FFB6D3"><i>type1</i></font> } [&nbsp;<font color="#75F4FF">default_val1</font>&nbsp;] — <i>description</i><b><font color="#D5BAEE">
    * @param {type2} args[].param2 </font></b> { <font color="#FFB6D3"><i>type2</i></font> } [&nbsp;<font color="#75F4FF">default_val2</font>&nbsp;] — <i>description</i><b><font color="#D5BAEE">
