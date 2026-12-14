@@ -353,7 +353,9 @@ let Type = {
           default: main_type = nb.err(`update TypeMD.field for type ${st}`, line(), { return_val:st });
         }  
       }
-      else if (type === "jsusers") main_type = "user";
+      else if (type === "jsusers") {
+        main_type = "user";
+        gen = 
       else if (type === "jsgeolocation") main_type = "location";
       else if (type === "jscontact") main_type = "contact";
       else nb.err(`update Type.md.get for type ${type}`, line());
