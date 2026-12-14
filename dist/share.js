@@ -942,15 +942,15 @@ let Type = {
       }
       else if (type === "jsusers") {
         main_type = "user";
-        gen = "md object"
+        gen = "md object";
       }
       else if (type === "jsgeolocation") {
         main_type = "location";
-        gen = "md object"
+        gen = "md object";
       }
       else if (type === "jscontact") {
         main_type = "contact";
-        gen = "md object"
+        gen = "md object";
       }
       else nb.err(`update Type.md.get for type ${type}`, line());
       return { main: main_type, sub: sub_type, gen: gen };
