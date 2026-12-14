@@ -238,7 +238,7 @@ let Lib = {
     if (exclude_id) return q.filter(match => match.id !== exclude_id); 
     else return q;
   },
-  // *−−−⊣ name ⊢−−− // <#69D204>
+  // *−−−⊣ syncFields ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
@@ -247,7 +247,7 @@ let Lib = {
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    
    </i></font>*/
-  name(...args) {
+  syncFields(...args) {
     /** default values
      * @type {{param1:type1, param2:type2}} */
     let defaults = { param1:default_val1, param2:default_val2 };
