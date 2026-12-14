@@ -46,8 +46,8 @@ let Sort = {
     if (asc) return array.sort((a,b) => a - b);
     else return array.sort((a,b) => b - a);
   },
-  // *−−−⊣ Sort.time_asc ⊢−−− // <#69D204>
-  lastModTime(array) {
+  // *−−−⊣ Sort.lastModTime ⊢−−− // <#69D204>
+  lastModTime(array, asc=true) {
     array.sort((a,b) => {
       let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
