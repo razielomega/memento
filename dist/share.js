@@ -1970,7 +1970,7 @@ let Lib = {
     if (exclude_id) return q.filter(match => match.id !== exclude_id); 
     else return q;
   },
-  syncFields(match_fn_source, match_fn_target, library=libr) {
+  syncFields(match_fn_source, match_fn_target, lib_source=libr, lib_target=libr) {
     Lib.entries(library).forEach(e => {
       // find matching entries based on field value
       let match_source = f.get(match_fn_source, e);
