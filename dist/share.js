@@ -1979,7 +1979,7 @@ let Lib = {
    *    3: target overwrites source<br>
    *    4: target merge into existing source<br>
    */
-  syncFields(match_fn_src, match_fn_tgt, sync_fn_source, sync_fn_target, sync_type=0, lib_src=libr, lib_tgt=libr) {
+  syncFields(match_fn_src, match_fn_tgt, sync_fn_src, sync_fn_tgt, sync_type=0, lib_src=libr, lib_tgt=libr) {
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       Lib.entries(lib_tgt).forEach(e_tgt => {
