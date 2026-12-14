@@ -1973,7 +1973,7 @@ let Lib = {
   syncFields(match_fn_source, match_fn_target, library=libr) {
     Lib.entries(library).forEach(e => {
       // find matching entries based on field value
-      let to_match = f.get(matching_fn, e);
+      let match_source = f.get(match_fn_source, e);
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
