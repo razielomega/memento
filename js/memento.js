@@ -242,8 +242,8 @@ let Lib = {
    * syncs fields between entries
    * @param {} [sync_type="full_sync"] the method of sync to use:<br>
    *    0: full sync<br>
-   *    1: source overwrites target
-   *    2: source joinT_overwrite_S"|"T_merge_S"
+   *    1: source overwrites target<br>
+   *    2: source merge into existing target<br>T_overwrite_S"|"T_merge_S"
    */
   syncFields(match_fn_source, match_fn_target, sync_type="full_sync", lib_source=libr, lib_target=libr) {
     Lib.entries(lib_source).forEach(e_source => {
