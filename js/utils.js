@@ -50,9 +50,9 @@ let Sort = {
   lastModTime(array, asc=true) {
     array.sort((a,b) => {
       let time_a = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
-      let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
-      if (asc) return timeB - time_a; // Newest first
-      else return time_a - timeB
+      let time_b = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
+      if (asc) return time_b - time_a; // Newest first
+      else return time_a - time_b
     })
   }
 };
