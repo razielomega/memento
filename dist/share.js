@@ -625,11 +625,16 @@ let Sort = {
   // *−−−⊣ Sort.num_asc ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * sorts an array numerically in ascending order<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {number[]} array </font></b> { <font color="#FFB6D3"><i>number[]</i></font> } — <i>an array of numbers to sort</i>
+   * @param {number[]} array </font></b> { <font color="#FFB6D3"><i>number[]</i></font> } — <i>an array of numbers to sort</i><b><font color="#5BAE98">
+   * @param {boolean} asc </font></b> { <font color="#FFB6D3"><i>boolean</i></font> } — <i>if true, sort ascending, else sort descending</i>
    * </b></font><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {number[]} </font></b>{ <font color="#FFB6D3"><i>number[]</i></font> } <i>a sorted array of numbers </i></font>*/
-  num_asc: (array) => array.sort((a,b) => a - b),
-  time_asc(array) {
+  num(array, asc=true) {
+    if (asc) return array.sort((a,b) => a - b);
+    else return array.sort((a,b) => b - a);
+  },
+  // *−−−⊣ Sort.time_asc ⊢−−− // <#69D204>
+  lastModifiedTime(array) {
     array.sort((a,b) => {
       let timeA = a.lastModifiedTime ? a.lastModifiedTime.getTime() : 0;
       let timeB = b.lastModifiedTime ? b.lastModifiedTime.getTime() : 0;
