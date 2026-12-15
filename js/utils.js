@@ -400,7 +400,7 @@ let Type = {
           pass = e;
           return true;
         }
-        else continue;
+        else return;
       });
       return Type.md.get(valid)
     },
