@@ -1893,7 +1893,7 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
-  groupEntries() {
+  groupEntries(library=libr,) {
     
   }
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
