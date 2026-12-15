@@ -242,10 +242,10 @@ let Lib = {
    * syncs fields between entries
    * @param {0|1|2|3|4} [sync_type=0] the method of sync to use:<br>
    *    0: full sync (for objects and arrays only)<br>
-   *    1: source overwrites target<br>
-   *    2: source merge into existing  (for objects and arrays only)<br>
-   *    3: target overwrites source<br>
-   *    4: target merge into existing source (for objects and arrays only)
+   *    4: source overwrites target<br>
+   *    1: source merge into existing  (for objects and arrays only)<br>
+   *    3: target merge into existing source (for objects and arrays only)
+   *    5: target overwrites source<br>
    */
   syncFields(match_fn_src="", match_fn_tgt="", sync_fn_src="", sync_fn_tgt="", sync_type=0, lib_src=libr, lib_tgt=libr) {
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
