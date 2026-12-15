@@ -2099,6 +2099,7 @@ let Lib = {
             else return;
           });
         }
+        else nb.err
       }
     });
   },
