@@ -312,7 +312,9 @@ let Lib = {
       let src_matches = keys[key];
       if (!val(src_matches)) return;
       if (src_matches.length > 1) {
-        
+        if (lib_src.id === lib_tgt.id) {
+          
+        }
       }
     });
   },
