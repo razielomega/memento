@@ -279,7 +279,7 @@ let Lib = {
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       if (!val(match_src)) {
-        nb.err(`Missing )
+        nb.err(`Missing `)
         return;
 
       
