@@ -396,7 +396,8 @@ let Type = {
       let pass;
       Lib.entries(library).forEach(e => {
         let test = f.get(field_name, e);
-        if (val(test)) pass = e;
+        if (val(test)) {
+          pass = e;
       });
       return Type.md.get(valid)
     },
