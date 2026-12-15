@@ -2090,7 +2090,9 @@ let Lib = {
 
       // more than one group match
       if (src_matches.length > 1) {
+        // source and target library are the same
         if (in_lib) {
+          // loop thru matches
           src_matches.forEach(match => {
             let sync_val = f.get(sync_fn_src, match);
             if (!val(sync_val)) return;
