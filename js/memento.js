@@ -331,7 +331,7 @@ let Lib = {
             else return;
           });
         }
-        else nb.err("time to update Lib.")
+        else nb.err("time to update Lib.syncFields for different libraries", line());
       }
     });
   },
