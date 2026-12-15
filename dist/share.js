@@ -979,18 +979,6 @@ let Type = {
       else nb.err(`update Type.md.get for type ${type}`, line());
       return { main: main_type, sub: sub_type, gen: gen };
     },
-    field(field_name, library=libr) {
-      let pass;
-      Lib.entries(library).forEach(e => {
-        let test = f.get(field_name, e);
-        if (val(test)) {
-          pass = test;
-          return true;
-        }
-        else return;
-      });
-      if (val(pass)) return Type.md.get(pass)
-    },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
       /** current field object 
