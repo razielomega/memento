@@ -323,7 +323,7 @@ let Lib = {
             if (!val(sync_val)) return;
             
             if (sync === "") sync = sync_val;
-            else
+            else if (sync !== sync_val) nb.err('Mismatched sync_val')
           });
         }
       }
