@@ -398,6 +398,9 @@ let Type = {
         let test = f.get(field_name, e);
         if (val(test)) {
           pass = e;
+          return true;
+        }
+        else continue;
       });
       return Type.md.get(valid)
     },
