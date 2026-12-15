@@ -125,8 +125,7 @@ let Lib = {
    * groups entries in a library by an input field in an object<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {string} group_fn </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>the name of the field to group by</i><b><font color="#5BAE98">
    * @param {Library} [library=libr] </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {type} </font></b>{ <font color="#FFB6D3"><i>type</i></font> } <i>description 
-   </i></font>*/
+   * @return {Object.<string,Entry[]>} </font></b>{ <font color="#FFB6D3"><i>Object.<string,Entry[]></i></font> } <i>returns an object keyed on the input group field with arrays of matching entries    </i></font>*/
   groupEntries(group_fn, library=libr) {
     let grouped = {};
     
