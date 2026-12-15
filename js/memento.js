@@ -266,7 +266,7 @@ let Lib = {
       Lib.entries(lib_tgt).forEach(e_tgt => {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
         
-        // if entries match, sync specified fields
+        // collect matching entries
         if (match_src === match_tgt) {
           let sync_val_src = f.get(sync_fn_src, e_src);
           let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
