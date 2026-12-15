@@ -305,7 +305,8 @@ let Lib = {
     let type_tgt = Type.md.get(sync_fn_tgt).gen;
 
     // create matching entries dictionary
-    let matches = Lib.groupEntries(match_fn_src, lib_src);
+    let group_src = Lib.groupEntries(match_fn_src, lib_src);
+    let group_tgt = Lib.groupEntries(match_fn_tgt, lib_tgt);
 
       // collect matching entries
       Lib.entries(lib_tgt).forEach(e_tgt => {
