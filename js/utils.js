@@ -393,7 +393,8 @@ let Type = {
       return { main: main_type, sub: sub_type, gen: gen };
     },
     field(field_name, library=libr) {
-      let valid = Lib.entries(library).find(e => val(e));
+      let valid = Lib.entries(library).find(e => val(e)) ?? undefined;
+      return Type.md.get()
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
