@@ -2103,12 +2103,12 @@ let Lib = {
             else if (sync !== sync_val) nb.err(`Mismatched sync_vals ${sync} and ${sync_val} for entry ${match.name}`, line());
             else return;
           });
+      // update entry sync fields to sync value
+      src_matches.forEach(match => Ent.set(sync_fn_tgt, sync, match))
         }
         else nb.err("time to update Lib.syncFields for different libraries", line());
       }
 
-      // update entry sync fields to sync value
-      src_matches.forEach(match => Ent.set(sync_fn_tgt, sync, match))
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
