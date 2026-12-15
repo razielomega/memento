@@ -2057,7 +2057,7 @@ let Lib = {
         nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
         return;
       }
-      curr_match_es.push()
+      curr_match_es.push(e_src);
       matches[match_src] 
       
       // collect matching entries
