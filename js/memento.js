@@ -122,6 +122,7 @@ let Lib = {
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   groupEntries(group_fn, library=libr) {
+    let group = {};
     Lib.entries(library).forEach(e => {
       let match = f.get(group_fn, e);
       let curr_match_es = matches[match_src];
