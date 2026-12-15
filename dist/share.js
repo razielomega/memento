@@ -2030,6 +2030,7 @@ let Lib = {
     let defaults = { match_fn:"", sync_fn:"" };
     /** @type {{match_fn:string, sync_fn:string}} */
     let { match_fn, sync_fn } = pna(args, defaults);
+    
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
     if (match_fn_tgt === "") return nb.err("Missing match target field name", line());
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
