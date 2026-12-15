@@ -127,7 +127,7 @@ let Lib = {
       let group = f.get(group_fn, e);
       let curr_group = grouped[group];
       if (!val(curr_group)) {
-        nb.err(`Missing match source field ${group_fn} for entry ${e.name}`, line());
+        nb.err(`Missing match source field ${group_fn} for entry ${e.name}`, line(),);
         return;
       }
       curr_match_es.push(e_src);
