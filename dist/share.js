@@ -2093,7 +2093,8 @@ let Lib = {
           src_matches.forEach(match => {
             let sync_val = f.get(sync_fn_src, match);
             if (!val(sync_val)) return;
-              if (sync === "") sync = sync_val;
+            
+            if (sync === "") sync = sync_val;
             }
           })
         }
