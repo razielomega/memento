@@ -1897,8 +1897,8 @@ let Lib = {
     let grouped = {};
     Lib.entries(library).forEach(e => {
       let group = f.get(group_fn, e);
-      let curr_match_es = grouped[group];
-      if (!val(group)) {
+      let curr_group = grouped[group];
+      if (!val(curr_group)) {
         nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
         return;
       }
