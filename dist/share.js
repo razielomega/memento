@@ -981,7 +981,7 @@ let Type = {
     },
     field(field_name, library=libr) {
       let valid = Lib.entries(library).find(e => val(e)) ?? undefined;
-      return Type.md.get()
+      return Type.md.get(valid)
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
