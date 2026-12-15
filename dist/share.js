@@ -2086,13 +2086,13 @@ let Lib = {
       let src_matches = group_src[key];
       if (!val(src_matches)) return;
       
-      let sync;
+      let sync = ""
       
       if (src_matches.length > 1) {
         if (in_lib) {
           src_matches.forEach(match => {
             let sync_val = f.get(sync_fn_src, match);
-            
+            if (sync === "") sync = sync_val;
           })
         }
       }
