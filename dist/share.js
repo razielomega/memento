@@ -890,7 +890,7 @@ let Type = {
      * @param {string} fn </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field name</i><b><font color="#5BAE98">
      * @param {Library} [library=libr] </font></b><font color="#EDDEAA">✧</font> — { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {Object} return_obj </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
-     * @property {string} return_obj.main </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
+     * @param {string} return_obj.main </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
      * @property {string} return_obj.sub </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
      * @property {"string"|"number"|"string array"|"object array"|"list array"|"md object"} return_obj.gen </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, library=libr) {
