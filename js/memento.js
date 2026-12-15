@@ -253,7 +253,7 @@ let Lib = {
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
     if (sync_fn_tgt === "") return nb.err("Missing sync target field name", line());
 
-    if (sync_type < 3 && Type.isPrimitive())
+    if (sync_type < 3 && Type.isPrimitive(match_fn_src))
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       if (!val(match_src)) return;
