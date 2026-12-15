@@ -2103,7 +2103,7 @@ let Lib = {
             else return;
           });
         }
-        else nb.err
+        else nb.err("time to update Lib.")
       }
     });
   },
