@@ -2091,7 +2091,7 @@ let Lib = {
       if (src_matches.length > 1) {
         if (in_lib) {
           src_matches.forEach(match => {
-            let sync_val = f.get(sync_fn_src)
+            let sync_val = f.get(sync_fn_src, match);
           })
         }
       }
