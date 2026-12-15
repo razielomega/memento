@@ -128,7 +128,8 @@ let Lib = {
    * @return {Object.<string,Entry[]>} </font></b>{ <font color="#FFB6D3"><i>Object.<string,Entry[]></i></font> } <i>returns an object keyed on the input group field with arrays of matching entries    </i></font>*/
   groupEntries(group_fn, library=libr) {
     let type = Type.md.get(group_fn, library).gen;
-    if (!Type.isPrimitive(type)) return nb.err(`Update Lib.groupEntries for gen type ${type}`, line(), { return_val:{} })
+    if (!Type.isPrimitive(type)) return nb.err(`Update Lib.groupEntries for gen type ${type}`, line(), { return_val:{} });
+
     /** @type {Object.<string,Entry[]>} */
     let grouped = {};
     
