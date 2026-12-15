@@ -2039,13 +2039,8 @@ let Lib = {
       
       Lib.entries(lib_tgt).forEach(e_tgt => {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
-        
         // collect matching entries
         if (match_src === match_tgt) matches.push(e_tgt);
-          
-
-          // find blank and fill with non-blank
-        }
       });
     });
   },
