@@ -306,10 +306,11 @@ let Lib = {
 
     // create matching entries dictionaries
     let group_src = Lib.groupEntries(match_fn_src, lib_src);
+    
     let group_tgt = Lib.groupEntries(match_fn_tgt, lib_tgt);
 
     Object.keys(group_src).forEach(key => {
-      let src_matches = keys[key];
+      let src_matches = group_src[key];
       if (!val(src_matches)) return;
       if (src_matches.length > 1) {
         if (lib_src.id === lib_tgt.id) {
