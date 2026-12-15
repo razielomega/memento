@@ -392,6 +392,9 @@ let Type = {
       else nb.err(`update Type.md.get for type ${type}`, line());
       return { main: main_type, sub: sub_type, gen: gen };
     },
+    field(field_name) {
+      
+    },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
       /** current field object 
