@@ -2025,6 +2025,9 @@ let Lib = {
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
     if (sync_fn_tgt === "") return nb.err("Missing sync target field name", line());
 
+    let type_src = Type.md.get(sync_fn_src).gen;
+    let type_tgt = Type.md.get(sync_fn_tgt).gen;
+
     if (sync_type === 0 && Type.isPrimitive(match_fn_src) ||)
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
@@ -2036,8 +2039,7 @@ let Lib = {
         if (match_src === match_tgt) {
           let sync_val_src = f.get(sync_fn_src, e_src);
           let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
-          let type_sync_val_src = Type.md.get(sync_fn_src).gen;
-          let type_sync_val_tgt = Type.md.get(sync_fn_tgt).gen;
+
           
           if 
         }
