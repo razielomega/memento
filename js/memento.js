@@ -255,8 +255,6 @@ let Lib = {
 
     let type_src = Type.md.get(sync_fn_src).gen;
     let type_tgt = Type.md.get(sync_fn_tgt).gen;
-
-    if (Type.isPrimitive(type_src) 
         
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
