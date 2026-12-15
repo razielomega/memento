@@ -123,7 +123,7 @@ let Lib = {
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   groupEntries(library=libr,) {
     
-  }
+  },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * gets the most recently created entry from a specified library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
