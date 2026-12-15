@@ -1894,11 +1894,11 @@ let Lib = {
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   groupEntries(group_fn, library=libr) {
-    let group = {};
+    let grouped = {};
     Lib.entries(library).forEach(e => {
-      let match = f.get(group_fn, e);
-      let curr_match_es = group[match];
-      if (!val(match)) {
+      let group = f.get(group_fn, e);
+      let curr_match_es = grouped[group];
+      if (!val(group)) {
         nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
         return;
       }
