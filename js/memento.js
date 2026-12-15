@@ -300,6 +300,7 @@ let Lib = {
     if (match_fn_tgt === "") return nb.err("Missing match target field name", line());
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
     if (sync_fn_tgt === "") return nb.err("Missing sync target field name", line());
+    if (lib_src.id === lib_tgt.id)
 
     let type_src = Type.md.get(sync_fn_src).gen;
     let type_tgt = Type.md.get(sync_fn_tgt).gen;
