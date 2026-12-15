@@ -1907,7 +1907,7 @@ let Lib = {
     
     Lib.entries(library).forEach(e => {
       let group = f.get(group_fn, e);
-      let curr_group = grouped[group];
+      let curr_group = grouped[group] ?? [];
       
       curr_group.push(e);
       grouped[group] = Array.from(curr_group);
