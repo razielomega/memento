@@ -2021,7 +2021,8 @@ let Lib = {
    * types:
    *   one master, fills all matches -- check for mismatches
    *   no master
-   *     pool values and fill all matches
+   *     pool values -> fill all matches
+   *     one value -> fill all matches -- check for mismatch
    */
   syncFields(match_fn_src="", match_fn_tgt="", sync_fn_src="", sync_fn_tgt="", sync_type=0, lib_src=libr, lib_tgt=libr) {
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
