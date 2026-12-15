@@ -2057,9 +2057,8 @@ let Lib = {
         nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
         return;
       }
+      curr_match_es.push()
       matches[match_src] 
-      
-      let matches = [];
       
       // collect matching entries
       Lib.entries(lib_tgt).forEach(e_tgt => {
