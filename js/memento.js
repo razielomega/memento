@@ -131,7 +131,7 @@ let Lib = {
         return;
       }
       curr_group.push(e);
-      grouped[match_src] = Array.from(curr_match_es);
+      grouped[group] = Array.from(curr_group);
     }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
