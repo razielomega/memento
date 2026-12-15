@@ -323,8 +323,8 @@ let Lib = {
             if (!val(sync_val)) return;
             
             if (sync === "") sync = sync_val;
-            }
-          })
+            
+          });
         }
       }
     });
