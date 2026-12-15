@@ -984,12 +984,12 @@ let Type = {
       Lib.entries(library).forEach(e => {
         let test = f.get(field_name, e);
         if (val(test)) {
-          pass = e;
+          pass = test;
           return true;
         }
         else return;
       });
-      if (val(pass)) return Type.md.get(f.get(field_name,))
+      if (val(pass)) return Type.md.get(test)
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
