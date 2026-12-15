@@ -276,9 +276,9 @@ let Lib = {
     let type_src = Type.md.get(sync_fn_src).gen;
     let type_tgt = Type.md.get(sync_fn_tgt).gen;
 
+    // create matching entries dictionary
     let matches = {};
 
-    // create matching entries dictionary
     Lib.entries(lib_src).forEach(e_src => {
       let match_src = f.get(match_fn_src, e_src);
       let curr_match_es = matches[match_src];
