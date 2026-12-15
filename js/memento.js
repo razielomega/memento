@@ -314,7 +314,7 @@ let Lib = {
       let src_matches = group_src[key];
       if (!val(src_matches)) return;
       
-      let sync = ""
+      let sync = "";
 
       // more than one group match
       if (src_matches.length > 1) {
@@ -326,6 +326,7 @@ let Lib = {
             if (!val(sync_val)) return;
             
             if (sync === "") sync = sync_val;
+            // only should be 
             else if (sync !== sync_val) nb.err(`Mismatched sync_vals ${sync} and ${sync_val} for entry ${match.name}`, line());
             else return;
           });
