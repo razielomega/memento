@@ -315,7 +315,8 @@ let Lib = {
       if (!val(src_matches)) return;
       
       let sync = ""
-      
+
+      // more than one group match
       if (src_matches.length > 1) {
         if (in_lib) {
           src_matches.forEach(match => {
