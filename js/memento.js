@@ -307,19 +307,6 @@ let Lib = {
     // create matching entries dictionary
     let group_src = Lib.groupEntries(match_fn_src, lib_src);
     let group_tgt = Lib.groupEntries(match_fn_tgt, lib_tgt);
-
-      // collect matching entries
-      Lib.entries(lib_tgt).forEach(e_tgt => {
-        let match_tgt = f.get(match_fn_tgt, e_tgt);
-        if (match_src === match_tgt) matches.push(e_tgt);
-      });
-
-      if (matches.length > 0) {
-        let sync_val_src = f.get(sync_fn_src, e_src);
-        
-        let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
-      }
-    });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
