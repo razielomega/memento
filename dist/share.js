@@ -1893,6 +1893,12 @@ let Lib = {
     catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * description<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   groupEntries(group_fn, library=libr) {
     let grouped = {};
     
