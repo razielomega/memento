@@ -2074,18 +2074,8 @@ let Lib = {
     let type_tgt = Type.md.get(sync_fn_tgt).gen;
 
     // create matching entries dictionary
-    let matches = {};
+    let matches = Lib.groupEntries()
 
-    Lib.entries(lib_src).forEach(e_src => {
-      let match_src = f.get(match_fn_src, e_src);
-      let curr_match_es = matches[match_src];
-      if (!val(match_src)) {
-        nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
-        return;
-      }
-      curr_match_es.push(e_src);
-      matches[match_src] = Array.from(curr_match_es);
-    }
       // collect matching entries
       Lib.entries(lib_tgt).forEach(e_tgt => {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
