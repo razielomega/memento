@@ -123,13 +123,16 @@ let Lib = {
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   groupEntries(group_fn, library=libr) {
     let grouped = {};
+    
     Lib.entries(library).forEach(e => {
       let group = f.get(group_fn, e);
       let curr_group = grouped[group];
+      
       if (!val(curr_group)) {
         nb.err(`Missing match source field ${group_fn} for entry ${e.name}`, line(), { toggle:0 });
         return;
       }
+      
       curr_group.push(e);
       grouped[group] = Array.from(curr_group);
     }
