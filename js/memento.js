@@ -108,7 +108,8 @@ let Lib = {
     let entrs = Lib.entries(library);
 
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
-    else return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
+    else if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
+    else 
   },
   // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
