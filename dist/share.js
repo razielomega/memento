@@ -2041,7 +2041,7 @@ let Lib = {
         let match_tgt = f.get(match_fn_tgt, e_tgt);
         
         // collect matching entries
-        if (match_src === match_tgt) {
+        if (match_src === match_tgt) matches.push(e_tgt);
           
 
           // find blank and fill with non-blank
