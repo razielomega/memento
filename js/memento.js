@@ -254,10 +254,10 @@ let Lib = {
    */
   syncFields({match_fn_src="", match_fn_tgt="", sync_fn_src="", sync_fn_tgt="", sync_type=0, lib_src=libr, lib_tgt=libr}) {
     /** default values
-     * @type {{param1:type1, param2:type2}} */
-    let defaults = { param1:default_val1, param2:default_val2 };
-    /** @type {{param1:type1, param2:type2}} */
-    let { param1, param2 } = pna(args, defaults);
+     * @type {{match_fn:string, sync_fn:string}} */
+    let defaults = { match_fn:"", sync_fn:"" };
+    /** @type {{match_fn:string, sync_fn:string}} */
+    let { match_fn, sync_fn } = pna(args, defaults);
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
     if (match_fn_tgt === "") return nb.err("Missing match target field name", line());
     if (sync_fn_src === "") return nb.err("Missing sync source field name", line());
