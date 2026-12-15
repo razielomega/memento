@@ -284,7 +284,7 @@ let Lib = {
     let defaults = { 
       match_fn:"", match_fn_src:"", match_fn_tgt:"",
       sync_fn:"", sync_fn_src:"", sync_fn_tgt:"",
-      lib_src:libr, lib_tgt:libr
+      library:librlib_src:libr, lib_tgt:libr
     };
     let { match_fn, match_fn_src, match_fn_tgt, sync_fn, sync_fn_src, sync_fn_tgt, lib_src, lib_tgt } = pna(args, defaults);
 
