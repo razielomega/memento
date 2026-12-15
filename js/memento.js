@@ -286,7 +286,7 @@ let Lib = {
         return;
       }
       curr_match_es.push(e_src);
-      matches[match_src] 
+      matches[match_src] = Array.from(curr_match_es);
       
       // collect matching entries
       Lib.entries(lib_tgt).forEach(e_tgt => {
