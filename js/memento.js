@@ -313,6 +313,7 @@ let Lib = {
     Object.keys(group_src).forEach(key => {
       let src_matches = group_src[key];
       if (!val(src_matches)) return;
+      
       if (src_matches.length > 1) {
         if (in_lib) {
           let sync_val
