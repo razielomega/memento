@@ -272,7 +272,8 @@ let Lib = {
       });
 
       if (matches.length > 0) {
-        
+        let sync_val_src = f.get(sync_fn_src, e_src);
+        let sync_val_tgt = f.get(sync_fn_tgt, e_tgt);
       }
     });
   },
