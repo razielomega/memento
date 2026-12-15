@@ -123,14 +123,14 @@ let Lib = {
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   groupEntries(group_fn, library=libr) {
     Lib.entries(library).forEach(e => {
-    let match_src = f.get(match_fn_src, e_src);
-    let curr_match_es = matches[match_src];
-    if (!val(match_src)) {
-      nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
-      return;
-    }
-    curr_match_es.push(e_src);
-    matches[match_src] = Array.from(curr_match_es);
+      let match_src = f.get(match_fn_src, e_src);
+      let curr_match_es = matches[match_src];
+      if (!val(match_src)) {
+        nb.err(`Missing match source field ${match_fn_src} for entry ${e_src.name}`, line());
+        return;
+      }
+      curr_match_es.push(e_src);
+      matches[match_src] = Array.from(curr_match_es);
     }
   },
   // *−−−⊣ Lib.lastEntry ⊢−−− // <#69D204>
