@@ -980,7 +980,7 @@ let Type = {
       return { main: main_type, sub: sub_type, gen: gen };
     },
     field(field_name, library=libr) {
-      
+      Lib.entries(library).find(e => )
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
