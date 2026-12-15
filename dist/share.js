@@ -2024,7 +2024,7 @@ let Lib = {
    *     pool values -> fill all matches
    *     one value -> fill all matches -- check for mismatch
    */
-  syncFields(...args) {
+  syncFields(sync_type=0, ...args) {
     /** default values
      * @type {{match_fn:string, sync_fn:string}} */
     let defaults = { 
@@ -2034,7 +2034,6 @@ let Lib = {
       sync_fn:"",
       sync_fn_src:"",
       sync_fn_tgt:"",
-      sync_type:0,
       lib_src:libr,
       lib_tgt:libr
     };
