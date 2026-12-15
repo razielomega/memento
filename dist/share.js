@@ -892,7 +892,7 @@ let Type = {
      * @return {Object} return_obj </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
      * @property {string} return_obj.main </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
      * @property {string} return_obj.sub </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i>
-     * @property {string} return_obj.gen </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
+     * @property {"string"|"number"|"string array"|"object array"|"list array"|"md object"} return_obj.gen </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>the md type</i></font>*/
     get(fn, library=libr) {
       let output = {};
 
