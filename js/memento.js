@@ -253,8 +253,6 @@ let Lib = {
    *     one value -> fill all matches -- check for mismatch
    */
   syncFields(sync_type=0, ...args) {
-    /** default values
-     * @type {{match_fn:string, sync_fn:string}} */
     let defaults = { 
       match_fn:"",
       match_fn_src:"",
@@ -265,7 +263,6 @@ let Lib = {
       lib_src:libr,
       lib_tgt:libr
     };
-    /** @type {{match_fn:string, sync_fn:string}} */
     let { match_fn, sync_fn } = pna(args, defaults);
     
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
