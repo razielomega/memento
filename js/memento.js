@@ -325,7 +325,8 @@ let Lib = {
           src_matches.forEach(match => {
             let sync_val = f.get(sync_fn_src, match);
             if (!val(sync_val)) return;
-            
+
+            // expecting one sync value
             if (sync === "") sync = sync_val;
             // only should be one value for all grouped entries
             else if (sync !== sync_val) nb.err(`Mismatched sync_vals ${sync} and ${sync_val} for entry ${match.name}`, line());
