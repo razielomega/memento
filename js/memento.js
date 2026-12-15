@@ -336,7 +336,7 @@ let Lib = {
       }
 
       // update entry sync fields to sync value
-      
+      src_matches.forEach
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
