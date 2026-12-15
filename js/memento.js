@@ -130,7 +130,7 @@ let Lib = {
         nb.err(`Missing match source field ${group_fn} for entry ${e.name}`, line(), { toggle:0 });
         return;
       }
-      curr_match_es.push(e_src);
+      curr_group.push(e);
       matches[match_src] = Array.from(curr_match_es);
     }
   },
