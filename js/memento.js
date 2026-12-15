@@ -310,7 +310,7 @@ let Lib = {
 
     Object.keys(group_src).forEach(key => {
       let src_matches = keys[key];
-      
+      if (!val(src_matches)) return;
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
