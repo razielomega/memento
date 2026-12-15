@@ -989,7 +989,7 @@ let Type = {
         }
         else return;
       });
-      if (val(pass)) return Type.md.get(test)
+      if (val(pass)) return Type.md.get(pass)
     },
     // *−−−⊣ Type.md.check ⊢−−− // <#69D204>
     check() {
