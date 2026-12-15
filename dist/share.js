@@ -2081,6 +2081,7 @@ let Lib = {
     let group_src = Lib.groupEntries(match_fn_src, lib_src);
     let group_tgt = (in_lib) && Lib.groupEntries(match_fn_tgt, lib_tgt);
 
+    // currently working for a single string expected sync value - check for mismatch, no master entry
     Object.keys(group_src).forEach(key => {
       let src_matches = group_src[key];
       if (!val(src_matches)) return;
