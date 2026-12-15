@@ -308,7 +308,7 @@ let Lib = {
     let group_src = Lib.groupEntries(match_fn_src, lib_src);
     let group_tgt = Lib.groupEntries(match_fn_tgt, lib_tgt);
 
-    
+    if (sync_type === 0)
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
   /**
