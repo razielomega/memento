@@ -356,6 +356,10 @@ let Type = {
           sub_type = "list_item";
           gen = "list array";
         }
+        else if (st === "entry") {
+          sub_type = st;
+          gen = "entry array";
+        }
         else if (Type.isUDN(st) || st === "entry") sub_type = st;
         else sub_type = nb.err(`update TypeMD.field for type ${st}`, line(), { return_val:st });
         
