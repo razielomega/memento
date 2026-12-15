@@ -337,7 +337,6 @@ let Lib = {
         }
         else nb.err("time to update Lib.syncFields for different libraries", line());
       }
-
     });
   },
   // *−−−⊣  Lib.getFullTree ⊢−−− // <#69D204>
