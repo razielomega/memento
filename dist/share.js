@@ -2035,7 +2035,7 @@ let Lib = {
       lib_src:libr,
       lib_tgt:libr
     };
-    let { match_fn, sync_fn } = pna(args, defaults);
+    let { match_fn, match_fn_src, match_fn_tgt, sync_fn, sync_fn_src, sync_val_tgt, lib_src, lib_tgt } = pna(args, defaults);
     
     if (match_fn_src === "") return nb.err("Missing match source field name", line());
     if (match_fn_tgt === "") return nb.err("Missing match target field name", line());
