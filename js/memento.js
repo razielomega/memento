@@ -328,7 +328,7 @@ let Lib = {
           });
           
           // update entry sync fields to sync value
-          src_matches.forEach(match => if () Ent.set(sync_fn_tgt, sync, match))
+          src_matches.forEach(match => if (f.get(sync_fn_src, match) Ent.set(sync_fn_tgt, sync, match))
         }
         else nb.err("time to update Lib.syncFields for different libraries", line());
       }
