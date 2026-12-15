@@ -127,6 +127,7 @@ let Lib = {
    * @param {Library} [library=libr] </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] — <i>the library to access</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {Object.<string,Entry[]>} </font></b>{ <font color="#FFB6D3"><i>Object.<string,Entry[]></i></font> } <i>returns an object keyed on the input group field with arrays of matching entries    </i></font>*/
   groupEntries(group_fn, library=libr) {
+    if (Type.md.get(group_fn, library) )
     /** @type {Object.<string,Entry[]>} */
     let grouped = {};
     
