@@ -2095,7 +2095,7 @@ let Lib = {
             if (!val(sync_val)) return;
             
             if (sync === "") sync = sync_val;
-            else if (sync !== sync_val) nb.err(`Mismatched sync_vals ${sync} and ${sync_val} for entry ${match.name}`)
+            else if (sync !== sync_val) nb.err(`Mismatched sync_vals ${sync} and ${sync_val} for entry ${match.name}`, line());
           });
         }
       }
