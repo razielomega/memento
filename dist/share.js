@@ -2531,7 +2531,7 @@ let fl = {
       let line_in = fl.readLine(file_index);
       if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
     
-      let cells = line_in.split(";");
+      let cells = line_in.split(delim);
       if (!val(cells)) continue;
   
       let name = cells[1];
