@@ -795,7 +795,8 @@ let fl = {
       file_lines.every(f_line => {
         let cells = f_line.split(delim);
         if (!val(cells)) return true;
-        if (Object.hasOwnProperty(cells[main_index]))
+        if (Object.hasOwnProperty(cells[main_index])) return false;
+        else return true;
       });
     }
 
