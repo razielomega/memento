@@ -750,7 +750,7 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name, length, ) {
+  fileToDict(file_name, length, ...args) {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
     
