@@ -2522,7 +2522,7 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name, length, ...args) {
+  fileToDict(file_name, ...args) {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
     
