@@ -2533,6 +2533,7 @@ let fl = {
       else return nb.err(`Please specify main header for [${headers}]`, line());
   
       if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
+    }
     
     let main_index = headers.indexOf(main);
     
