@@ -745,11 +745,13 @@ let fl = {
    * @param {string} [comment=""] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>the character used to denote a comment</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>an array of lines as strings </i></font>*/
   readFile(file, file_length, comment="") {
+    let output = [];
     for (let i = 0; i < file_length; i++) {
       let line_in = fl.readLine(file);
       if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
-
+      output.push(line_in);
     }
+    return output;
   },
   /**
    * @param {string} file_name the file name
