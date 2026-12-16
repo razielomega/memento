@@ -757,10 +757,7 @@ let fl = {
 
     let main_index;
     
-    if (main === "" && headers.length === 1) {
-      main = headers[0];
-      main_index = 0;
-    }
+    if (main === "" && headers.length === 1) main = headers[0];
     else return nb.err(`Please specify main header for ${headers}`, line());
 
     if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
