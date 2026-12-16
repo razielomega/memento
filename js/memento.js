@@ -336,7 +336,7 @@ let Lib = {
   },
   clearField(field_name, library=libr) {
     let type = Type.md.get(field_name, library).gen;
-    if (Type.isPrimitive(type)) ents.forEach(e => Ent.set(field_name,))
+    if (Type.isPrimitive(type)) ents.forEach(e => Ent.set(field_name, "", e))
   },
   linkRoots() {
     
