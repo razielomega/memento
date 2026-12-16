@@ -750,5 +750,7 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  
+  fileToDict(file_name) {
+    
+  }
 }

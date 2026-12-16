@@ -2522,7 +2522,9 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  
+  fileToDict(file_name) {
+    
+  }
 }
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
