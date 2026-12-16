@@ -2526,7 +2526,9 @@ let fl = {
     if (!val(file_name)) return nb.err("Missing file_name", line());
     if (length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
+    
     if (main === "" && headers.length === 1) main = headers[0];
+    else nb.err(`Please specify main header for ${headers}`, line());
     
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
