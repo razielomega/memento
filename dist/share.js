@@ -2522,14 +2522,14 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name, ...args) {
+  fileToDict(file_name, length, comment="") {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
     
     // read file into dictionary
     for (let i = 0; i < length; i++) {
       let line_in = fl.readLine(file_index);
-      if (!line_in || line_in.length === 0 || line_in[0] === "#") continue;
+      if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
     
       let cells = line_in.split(";");
       if (!val(cells)) continue;
