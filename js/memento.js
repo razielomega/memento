@@ -752,8 +752,6 @@ let fl = {
   },
   fileToDict(file_name) {
     let file_index = fl.open(file_name);
-    
-    file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
     else {
       // read library into dictionary
