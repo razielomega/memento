@@ -790,7 +790,7 @@ let fl = {
 
       // check if main values are unique
       file_lines.forEach(f_line => {
-        let cells = line_in.split(delim);
+        let cells = f_line.split(delim);
         if (!val(cells)) continue;
       });
     }
