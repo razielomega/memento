@@ -2537,7 +2537,7 @@ let fl = {
       if (!val(cells)) continue;
   
       headers.forEach((header, index) => {
-        output[]
+        output[cells[]]
       });
     }
     fl.close(file_index);
