@@ -340,7 +340,7 @@ let Lib = {
     
     if (Type.isPrimitive(type)) ents.forEach(e => Ent.set(field_name, "", e));
     else if (type.includes("array")) ents.forEach(e => Ent.set(field_name, [], e));
-    
+    else nb.err(`Update Lib.clearField for type ${type}`, line());
   },
   linkRoots() {
     
