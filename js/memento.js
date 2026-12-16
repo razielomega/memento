@@ -756,6 +756,9 @@ let fl = {
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
 
+    let file_index = fl.open(file_name);
+    if (!file_index || !file_index.exists) return nb.err(`error opening file "${file_name}"`, line());
+
     let main_index;
     if (by_line === false) {
       if (main === "" && headers.length === 1) main = headers[0];
@@ -764,10 +767,10 @@ let fl = {
       if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
 
       main_index = headers.indexOf(main);
+
+      // check if main values are unique
+      
     }
-    
-    let file_index = fl.open(file_name);
-    if (!file_index || !file_index.exists) return nb.err(`error opening file "${file_name}"`, line());
 
     let output = {};
     
