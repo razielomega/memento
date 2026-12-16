@@ -1,1 +1,1 @@
-Lib.groupEntries("iso_639-3")
+Lib.groupEntries("name"
