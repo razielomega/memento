@@ -750,12 +750,12 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name) {
+  fileToDict(file_name, length, ) {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
     
     // read file into dictionary
-    for (let i = 0; i < 8375; i++) {
+    for (let i = 0; i < length; i++) {
       let line_in = fl.readLine(file_index);
       if (!line_in || line_in.length === 0 || line_in[0] === "#") continue;
     
