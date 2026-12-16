@@ -751,6 +751,9 @@ let fl = {
     return f_lines.length;
   },
   fileToDict(file_name, length, delim=",", comment="", headers, main) {
+    if (!val(file_name)) return nb.err("Missing file_name", line());
+    if (length < 1) return nb.err("Length of file must be at least 1", line());
+    
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
 
