@@ -755,11 +755,12 @@ let fl = {
     if (!val(file_name)) return nb.err("Missing file_name", line());
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
-    
-    if (main === "" && headers.length === 1) main = headers[0];
-    else return nb.err(`Please specify main header for [${headers}]`, line());
 
-    if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
+    if (by_line === false) {
+      if (main === "" && headers.length === 1) main = headers[0];
+      else return nb.err(`Please specify main header for [${headers}]`, line());
+  
+      if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
     
     let main_index = headers.indexOf(main);
     
