@@ -1,6 +1,6 @@
-let file_name = "sil_iso-639-3_lang_name_index.txt"
-let file_index = fl.open(file_name);
-let update_count = 0;
+//let file_name = "sil_iso-639-3_lang_name_index.txt"
+//let file_index = fl.open(file_name);
+//let update_count = 0;
 
 file_index = fl.open(file_name);
 if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
@@ -27,5 +27,6 @@ else {
     }
   }
   fl.close(file_index);
+  // @ts-ignore
   print(`updated ${update_count} entries`);
 }

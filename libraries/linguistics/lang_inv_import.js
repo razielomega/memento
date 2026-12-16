@@ -1,5 +1,5 @@
-let file_name = "sil_iso-639-3_lang_name_index.txt"
-let file_index = fl.open(file_name);
+//let file_name = "sil_iso-639-3_lang_name_index.txt"
+//let file_index = fl.open(file_name);
 let create_count = 0;
 
 file_index = fl.open(file_name);

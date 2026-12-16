@@ -297,9 +297,6 @@ let Lib = {
     if (sync_fn_tgt === "") return nb.err("Missing sync target field name", line());
     let in_lib = (lib_src.id === lib_tgt.id) ? true : false;
 
-    let type_src = Type.md.get(sync_fn_src).gen;
-    let type_tgt = Type.md.get(sync_fn_tgt).gen;
-
     // create matching entries dictionaries
     let group_src = Lib.groupEntries(match_fn_src, lib_src);
     let group_tgt = (in_lib) && Lib.groupEntries(match_fn_tgt, lib_tgt);
