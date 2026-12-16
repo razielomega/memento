@@ -2546,6 +2546,7 @@ let fl = {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file "${file_name}"`, line());
 
+    let file_lines = this.readFile(file_)
     let main_index;
     if (by_line === false) {
       if (main === "" && headers.length === 1) main = headers[0];
