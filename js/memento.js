@@ -263,12 +263,6 @@ let Lib = {
   },
   /**
    * syncs fields between entries
-   * @param {0|1|2|3|4} [sync_type=0] the method of sync to use:<br>
-   *    0: full sync (for objects and arrays only)<br>
-   *    1: source merge into existing target (for objects and arrays only)<br>
-   *    2: target merge into existing source (for objects and arrays only)<br>
-   *    3: source overwrites target<br>
-   *    4: target overwrites source
    * types:
    *   one master, fills all matches -- check for mismatches
    *   no master
