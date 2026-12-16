@@ -2522,10 +2522,10 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name, length, delim=",", comment="", headers=[], main="") {
+  fileToDict(file_name, file_length, delim=",", comment="", headers=[], main="") {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
-    if (length < 1) return nb.err("Length of file must be at least 1", line());
+    if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
     
     if (main === "" && headers.length === 1) main = headers[0];
@@ -2541,7 +2541,7 @@ let fl = {
     let output = {};
     
     // read file into dictionary
-    for (let i = 0; i < length; i++) {
+    for (let i = 0; i < file_length; i++) {
       let line_in = fl.readLine(file_index);
       if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
     
