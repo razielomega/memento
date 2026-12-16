@@ -2560,7 +2560,8 @@ let fl = {
 
       main_index = headers.indexOf(main);
 
-      let unique_check = [];
+      let unique_check = {};
+      
       // check if main values are unique
       file_lines.forEach(f_line => {
         let cells = f_line.split(delim);
