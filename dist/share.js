@@ -2537,6 +2537,8 @@ let fl = {
 
     if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
     
+    main_index = headers.indexOf(main);
+    
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
 
