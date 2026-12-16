@@ -2514,17 +2514,13 @@ let fl = {
    * reads in a file and returns an array of lines as strings<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
    * @param {FileMD} file </font></b> { <font color="#FFB6D3"><i>FileMD</i></font> } — <i>the input file</i><b><font color="#5BAE98">
    * @param {number} file_length </font></b> { <font color="#FFB6D3"><i>number</i></font> } — <i>the line count of the file</i><b><font color="#5BAE98">
-   * @param {string} [comment=""] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>the character used to denote a comment</i><b><font color="#5BAE98">
-   * <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
-   </i></font>*/
-  readFile(file, file_length, delim=",", comment="") {
+   * @param {string} [comment=""] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>the character used to denote a comment</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {string[]} </font></b>{ <font color="#FFB6D3"><i>string[]</i></font> } <i>an array of lines as strings </i></font>*/
+  readFile(file, file_length, comment="") {
     for (let i = 0; i < file_length; i++) {
       let line_in = fl.readLine(file);
       if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
-    
-      let cells = line_in.split(delim);
-      if (!val(cells)) continue;
+
     }
   },
   /**
