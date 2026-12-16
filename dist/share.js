@@ -2525,6 +2525,8 @@ let fl = {
   fileToDict(file_name, length, delim=",", comment="", headers, group) {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
+
+    let output = {};
     
     // read file into dictionary
     for (let i = 0; i < length; i++) {
@@ -2535,7 +2537,7 @@ let fl = {
       if (!val(cells)) continue;
   
       headers.forEach((header, index) => {
-        
+        output[]
       });
     }
     fl.close(file_index);
