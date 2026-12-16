@@ -750,7 +750,7 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  fileToDict(file_name, file_length, delim=",", comment="", headers=[], main="", ) {
+  fileToDict(file_name, file_length, delim=",", comment="", headers=[], main="", by_line=false) {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
