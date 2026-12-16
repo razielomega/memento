@@ -335,7 +335,7 @@ let Lib = {
     });
   },
   clearField(field_name) {
-    let type = 
+    let type = Type.md.get(field_name,)
   },
   linkRoots() {
     
