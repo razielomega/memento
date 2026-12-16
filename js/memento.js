@@ -730,7 +730,7 @@ let fl = {
     else return nb.err("Failed to read file, file is null", line(), { return_val:[] });
   },
   /**  @param {*} file
-  * @return {*} */
+  * @return {string} */
   readLine(file) {
     if (file) {
       try { return file.readLine() }
