@@ -789,9 +789,10 @@ let fl = {
       main_index = headers.indexOf(main);
 
       // check if main values are unique
-      let cells = file_lines.split(delim);
-      if (!val(cells)) continue;
-      }
+      file_lines.forEach(f_line => {
+        let cells = line_in.split(delim);
+        if (!val(cells)) continue;
+      });
     }
 
     let output = {};
