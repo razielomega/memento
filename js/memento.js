@@ -776,7 +776,7 @@ let fl = {
       let cells = line_in.split(delim);
       if (!val(cells)) continue;
 
-      
+      let mains = headers.map(header => )
       
       headers.forEach((header, index) => {
         output[cells[]]
