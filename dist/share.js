@@ -2510,6 +2510,14 @@ let fl = {
     }
     else return nb.err("Failed to read file line, file is null", line(), { return_val:"" });
   },
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * reads in a file and returns an array of lines as strings<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {FileMD} file </font></b> { <font color="#FFB6D3"><i>FileMD</i></font> } — <i>the input file</i><b><font color="#5BAE98">
+   * @param {number} file_length </font></b> { <font color="#FFB6D3"><i>number</i></font> } — <i>the line count of the file</i><b><font color="#5BAE98">
+   * @param {string} [delim=","] </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>description</i><b><font color="#5BAE98">
+   * <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   readFile(file, file_length, delim=",", comment="") {
     for (let i = 0; i < file_length; i++) {
       let line_in = fl.readLine(file);
