@@ -789,10 +789,10 @@ let fl = {
       main_index = headers.indexOf(main);
 
       let uniques = {};
-      let is_unique = true;
+      let true;
       
       // check if main values are unique
-      file_lines.every(f_line => {
+      let is_unique = file_lines.every(f_line => {
         let cells = f_line.split(delim);
         if (!val(cells)) return true;
         if (uniques.hasOwnProperty(cells[main_index])) return false;
