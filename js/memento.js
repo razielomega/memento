@@ -762,6 +762,8 @@ let fl = {
       main_index = 0;
     }
     else return nb.err(`Please specify main header for ${headers}`, line());
+
+    if (!headers.includes(main))
     
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) return nb.err(`error opening file ${file_name}`, line());
