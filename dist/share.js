@@ -2526,8 +2526,7 @@ let fl = {
     let file_index = fl.open(file_name);
     if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
     else {
-      // read library into dictionary
-      let group_name = Lib.groupEntries("name");
+
     
       // read file into dictionary
       for (let i = 0; i < 8375; i++) {
