@@ -794,7 +794,7 @@ let fl = {
       // check if main values are unique
       file_lines.every(f_line => {
         let cells = f_line.split(delim);
-        if (!val(cells)) return;
+        if (!val(cells)) return true;
         if (Object.hasOwnProperty(cells[main_index]))
       });
     }
