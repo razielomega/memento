@@ -2543,10 +2543,10 @@ let fl = {
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
 
-    let file_index = fl.open(file_name);
-    if (!file_index || !file_index.exists) return nb.err(`error opening file "${file_name}"`, line());
+    let file = fl.open(file_name);
+    if (!file || !file.exists) return nb.err(`error opening file "${file_name}"`, line());
 
-    let file_lines = this.readFile(file_index, file_length, comment);
+    let file_lines = this.readFile(file, file_length, comment);
     
     let main_index;
     if (by_line === false) {
