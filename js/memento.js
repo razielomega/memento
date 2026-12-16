@@ -762,8 +762,7 @@ let fl = {
       let cells = line_in.split(delim);
       if (!val(cells)) continue;
   
-      let name = cells[1];
-      let invert = cells[2];
+      
     }
     fl.close(file_index);
   }
