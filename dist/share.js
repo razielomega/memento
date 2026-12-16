@@ -2107,7 +2107,7 @@ let Lib = {
     });
   },
   clearField(field_name) {
-    
+    let type = 
   },
   linkRoots() {
     
