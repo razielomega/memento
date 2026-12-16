@@ -2543,11 +2543,14 @@ let fl = {
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
 
+    // open file
     let file = this.open(file_name);
     if (!file || !file.exists) return nb.err(`error opening file "${file_name}"`, line());
 
+    // read lines into array
     let file_lines = this.readFile(file, file_length, comment);
-    
+
+    // check method of parsing
     let main_index;
     if (by_line === false) {
       if (main === "" && headers.length === 1) main = headers[0];
