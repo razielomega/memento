@@ -789,8 +789,7 @@ let fl = {
       main_index = headers.indexOf(main);
 
       let uniques = {};
-      let true;
-      
+
       // check if main values are unique
       let is_unique = file_lines.every(f_line => {
         let cells = f_line.split(delim);
