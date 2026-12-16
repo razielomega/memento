@@ -2107,7 +2107,7 @@ let Lib = {
     });
   },
   clearField(field_name, library=libr) {
-    let type = Type.md.get(field_name,)
+    let type = Type.md.get(field_name, library,)
   },
   linkRoots() {
     
