@@ -1,9 +1,13 @@
 let file_name = "sil_iso-639-3_lang_name_index.txt"
 let file_index = fl.open(file_name);
+let update_count = 0;
 
 file_index = fl.open(file_name);
 if (!file_index || !file_index.exists) nb.err(`error opening file ${file_name}`, line());
 else {
+  // read library into dictionary
+  let group_name = Lib.groupEntries("name");
+  
   // loop thru file lines
   for (let i = 0; i < 8375; i++) {
     let line_in = fl.readLine(file_index);
@@ -17,10 +21,11 @@ else {
     
     // 4. check if invert exists in entries
     if (name !== invert) {
-      let match_inv_lib = Lib.find(invert, { field_name:"name" }) ?? [];
-      // if invert doens't exist, create it
-      if (match_inv_lib.length === 1) Ent.set("root", "Yes", match_inv_lib[0])
+      let match = group_name[name];
+      Ent.set("root", "root", match[0]);
+      update_count++;
     }
   }
   fl.close(file_index);
+  print(`updated ${update_count} entries`);
 }
