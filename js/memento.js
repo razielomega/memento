@@ -764,13 +764,6 @@ let fl = {
   
       let name = cells[1];
       let invert = cells[2];
-      
-      // 4. check if invert exists in entries
-      if (name !== invert) {
-        let match = group_name[name];
-        Ent.set("root", "root", match[0]);
-        update_count++;
-      }
     }
     fl.close(file_index);
   }
