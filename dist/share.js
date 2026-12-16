@@ -2108,6 +2108,7 @@ let Lib = {
   },
   clearField(field_name, library=libr) {
     let type = Type.md.get(field_name, library).gen;
+    if (Type.isPrimitive(type))
   },
   linkRoots() {
     
