@@ -790,7 +790,7 @@ let fl = {
     }
     fl.close(file_index);
   },
-  mainIsUnique() {
+  mainIsUnique(file) {
     
   }
 }
