@@ -790,7 +790,7 @@ let fl = {
     }
     fl.close(file_index);
   },
-  mainIsUnique(file) {
+  mainIsUnique(file, file_length) {
     for (let i = 0; i < file_length; i++) {
       let line_in = fl.readLine(file_index);
       if (!line_in || line_in.length === 0 || line_in[0] === comment) continue;
