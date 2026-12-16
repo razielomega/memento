@@ -2563,7 +2563,7 @@ let fl = {
       // check if main values are unique
       file_lines.forEach(f_line => {
         let cells = f_line.split(delim);
-        if (!val(cells)) continue;
+        if (!val(cells)) return;
       });
     }
 
