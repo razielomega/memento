@@ -762,7 +762,9 @@ let fl = {
       let cells = line_in.split(delim);
       if (!val(cells)) continue;
   
-      headers.forEach({header, index} )
+      headers.forEach((header, index) => {
+        
+      });
     }
     fl.close(file_index);
   }
