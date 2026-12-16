@@ -2510,6 +2510,7 @@ let fl = {
     }
     else return nb.err("Failed to read file line, file is null", line(), { return_val:"" });
   },
+  readFile()
   /**
    * @param {string} file_name the file name
    * @return {number} the line count of the file
