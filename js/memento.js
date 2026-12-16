@@ -771,7 +771,7 @@ let fl = {
     if (file_length < 1) return nb.err("Length of file must be at least 1", line());
     if (!val(headers)) return nb.err("At least one header required", line());
 
-    let file = fl.open(file_name);
+    let file = this.open(file_name);
     if (!file || !file.exists) return nb.err(`error opening file "${file_name}"`, line());
 
     let file_lines = this.readFile(file, file_length, comment);
