@@ -2561,6 +2561,9 @@ let fl = {
       });
     }
     fl.close(file_index);
+  },
+  mainIsUnique() {
+    
   }
 }
 /*jslint maxerr: 50000, white: true, browser: true */
