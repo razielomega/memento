@@ -825,7 +825,7 @@ let fl = {
     }
     fl.close(file_index);
   },
-  keyIsUnique(file_name, key, key_index, delim="") {
+  keyIsUnique(file_name, key_index, delim="") {
    // validate inputs
     if (main === "" && headers.length === 1) main = headers[0];
     else return nb.err(`Please specify main header for [${headers}]`, line());
