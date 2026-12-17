@@ -2598,7 +2598,27 @@ let fl = {
     fl.close(file_index);
   },
   keyIsUnique(file_lines, key, delim="") {
-    
+   // validate inputs
+    if (main === "" && headers.length === 1) main = headers[0];
+    else return nb.err(`Please specify main header for [${headers}]`, line());
+
+    if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
+
+    // get index in headers array of main
+    main_index = headers.indexOf(main);
+
+    // check if main values are unique
+    let uniques = {};
+    let is_unique = file_lines.every(f_line => {
+      let cells = f_line.split(delim);
+      if (!val(cells)) return true;
+      
+      if (uniques.hasOwnProperty(cells[main_index])) return false;
+      else {
+        uniques[cells[main_index]] = true;
+        return true;
+      }
+    });
   }
 }
 /*jslint maxerr: 50000, white: true, browser: true */
