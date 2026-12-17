@@ -2596,7 +2596,8 @@ let fl = {
       });
     }
     fl.close(file_index);
-  }
+  },
+  
 }
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
