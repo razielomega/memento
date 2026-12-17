@@ -2552,6 +2552,7 @@ let fl = {
 
     // check method of parsing
     let main_index;
+    
     if (by_line === false) {
       if (main === "" && headers.length === 1) main = headers[0];
       else return nb.err(`Please specify main header for [${headers}]`, line());
