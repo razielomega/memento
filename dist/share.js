@@ -2550,7 +2550,7 @@ let fl = {
     // read lines into array
     let file_lines = this.readFile(file, file_length, comment);
 
-    // check method of parsing
+    // check method of parsing (using unique values or line numbers)
     let main_index;
     
     if (by_line === false) {
