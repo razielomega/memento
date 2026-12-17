@@ -828,6 +828,13 @@ let fl = {
   keyIsUnique(file_name, key_index=0, delim="") {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
+
+    // open file
+    let file = this.open(file_name);
+    if (!file || !file.exists) return nb.err(`error opening file "${file_name}"`, line());
+
+    // read lines into array
+    let file_lines = this.readFile(file, file_length, comment);
     
     // check if main values are unique
     let uniques = {};
