@@ -826,6 +826,8 @@ let fl = {
     fl.close(file_index);
   },
   keyIsUnique(file_name, key_index=0, delim="") {
+    // check input variables
+    if (!val(file_name)) return nb.err("Missing file_name", line());
     
     // check if main values are unique
     let uniques = {};
