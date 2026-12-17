@@ -825,7 +825,7 @@ let fl = {
     }
     fl.close(file_index);
   },
-  keyIsUnique(file_lines) {
+  keyIsUnique(file_lines, delim="", key) {
     
   }
 }
