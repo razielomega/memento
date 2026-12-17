@@ -2555,11 +2555,13 @@ let fl = {
 
     // if not using line numbers, check that indicated unique value main is actually unique
     if (by_line === false) {
+      // validate inputs
       if (main === "" && headers.length === 1) main = headers[0];
       else return nb.err(`Please specify main header for [${headers}]`, line());
   
       if (!headers.includes(main)) return nb.err(`Headers [${headers}] must contain main "${main}"`, line());
 
+      // get index in headers array of main
       main_index = headers.indexOf(main);
 
       // check if main values are unique
