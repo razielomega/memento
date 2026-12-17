@@ -780,7 +780,8 @@ let fl = {
 
     // check method of parsing (using unique values or line numbers)
     let main_index;
-    
+
+    // if not using line numbers, check that indicated unique value main is actually unique
     if (by_line === false) {
       if (main === "" && headers.length === 1) main = headers[0];
       else return nb.err(`Please specify main header for [${headers}]`, line());
