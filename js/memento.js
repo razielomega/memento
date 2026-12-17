@@ -765,9 +765,7 @@ let fl = {
     let f_lines = this.readAll(file);
     return f_lines.length;
   },
-  keyIsUnique(file_lines, ) {
-    
-  },
+  
   fileToDict(file_name, file_length, delim=",", comment="", headers=[], main="", by_line=false) {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
@@ -826,5 +824,8 @@ let fl = {
       });
     }
     fl.close(file_index);
+  },
+  keyIsUnique(file_lines) {
+    
   }
 }
