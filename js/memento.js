@@ -825,5 +825,5 @@ let fl = {
     }
     fl.close(file_index);
   },
-  
+  keyIsUnique()
 }
