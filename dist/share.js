@@ -1824,13 +1824,13 @@ let  UI = {
       .negativeButton(named.neg_txt, named.neg);
     
     return dlg.show();
-  },
+  },*/
   // *−−−⊣  layout ⊢−−− // <#69D204>
   layout(...args) {
     let { named, unnamed } = pua(args, {h: false});
     let output = uie.layout([unnamed]);
     return (h) ? output.horizontal() : output;
-  },*/
+  },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text="", color, style, size) => uie.text(text).font(color, style, size),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
