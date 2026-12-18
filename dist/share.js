@@ -2597,7 +2597,7 @@ let fl = {
     }
     fl.close(file_index);
   },
-  keyIsUnique(file_name, key_index=0, delim="", ) {
+  keyIsUnique(file_name, key_index=0, delim="", comment="") {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
 
