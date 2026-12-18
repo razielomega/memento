@@ -2615,7 +2615,7 @@ let fl = {
       let cells = f_line.split(delim);
       if (!val(cells)) return true;
       
-      if (uniques.hasOwnProperty(cells[main_index])) return false;
+      if (uniques.hasOwnProperty(cells[key_index])) return false;
       else {
         uniques[cells[main_index]] = true;
         return true;
