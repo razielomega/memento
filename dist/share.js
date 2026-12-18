@@ -2579,17 +2579,7 @@ let fl = {
       main_index = headers.indexOf(main);
 
       // check if main values are unique
-      let uniques = {};
-      let is_unique = file_lines.every(f_line => {
-        let cells = f_line.split(delim);
-        if (!val(cells)) return true;
-        
-        if (uniques.hasOwnProperty(cells[main_index])) return false;
-        else {
-          uniques[cells[main_index]] = true;
-          return true;
-        }
-      });
+      
     }
 
     let output = {};
