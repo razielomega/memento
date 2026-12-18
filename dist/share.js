@@ -978,7 +978,7 @@ let Type = {
       }
       else if (type === "date") {
         main_type = "date";
-        gen = "md object";
+        gen = "date";
       }
       else nb.err(`update Type.md.get for type ${type}`, line());
       return { main: main_type, sub: sub_type, gen: gen };
