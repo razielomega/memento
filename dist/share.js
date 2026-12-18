@@ -947,7 +947,7 @@ let Type = {
           sub_type = st;
           gen = "entry array";
         }
-        else if (Type.isUDN(st) || st === "date") {
+        else if (Type.isUDN(st)) {
           sub_type = st;
           gen = st;
         }
