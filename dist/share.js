@@ -1800,9 +1800,11 @@ let uie = ui();
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
   font(color, style, size) {
-    color: "#ffffff",
-    style: "regular",
-    size: 14
+    return { 
+      color: "#ffffff",
+      style: "regular",
+      size: 14
+    }
   },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   dialog(...args) {
