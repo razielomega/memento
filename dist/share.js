@@ -1825,14 +1825,6 @@ let  UI = {
     
     return dlg.show();
   },*/
-  // *−−−⊣  layout ⊢−−− // <#69D204>
-  layout(...args) {
-    let defaults = { horiz: false };
-    let { named, unnamed } = pua(args, defaults);
-    let horiz = named.horiz;
-    let output = uie.layout(unnamed);
-    return (horiz) ? output.horizontal() : output;
-  },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
@@ -1841,6 +1833,27 @@ let  UI = {
   choice(i=0, choices=[], change=null) {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
+  },
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * a container is<br>-> a part of a line that has a fixed width<br>-> contains one or more elements of varying individual width<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
+  container(width, ...args) {
+    let { named, unnamed } = pua(args);
+    if (width < 1) return nb.err(`width (${width}) must be greater than 0`, line());
+    if (!val(unnamed)) return nb.err("At least one element is required for container", line());
+    
+    return uie.layout(unnamed).width(width).horizontal();
+  },
+  // *−−−⊣  layout ⊢−−− // <#69D204>
+  layout(...args) {
+    let defaults = { horiz: false };
+    let { named, unnamed } = pua(args, defaults);
+    let horiz = named.horiz;
+    let output = uie.layout(unnamed);
+    return (horiz) ? output.horizontal() : output;
   }
 };
 
@@ -2501,9 +2514,9 @@ let fl = {
   },
   /**  @param {*} file
   * @return {*[]} */
-  readAll(file) {
+  readAll(file, delim="\n") {
     if (file) {
-      try { return Array.from(file.readAll()) }
+      try { return file.readAll().split(delim) }
       catch(error) { return nb.err(`Failed to read file ${file}`, line(), { error:error, return_val:[] }) }
     }
     else return nb.err("Failed to read file, file is null", line(), { return_val:[] });
@@ -2536,12 +2549,12 @@ let fl = {
    * @param {string} file_name the file name
    * @return {number} the line count of the file
    */
-  getLineCount(file_name) {
+  getLineCount(file_name, delim="\n") {
     let file = this.open(file_name);
     
     if (!file || !file.exists) return nb.err(`Failed to access file ${file_name}`, line(), { return_val:0 });
     
-    let f_lines = this.readAll(file);
+    let f_lines = this.readAll(file, delim);
     return f_lines.length;
   },
   
@@ -2626,7 +2639,7 @@ let fl = {
 
 
 // @ts-ignore
-print("v2.64")
+print("v2.65")
 
 // note ────￫ run <#C678FF>
 let run = {
