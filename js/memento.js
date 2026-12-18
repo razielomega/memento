@@ -794,7 +794,7 @@ let fl = {
       main_index = headers.indexOf(main);
 
       // check if main values are unique
-      
+      if (this.keyIsUnique())
     }
 
     let output = {};
