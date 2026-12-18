@@ -2617,7 +2617,7 @@ let fl = {
       
       if (uniques.has(cells[key_index])) return false;
       else {
-        uniques[cells[key_index]] = true;
+        uniques.add(cells[key_index])
         return true;
       }
     });
