@@ -14,7 +14,7 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
-  font: {
+  /*font: {
     color: "#ffffff",
     style: "regular",
     size: 14
@@ -47,7 +47,7 @@ let  Ui = {
     let { named, unnamed } = pua(args, {h: false});
     let output = uie.layout([unnamed]);
     return (h) ? output.horizontal() : output;
-  },
+  },*/
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text(text="", font) {
     let output = uie.text(text);
