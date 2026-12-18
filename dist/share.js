@@ -1799,12 +1799,8 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // note ────￫ Ui.font <#C678FF>
-  font(color, style, size) {
-    return { 
-      color: "#ffffff",
-      style: "regular",
-      size: 14
-    }
+  font(color="#ffffff", style="regular", size=12) {
+    return { color, style, size }
   },
   // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
   /*dialog(...args) {
