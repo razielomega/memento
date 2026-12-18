@@ -1029,7 +1029,10 @@ let Type = {
             });
             val(old_field) && field_updates.push(old_field);
           }
-          else nb.err(`mfer updated types and field ${n} no longer exists`, line());
+          else {
+            nb.err(`mfer updated types and field ${n} no longer exists`, line());
+            count_del++;
+          }
       });
 
       // get array of old names
