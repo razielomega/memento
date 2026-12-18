@@ -1827,6 +1827,7 @@ let  UI = {
   },*/
   // *−−−⊣  layout ⊢−−− // <#69D204>
   layout(...args) {
+    let defaults = 
     let { named, unnamed } = pua(args, {h: false});
     let output = uie.layout([unnamed]);
     return (h) ? output.horizontal() : output;
