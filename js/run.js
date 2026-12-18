@@ -18,7 +18,8 @@ let run = {
       // @ts-ignore
       print(`Running checks...`);
       Type.md.check(); // types check
-      
+     // @ts-ignore
+      print(`Running checks...`);   
       // set new edit time
       Ent.set("edit_time_control", new Date(), control);
     }
