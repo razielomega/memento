@@ -838,7 +838,7 @@ let fl = {
     let file_lines = this.readFile(file, file_length, comment);
     
     // check if main values are unique
-    let uniques = {};
+    let uniques = new Set;
     let is_unique = file_lines.every(f_line => {
       let cells = f_line.split(delim);
       if (!val(cells)) return true;
