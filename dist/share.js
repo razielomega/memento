@@ -1055,7 +1055,7 @@ let Type = {
       });
     
       val(field_updates) && Ent.set("fields_types_control", field_updates, control);
-      print('Checks complete:\n→')
+      print(`Checks complete:\n→ updated: ${count_change}\n→ deleted: ${count_del}\n→ new: ${count_new}`)
     }
   }
 };
