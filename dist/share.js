@@ -1050,11 +1050,12 @@ let Type = {
             json_val: cfo[cfo_name].json_val
           });
           nb.err(`mfer updated types with new field ${cfo_name}`, line());
-          count_new+=1;
+          count_new++;
         }
       });
     
       val(field_updates) && Ent.set("fields_types_control", field_updates, control);
+      print('Checks complete:')
     }
   }
 };
