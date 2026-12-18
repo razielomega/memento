@@ -437,6 +437,7 @@ let Type = {
               if (old_field[eof] !== cfo[n][eof]) {
                 (eof !== "value") && nb.err(`mfer updated ${eof} of field ${n} from ${old_field[eof]} to ${cfo[n][eof]}, good luck!`, line());
                 old_field[eof] = cfo[n][eof];
+                count_change++;
               }
             });
             val(old_field) && field_updates.push(old_field);
