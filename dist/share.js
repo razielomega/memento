@@ -1829,6 +1829,7 @@ let  UI = {
   layout(...args) {
     let defaults = { horiz: false };
     let { named, unnamed } = pua(args, defaults);
+    let horiz = named.horiz;
     let output = uie.layout([unnamed]);
     return (horiz) ? output.horizontal() : output;
   },
