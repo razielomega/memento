@@ -463,6 +463,7 @@ let Type = {
             json_val: cfo[cfo_name].json_val
           });
           nb.err(`mfer updated types with new field ${cfo_name}`, line());
+            
         }
       });
     
