@@ -2600,7 +2600,7 @@ let fl = {
   keyIsUnique(file_name, key_index=0, file_length=0, delim="", comment="") {
     // check input variables
     if (!val(file_name)) return nb.err("Missing file_name", line());
-    if (file_length === 0) file_length = this.getLineCount(file_name)
+    if (file_length === 0) file_length = this.getLineCount(file_name);
 
     // open file
     let file = this.open(file_name);
