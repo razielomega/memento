@@ -1799,7 +1799,7 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  Ui = {
   // note ────￫ Ui.font <#C678FF>
-  /*font: {
+  font(color, style, size) {
     color: "#ffffff",
     style: "regular",
     size: 14
