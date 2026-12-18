@@ -47,10 +47,7 @@ let  UI = {
     return (h) ? output.horizontal() : output;
   },*/
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text(text="", color, style, size) {
-    return uie.text(text).font(color, style, size);
-    return (val(font)) ? output.font(font) : output;
-  },
+  text: (text="", color, style, size) => uie.text(text).font(color, style, size),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text="", font) {
     let output = uie.edit(text);
