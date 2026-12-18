@@ -49,9 +49,9 @@ let  UI = {
     return (horiz) ? output.horizontal() : output;
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  text: (text="", color, size, style) => uie.text(text).font(color, style, size),
+  text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-  edit: (text="", color, size, style) => uie.edit(text).font(color, style, size),
+  edit: (text="", color, size, style) => uie.edit(text).font({color, style, size}),
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], change=null) {
     let output = uie.choiceBox(i, choices);
