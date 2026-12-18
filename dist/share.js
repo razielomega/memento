@@ -961,7 +961,7 @@ let Type = {
           case "entry": main_type = "linked_entries"; break;
           case "embedded_object": main_type = "embedded_objects"; break;
           case "list_item": main_type = "list"; break;
-          default: main_type = nb.err(`update TypeMD.field for type ${st}`, line(), { return_val:st });
+          default: main_type = nb.err(`update TypeMD.field for sub-type ${st}`, line(), { return_val:st });
         }  
       }
       else if (type === "jsusers") {
