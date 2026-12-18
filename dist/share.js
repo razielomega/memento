@@ -1830,7 +1830,7 @@ let  UI = {
     let defaults = { horiz: false };
     let { named, unnamed } = pua(args, defaults);
     let output = uie.layout([unnamed]);
-    return (h) ? output.horizontal() : output;
+    return (horiz) ? output.horizontal() : output;
   },
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text="", color, style, size) => uie.text(text).font(color, style, size),
