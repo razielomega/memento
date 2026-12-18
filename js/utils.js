@@ -403,6 +403,7 @@ let Type = {
       let fields = Lib.fields(Control.lib);
       let field_updates = [];
       let count_change = 0;
+      let count_del = 0;
       //let changelog_updates = "";
     
       // parse current existing fields
