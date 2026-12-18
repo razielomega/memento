@@ -989,6 +989,7 @@ let Type = {
       //let changelog = f.get("changelog", control);
       let fields = Lib.fields(Control.lib);
       let field_updates = [];
+      let 
       //let changelog_updates = "";
     
       // parse current existing fields
