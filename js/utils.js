@@ -404,6 +404,7 @@ let Type = {
       let field_updates = [];
       let count_change = 0;
       let count_del = 0;
+      let count_new = 0;
       //let changelog_updates = "";
     
       // parse current existing fields
