@@ -2617,7 +2617,7 @@ let fl = {
       
       if (uniques.hasOwnProperty(cells[key_index])) return false;
       else {
-        uniques[cells[main_index]] = true;
+        uniques[cells[key_index]] = true;
         return true;
       }
     });
