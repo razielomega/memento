@@ -2573,7 +2573,7 @@ let fl = {
       main_index = headers.indexOf(main);
 
       // check if main values are unique
-      if (this.keyIsUnique())
+      //if (this.keyIsUnique())
     }
 
     let output = {};
@@ -2586,7 +2586,7 @@ let fl = {
       let cells = line_in.split(delim);
       if (!val(cells)) continue;
 
-      output[cells[main_index]]
+      //output[cells[main_index]]
       
       headers.forEach((header, index) => {
         output[cells[main_index]]
