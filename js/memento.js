@@ -63,7 +63,7 @@ let  Ui = {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
   }
-};*/
+};
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
