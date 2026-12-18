@@ -1797,7 +1797,7 @@ if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
-/*let  Ui = {
+let  Ui = {
   // note ────￫ Ui.font <#C678FF>
   font: {
     color: "#ffffff",
