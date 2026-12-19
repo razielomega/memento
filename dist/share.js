@@ -1836,7 +1836,8 @@ let  UI = {
   },
   elemms: {
     desc(text, ...args) {
-      let defaults = { color:c.main, size:16, style:"bold"}
+      let defaults = { color:c.main, size:16, style:"bold" };
+      let { color, size, style } = pna(args, defaults);
     }
   },
   line: {
