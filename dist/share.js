@@ -1836,7 +1836,7 @@ let  UI = {
   },
   conts: {
     desc(text, ...args) {
-      return 
+      let defaults = { color:c.main, size:16, style:"bold"}
     }
   },
   line: {
