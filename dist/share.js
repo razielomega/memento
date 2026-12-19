@@ -1837,10 +1837,10 @@ let  UI = {
   line: {
     edit(description, edit_text, ...args) {
       /** default values
-       * @type {{param1:type1, param2:type2}} */
-      let defaults = { param1:default_val1, param2:default_val2 };
-      /** @type {{param1:type1, param2:type2}} */
-      let { param1, param2 } = pna(args, defaults);
+       * @type {{desc_color:string, desc_size:number}} */
+      let defaults = { desc_color:c.mdmain, desc_size:16 };
+      /** @type {{desc_color:string, desc_size:number}} */
+      let { desc_color, desc_size } = pna(args, defaults);
       let txt = UI.text(description, c.mdmain, 16, "bold")
         .width(88);
       let edt = UI.edit(edit_text, c.white, 16)
