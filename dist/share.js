@@ -1835,7 +1835,9 @@ let  UI = {
     return (change) ? output.onChange(change) : output;
   },
   conts: {
-    desc()
+    desc(text, ...args) {
+      return 
+    }
   },
   line: {
     textEdit(description, edit_text, ...args) {
