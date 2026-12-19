@@ -50,13 +50,13 @@ let  UI = {
     return (change) ? output.onChange(change) : output;
   },
   line: {
-    edit() let getLine = (text, edit) => {
-  let txt = UI.text(text, c.mdmain, 16, "bold")
-    .width(88);
-  let edt = UI.edit(edit, c.white, 16)
-    .tag(text)
-    .width(500);
-  return UI.layout(txt, edt, {horiz:true});
+    edit(text, edit) {
+      let txt = UI.text(text, c.mdmain, 16, "bold")
+        .width(88);
+      let edt = UI.edit(edit, c.white, 16)
+        .tag(text)
+        .width(500);
+      return UI.layout(txt, edt, {horiz:true});
 };
   }
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
