@@ -1834,7 +1834,7 @@ let  UI = {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
   },
-  conts: {
+  els: {
     desc(text, ...args) {
       let defaults = { color:c.main, size:16, style:"bold"}
     }
