@@ -1794,6 +1794,7 @@ let ent = entry();
 // @ts-ignore
 if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have zero entries, or check permissions.")
 
+
 let uie = ui();
 
 // note ────￫ Ui <#C678FF>
