@@ -1799,6 +1799,7 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
+  
   text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text="", color, size, style, tag=this.text) {

@@ -349,18 +349,85 @@ Entry.prototype.setAttr = function(name, value) {
   return this.setAttr(name, value);
 }
 
-/** @typedef {Object} Ui
- * 
- */
-
-/**
- * @typedef {Object} fontUI
- * @property {string} color
- * @property {number} size
- * @property {string} style
- */
+ // 𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
  
 // fixme−−−⊣	ui ⊢−−− // <orangered>
-/** @return {Ui} */
+/** The ui() method is a JavaScript API provided by Memento Database that grants access to a framework of methods and objects for creating user interfaces (UIs) within Memento widget scripts or dialog boxes in other scripts. With this method, developers can create various UI elements such as text labels, buttons, images, layers, and checkboxes.
+ * @return {baseUI} */
 function ui() { return ui() }
 
+/** @class */
+class baseUI {
+  constructor() {}
+ /** Sets the width of the UI element in pixels.
+  * @param {number} pixels
+  * @return {baseUI} */
+  width(pixels) { return this }
+  /** Sets the height of the UI element in pixels.
+  * @param {number} pixels
+  * @return {baseUI} */
+  height(pixels) { return this }
+  /** Sets the width of the UI element to match the parent container’s width.
+  * @param {number} pixels
+  * @return {baseUI} */
+  width_match_parent(pixels) { return this }
+  /** Sets the height of the UI element to match the parent container’s height.
+  * @param {number} pixels
+  * @return {baseUI} */
+  height_match_parent(pixels) { return this }
+  /** Sets the width of the UI element to wrap the content.
+  * @param {number} pixels
+  * @return {baseUI} */
+  width_wrap_content(pixels) { return this }
+  /** Sets the height of the UI element to wrap the content.
+  * @param {number} pixels
+  * @return {baseUI} */
+  height_wrap_content(pixels) { return this }
+  /** Sets the weight of the UI element in a layout.
+  * @param {number} pixels
+  * @return {baseUI} */
+  weight(pixels) { return this }
+  /** Sets the tag for the UI element. This tag can be used to find and manipulate the element later during events such as button clicks.
+  * @param {string} text
+  * @return {baseUI} */
+  tag(text) { return this }
+}
+
+/** @extends {baseUI} */
+class elemUI {
+   /** The layout object is used to group multiple UI objects together within a single view.
+   * @param {...textUI|editUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.
+   */
+  layout(...children) { return new layoutUI() }
+  /** The text object is used to create a text label
+   * @param {string} text The text to be displayed in the label.
+   * @return (textUI) */
+  text(text) { return new textUI() }
+  /** The editor object is used to create a text editor.
+   * @param {string?} [text=""] The initial text to be displayed in the editor.
+   * @return {editUI} */
+  edit(text) { return new editUI() }
+}
+
+
+
+/** @extends {baseUI} */
+class layoutUI extends baseUI {
+  /** However, it is possible to display the children horizontally by calling the horizontal() method.
+   * @return {layoutUI} */
+  horizontal() { return this }
+}
+
+/** @extends {baseUI} */
+class textUI extends baseUI {
+  /** @param {{color?:string, size?:number, style?:string}} font An object containing font settings.
+   * @return {textUI} */
+  font({ color, size, style }) { return this }
+}
+
+/** @extends {textUI} */
+class editUI extends textUI {
+  /** The editor object has two properties for retrieving and modifying the text in the editor, respectively.
+   * @type {string} */
+  text = "";
+}
