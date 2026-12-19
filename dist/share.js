@@ -1798,33 +1798,6 @@ let uie = ui();
 
 // note ────￫ Ui <#C678FF>
 let  UI = {
-  // note ────￫ Ui.font <#C678FF>
-  font(color="#ffffff",  size=12, style="regular") {
-    return { color, style, size };
-  },
-  // *−−−⊣  Ui.dialog ⊢−−− // <#69D204>
-  /*dialog(...args) {
-      let defaults = {
-      title: "",
-      txt: null,
-      view: null,
-      pos_txt: "confirm",
-      pos: Func.true,
-      neg_txt: "cancel",
-      neg: Func.true
-    };
-    let { named, unnamed } = pua(args, defaults);
-    
-    let dlg = dialog().title(named.title);
-    
-    dlg = (val(named.txt)) && dlg.text(named.text);
-    dlg = (val(named.view)) && dlg.view(named.view);
-    dlg = dlg
-      .positiveButton(named.pos_txt, named.pos)
-      .negativeButton(named.neg_txt, named.neg);
-    
-    return dlg.show();
-  },*/
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
