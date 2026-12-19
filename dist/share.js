@@ -1806,7 +1806,7 @@ let  UI = {
   text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text="", color, size, style, tag="") {
-    
+    if (tag === "") tag = text;
     uie.edit(text).font({color, style, size})
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
