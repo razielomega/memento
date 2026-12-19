@@ -53,9 +53,9 @@ let  UI = {
     edit(description, edit_text, ...args) {
       let defaults = {
         desc_color:c.mdmain, desc_size:16, desc_style: "bold" , desc_width:88,
-        edit_color:c.white, edit_size:16, edit_style: "", edit_width(500)
+        edit_color:c.white, edit_size:16, edit_style: "", edit_width:500
       };
-      let { desc_color, desc_size } = pna(args, defaults);
+      let { desc_color, desc_size, desc_style, desc_width, edit_color, edit_size, edit_style, edit_width } = pna(args, defaults);
       let txt = UI.text(description, c.mdmain, 16, "bold")
         .width(88);
       let edt = UI.edit(edit_text, c.white, 16)
