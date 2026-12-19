@@ -4,6 +4,7 @@ let getLine = (text, edit) => {
   let edt = UI.edit(edit, c.white, 16)
     .tag(text)
     .width(500);
+  
   return UI.layout(txt, edt, {horiz:true});
 };
 
