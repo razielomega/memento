@@ -1835,11 +1835,11 @@ let  UI = {
     return (change) ? output.onChange(change) : output;
   },
   line: {
-    edit(text, edit) {
-      let txt = UI.text(text, c.mdmain, 16, "bold")
+    edit(description, edit) {
+      let txt = UI.text(description, c.mdmain, 16, "bold")
         .width(88);
       let edt = UI.edit(edit, c.white, 16)
-        .tag(text)
+        .tag(description)
         .width(500);
       return UI.layout(txt, edt, {horiz:true});
   },
