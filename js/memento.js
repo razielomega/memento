@@ -53,6 +53,7 @@ let  UI = {
     desc(text, ...args) {
       let defaults = { color:c.main, size:16, style:"bold" };
       let { color, size, style } = pna(args, defaults);
+      return UI.text(text, color, size, style);
     }
   },
   line: {
