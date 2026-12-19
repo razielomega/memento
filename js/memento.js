@@ -49,6 +49,9 @@ let  UI = {
     let output = uie.choiceBox(i, choices);
     return (change) ? output.onChange(change) : output;
   },
+  conts: {
+    desc()
+  },
   line: {
     textEdit(description, edit_text, ...args) {
       let defaults = {
