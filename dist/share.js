@@ -1800,7 +1800,7 @@ let uie = ui();
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /**
-   * description
+   * @param
    *
    */
   text: (text="", color, size, style) => uie.text(text).font({color, style, size}),
