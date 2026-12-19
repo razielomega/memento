@@ -1801,9 +1801,9 @@ let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /**
    * @param {string} [text=""] 
-   * @param {string?} [color]
-   * @param {number?} [size]
-   * @param {string?} [style]
+   * @param {string?} color
+   * @param {number?} size
+   * @param {string?} style
    */
   text(text="", color, size, style) {
     uie.text(text).font({color, style, size})
