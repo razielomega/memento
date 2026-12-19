@@ -1841,11 +1841,11 @@ let  UI = {
         edit_color:c.white, edit_size:16, edit_style: "", edit_width:500
       };
       let { desc_color, desc_size, desc_style, desc_width, edit_color, edit_size, edit_style, edit_width } = pna(args, defaults);
-      let txt = UI.text(description, c.mdmain, 16, "bold")
-        .width(88);
-      let edt = UI.edit(edit_text, c.white, 16)
+      let txt = UI.text(description, desc_color, desc_size, desc_style)
+        .width(desc_width);
+      let edt = UI.edit(edit_text, edit_color, edit_size, edit_style)
         .tag(description)
-        .width(500);
+        .width(edit_width);
       return UI.layout(txt, edt, {horiz:true});
   },
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
