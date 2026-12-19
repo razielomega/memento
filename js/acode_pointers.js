@@ -353,7 +353,7 @@ Entry.prototype.setAttr = function(name, value) {
  
 // fixme−−−⊣	ui ⊢−−− // <orangered>
 /** The ui() method is a JavaScript API provided by Memento Database that grants access to a framework of methods and objects for creating user interfaces (UIs) within Memento widget scripts or dialog boxes in other scripts. With this method, developers can create various UI elements such as text labels, buttons, images, layers, and checkboxes.
- * @return {baseUI} */
+ * @return {elemUI} */
 function ui() { return ui() }
 
 /** @class */
