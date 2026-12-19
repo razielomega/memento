@@ -50,7 +50,7 @@ let  UI = {
     return (change) ? output.onChange(change) : output;
   },
   line: {
-    edit(description, edit_text, ...args) {
+    textEdit(description, edit_text, ...args) {
       let defaults = {
         desc_color:c.mdmain, desc_size:16, desc_style: "bold" , desc_width:88,
         edit_color:c.white, edit_size:16, edit_style: "", edit_width:500
@@ -63,7 +63,7 @@ let  UI = {
         .width(edit_width);
       return UI.layout(txt, edt, {horiz:true});
     },
-    editButton
+    txtEditButton
   },
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * a container is<br>-> a part of a line that has a fixed width<br>-> contains one or more elements of varying individual width<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
