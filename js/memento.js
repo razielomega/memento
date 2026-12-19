@@ -62,6 +62,8 @@ let  UI = {
         .tag(description)
         .width(edit_width);
       return UI.layout(txt, edt, {horiz:true});
+    },
+    
   },
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * a container is<br>-> a part of a line that has a fixed width<br>-> contains one or more elements of varying individual width<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
