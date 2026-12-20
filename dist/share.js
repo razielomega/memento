@@ -1820,7 +1820,7 @@ let  UI = {
    * @param {string} [options[].style] </font></b> { <font color="#FFB6D3"><i>style</i></font> } — <i>the font style (bold or italic)</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {editUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a editUI object </i></font>*/
   edit(text="", ...options) {
-    let defaults = { color:c.white, size:16, style:"" };
+    let defaults = { color:c.white, size:16, style:"", tag:null };
     let { color, size, style } = pna(options, defaults);
     return uie.edit(text).font({color, style, size})
   },
