@@ -1805,9 +1805,8 @@ let  UI = {
    * @param {string} options[].color </font></b> { <font color="#FFB6D3"><i>options</i></font> } — <i>the font color</i><b><font color="#D5BAEE">
    * @param {number} options[].size </font></b> { <font color="#FFB6D3"><i>number</i></font> } — <i>the font size</i><b><font color="#D5BAEE">
    * @param {string} options[].style </font></b> { <font color="#FFB6D3"><i>options</i></font> } — <i>the font style (bold or italic)</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   
+   * @return {textUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>description 
    </i></font>*/
-    * @return {textUI} */
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"" };
     let { color, size, style } = pna(options, defaults);
