@@ -1799,7 +1799,12 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  /** @param {string} [text=""] 
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * memento UI text box<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   
+   * <br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   
+   </i></font>*/
   * @param {Object[]} options </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
   * @param {string} options[].color </font></b> { <font color="#FFB6D3"><i>options</i></font> } — <i>the font color</i><b><font color="#D5BAEE">
   * @param {number} options[].size </font></b> { <font color="#FFB6D3"><i>number</i></font> } — <i>the font size</i><b><font color="#D5BAEE">
