@@ -19,6 +19,7 @@ let  UI = {
    * @param {string?} [color]
    * @param {number?} [size]
    * @param {string?} [style]
+   * @return {textUI}
    */
   text(text="", color, size, style) {
     return uie.text(text).font({color, style, size})
