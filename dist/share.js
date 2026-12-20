@@ -1821,7 +1821,7 @@ let  UI = {
    * @return {editUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a editUI object </i></font>*/
   edit(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", tag:null };
-    let { color, size, style } = pna(options, defaults);
+    let { color, size, style, tag } = pna(options, defaults);
     return uie.edit(text).font({color, style, size})
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
