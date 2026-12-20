@@ -1802,8 +1802,8 @@ let  UI = {
   /**
    * @param {string} [text=""] 
    * @param {string|null|undefined} [color]
-   * @param {number} [size]
-   * @param {string} [style]
+   * @param {number|null|undefined} [size]
+   * @param {string|null|undefined} [style]
    * @return {textUI}
    */
   text(text="", color, size, style) {
