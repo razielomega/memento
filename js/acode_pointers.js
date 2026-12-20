@@ -403,13 +403,13 @@ class elemUI {
   pages(...children) { return new pagesUI() }
   
   /** The text object is used to create a text label
-   * @param {string} text The text to be displayed in the label.
+   * @param {string?} text The text to be displayed in the label.
    * @return (textUI) */
-  text(text) { return new textUI() }
+  text(text) { return this.edit(text) }
   /** The editor object is used to create a text editor.
    * @param {string?} [text=""] The initial text to be displayed in the editor.
    * @return {editUI} */
-  edit(text) { return new editUI() }
+  edit(text) { return this.edit(text) }
   /** The choiceBox object is used to create a choice box UI element within the app.
    * @param {number} selected The index of the item that should be selected by default.
    * @param {string[]} items An array of string values representing the items in the choice box.
@@ -447,12 +447,9 @@ class textUI extends baseUI {
   font({ color, size, style }) { return this }
 }
 
-/** @extends {textUI} */
-class editUI extends textUI {
-  /** The editor object has two properties for retrieving and modifying the text in the editor, respectively.
-   * @type {string} */
-  text = "";
-}
+/**
+ * @typedef {textUI & { text?: string | null }} editUI
+ */
 
 /** @extends {baseUI} */
 class choiceBoxUI extends baseUI {
