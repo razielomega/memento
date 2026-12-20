@@ -2,7 +2,7 @@ let getLine = (text, edit) => {
   /** @type textUI */
   let txt = UI.text(text, { color:c.mdmain, size:16, style:"bold" }).width(88);
   /** @type editUI */
-  let edt = UI.edit(edit, c.white, 16)
+  let edt = UI.edit(edit, { color:c.white,size:16 })
     .tag(text)
     .width(500);
   return UI.layout(txt, edt, {horiz:true});
