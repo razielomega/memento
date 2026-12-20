@@ -1804,7 +1804,8 @@ let  UI = {
    * @param {number|null|undefined} [size]
    * @param {string|null|undefined} [style]
    * @return {textUI} */
-  text(text="", color, size, style) {
+  text(text="", ...options) {
+    let defaults = { color:, size, style }
     return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
