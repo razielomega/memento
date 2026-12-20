@@ -407,6 +407,17 @@ class elemUI {
    * @param {string?} [text=""] The initial text to be displayed in the editor.
    * @return {editUI} */
   edit(text) { return new editUI() }
+  /** The choiceBox object is used to create a choice box UI element within the app.
+   * @param {number} selected The index of the item that should be selected by default.
+   * @param {string[]} items An array of string values representing the items in the choice box.
+   * @return {choiceBoxUI} */
+  choiceBox(selected, items) { return new choiceBoxUI() }
+  /** The checkbox object is used to create a checkbox UI element.
+   * @param {string} title The title or label to be displayed next to the checkbox.
+   * @param {boolean} value The initial value of the checkbox (true for checked, false for unchecked).
+   * @return {choiceBoxUI} */
+  checkBox(title, value) { return new checkBoxUI() }
+  
 }
 
 
@@ -420,7 +431,7 @@ class layoutUI extends baseUI {
 
 /** @extends {baseUI} */
 class textUI extends baseUI {
-  /** @param {{color?:string, size?:number, style?:string}} font An object containing font settings.
+  /** @param {{color?:?string, size?:?number, style?:?string}} font An object containing font settings.
    * @return {textUI} */
   font({ color, size, style }) { return this }
 }
@@ -430,4 +441,26 @@ class editUI extends textUI {
   /** The editor object has two properties for retrieving and modifying the text in the editor, respectively.
    * @type {string} */
   text = "";
+}
+
+/** @extends {baseUI} */
+class choiceBoxUI extends baseUI {
+  /** The choiceBox object has one property for retrieving and modifying the selected item.
+   * @type {number} */
+  selected = 0;
+  /** The onChange() method can be used to add a change listener to the choiceBox object. This listener will be called whenever the selected item is changed by the user.
+   * @param {number} position 
+   * @param {function(string): void} onChangeFunc */
+  onChange(position, onChangeFunc) {}
+}
+
+/** @extends {baseUI} */
+class checkBoxUI extends baseUI {
+  /** The checkbox object has one property for retrieving and modifying the value of the checkbox.
+   * @type {boolean} */
+  checked = false;
+  /** The onChange() method can be used to add a change listener to the checkbox object. This listener will be called whenever the value of the checkbox is changed by the user.
+   * @param {boolean} value 
+   * @param {function(boolean): void} onChangeFunc */
+  onChange(value, onChangeFunc) {}
 }
