@@ -360,36 +360,28 @@ function ui() { return ui() }
 class baseUI {
   constructor() {}
  /** Sets the width of the UI element in pixels.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   width(pixels) { return this }
   /** Sets the height of the UI element in pixels.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   height(pixels) { return this }
   /** Sets the width of the UI element to match the parent container’s width.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   width_match_parent(pixels) { return this }
   /** Sets the height of the UI element to match the parent container’s height.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels*/
   height_match_parent(pixels) { return this }
   /** Sets the width of the UI element to wrap the content.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   width_wrap_content(pixels) { return this }
   /** Sets the height of the UI element to wrap the content.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   height_wrap_content(pixels) { return this }
   /** Sets the weight of the UI element in a layout.
-  * @param {number} pixels
-  * @return {baseUI} */
+  * @param {number} pixels */
   weight(pixels) { return this }
   /** Sets the tag for the UI element. This tag can be used to find and manipulate the element later during events such as button clicks.
-  * @param {string} text
-  * @return {baseUI} */
+  * @param {string} text */
   tag(text) { return this }
 }
 
@@ -405,7 +397,7 @@ class elemUI {
   /** The text object is used to create a text label
    * @param {string?} text The text to be displayed in the label.
    * @return (textUI) */
-  text(text) { return this.edit(text) }
+  text(text) { return this.text(text) }
   /** The editor object is used to create a text editor.
    * @param {string?} [text=""] The initial text to be displayed in the editor.
    * @return {editUI} */
@@ -447,9 +439,15 @@ class textUI extends baseUI {
   font({ color, size, style }) { return this }
 }
 
-/**
- * @typedef {textUI & { text?: string | null }} editUI
- */
+/** @extends {baseUI} */
+class editUI extends baseUI {
+  /** The editor object has two properties for retrieving and modifying the text in the editor, respectively.
+ * @type {?string?} */
+  text="";
+  /** @param {{color:string|null|undefined, size:number|null|undefined, style:string|null|undefined}} font_settings An object containing font settings.
+   * @return {editUI} */
+  font({ color, size, style }) { return this }
+}
 
 /** @extends {baseUI} */
 class choiceBoxUI extends baseUI {
