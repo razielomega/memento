@@ -1823,7 +1823,7 @@ let  UI = {
     let defaults = { color:c.white, size:16, style:"", tag:null };
     let { color, size, style, tag } = pna(options, defaults);
     let output = uie.edit(text).font({color, style, size});
-    return (tag) && output.tag(tag)
+    return (tag) ? output.tag(tag) : output;
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], change=null) {
