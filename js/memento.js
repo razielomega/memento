@@ -15,7 +15,7 @@ let uie = ui();
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /** @param {string} [text=""] 
-  
+  ad
    * @return {textUI} */
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"" };
