@@ -442,7 +442,7 @@ class pagesUI extends baseUI {}
 
 /** @extends {baseUI} */
 class textUI extends baseUI {
-  /** @param {{color?:?string, size?:?number, style?:?string}} font An object containing font settings.
+  /** @param {{color?:string, size?:?number, style?:?string}} font_settings An object containing font settings.
    * @return {textUI} */
   font({ color, size, style }) { return this }
 }
