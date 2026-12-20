@@ -1805,7 +1805,8 @@ let  UI = {
    * @param {string|null|undefined} [style]
    * @return {textUI} */
   text(text="", ...options) {
-    let defaults = { color:c.white, size:16, style:"" }
+    let defaults = { color:c.white, size:16, style:"" };
+    let { color, size, style } = pna(options, defaults);
     return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
