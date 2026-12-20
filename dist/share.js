@@ -1806,12 +1806,12 @@ let  UI = {
    * @param {string?} [style]
    */
   text(text="", color, size, style) {
-    uie.text(text).font({color, style, size})
+    return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   edit(text="", color, size, style, tag="") {
     if (tag === "") tag = text;
-    uie.edit(text).font({color, style, size})
+    return uie.edit(text).font({color, style, size})
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], change=null) {

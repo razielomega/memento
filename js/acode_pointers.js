@@ -352,7 +352,7 @@ Entry.prototype.setAttr = function(name, value) {
  // 𝄛𝄛𝄛𝄛𝄛𝄛 UI 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
  
 // fixme−−−⊣	ui ⊢−−− // <orangered>
-/** The ui() method is a JavaScript API provided by Memento Database that grants access to a framework of methods and objects for creating user interfaces (UIs) within Memento widget scripts or dialog boxes in other scripts. With this method, developers can create various UI elements such as text labels, buttons, images, layers, and checkboxes.
+/** The ui() method is a JavaScript API provided by Memento Database that grants access to a framework of methods and objects for creating user interfaces (UIs) within Memento widget scripts or dialog boxes in other scripts.<br><br>SAVE STATE: Widgets can be rebuilt after updating libraries, syncing with the cloud, rotating the device, and other events. If you want your view to not reset to its default state (e.g. a text editor), you can set a unique tag for the view.
  * @return {elemUI} */
 function ui() { return ui() }
 
@@ -396,9 +396,12 @@ class baseUI {
 /** @extends {baseUI} */
 class elemUI {
    /** The layout object is used to group multiple UI objects together within a single view.
-   * @param {...textUI|editUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.
-   */
+   * @param {...pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.  */
   layout(...children) { return new layoutUI() }
+   /** The pages object is used to create a series of pages within the app that display UI elements.
+   * @param {...layoutUI|textUI|editUI|choiceBoxUI|checkBoxUI} children An array of UI objects to be displayed on separate pages. */
+  pages(...children) { return new pagesUI() }
+  
   /** The text object is used to create a text label
    * @param {string} text The text to be displayed in the label.
    * @return (textUI) */
@@ -415,12 +418,17 @@ class elemUI {
   /** The checkbox object is used to create a checkbox UI element.
    * @param {string} title The title or label to be displayed next to the checkbox.
    * @param {boolean} value The initial value of the checkbox (true for checked, false for unchecked).
-   * @return {choiceBoxUI} */
+   * @return {checkBoxUI} */
   checkBox(title, value) { return new checkBoxUI() }
-  
+  /** The image object is used to create an image UI element.
+   * @param {string} url The URL or file path of the image to be displayed. Can also be a link to a memento image field
+   * @return {imageUI}
+   * @example 
+	 * ``` js
+   * ui().image(lib().entries()[0].field('Photo')[0]).height(200)
+	 * ``` */
+  image(url) { return new imageUI() }
 }
-
-
 
 /** @extends {baseUI} */
 class layoutUI extends baseUI {
@@ -428,6 +436,9 @@ class layoutUI extends baseUI {
    * @return {layoutUI} */
   horizontal() { return this }
 }
+
+/** @extends {baseUI} */
+class pagesUI extends baseUI {}
 
 /** @extends {baseUI} */
 class textUI extends baseUI {
@@ -450,8 +461,8 @@ class choiceBoxUI extends baseUI {
   selected = 0;
   /** The onChange() method can be used to add a change listener to the choiceBox object. This listener will be called whenever the selected item is changed by the user.
    * @param {number} position 
-   * @param {function(string): void} onChangeFunc */
-  onChange(position, onChangeFunc) {}
+   * @param {function(string): choiceBoxUI} onChangeFunc */
+  onChange(position, onChangeFunc) { return this }
 }
 
 /** @extends {baseUI} */
@@ -461,6 +472,23 @@ class checkBoxUI extends baseUI {
   checked = false;
   /** The onChange() method can be used to add a change listener to the checkbox object. This listener will be called whenever the value of the checkbox is changed by the user.
    * @param {boolean} value 
-   * @param {function(boolean): void} onChangeFunc */
-  onChange(value, onChangeFunc) {}
+   * @param {function(boolean): checkBoxUI} onChangeFunc */
+  onChange(value, onChangeFunc) { return this }
 }
+
+/** @extends {baseUI} */
+class buttonUI extends baseUI {
+  /** The button object is used to create a button within the app.
+   * @type {string} title The text to be displayed on the button. */
+  title = "";
+  /** The action() method can be used to set a callback function for the button. This function will be called when the button is clicked.<br><br>If you want to refresh the libraries list or widgets UI after the button’s action, you can simply return true in the action function.
+   * @param {function(): buttonUI} onClick */
+  action(onClick) { return this }
+  /** The icon() method can be used to set an icon for the button. If no title is set for the button, a small button with an icon will be displayed.
+   * @param {string} name the icon name (accessed through memento's + option in scripts)
+   * @return {buttonUI} */
+  icon(name) { return this }
+}
+
+/** @extends {baseUI} */
+class imageUI extends baseUI {}

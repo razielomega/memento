@@ -1,6 +1,7 @@
 let getLine = (text, edit) => {
-  let txt = UI.text(text, c.mdmain, 16, "bold")
-    .width(88);
+  /** @type textUI */
+  let txt = UI.text(text, c.mdmain, 16, "bold").width(88);
+  /** @type editUI */
   let edt = UI.edit(edit, c.white, 16)
     .tag(text)
     .width(500);
