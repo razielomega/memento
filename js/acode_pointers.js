@@ -447,9 +447,15 @@ class textUI extends baseUI {
   font({ color, size, style }) { return this }
 }
 
-/**
- * @typedef {textUI & { text?: string | null }} editUI
- */
+/** @extends {textUI} */
+class editUI extends textUI {
+  constructor(text) {
+    super();
+    /** The editor object has two properties for retrieving and modifying the text in the editor, respectively.
+     * @type {?string?} */
+    this.text = text;
+  }
+}
 
 /** @extends {baseUI} */
 class choiceBoxUI extends baseUI {

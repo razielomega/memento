@@ -37,6 +37,7 @@ let  UI = {
   edit(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"" };
     let { color, size, style } = pna(options, defaults);
+    uie.edit.
     return uie.edit(text).font({color, style, size})
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
