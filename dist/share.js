@@ -1799,13 +1799,11 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  /**
-   * @param {string} [text=""] 
+  /** @param {string} [text=""] 
    * @param {string|null|undefined} [color]
    * @param {number|null|undefined} [size]
    * @param {string|null|undefined} [style]
-   * @return {textUI}
-   */
+   * @return {textUI} */
   text(text="", color, size, style) {
     return uie.text(text).font({color, style, size})
   },
