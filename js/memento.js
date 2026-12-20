@@ -15,9 +15,7 @@ let uie = ui();
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /** @param {string} [text=""] 
-  * @param {Object[]} args </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-  * @param {type1} args[].name1 </font></b> { <font color="#FFB6D3"><i>type1</i></font> } — <i>description</i><b><font color="#D5BAEE">
-  * @param {type2} args[].name2 </font></b> { <font color="#FFB6D3"><i>type2</i></font> } — <i>description</i><b><font color="#D5BAEE">
+  
    * @return {textUI} */
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"" };
