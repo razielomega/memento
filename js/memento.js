@@ -20,7 +20,7 @@ let  UI = {
    * @param {string|null|undefined} [style]
    * @return {textUI} */
   text(text="", ...options) {
-    let defaults = { color:, size, style }
+    let defaults = { color:c.white, size:16, style:"" }
     return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
