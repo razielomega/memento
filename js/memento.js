@@ -44,7 +44,7 @@ let  UI = {
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(i=0, choices=[], change=null) {
     let output = uie.choiceBox(i, choices);
-    return (change) ? output.onChange(change) : output;
+    //return (change) ? output.onChange(change) : output;
   },
   elems: {
     desc: (text, ...args) => UI.text(text, pna(args, { color:c.main, size:16, style:"bold" })),
