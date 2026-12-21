@@ -50,7 +50,7 @@ let  UI = {
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
     edit(text, ...args) {
       let defaults = ;
-      let { color, size, style, tag } = pna(args, { color:c.white, size:16, style:"", tag:text });
+      let { color, size, style, tag } = ;
       return UI.edit(text, { color, size, style, tag });
     }
   },
