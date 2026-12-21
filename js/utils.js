@@ -532,7 +532,7 @@ let Str = {
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>altered string </i></font>
      * * @example 
      * ``` js
-     * 
+     * Str.case.sentence("hello world") // "Hello world"
      * ```*/
     sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
     title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase())
