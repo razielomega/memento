@@ -1840,7 +1840,7 @@ let  UI = {
     edit(text, ...args) {
       let defaults = { color:c.white, size:16, style:"", tag:text };
       let { color, size, style, tag } = pna(args, defaults);
-      return UI.edit(text, { color, size, style, tag:tag });
+      return UI.edit(text, { color, size, style, tag });
     }
   },
   line: {
