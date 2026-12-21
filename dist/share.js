@@ -1834,8 +1834,8 @@ let  UI = {
   elems: {
     desc(text, ...args) {
       let defaults = { color:c.main, size:16, style:"bold" };
-      let { color, size, style } = pna(args, defaults);
-      return UI.text(text, { color, size, style });
+      let { color, size, style } = ;
+      return UI.text(text, pna(args, defaults));
     },
     edit(text, ...args) {
       let defaults = { color:c.white, size:16, style:"", tag:text };
