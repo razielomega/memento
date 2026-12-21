@@ -50,7 +50,8 @@ let  UI = {
     head1(text, ...args) { 
       text = text.toUpperCase();
       let defaults =  { color:c.mdmain, size:22, style:"bold", upper:true };
-      return UI.text(text, pna(args,)); 
+      let { color, size, style, upper } = pna(args, defaults);
+      return UI.text(text,; 
     },
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
     edit(text, ...args) { return UI.edit(text, pna(args, { color:c.white, size:16, style:"", tag:text })); }
