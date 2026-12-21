@@ -1805,11 +1805,11 @@ let  UI = {
    * @param {string|null|undefined} [options[].color] </font></b> { <font color="#FFB6D3"><i>color</i></font> } — <i>the font color</i><b><font color="#D5BAEE">
    * @param {number|null|undefined} [options[].size] </font></b> { <font color="#FFB6D3"><i>size</i></font> } — <i>the font size</i><b><font color="#D5BAEE">
    * @param {string|null|undefined} [options[].style] </font></b> { <font color="#FFB6D3"><i>style</i></font> } — <i>the font style</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].tag] </font></b> { <font color="#FFB6D3"><i>tag</i></font> } — <i>the font case "upper"|"lower"|"camel"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @param {string|null|undefined} [options[].case] </font></b> { <font color="#FFB6D3"><i>case</i></font> } — <i>the font case "upper"|"lower"|"camel"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {textUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a textUI object </i></font>*/
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", case:"lower" };
-    let { color, size, style, tag } = pna(options, defaults);
+    let { color, size, style, cse } = pna(options, defaults);
     
     return uie.text(text).font({color, style, size})
   },
