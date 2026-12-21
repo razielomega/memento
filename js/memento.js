@@ -47,9 +47,7 @@ let  UI = {
     //return (change) ? output.onChange(change) : output;
   },
   elems: {
-    desc(text, ...args) {
-      return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" }));
-    },
+    desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
     edit(text, ...args) {
       let defaults = { color:c.white, size:16, style:"", tag:text };
       let { color, size, style, tag } = pna(args, defaults);
