@@ -1117,7 +1117,10 @@ let Str = {
      * converts string to sentence case<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
      * @param {string} str </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>input string</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
      * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>altered string </i></font>
-     * add*/
+     * * @example 
+     * ``` js
+     * 
+     * ```*/
     sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
     title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase())
   },
