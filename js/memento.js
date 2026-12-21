@@ -46,7 +46,7 @@ let  UI = {
     let output = uie.choiceBox(i, choices);
     //return (change) ? output.onChange(change) : output;
   },
-  elems: {
+  elements: {
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
     edit(text, ...args) {
       let defaults = { color:c.white, size:16, style:"", tag:text };
@@ -95,6 +95,7 @@ let  UI = {
     return (horiz) ? output.horizontal() : output;
   }
 };
+let UIe = UI.elements;
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
