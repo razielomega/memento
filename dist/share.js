@@ -2665,7 +2665,7 @@ let fl = {
 
 
 // @ts-ignore
-print("v2.65")
+print("v2.66")
 
 // note ────￫ run <#C678FF>
 let run = {
