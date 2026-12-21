@@ -1833,6 +1833,7 @@ let  UI = {
   },
   elements: {
     head1(text, ...args) { 
+      text = text.toUpperCase();
       return UI.text(text, pna(args, { color:c.mdmain, size:22, style:"bold" })); 
     },
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
