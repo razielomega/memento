@@ -526,6 +526,7 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
+    
     sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
     title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase())
   },
