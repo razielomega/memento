@@ -1810,6 +1810,7 @@ let  UI = {
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", case:"lower" };
     let { color, size, style, case } = pna(options, defaults);
+    
     return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
