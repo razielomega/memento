@@ -1113,11 +1113,7 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
-    const toSentenceCase = (str) =>
-  str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
-
-toSentenceCase("hELLO wORLD"); // "Hello world"
-
+    sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
