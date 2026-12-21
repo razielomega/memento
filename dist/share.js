@@ -1833,7 +1833,7 @@ let  UI = {
   },
   elems: {
     desc(text, ...args) {
-      return UI.text(text, pna(args, { color:c.main, size:16, style:"bold" }));
+      return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" }));
     },
     edit(text, ...args) {
       let defaults = { color:c.white, size:16, style:"", tag:text };
