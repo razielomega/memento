@@ -23,7 +23,7 @@ let  UI = {
    * @param {string|null|undefined} [options[].cse] </font></b> { <font color="#FFB6D3"><i>cse</i></font> } — <i>the font case "upper"|"lower"|"camel"</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
    * @return {textUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a textUI object </i></font>*/
   text(text="", ...options) {
-    let defaults = { color:c.white, size:16, style:"", case:"lower" };
+    let defaults = { color:c.white, size:16, style:"", cse:"lower" };
     let { color, size, style, cse } = pna(options, defaults);
     
     return uie.text(text).font({color, style, size})
