@@ -79,6 +79,7 @@ let  UI = {
    
    </i></font>*/
   container(width, ...args) {
+    /** @type {{named:}} */
     let { named, unnamed } = pua(args);
     if (width < 1) return nb.err(`width (${width}) must be greater than 0`, line());
     if (!val(unnamed)) return nb.err("At least one element is required for container", line());

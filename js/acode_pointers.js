@@ -388,10 +388,10 @@ class baseUI {
 /** @extends {baseUI} */
 class elemUI {
    /** The layout object is used to group multiple UI objects together within a single view.
-   * @param {...pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.  */
+   * @param {...pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.  */
   layout(...children) { return new layoutUI() }
    /** The pages object is used to create a series of pages within the app that display UI elements.
-   * @param {...layoutUI|textUI|editUI|choiceBoxUI|checkBoxUI} children An array of UI objects to be displayed on separate pages. */
+   * @param {...layoutUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be displayed on separate pages. */
   pages(...children) { return new pagesUI() }
   
   /** The text object is used to create a text label
