@@ -1154,7 +1154,7 @@ let Str = {
      * @param {string} str
      * @return {string} */
     pascal(str, delim) {
-      return Str.getWords(str, delimiter).map(word => this.capitalize(word)).join("");
+      return Str.getWords(str, delim).map(word => this.capitalize(word)).join("");
     },
     /** hello world -> helloWorld
      * @param {string} str
