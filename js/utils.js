@@ -570,8 +570,8 @@ let Str = {
     if (!str) return nb.trace("empty input string", line(), { return_val:[] });
     
     if (val(delimiter)) { return str.split(delimiter).filter(Boolean); }
-  
-    // Fallback: auto-detect spaces, symbols, and camelCase/PascalCase boundaries
+    else {
+    // fallback: auto-detect spaces, symbols, and camelCase/PascalCase boundaries
     return (
       str.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? []
     );  
