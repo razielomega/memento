@@ -1132,7 +1132,7 @@ let Str = {
     /** hello world -> Hello World
      * @param {string} str
      * @return {string} */
-    title: (str, delim) => Str.getWords(str, delimiter).map(capitalize).join(" ");,
+    title: (str, delim) => Str.getWords(str, delimiter).map(this.).join(" ");,
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     /** hello world -> HelloWorld
