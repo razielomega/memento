@@ -1124,6 +1124,9 @@ let Str = {
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
     camel: (str) => str.toLowerCase().replace(/[-_\s]+(.)?/g, (_, c) => (c ? c.toUpperCase() : "")),
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
+    /** hello world -> Hello World
+     * @param {string} str
+     * @return {string} */
     pascal(str) {
       return str
         .match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g)
