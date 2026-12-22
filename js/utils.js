@@ -526,32 +526,7 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
-    /** hello world -> Hello world
-     * @param {string} str
-     * @return {string} */
-    sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
-    /** hello world -> Hello World
-     * @param {string} str
-     * @return {string} */
-    title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase()),
-    snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
-    kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
-    /** hello world -> HelloWorld
-     * @param {string} str
-     * @return {string} */
-    pascal(str) {
-      return str
-        .match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g)
-        ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
-        .join("") ?? "";
-    },
-    /** hello world -> helloWorld
-     * @param {string} str
-     * @return {string} */
-    camel(str) {
-      let pascal = this.pascal(str);
-      return pascal.charAt(0).toLowerCase() + pascal.slice(1);
-    }
+    
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
