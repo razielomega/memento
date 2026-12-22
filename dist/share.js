@@ -1114,7 +1114,7 @@ var val = validate;
 let Str = {
   case: {
     /**
-     * Capitalizes the first character of a word and lowercases the rest.
+     * capitalizes the first character of a word and lowercases the rest.
      * @param {string} word
      * @returns {string}
      */
