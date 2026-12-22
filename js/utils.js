@@ -569,7 +569,7 @@ let Str = {
   /**
    * splits a string into clean words using an input delimiter or automatic word-boundary detection.
    * @param {string} str
-   * @param {string | RegExp} [delim] optional delimiter (e.g. "-",  ", /[,|]/)
+   * @param {string | RegExp} [delim] optional delimiter (e.g. "-", " ", /[,|]/)
    * @returns {string[]}
    */
   getWords(str, delim) {
