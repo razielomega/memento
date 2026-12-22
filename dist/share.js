@@ -1127,7 +1127,7 @@ let Str = {
     lower: (str) => str ? str.toLowerCase() : "",
     /** hello world -> Hello world
      * @param {string} str
-     * @param {*} [delim]
+     * @param {string | RegExp} [delim]
      * @return {string} */
     sentence(str, delim) {
       let words = Str.getWords(str, delim);
@@ -1136,7 +1136,7 @@ let Str = {
     },
     /** hello world -> Hello World
      * @param {string} str
-     * @param {*} [delim] 
+     * @param {string | RegExp} [delim] 
      * @return {string} */
     title(str, delim) {
       return Str.getWords(str, delim).map(word => this.capitalize(word)).join(" ");
