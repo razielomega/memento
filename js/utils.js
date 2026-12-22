@@ -545,7 +545,7 @@ let Str = {
     /** hello world -> Hello World
      * @param {string} str
      * @return {string} */
-    title(str, delim){
+    title(str, delim) {
       return Str.getWords(str, delimiter).map(word => this.capitalize(word)).join(" ");
     },
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
