@@ -575,7 +575,7 @@ let Str = {
       let auto = str.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? [];
       return nb.trace("invalid delimiter, falling back to auto", line(), { return_val:auto });
     }
-  }
+  },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** 
    * @param {*} input 
