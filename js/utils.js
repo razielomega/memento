@@ -575,7 +575,7 @@ let Str = {
       return pascal ? pascal.charAt(0).toLowerCase() + pascal.slice(1) : "";
     },
     /**
-     * Converts a string to kebab-case ("hello-world").
+     * converts a string to kebab-case ("hello-world").
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
@@ -585,7 +585,7 @@ let Str = {
     }
     
     /**
-     * Converts a string to snake_case ("hello_world").
+     * converts a string to snake_case ("hello_world").
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
