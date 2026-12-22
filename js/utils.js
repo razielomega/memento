@@ -545,7 +545,7 @@ let Str = {
     /** hello world -> Hello World
      * @param {string} str
      * @return {string} */
-    title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase()),
+    title: (str, delim) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase()),
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     /** hello world -> HelloWorld
