@@ -1194,6 +1194,8 @@ let Str = {
    */
   stripHTML: (content) => content.replace(/<[^>]*>?/gm, '').trim()
 }
+let upper = Str.case.upper;
+let lower = Str.case.lower;
 
 
 // note ────￫ Arr <#C678FF>
