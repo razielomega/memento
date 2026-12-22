@@ -566,8 +566,17 @@ let Str = {
     }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
-  getWords() {
-    
+  getWords(str, delimiter) {
+    if (!str) return [];
+  
+    if (delimiter !== undefined && delimiter !== null) {
+      return str.split(delimiter).filter(Boolean);
+    }
+  
+    // Fallback: auto-detect spaces, symbols, and camelCase/PascalCase boundaries
+    return (
+      str.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? []
+    );  
   }
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** 
