@@ -581,7 +581,7 @@ let Str = {
      * @returns {string}
      */
     kebab(str, delim) {
-      return getWords(str, delim).map((w) => w.toLowerCase()).join("-");
+      return Str.getWords(str, delim).map((w) => w.toLowerCase()).join("-");
     }
     
     /**
