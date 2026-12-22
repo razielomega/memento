@@ -567,7 +567,7 @@ let Str = {
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
   /**
-   * Splits a string into clean words using a custom delimiter or automatic word-boundary detection.
+   * splits a string into clean words using an input delimiter or automatic word-boundary detection.
    * @param {string} str
    * @param {string | RegExp} [delimiter] Optional delimiter (e.g., "-", "_", " ", or /[,|]/).
    * @returns {string[]}
