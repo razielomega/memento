@@ -1890,7 +1890,7 @@ let  UI = {
     if (to_case === "lower") text = lower(text);
     else if (to_case === "upper") text = upper(text);
     else if (to_case === "cap") text = Str.case.title(text);
-    else nb.err("missing")
+    else nb.err("missing case", line());
     
     return uie.text(text).font({color, style, size})
   },
