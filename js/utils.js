@@ -568,9 +568,8 @@ let Str = {
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
   getWords(str, delimiter) {
     if (!str) return nb.trace("empty input string", line(), { return_val:[] });
-    if (delimiter !== undefined && delimiter !== null) {
-      return str.split(delimiter).filter(Boolean);
-    }
+    
+    if (val(delimiter)) { return str.split(delimiter).filter(Boolean); }
   
     // Fallback: auto-detect spaces, symbols, and camelCase/PascalCase boundaries
     return (
