@@ -1131,7 +1131,7 @@ let Str = {
     sentence(str, delim) {
       let words = getWords(str, delim);
       if (words.length === 0) return "";
-      return [Str.case.capitalize(words[0]), ...words.slice(1).map((w) => w.toLowerCase())].join(" ");
+      return [Str.case.capitalize(words[0]), ...words.slice(1).map((word) => word.toLowerCase())].join(" ");
     },
     /** hello world -> Hello World
      * @param {string} str
