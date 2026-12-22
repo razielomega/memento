@@ -540,9 +540,10 @@ let Str = {
     lower: (str) => str ? str.toLowerCase() : "",
     /** hello world -> Hello world
      * @param {string} str
+     * @param {*} [delim]
      * @return {string} */
     sentence(str, delim) {
-      let words = getWords(str, delim);
+      let words = Str.getWords(str, delim);
       if (words.length === 0) return "";
       return [Str.case.capitalize(words[0]), ...words.slice(1).map((word) => word.toLowerCase())].join(" ");
     },
