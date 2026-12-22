@@ -574,7 +574,7 @@ let Str = {
       let pascal = this.pascal(str, delim);
       return pascal ? pascal.charAt(0).toLowerCase() + pascal.slice(1) : "";
     },
-    /** converts a string to kebab-case ("hello-world").
+    /** hello world -> hello-world
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
@@ -583,7 +583,7 @@ let Str = {
       return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("-");
     },    
     /**
-     * converts a string to snake_case ("hello_world").
+     * hello world -> hello_world
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
