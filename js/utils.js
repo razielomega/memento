@@ -565,8 +565,10 @@ let Str = {
      * @param {string | RegExp} [delim] 
      * @return {string} */
     pascal(str, delim) { return Str.getWords(str, delim).map(word => this.capitalize(word)).join(""); },
+    // *−−−⊣ Str.case.camel ⊢−−− // <#69D204>
     /** hello world -> helloWorld
      * @param {string} str
+     * @param {string | RegExp} [delim] 
      * @return {string} */
     camel(str, delim) {
       let pascal = this.pascal(str, delim);
