@@ -1146,8 +1146,6 @@ let Str = {
      * @param {string | RegExp} [delim] 
      * @return {string} */
     title(str, delim) { return Str.getWords(str, delim).map(word => this.capitalize(word)).join(" "); },
-    snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
-    kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     // *−−−⊣ Str.case.pascal ⊢−−− // <#69D204>
     /** hello world -> HelloWorld
      * @param {string} str
