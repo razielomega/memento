@@ -1117,6 +1117,7 @@ let Str = {
      * @param {string} word
      * @returns {string} */
     capitalize: (word) => word ? word.charAt(0).toUpperCase() + word.slice(1).toLowerCase() : "",
+    
     /** hello world -> Hello world
      * @param {string} str
      * @return {string} */
