@@ -1888,7 +1888,7 @@ let  UI = {
     let { color, size, style, to_case } = pna(options, defaults);
     if (to_case === "lower") text = lower(text);
     else if (to_case === "upper") text = upper(text);
-    else if (to_case === "cap")
+    else if (to_case === "cap") text = Str.case.
     return uie.text(text).font({color, style, size})
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
