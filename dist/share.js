@@ -1132,7 +1132,10 @@ let Str = {
         ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
         .join("") ?? "";
     },
-    camel: (str) => str.toLowerCase().replace(/[-_\s]+(.)?/g, (_, c) => (c ? c.toUpperCase() : ""))
+    camel(str) {
+      let pascal = this.pascal(str);
+      return pascal.charAt(0).toLowerCase() + pascal.slice(1);
+    }
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
