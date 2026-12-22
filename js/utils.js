@@ -530,7 +530,7 @@ let Str = {
      * @param {string} word
      * @returns {string} */
     capitalize: (word) => word ? word.charAt(0).toUpperCase() + word.slice(1).toLowerCase() : "",
-    /** capitalizes the first character of a word and lowercases the rest
+    /** capitalizes a word
      * @param {string} word
      * @returns {string} */
     upper: (word) => word ? word.toUpperCase() : "",
