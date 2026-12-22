@@ -1131,7 +1131,7 @@ let Str = {
     sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
     /** hello world -> Hello World
      * @param {string} str
-     * @param {*} delim 
+     * @param {*} [delim] 
      * @return {string} */
     title(str, delim) {
       return Str.getWords(str, delim).map(word => this.capitalize(word)).join(" ");
