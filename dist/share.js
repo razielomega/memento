@@ -1145,18 +1145,14 @@ let Str = {
      * @param {string} str
      * @param {string | RegExp} [delim] 
      * @return {string} */
-    title(str, delim) {
-      return Str.getWords(str, delim).map(word => this.capitalize(word)).join(" ");
-    },
+    title(str, delim) { return Str.getWords(str, delim).map(word => this.capitalize(word)).join(" "); },
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     /** hello world -> HelloWorld
      * @param {string} str
      * @param {string | RegExp} [delim] 
      * @return {string} */
-    pascal(str, delim) {
-      return Str.getWords(str, delim).map(word => this.capitalize(word)).join("");
-    },
+    pascal(str, delim) { return Str.getWords(str, delim).map(word => this.capitalize(word)).join(""); },
     /** hello world -> helloWorld
      * @param {string} str
      * @return {string} */
