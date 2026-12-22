@@ -1113,13 +1113,10 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
-    /**
-     * capitalizes the first character of a word and lowercases the rest.
+    /** capitalizes the first character of a word and lowercases the rest
      * @param {string} word
-     * @returns {string}
-     */
-    const capitalize = (word) =>
-      word ? word.charAt(0).toUpperCase() + word.slice(1).toLowerCase() : "";
+     * @returns {string} */
+    capitalize: (word) => word ? word.charAt(0).toUpperCase() + word.slice(1).toLowerCase() : "";
     /** hello world -> Hello world
      * @param {string} str
      * @return {string} */
