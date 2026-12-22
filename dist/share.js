@@ -1152,6 +1152,10 @@ let Str = {
       return pascal.charAt(0).toLowerCase() + pascal.slice(1);
     }
   },
+  // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
+  getWords() {
+    
+  }
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** 
    * @param {*} input 
