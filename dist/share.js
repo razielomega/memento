@@ -1132,6 +1132,9 @@ let Str = {
         ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
         .join("") ?? "";
     },
+    /** hello world -> helloWorld
+     * @param {string} str
+     * @return {string} */
     camel(str) {
       let pascal = this.pascal(str);
       return pascal.charAt(0).toLowerCase() + pascal.slice(1);
