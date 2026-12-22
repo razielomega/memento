@@ -1159,8 +1159,9 @@ let Str = {
     if (val(delimiter)) { return str.split(delimiter).filter(Boolean); }
     else {
       // auto-detect spaces, symbols, and camelCase/PascalCase boundaries
-      letstr.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? []
-    );  
+      let auto = str.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? [];
+      
+    )  
   }
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** 
