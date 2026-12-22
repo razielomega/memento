@@ -1113,15 +1113,19 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
-    // *−−−⊣ Str. ⊢−−− // <#69D204>
+    // *−−−⊣ Str.case.capitalize ⊢−−− // <#69D204>
     /** capitalizes the first character of a word and lowercases the rest
      * @param {string} word
      * @returns {string} */
     capitalize: (word) => word ? word.charAt(0).toUpperCase() + word.slice(1).toLowerCase() : "",
+    // *−−−⊣ Str.case.upper ⊢−−− // <#69D204>
+    // ?────￫ upper <#4695E4>
     /** capitalizes a string
      * @param {string} str
      * @returns {string} */
     upper: (str) => str ? str.toUpperCase() : "",
+    // *−−−⊣ Str.case.lower ⊢−−− // <#69D204>
+    // ?────￫ lower <#4695E4>
     /** lowercases a string
      * @param {string} str
      * @returns {string} */
