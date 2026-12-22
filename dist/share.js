@@ -1153,11 +1153,8 @@ let Str = {
     /** hello world -> HelloWorld
      * @param {string} str
      * @return {string} */
-    pascal(str) {
-      return str
-        .match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g)
-        ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
-        .join("") ?? "";
+    pascal(str, delim) {
+      return getWords(str, delimiter).map(capitalize).join("");
     },
     /** hello world -> helloWorld
      * @param {string} str
