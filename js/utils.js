@@ -571,8 +571,7 @@ let Str = {
     
     if (val(delimiter)) { return str.split(delimiter).filter(Boolean); }
     else {
-    // fallback: auto-detect spaces, symbols, and camelCase/PascalCase boundaries
-    return (
+      // auto-detect spaces, symbols, and camelCase/PascalCase boundaries
       str.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) ?? []
     );  
   }
