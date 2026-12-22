@@ -1155,9 +1155,9 @@ let Str = {
     /** hello world -> helloWorld
      * @param {string} str
      * @return {string} */
-    camel(str) {
-      let pascal = this.pascal(str);
-      return pascal.charAt(0).toLowerCase() + pascal.slice(1);
+    camel(str, delim) {
+      let pascal = this.pascal(str, delim);
+      return pascal ? pascal.charAt(0).toLowerCase() + pascal.slice(1) : "";
     }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
