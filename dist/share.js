@@ -1156,6 +1156,7 @@ let Str = {
   /** 
    * @param {*} input 
    * @param {number} [indent=2] 
+   * @return {string}
    */
   json(input, indent=2) {
     try {
