@@ -1153,6 +1153,12 @@ let Str = {
     }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
+  /**
+   * Splits a string into clean words using a custom delimiter or automatic word-boundary detection.
+   * @param {string} str
+   * @param {string | RegExp} [delimiter] Optional delimiter (e.g., "-", "_", " ", or /[,|]/).
+   * @returns {string[]}
+   */
   getWords(str, delimiter) {
     if (!str) return nb.trace("empty input string", line(), { return_val:[] });
     
