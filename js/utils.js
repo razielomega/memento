@@ -581,7 +581,7 @@ let Str = {
     }
     catch (error) { return nb.err("JSON error", line(), { return_val:"", error:error }); }
   },
-  // *−−−⊣  getStrBetween ⊢−−− // <#69D204>
+  // *−−−⊣  Str.getStrBetween ⊢−−− // <#69D204>
   /**
    * @param {string} input 
    * @param {string} start_str 
