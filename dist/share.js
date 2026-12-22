@@ -1153,12 +1153,10 @@ let Str = {
     }
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
-  /** <font size=1>
-   * <font color="#47B9FF"><b>input</b></font>&ensp;
-      {<font color="#F9A76C">any</font>}&ensp;
-      input value to be stringified<br>
-   * @param {any} input <i>input value to be stringified</i>
-   * @return {string} stringified input value</font> */
+  /** 
+   * @param {*} input 
+   * @param {number} [indent=2] 
+   */
   json(input, indent=2) {
     try {
       if (input instanceof Set) 
