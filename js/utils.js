@@ -534,6 +534,10 @@ let Str = {
      * @param {string} str
      * @returns {string} */
     upper: (str) => str ? str.toUpperCase() : "",
+    /** lowercases a string
+     * @param {string} str
+     * @returns {string} */
+    upper: (str) => str ? str.toUpperCase() : "",
     /** hello world -> Hello world
      * @param {string} str
      * @return {string} */
