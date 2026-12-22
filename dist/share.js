@@ -1130,6 +1130,7 @@ let Str = {
      * @param {string} str
      * @returns {string} */
     lower: (str) => str ? str.toLowerCase() : "",
+    // *−−−⊣ Str.case.sentence ⊢−−− // <#69D204>
     /** hello world -> Hello world
      * @param {string} str
      * @param {string | RegExp} [delim]
@@ -1139,6 +1140,7 @@ let Str = {
       if (words.length === 0) return "";
       return [Str.case.capitalize(words[0]), ...words.slice(1).map((word) => word.toLowerCase())].join(" ");
     },
+    // *−−−⊣ Str.case.title ⊢−−− // <#69D204>
     /** hello world -> Hello World
      * @param {string} str
      * @param {string | RegExp} [delim] 
