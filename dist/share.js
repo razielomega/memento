@@ -1152,6 +1152,7 @@ let Str = {
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     /** hello world -> HelloWorld
      * @param {string} str
+     * @param {string | RegExp} [delim] 
      * @return {string} */
     pascal(str, delim) {
       return Str.getWords(str, delim).map(word => this.capitalize(word)).join("");
