@@ -1128,7 +1128,11 @@ let Str = {
     /** hello world -> Hello world
      * @param {string} str
      * @return {string} */
-    sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
+    sentence(str, delimiter) {
+      const words = getWords(str, delimiter);
+      if (words.length === 0) return "";
+      return [capitalize(words[0]), ...words.slice(1).map((w) => w.toLowerCase())].join(" ");
+    },
     /** hello world -> Hello World
      * @param {string} str
      * @param {*} [delim] 
