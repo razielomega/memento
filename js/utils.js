@@ -526,16 +526,23 @@ var val = validate;
 // note ────￫ Str <#C678FF>
 let Str = {
   case: {
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-     * converts string to sentence case<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-     * @param {string} str </font></b> { <font color="#FFB6D3"><i>string</i></font> } — <i>input string</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-     * @return {string} </font></b>{ <font color="#FFB6D3"><i>string</i></font> } <i>altered string </i></font>
-     * @example 
-     * ``` js
-     * Str.case.sentence("hello world") // "Hello world"
-     * ```*/
+    /** hello world -> Hello world
+     * @param {string} str
+     * @return {string} */
     sentence: (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase(),
-    title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase())
+    /** hello world -> Hello World
+     * @param {string} str
+     * @return {string} */
+    title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase()),
+    snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
+    camel: (str) => str.toLowerCase().replace(/[-_\s]+(.)?/g, (_, c) => (c ? c.toUpperCase() : "")),
+    kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
+    pascal(str) {
+      return str
+        .match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g)
+        ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+        .join("") ?? "";
+    }
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
