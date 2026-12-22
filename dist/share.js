@@ -1161,24 +1161,22 @@ let Str = {
       let pascal = this.pascal(str, delim);
       return pascal ? pascal.charAt(0).toLowerCase() + pascal.slice(1) : "";
     },
-    /**
-     * converts a string to kebab-case ("hello-world").
+    /** converts a string to kebab-case ("hello-world").
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
      */
     kebab(str, delim) {
       return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("-");
-    }
-    
+    },    
     /**
      * converts a string to snake_case ("hello_world").
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
      */
-    function toSnakeCase(str, delim) {
-      return getWords(str, delim).map((w) => w.toLowerCase()).join("_");
+    snake(str, delim) {
+      return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("_");
     }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
