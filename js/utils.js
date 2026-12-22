@@ -575,24 +575,24 @@ let Str = {
       return pascal ? pascal.charAt(0).toLowerCase() + pascal.slice(1) : "";
     },
     /**
- * Converts a string to kebab-case ("hello-world").
- * @param {string} str
- * @param {string | RegExp} [delimiter]
- * @returns {string}
- */
-function toKebabCase(str, delimiter) {
-  return getWords(str, delimiter).map((w) => w.toLowerCase()).join("-");
-}
-
-/**
- * Converts a string to snake_case ("hello_world").
- * @param {string} str
- * @param {string | RegExp} [delimiter]
- * @returns {string}
- */
-function toSnakeCase(str, delimiter) {
-  return getWords(str, delimiter).map((w) => w.toLowerCase()).join("_");
-}
+     * Converts a string to kebab-case ("hello-world").
+     * @param {string} str
+     * @param {string | RegExp} [delim]
+     * @returns {string}
+     */
+    kebab(str, delim) {
+      return getWords(str, delim).map((w) => w.toLowerCase()).join("-");
+    }
+    
+    /**
+     * Converts a string to snake_case ("hello_world").
+     * @param {string} str
+     * @param {string | RegExp} [delim]
+     * @returns {string}
+     */
+    function toSnakeCase(str, delim) {
+      return getWords(str, delim).map((w) => w.toLowerCase()).join("_");
+    }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
   /**
