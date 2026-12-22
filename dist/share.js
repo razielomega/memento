@@ -1154,7 +1154,7 @@ let Str = {
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
   getWords(str, delimiter) {
-    if (!str) return [];
+    if (!str) return nb.trace("empty input string", line(), { return_val:[] };
   
     if (delimiter !== undefined && delimiter !== null) {
       return str.split(delimiter).filter(Boolean);
