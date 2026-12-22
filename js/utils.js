@@ -535,7 +535,6 @@ let Str = {
      * @return {string} */
     title: (str) => str.toLowerCase().replace(/(?:^|\s)\S/g, (char) => char.toUpperCase()),
     snake: (str) => str.trim().toLowerCase().replace(/[-\s]+/g, "_"),
-    camel: (str) => str.toLowerCase().replace(/[-_\s]+(.)?/g, (_, c) => (c ? c.toUpperCase() : "")),
     kebab: (str) =>  str.trim().toLowerCase().replace(/[_\s]+/g, "-"),
     /** hello world -> HelloWorld
      * @param {string} str
@@ -545,7 +544,8 @@ let Str = {
         .match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g)
         ?.map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
         .join("") ?? "";
-    }
+    },
+    camel: (str) => str.toLowerCase().replace(/[-_\s]+(.)?/g, (_, c) => (c ? c.toUpperCase() : ""))
   },
   // *−−−⊣ Str.json ⊢−−− // <#69D204>
   /** <font size=1>
