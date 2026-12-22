@@ -56,7 +56,7 @@ let  UI = {
   elements: {
     head1(text, ...args) { 
       let defaults =  { color:c.mdmain, size:22, style:"bold", to_case:"upper" };
-      let { color, size, style, to_case } = pna(args, defaults);
+      let { color, size, style, to_case } = ;
       return UI.text(text, { color, size, style, to_case });
     },
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
