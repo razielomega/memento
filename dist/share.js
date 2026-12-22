@@ -1166,18 +1166,14 @@ let Str = {
      * @param {string | RegExp} [delim]
      * @returns {string}
      */
-    kebab(str, delim) {
-      return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("-");
-    },    
+    kebab(str, delim) { return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("-"); },    
     /**
      * hello world -> hello_world
      * @param {string} str
      * @param {string | RegExp} [delim]
      * @returns {string}
      */
-    snake(str, delim) {
-      return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("_");
-    }
+    snake(str, delim) { return Str.getWords(str, delim).map((word) => word.toLowerCase()).join("_"); }
   },
   // *−−−⊣ Str.getWords ⊢−−− // <#69D204>
   /**
