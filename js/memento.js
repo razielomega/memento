@@ -10,7 +10,7 @@ let ent = entry();
 if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have zero entries, or check permissions.")
 
 let uie = ui();
-
+UIe.head1("dsd", {})
 /** @typedef fontUI
  * @property {string|null|undefined} color
  * @property {number|null|undefined} size
