@@ -14,7 +14,7 @@ let uie = ui();
 /** @typedef fontUI
  * @property {string|null|undefined} color
  * @property {number|null|undefined} size
- * @property {string|null|undefined} color
+ * @property {string|null|undefined} style
  */
 // note ────￫ Ui <#C678FF>
 let  UI = {
