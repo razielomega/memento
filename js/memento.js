@@ -59,6 +59,9 @@ let  UI = {
     desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
     edit(text, ...args) { return UI.edit(text, pna(args, { color:c.white, size:16, style:"", tag:text })); }
   },
+  fixed: {
+    
+  },
   line: {
     textEdit(description, edit_text, ...args) {
       let defaults = {

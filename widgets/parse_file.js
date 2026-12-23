@@ -1,11 +1,9 @@
-let getLine = (text, edit) => {
-  /** @type textUI */
-  let txt = UI.text(text, { color:c.mdmain, size:16, style:"bold" }).width(88);
-  /** @type editUI */
-  let edt = UI.edit(edit, { color:c.white,size:16 })
+let getLine = (text, edit) => 
+  let desc = UIe.desc(text).width(88);
+  let edt = UIe.edit(edit)
     .tag(text)
     .width(500);
-  return UI.layout(txt, edt, {horiz:true});
+  return UI.layout(desc, edt, {horiz:true});
 };
 
 let lay1 = getLine("file name","");
