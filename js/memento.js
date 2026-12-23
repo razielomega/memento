@@ -62,12 +62,12 @@ let  UI = {
     /**
      * preformatted UI element header 1
      * @param {string} text 
-     * @param {...*} args 
+     * @param {...*} options 
      */
-    head1(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
-    head2(text, ...args) { return UI.text(text, pna(args, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
-    desc(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:16, style:"bold" })); },
-    edit(text, ...args) { return UI.edit(text, pna(args, { color:c.white, size:16, style:"", tag:text })); }
+    head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
+    head2(text, ...options) { return UI.text(text, pna(options, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
+    desc(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:16, style:"bold" })); },
+    edit(text, ...options) { return UI.edit(text, pna(options, { color:c.white, size:16, style:"", tag:text })); }
   },
   fixed: {
     
