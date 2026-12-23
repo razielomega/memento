@@ -2753,8 +2753,6 @@ let fl = {
     return is_unique;
   }
 }
-
-UIe.head2("dsd",)
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
