@@ -1873,9 +1873,9 @@ if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have
 let uie = ui();
 
 /** @typedef fontUI
- * @property {string|null|undefined} color
- * @property {number|null|undefined} size
- * @property {string|null|undefined} style
+ * @property {string|null|undefined} [color]
+ * @property {number|null|undefined} [size]
+ * @property {string|null|undefined} [style]
  */
 // note ────￫ Ui <#C678FF>
 let  UI = {
