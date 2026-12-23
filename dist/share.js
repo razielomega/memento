@@ -1877,10 +1877,7 @@ let uie = ui();
  * @property {number|null|undefined} [size]
  * @property {string|null|undefined} [style]
  */
-/**
- * @typedef {fontUI && }
- * 
- */
+
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
