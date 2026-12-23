@@ -1921,7 +1921,6 @@ let  UI = {
   },
   elements: {
     /**
-     * preformatted UI element header 1
      * @param {string} text 
      * @param {Object[]} options 
      * @param {string|null|undefined} [options[].color] 
