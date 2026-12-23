@@ -1878,7 +1878,7 @@ let uie = ui();
  * @property {string|null|undefined} [style]
  */
 /**
- * @typedef {type} name
+ * @typedef name
  * 
  */
 // note ────￫ Ui <#C678FF>
