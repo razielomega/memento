@@ -16,7 +16,10 @@ let uie = ui();
  * @property {number|null|undefined} [size]
  * @property {string|null|undefined} [style]
  */
-
+/**
+ * @typedef {type} name
+ * 
+ */
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
