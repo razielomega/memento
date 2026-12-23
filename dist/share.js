@@ -1922,11 +1922,7 @@ let  UI = {
   elements: {
     /**
      * @param {string} text 
-     * @param {Object[]} options 
-     * @param {string|null|undefined} [options[].color] 
-     * @param {number|null|undefined} [options[].size] 
-     * @param {string|null|undefined} [options[].style]
-     * @param {"upper"|"lower"|"cap"} [options[].to_case]
+     * @param {...fontUI} options 
      * @return {textUI}
      */
     head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
