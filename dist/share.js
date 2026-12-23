@@ -1871,7 +1871,7 @@ let ent = entry();
 if (Type.isUDN(ent)) print("CRITICAL: failed to access entry(). Library may have zero entries, or check permissions.")
 
 let uie = ui();
-UIe.head2("dsd", {})
+
 /** @typedef fontUI
  * @property {string|null|undefined} color
  * @property {number|null|undefined} size
@@ -2753,6 +2753,8 @@ let fl = {
     return is_unique;
   }
 }
+
+UIe.head2("dsd", {})
 /*jslint maxerr: 50000, white: true, browser: true */
 /*jshint laxbreak:true */
 
