@@ -1923,6 +1923,7 @@ let  UI = {
     /**
      * preformatted UI element header 1
      * @param {string} text 
+     * @param {...*} args 
      */
     head1(text, ...args) { return UI.text(text, pna(args, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
     head2(text, ...args) { return UI.text(text, pna(args, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
