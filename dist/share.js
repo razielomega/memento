@@ -1924,6 +1924,7 @@ let  UI = {
      * preformatted UI element header 1
      * @param {string} text 
      * @param {Object[]} options 
+     * @param {string|null|undefined} [options[].color] 
      */
     head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
     head2(text, ...options) { return UI.text(text, pna(options, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
