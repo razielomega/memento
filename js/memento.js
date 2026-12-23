@@ -17,7 +17,7 @@ let uie = ui();
  * @property {string|null|undefined} [style]
  */
 /**
- * @typedef name
+ * @typedef textFontUI @extends fontUI
  * 
  */
 // note ────￫ Ui <#C678FF>
