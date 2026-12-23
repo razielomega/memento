@@ -893,4 +893,4 @@ let fl = {
   }
 }
 
-UIe.head2("dsd", {})
+UIe.head2("dsd",)
