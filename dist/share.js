@@ -1881,14 +1881,6 @@ let uie = ui();
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-   * memento UI text box<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Object[]} options </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].color] </font></b> { <font color="#FFB6D3"><i>color</i></font> } — <i>the font color</i><b><font color="#D5BAEE">
-   * @param {number|null|undefined} [options[].size] </font></b> { <font color="#FFB6D3"><i>size</i></font> } — <i>the font size</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].style] </font></b> { <font color="#FFB6D3"><i>style</i></font> } — <i>the font style</i><b><font color="#D5BAEE">
-   * @param {"upper"|"lower"|"cap"} [options[].to_case] </font></b> { <font color="#FFB6D3"><i>to_case</i></font> } — <i>the font case </i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {textUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a textUI object </i></font>*/
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
     let { color, size, style, to_case } = pna(options, defaults);
