@@ -17,7 +17,7 @@ let uie = ui();
  * @property {string|null|undefined} [style]
  */
 /**
- * @typedef fontUI
+ * @typedef {fontUI && }
  * 
  */
 // note ────￫ Ui <#C678FF>
