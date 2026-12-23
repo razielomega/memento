@@ -892,4 +892,3 @@ let fl = {
     return is_unique;
   }
 }
-UIe.head1("tet", {color:c.red})
