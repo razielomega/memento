@@ -24,6 +24,7 @@ let  UI = {
   /** @param {string} [text=""] 
    * @param {...textFontUI} options */
   text(text="", ...options) {
+    /** @type textFontUI */
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
     let { color, size, style, to_case } = pna(options, defaults);
     
