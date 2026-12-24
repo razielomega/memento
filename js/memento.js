@@ -14,12 +14,15 @@ let uie = ui();
 /** @typedef {Object} fontUI
  * @property {string|null|undefined} [color]
  * @property {number|null|undefined} [size]
- * @property {string|null|undefined} [style]
- */
+ * @property {string|null|undefined} [style] */
+/** @typedef {fontUI & {to_case?:"upper"|"lower"|"cap"}} textFontUI */
+/** @typedef {fontUI & {tag?:string}} editFontUI */
 
 // note ────￫ Ui <#C678FF>
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
+  /** @param {string} [text=""] 
+   * @param {...textFontUI} options */
   text(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
     let { color, size, style, to_case } = pna(options, defaults);
@@ -29,7 +32,7 @@ let  UI = {
     else if (to_case === "cap") text = Str.case.title(text);
     else nb.err("missing case", line());
     
-    return uie.text(text).font({color, style, size})
+    return uie.text(text).font({ color, style, size })
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
     /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
