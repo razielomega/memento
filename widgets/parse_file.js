@@ -1,8 +1,6 @@
-let getLine = (text, edit) => 
+let getLine = (text, edit) => {
   let desc = UIe.desc(text).width(88);
-  let edt = UIe.edit(edit)
-    .tag(text)
-    .width(500);
+  let edt = UIe.edit(edit).width(500);
   return UI.layout(desc, edt, {horiz:true});
 };
 

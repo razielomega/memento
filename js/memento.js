@@ -50,8 +50,8 @@ let  UI = {
     return (tag) ? output.tag(tag) : output;
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
-  choice(i=0, choices=[], change=null) {
-    let output = uie.choiceBox(i, choices);
+  choice(index=0, choices=[], change=null) {
+    let output = uie.choiceBox(index, choices);
     //return (change) ? output.onChange(change) : output;
   },
   elements: {
