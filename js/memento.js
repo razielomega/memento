@@ -44,6 +44,7 @@ let  UI = {
    * @return {editUI}
    */
    edit(text="", ...options) {
+     /** @type editFontUI */
     let defaults = { color:c.white, size:16, style:"", tag:null };
     let { color, size, style, tag } = pna(options, defaults);
     let output = uie.edit(text).font({color, style, size});
