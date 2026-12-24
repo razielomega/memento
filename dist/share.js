@@ -1916,7 +1916,7 @@ let  UI = {
     //return (change) ? output.onChange(change) : output;
   },
   elements: {
-    /** @type {typeof UI.text} */
+    /** @type {typeoof some_text} */
     head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
     head2(text, ...options) { return UI.text(text, pna(options, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
     desc(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:16, style:"bold" })); },
