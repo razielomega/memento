@@ -52,7 +52,7 @@ let  UI = {
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   choice(index=0, choices=[], change=null) {
     let output = uie.choiceBox(index, choices);
-    //return (change) ? output.onChange(change) : output;
+    return (change) ? output.onChange(change) : output;
   },
   elements: {
     head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
