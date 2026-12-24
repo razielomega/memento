@@ -22,7 +22,9 @@ let uie = ui();
 let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /** @param {string} [text=""] 
-   * @param {...textFontUI} options */
+   * @param {...textFontUI} options 
+   * @return {textUI}
+   */
   text(text="", ...options) {
     /** @type textFontUI */
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
@@ -37,15 +39,7 @@ let  UI = {
     return uie.text(text).font({ color, style, size })
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
-    /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-   * memento UI edit box<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Object[]} options </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].color] </font></b> { <font color="#FFB6D3"><i>color</i></font> } — <i>the font color</i><b><font color="#D5BAEE">
-   * @param {number|null|undefined} [options[].size] </font></b> { <font color="#FFB6D3"><i>size</i></font> } — <i>the font size</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].style] </font></b> { <font color="#FFB6D3"><i>style</i></font> } — <i>the font style</i><b><font color="#D5BAEE">
-   * @param {string|null|undefined} [options[].tag] </font></b> { <font color="#FFB6D3"><i>tag</i></font> } — <i>a tag to access later</i><br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {editUI} </font></b>{ <font color="#FFB6D3"><i>textUI</i></font> } <i>a editUI object </i></font>*/
-  edit(text="", ...options) {
+   edit(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", tag:null };
     let { color, size, style, tag } = pna(options, defaults);
     let output = uie.edit(text).font({color, style, size});
