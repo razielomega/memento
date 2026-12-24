@@ -1900,6 +1900,10 @@ let  UI = {
     return uie.text(text).font({ color, style, size })
   },
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
+  /** @param {string} [text=""] 
+   * @param {...editFontUI} options 
+   * @return {editUI}
+   */
    edit(text="", ...options) {
     let defaults = { color:c.white, size:16, style:"", tag:null };
     let { color, size, style, tag } = pna(options, defaults);
