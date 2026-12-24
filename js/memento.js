@@ -17,6 +17,7 @@ let uie = ui();
  * @property {string|null|undefined} [style] */
 /** @typedef {fontUI & {to_case?:"upper"|"lower"|"cap"}} textFontUI */
 /** @typedef {fontUI & {tag?:string|null}} editFontUI */
+/**
 
 // note ────￫ Ui <#C678FF>
 let  UI = {
