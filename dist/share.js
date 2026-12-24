@@ -1887,6 +1887,7 @@ let  UI = {
   text(text="", ...options) {
     /** @type textFontUI */
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
+    /** @type textFontUI */
     let { color, size, style, to_case } = pna(options, defaults);
     
     if (to_case === "lower") text = lower(text);
