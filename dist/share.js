@@ -1912,7 +1912,9 @@ let  UI = {
   },
   // *−−−⊣  Ui.choice ⊢−−− // <#69D204>
   /**
-   * 
+   * @param {number} [index=0]
+   * @param {string[]} [choices=[]]
+   * @param {}
    */
   choice(index=0, choices=[], change=null) {
     let output = uie.choiceBox(index, choices);
