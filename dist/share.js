@@ -1884,8 +1884,7 @@ let  UI = {
   // *−−−⊣  Ui.text ⊢−−− // <#69D204>
   /** @param {string} [text=""] 
    * @param {...textFontUI} options 
-   * @return {textUI}
-   */
+   * @return {textUI} */
   text(text="", ...options) {
     /** @type textFontUI */
     let defaults = { color:c.white, size:16, style:"", to_case:"lower" };
@@ -1902,8 +1901,7 @@ let  UI = {
   // *−−−⊣  Ui.edit ⊢−−− // <#69D204>
   /** @param {string} [text=""] 
    * @param {...editFontUI} options 
-   * @return {editUI}
-   */
+   * @return {editUI} */
    edit(text="", ...options) {
     /** @type editFontUI */
     let defaults = { color:c.white, size:16, style:"", tag:null };
