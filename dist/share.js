@@ -1914,7 +1914,7 @@ let  UI = {
   /**
    * @param {number} [index=0]
    * @param {string[]} [choices=[]]
-   * @param {}
+   * @param {(position:number, )}
    */
   choice(index=0, choices=[], change=null) {
     let output = uie.choiceBox(index, choices);
