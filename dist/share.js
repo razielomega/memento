@@ -1967,6 +1967,7 @@ let  UI = {
   }
 };
 let UIe = UI.elements;
+let some_text = UI.text;
 
 // note ────￫ Lib <#C678FF>
 let Lib = {
