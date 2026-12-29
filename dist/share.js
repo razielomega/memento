@@ -1324,9 +1324,8 @@ let Arr = {
   },
   // *−−−⊣ getAlpha ⊢−−− // <#69D204>
   /** gets the first letter of each item in an array, and returns an array of unique first characters
-   * @param {*[]} array 
-   * @ret
-   */
+   * @param {string[]} array 
+   * @return {string[]} */
   getAlpha(array) {
     let first = (val(array)) && array.map(a => a[0]);
     return (val(first)) ? this.getUnique(first) : [];
