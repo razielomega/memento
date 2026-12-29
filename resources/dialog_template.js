@@ -1,6 +1,6 @@
 let dialog_main = dialog()
-    .title("Confirm Action")
-    .text("Are you sure you want to proceed?")
+    .title("")
+    .text("")
     .positiveButton("Yes", () => {
         log("User confirmed action");
         return true;

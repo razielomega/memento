@@ -385,10 +385,12 @@ class baseUI {
 /** @extends {baseUI} */
 class elemUI {
    /** The layout object is used to group multiple UI objects together within a single view.
-   * @param {...pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.  */
+   * @param {...layoutUI|pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.
+   * @return {layoutUI} */
   layout(...children) { return this.layout(...children) }
    /** The pages object is used to create a series of pages within the app that display UI elements.
-   * @param {...layoutUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be displayed on separate pages. */
+   * @param {...layoutUI|pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be displayed on separate pages.
+   * @return {pagesUI} */
   pages(...children) { return this.pages(...children) }
   
   /** The text object is used to create a text label
@@ -462,7 +464,8 @@ class checkBoxUI extends baseUI {
    * @type {boolean} */
   checked = false;
   /** The onChange() method can be used to add a change listener to the checkbox object. This listener will be called whenever the value of the checkbox is changed by the user.
-   * @param {(value:boolean) => checkBoxUI} onChangeFunc */
+   * @param {(value:boolean) => checkBoxUI} onChangeFunc
+   * @return {checkBoxUI} */
   onChange(onChangeFunc) { return this.onChange(onChangeFunc)  }
 }
 
@@ -500,8 +503,30 @@ class dialogUI {
    * @param {string} text The main message text
    * @return {dialogUI} */
   text(text) { return this.text(text)}
-  /** Use either this OR text, not both.<br><br>Sets the main content text of the dialog.
-   * @param {string} text The main message text
+  /** Adds a positive action button to the dialog.
+   * @param {layoutUI} uiObject A custom UI object to display in the dialog
    * @return {dialogUI} */
-  view(uiObject) { return this.title(text)}
+  view(uiObject) { return this.view(uiObject)}
+  /** Adds a positive action button to the dialog. (far right)
+   * @param {string} text The button text
+   * @param {function(): void|boolean} callback Function to execute when button is clicked
+   * @return {dialogUI} */
+  positiveButton(text, callback) { return this.positiveButton(text, callback) }
+  /** Adds a negative action button to the dialog. (right middle)
+   * @param {string} text The button text
+   * @param {function(): void|boolean} callback Function to execute when button is clicked
+   * @return {dialogUI} */
+  negativeButton(text, callback) { return this.positiveButton(text, callback) }
+  /** Adds a neutral action button to the dialog. (left)
+   * @param {string} text The button text
+   * @param {function(): void|boolean} callback Function to execute when button is clicked
+   * @return {dialogUI} */
+  neutralButton(text, callback) { return this.positiveButton(text, callback) }
+  /** Controls whether the dialog automatically closes after button click.
+   * @param {boolean} boolean If false, dialog only closes when callback returns true
+   * @return {dialogUI} */
+  autoDismiss(boolean) { return this.autoDismiss(boolean) }
+  /** Displays the configured dialog.
+   * @return {dialogUI} */
+  show() { return this }
 }
