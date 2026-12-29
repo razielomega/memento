@@ -739,7 +739,7 @@ let Arr = {
    * @return {string[]} */
   getAlpha(array) {
     let first = (val(array)) ? array.map(a => a[0]) : [];
-    return (val(first)) ? this.getUnique(first) : return [];
+    return (val(first)) ? this.getUnique(first) : [];
   },
   // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
