@@ -428,7 +428,8 @@ let libs = {
     h1: Lib.get({ id:"WU5HaEM3LXlUeFBhOUFrQ2ZxbyM" })
   },
   research: {
-    langs: Lib.get({ id: })
+    langs: Lib.get({ id: "KFtxKzdDdW5NQT4rUEQqNDZkRCo" }),
+    scripts: Lib.get({ id: "KFtxKzdDdW5NQT4rUEQqNDZkRCo" })
   }
 };
 
