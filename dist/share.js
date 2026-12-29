@@ -1323,7 +1323,7 @@ let Arr = {
     else return [];
   },
   // *−−−⊣ getAlpha ⊢−−− // <#69D204>
-  getAlpha() {
+  getAlpha(array) {
     
   }
   // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
