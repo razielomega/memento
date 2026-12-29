@@ -735,6 +735,10 @@ let Arr = {
     if (input && input.length > 0) return [...new Set(input)];
     else return [];
   },
+  // *−−−⊣ getAlpha ⊢−−− // <#69D204>
+  getAlpha() {
+    
+  }
   // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * merges 2 arrays into 1<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
