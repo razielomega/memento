@@ -47,10 +47,6 @@ function entry() { return entry() }
  * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>returns array of selected entries</i></font>*/
 function selectedEntries() { return selectedEntries() }
 
-/** Creates a dialog builder for constructing and displaying modal dialogs.
- * @return {dialogUI} */
-function dialog() { return dialog() }
-
 /** @class */
 class FileMD {
   /**
@@ -362,38 +358,38 @@ class baseUI {
   constructor() {}
  /** Sets the width of the UI element in pixels.
   * @param {number} pixels */
-  width(pixels) { return this }
+  width(pixels) { return this.width(pixels) }
   /** Sets the height of the UI element in pixels.
   * @param {number} pixels */
-  height(pixels) { return this }
+  height(pixels) { return this.height(pixels) }
   /** Sets the width of the UI element to match the parent container’s width.
   * @param {number} pixels */
-  width_match_parent(pixels) { return this }
+  width_match_parent(pixels) { return this.width_match_parent(pixels) }
   /** Sets the height of the UI element to match the parent container’s height.
   * @param {number} pixels*/
-  height_match_parent(pixels) { return this }
+  height_match_parent(pixels) { return this.height_match_parent(pixels) }
   /** Sets the width of the UI element to wrap the content.
   * @param {number} pixels */
-  width_wrap_content(pixels) { return this }
+  width_wrap_content(pixels) { return this.width_wrap_content(pixels) }
   /** Sets the height of the UI element to wrap the content.
   * @param {number} pixels */
-  height_wrap_content(pixels) { return this }
+  height_wrap_content(pixels) { return this.height_wrap_content(pixels) }
   /** Sets the weight of the UI element in a layout.
   * @param {number} pixels */
-  weight(pixels) { return this }
+  weight(pixels) { return this.weight(pixels) }
   /** Sets the tag for the UI element. This tag can be used to find and manipulate the element later during events such as button clicks.
   * @param {string} text */
-  tag(text) { return this }
+  tag(text) { return this.tag(text) }
 }
 
 /** @extends {baseUI} */
 class elemUI {
    /** The layout object is used to group multiple UI objects together within a single view.
    * @param {...pagesUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be arranged either horizontally in a single row or vertically in a single column.  */
-  layout(...children) { return new layoutUI() }
+  layout(...children) { return this.layout(...children) }
    /** The pages object is used to create a series of pages within the app that display UI elements.
    * @param {...layoutUI|textUI|editUI|choiceBoxUI|checkBoxUI|buttonUI|imageUI} children An array of UI objects to be displayed on separate pages. */
-  pages(...children) { return new pagesUI() }
+  pages(...children) { return this.pages(...children) }
   
   /** The text object is used to create a text label
    * @param {string?} text The text to be displayed in the label.
@@ -407,12 +403,12 @@ class elemUI {
    * @param {number} selected The index of the item that should be selected by default.
    * @param {string[]} items An array of string values representing the items in the choice box.
    * @return {choiceBoxUI} */
-  choiceBox(selected, items) { return new choiceBoxUI() }
+  choiceBox(selected, items) { return this.choiceBox(selected, items) }
   /** The checkbox object is used to create a checkbox UI element.
    * @param {string} title The title or label to be displayed next to the checkbox.
    * @param {boolean} value The initial value of the checkbox (true for checked, false for unchecked).
    * @return {checkBoxUI} */
-  checkBox(title, value) { return new checkBoxUI() }
+  checkBox(title, value) { return this.checkBox(title, value) }
   /** The image object is used to create an image UI element.
    * @param {string} url The URL or file path of the image to be displayed. Can also be a link to a memento image field
    * @return {imageUI}
@@ -420,7 +416,7 @@ class elemUI {
 	 * ``` js
    * ui().image(lib().entries()[0].field('Photo')[0]).height(200)
 	 * ``` */
-  image(url) { return new imageUI() }
+  image(url) { return this.image(url) }
 }
 
 /** @extends {baseUI} */
@@ -437,7 +433,7 @@ class pagesUI extends baseUI {}
 class textUI extends baseUI {
   /** @param {{color:string|null|undefined, size:number|null|undefined, style:string|null|undefined}} font_settings An object containing font settings.
    * @return {textUI} */
-  font({ color, size, style }) { return this }
+  font({ color, size, style }) { return this.font({color, size, style}) }
 }
 
 /** @extends {baseUI} */
@@ -447,7 +443,7 @@ class editUI extends baseUI {
   text="";
   /** @param {{color:string|null|undefined, size:number|null|undefined, style:string|null|undefined}} font_settings An object containing font settings.
    * @return {editUI} */
-  font({ color, size, style }) { return this }
+  font({ color, size, style }) { return this.font({ color, size, style }) }
 }
 
 /** @extends {baseUI} */
@@ -457,7 +453,7 @@ class choiceBoxUI extends baseUI {
   selected = 0;
   /** The onChange() method can be used to add a change listener to the choiceBox object. This listener will be called whenever the selected item is changed by the user.
    * @param {(position:number) => choiceBoxUI} onChangeFunc */
-  onChange(onChangeFunc) { return this }
+  onChange(onChangeFunc) { return this.onChange(onChangeFunc) }
 }
 
 /** @extends {baseUI} */
@@ -466,9 +462,8 @@ class checkBoxUI extends baseUI {
    * @type {boolean} */
   checked = false;
   /** The onChange() method can be used to add a change listener to the checkbox object. This listener will be called whenever the value of the checkbox is changed by the user.
-   * @param {boolean} value 
    * @param {(value:boolean) => checkBoxUI} onChangeFunc */
-  onChange(onChangeFunc) { return this }
+  onChange(onChangeFunc) { return this.onChange(onChangeFunc)  }
 }
 
 /** @extends {baseUI} */
@@ -478,11 +473,11 @@ class buttonUI extends baseUI {
   title = "";
   /** The action() method can be used to set a callback function for the button. This function will be called when the button is clicked.<br><br>If you want to refresh the libraries list or widgets UI after the button’s action, you can simply return true in the action function.
    * @param {function(): buttonUI} onClick */
-  action(onClick) { return this }
+  action(onClick) { return this.action(onClick) }
   /** The icon() method can be used to set an icon for the button. If no title is set for the button, a small button with an icon will be displayed.
    * @param {string} name the icon name (accessed through memento's + option in scripts)
    * @return {buttonUI} */
-  icon(name) { return this }
+  icon(name) { return this.icon(name) }
 }
 
 /** @extends {baseUI} */
@@ -490,6 +485,23 @@ class imageUI extends baseUI {}
 
 //! 𝄛𝄛𝄛𝄛𝄛𝄛 dialog 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
 
-class Dialog {
-  
+/** Creates a dialog builder for constructing and displaying modal dialogs.
+ * @return {dialogUI} Returns a Dialog object that can be used to configure and display the dialog. */
+function dialog() { return dialog() }
+
+/** @class A builder object for creating and customizing dialog windows. */
+class dialogUI {
+  constructor(){}
+  /** Sets the title of the dialog.
+   * @param {string} text The title text to display
+   * @return {dialogUI} */
+  title(text) { return this.title(text)}
+  /** Use either this OR view, not both.<br><br>Sets the main content text of the dialog.
+   * @param {string} text The main message text
+   * @return {dialogUI} */
+  text(text) { return this.text(text)}
+  /** Use either this OR text, not both.<br><br>Sets the main content text of the dialog.
+   * @param {string} text The main message text
+   * @return {dialogUI} */
+  view(uiObject) { return this.title(text)}
 }
