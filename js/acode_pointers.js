@@ -455,9 +455,8 @@ class choiceBoxUI extends baseUI {
    * @type {number} */
   selected = 0;
   /** The onChange() method can be used to add a change listener to the choiceBox object. This listener will be called whenever the selected item is changed by the user.
-   * @param {number} position 
-   * @param {function(string): choiceBoxUI} onChangeFunc */
-  onChange(position, onChangeFunc) { return this }
+   * @param {(position:number) => choiceBoxUI} onChangeFunc */
+  onChange(onChangeFunc) { return this }
 }
 
 /** @extends {baseUI} */
@@ -467,8 +466,8 @@ class checkBoxUI extends baseUI {
   checked = false;
   /** The onChange() method can be used to add a change listener to the checkbox object. This listener will be called whenever the value of the checkbox is changed by the user.
    * @param {boolean} value 
-   * @param {function(boolean): checkBoxUI} onChangeFunc */
-  onChange(value, onChangeFunc) { return this }
+   * @param {(value:boolean) => checkBoxUI} onChangeFunc */
+  onChange(onChangeFunc) { return this }
 }
 
 /** @extends {baseUI} */
