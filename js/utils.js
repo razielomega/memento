@@ -738,6 +738,7 @@ let Arr = {
   // *−−−⊣ getAlpha ⊢−−− // <#69D204>
   getAlpha(array) {
     let first = (val(array)) && array.map(a => a[0]);
+    return (val(first)) && 
   }
   // *−−−⊣ Arr.merge ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
