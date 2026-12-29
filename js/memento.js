@@ -429,7 +429,7 @@ let libs = {
   },
   research: {
     langs: Lib.get({ id: "KFtxKzdDdW5NQT4rUEQqNDZkRCo" }),
-    scripts: Lib.get({ id: "KFtxKzdDdW5NQT4rUEQqNDZkRCo" })
+    scripts: Lib.get({ id: "VmxiPG9WWk4mVVZnZk02JS1bZyk" })
   }
 };
 
