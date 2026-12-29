@@ -167,6 +167,7 @@ let Lib = {
     else if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
     else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
   },
+  sub
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * groups entries in a library by an input field in an object<br>currently only works on STRING group fields<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
