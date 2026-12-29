@@ -1999,6 +1999,15 @@ let Lib = {
     }
     else return nb.err(`no valid input given for Lib.get`, line(), { return_val:null })
   },
+  // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
+  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
+   * get an array of entry objects in a library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * @param {Library} library=libr </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
+   * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
+  entries(library=libr) {    
+    try { return library.entries(); }
+    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
+  },
   // *−−−⊣ Lib.getFullField ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
@@ -2018,15 +2027,6 @@ let Lib = {
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
     else if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
     else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
-  },
-  // *−−−⊣ Lib.entries ⊢−−− // <#69D204>
-  /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
-   * get an array of entry objects in a library<br><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
-   * @param {Library} library=libr </font></b> { <font color="#FFB6D3"><i>Library</i></font> } [&nbsp;<font color="#75F4FF">libr</font>&nbsp;] ― <i>the library to get all entries from</i><b><font color="#5BAE98"></b></font><font color="#696C75" size=1><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#FFAC18">
-   * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i> ― array of entries</i></font>*/
-  entries(library=libr) {    
-    try { return library.entries(); }
-    catch (error) { return nb.err(`Cannot access library "${library}" entries.`, line(), { return_val:[], error:error }); }
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
