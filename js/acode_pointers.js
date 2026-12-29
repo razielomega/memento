@@ -47,9 +47,10 @@ function entry() { return entry() }
  * @return {Entry[]} </font></b>{ <font color="#FFB6D3"><i>Entry[]</i></font> } <i>returns array of selected entries</i></font>*/
 function selectedEntries() { return selectedEntries() }
 
-function dialog() {}
+/** Creates a dialog builder for constructing and displaying modal dialogs.
+ * @return {dialogUI} */
+function dialog() { return dialog() }
 
-//? FILE
 /** @class */
 class FileMD {
   /**
@@ -486,3 +487,9 @@ class buttonUI extends baseUI {
 
 /** @extends {baseUI} */
 class imageUI extends baseUI {}
+
+//! 𝄛𝄛𝄛𝄛𝄛𝄛 dialog 𝄛𝄛𝄛𝄛𝄛𝄛 // <#04A7A4>
+
+class Dialog {
+  
+}
