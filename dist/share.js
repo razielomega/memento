@@ -2295,7 +2295,7 @@ let libs = {
     h1: Lib.get({ id:"WU5HaEM3LXlUeFBhOUFrQ2ZxbyM" })
   },
   research: {
-    lexis: Lib.ge5({ id: "SnIzQ3g8O1JuQ04yUSVVUENdQE8"})
+    lexis: Lib.get({ id: "SnIzQ3g8O1JuQ04yUSVVUENdQE8" }),
     langs: Lib.get({ id: "KFtxKzdDdW5NQT4rUEQqNDZkRCo" }),
     scripts: Lib.get({ id: "VmxiPG9WWk4mVVZnZk02JS1bZyk" })
   }
