@@ -2055,7 +2055,7 @@ let Lib = {
             let eo_item;
             eo_fields.forEach(eo_field => eo_items.push(eo[eo_field]));
 
-            if (eo_delim.includes("(")) 
+            if (eo_delim.includes("(")) eo_item = Arr.joinParenthesis()
             output.push(eo_items.join(eo_delim));
           });
         }
