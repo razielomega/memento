@@ -702,8 +702,8 @@ let Arr = {
 
     if (array.length === 1) return array[0];
     else {
-      let output = `${array[0]} (${}
-      for (let i = 1; i < array.length; i++) {
+      let output = `${array[0]} (${array[1]}`
+      for (let i = 2; i < array.length; i++) {
         output += `) (${array[i]}`;
       }
       return `${output})`;
