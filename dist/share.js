@@ -2046,8 +2046,10 @@ let Lib = {
         }
       });
     }
-    
-    if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
+    else {
+      output = entrs.map(e => f.get(field_name, e)).filter(Boolean)
+    }
+    if (unique) return Arr.getUnique();
     else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
