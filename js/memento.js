@@ -165,6 +165,7 @@ let Lib = {
     
     if (type === "embedded_objects") {
       if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line(), { return_val:[] });
+
       
     }
     
