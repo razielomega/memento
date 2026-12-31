@@ -2039,6 +2039,7 @@ let Lib = {
         let eos = f.get(field_name, e);
         if (val(eos)) {
           eos.forEach(eo => {
+            let eo_string = "";
             eo_fields.forEach(eo_field => output.push(eo[eof]))
           });
         }
