@@ -637,6 +637,9 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     }
   },
+  getTreeItem(field_name) {
+    
+  }
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * set an entry field to a specified value<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
