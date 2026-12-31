@@ -1290,7 +1290,9 @@ let Arr = {
     if (array.length === 1) return array[0];
     else {
       let output = array[0];
-      for (let i = 1, i < array.length-1;)
+      for (let i = 1; i < array.length-1; i++) {
+        output += `) (${array[i]}`;
+      }
     }
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
