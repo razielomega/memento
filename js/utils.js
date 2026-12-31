@@ -698,7 +698,10 @@ let Arr = {
     else return array.join(delim);
   },
   joinParenthesis(array) {
-    
+    if (!val(array)) return nb.err("invalid array", line());
+
+    if (array.length === 1) return array[0];
+    else 
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
