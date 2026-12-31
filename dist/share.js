@@ -2024,7 +2024,7 @@ let Lib = {
      * @type {{unique:boolean, library:Library, eo_fields:string[], eo_delim:string }} */
     let defaults = { unique: true, library:libr, eo_fields:[], eo_delim:" - " };
     /** @type {{unique:boolean, library:Library, eo_fields:string[], eo_delim:string }} */
-    let { unique, library, eo_fields } = pna(args, defaults);
+    let { unique, library, eo_fields, eo_delim } = pna(args, defaults);
     let entrs = Lib.entries(library);
     let type = Type.md.get(field_name, library).main;
 
