@@ -2029,7 +2029,7 @@ let Lib = {
     /** @type {{unique:boolean, library:libr }} */
     let { unique, library } = pna(args, defaults);
     let entrs = Lib.entries(library);
-    let type = Type.md.get()
+    let type = Type.md.get(field_name,)
 
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
     else if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
