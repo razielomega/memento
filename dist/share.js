@@ -2031,7 +2031,8 @@ let Lib = {
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
     
     if (type === "embedded_objects") {
-      if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line());
+      if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line(), { return_val:[] });
+      
     }
     
     if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
