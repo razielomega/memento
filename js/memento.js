@@ -638,7 +638,7 @@ let Ent = {
     }
   },
   getTreeItem(field_name, entry=ent) {
-    let trees = f.get(field_name, entry);
+    let trees = f.get(field_name, entry) ?? [];
     let tree = tree[0].split("/");
     let diffs = field("name_diffs");
     
