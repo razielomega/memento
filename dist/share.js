@@ -2024,10 +2024,10 @@ let Lib = {
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
   getFullField(field_name, ...args) {
     /** default values
-     * @type {{unique:boolean, library:libr }} */
+     * @type {{unique:boolean, library:libr, eo_fields:string }} */
     let defaults = { unique: true, library: libr, eo_fields=[] };
-    /** @type {{unique:boolean, library:libr }} */
-    let { unique, library } = pna(args, defaults);
+    /** @type {{unique:boolean, library:libr, eo_fields:string[] }} */
+    let { unique, library, eo_fields } = pna(args, defaults, eo_fields);
     let entrs = Lib.entries(library);
     let type = Type.md.get(field_name, library).main;
 
