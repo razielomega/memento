@@ -2033,10 +2033,11 @@ let Lib = {
 
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
     else {
-    if (type === "embedded_objects")
-    
-    if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
-    else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
+      if (type === "embedded_objects")
+      
+      if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
+      else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
+    }
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
