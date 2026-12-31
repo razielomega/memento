@@ -173,9 +173,9 @@ let Lib = {
         if (val(eos)) {
           eos.forEach(eo => {
             eo_fields.forEach(eo_field => output.push(eo[eof]))
-          })
+          });
         }
-      })
+      });
     }
     
     if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
