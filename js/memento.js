@@ -170,9 +170,11 @@ let Lib = {
       
       output = entrs.map(e => {
         let eos = f.get(field_name, e);
-        if (val(eos)) eos.forEach(eo => {
-          eo_fields.forEach(eo_field => output.push(eo[eof]))
-        })
+        if (val(eos)) {
+          eos.forEach(eo => {
+            eo_fields.forEach(eo_field => output.push(eo[eof]))
+          })
+        }
       })
     }
     
