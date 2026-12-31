@@ -640,9 +640,7 @@ let Ent = {
   getTreeItem(field_name, entry=ent) {
     let trees = f.get(field_name, entry) ?? [];
     let tree = tree[0].split("/");
-    let diffs = field("name_diffs");
-    
-    let name = brand + " " + type[type.length-1];
+    return tree[tree.length-1];
   }
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
