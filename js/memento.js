@@ -168,7 +168,7 @@ let Lib = {
     if (type === "embedded_objects") {
       if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line(), { return_val:[] });
       
-      output = entrs.map(e => {
+      entrs.forEach(e => {
         let eos = f.get(field_name, e);
         if (val(eos)) {
           eos.forEach(eo => {
