@@ -2047,7 +2047,7 @@ let Lib = {
       });
     }
     else {
-      output = entrs.map(e => f.get(field_name, e)).filter(Boolean)
+      output = entrs.map(e => f.get(field_name, e));
     }
     if (unique) return Arr.getUnique();
     else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
