@@ -162,11 +162,13 @@ let Lib = {
     let type = Type.md.get(field_name, library).main;
 
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
-    
+
+    let output = [];
+     
     if (type === "embedded_objects") {
       if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line(), { return_val:[] });
 
-      entrs.map(e => )
+      output = entrs.map(e => )
     }
     
     if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
