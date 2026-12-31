@@ -2041,6 +2041,7 @@ let Lib = {
           eos.forEach(eo => {
             let eo_item = [];
             eo_fields.forEach(eo_field => eo_item.push(eo[eo_field]));
+            
             output.push(eo_item.join(eo_delim));
           });
         }
