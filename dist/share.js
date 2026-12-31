@@ -2037,7 +2037,7 @@ let Lib = {
       
       output = entrs.map(e => {
         let eo = f.get(field_name, e);
-        if (val(eo)) eo_fields.forEach(eof => )
+        if (val(eo)) eo_fields.forEach(eof => eo.forEach())
       })
     }
     
