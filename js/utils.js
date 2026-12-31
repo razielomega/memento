@@ -701,7 +701,10 @@ let Arr = {
     if (!val(array)) return nb.err("invalid array", line());
 
     if (array.length === 1) return array[0];
-    else 
+    else {
+      let output = array[0];
+      for (let i = 1, i < array.length-1;)
+    }
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
