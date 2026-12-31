@@ -639,9 +639,9 @@ let Ent = {
   },
   getTreeItem(field_name, entry=ent) {
     let trees = f.get(field_name, entry) ?? [];
-    let tree = tree[0].split("/");
+    let tree = trees[0].split("/");
     return tree[tree.length-1];
-  }
+  },
   // *−−−⊣ Ent.set ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
    * set an entry field to a specified value<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
