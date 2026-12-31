@@ -176,7 +176,7 @@ let Lib = {
             let eo_item;
             eo_fields.forEach(eo_field => eo_items.push(eo[eo_field]));
 
-            if (eo_delim.includes("(")) eo_item = Arr.joinParenthesis()
+            if (eo_delim.includes("(")) eo_item = Arr.joinParenthesis(eo_items);
             output.push(eo_items.join(eo_delim));
           });
         }
