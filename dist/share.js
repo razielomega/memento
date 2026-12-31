@@ -2039,10 +2039,12 @@ let Lib = {
         let eos = f.get(field_name, e);
         if (val(eos)) {
           eos.forEach(eo => {
-            let eo_item = [];
-            eo_fields.forEach(eo_field => eo_item.push(eo[eo_field]));
-            
-            output.push(eo_item.join(eo_delim));
+            let eo_items = [];
+            let eo_item;
+            eo_fields.forEach(eo_field => eo_items.push(eo[eo_field]));
+
+            if (eo_delim.includes("(")) eo_item = eo_items.join
+            output.push(eo_items.join(eo_delim));
           });
         }
       });
