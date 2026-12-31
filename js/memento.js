@@ -158,7 +158,7 @@ let Lib = {
   getFullField(field_name, ...args) {
     /** default values
      * @type {{unique:boolean, library:libr }} */
-    let defaults = { unique: true, library: libr };
+    let defaults = { unique: true, library: libr, eo_fields=[] };
     /** @type {{unique:boolean, library:libr }} */
     let { unique, library } = pna(args, defaults);
     let entrs = Lib.entries(library);
