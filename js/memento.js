@@ -149,7 +149,7 @@ let Lib = {
   },
   // *−−−⊣ Lib.getFullField ⊢−−− // <#69D204>
   /** 
-   * get all field values from the full entry list, from the input field name and library<br><b><font color="#696C75" size=1>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</font><b><font color="#5BAE98">
+   * get all field values from the full entry list, from the input field name and library
    * @param {string} field_name </font></b><font color="#EDDEAA">✦</font> — { <font color="#FFB6D3"><i>string</i></font> } — <i>the field to access</i><b><font color="#5BAE98">
    * @param {object} [...args] </font></b> { <font color="#FFB6D3"><i>Object[]</i></font> } — <i>optional parameters</i><b><font color="#D5BAEE">
    * @return {*[]} </font></b>{ <font color="#FFB6D3"><i>*[]</i></font> } <i>returns an array of field values</i></font>*/
