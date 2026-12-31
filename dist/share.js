@@ -2051,7 +2051,7 @@ let Lib = {
     }
     
     if (unique) return Arr.getUnique(output.filter(Boolean));
-    else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
+    else return output.filter(Boolean);
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
   /** <font size=1>―――――――――――――――――――――――――――――――――――――――――――――――――――――――――<br>
