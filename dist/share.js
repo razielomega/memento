@@ -1293,6 +1293,7 @@ let Arr = {
       for (let i = 1; i < array.length-1; i++) {
         output += `) (${array[i]}`;
       }
+      return `${output})`;
     }
   },
   // *−−−⊣  Arr.getTrie ⊢−−− // <#69D204>
