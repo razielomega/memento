@@ -154,9 +154,9 @@ let Lib = {
    */
    getFullField(field_name, ...args) {
     /** default values
-     * @type {{unique:boolean, library:Library, eo_fields:string[], eo_delim:" - " }} */
-    let defaults = { unique: true, library:libr, eo_fields:[], eo_delim };
-    /** @type {{unique:boolean, library:Library, eo_fields:string[] }} */
+     * @type {{unique:boolean, library:Library, eo_fields:string[], eo_delim:string }} */
+    let defaults = { unique: true, library:libr, eo_fields:[], eo_delim:" - " };
+    /** @type {{unique:boolean, library:Library, eo_fields:string[], eo_delim:string }} */
     let { unique, library, eo_fields } = pna(args, defaults);
     let entrs = Lib.entries(library);
     let type = Type.md.get(field_name, library).main;
