@@ -2032,7 +2032,10 @@ let Lib = {
     let type = Type.md.get(field_name, library).main;
 
     if (entrs.length < 1) return nb.err(`Warning: library ${library.name} has no entries`, line(), { return_val:[] });
-    else if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
+
+    if (type === "embedded_objects")
+    
+    if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
     else return entrs.map(e => f.get(field_name, e)).filter(Boolean);
   },
   // *−−−⊣ groupEntries ⊢−−− // <#69D204>
