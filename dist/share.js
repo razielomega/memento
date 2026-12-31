@@ -2040,7 +2040,7 @@ let Lib = {
         if (val(eos)) {
           eos.forEach(eo => {
             let eo_item = [];
-            eo_fields.forEach(eo_field => eo_item.push(eo[eof]));
+            eo_fields.forEach(eo_field => eo_item.push(eo[eo_field]));
           });
         }
       });
