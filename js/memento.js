@@ -167,8 +167,10 @@ let Lib = {
      
     if (type === "embedded_objects") {
       if (eo_fields.length < 1) return nb.err("sub-fields in embedded object required", line(), { return_val:[] });
-
-      output = entrs.map(e => )
+      
+      output = entrs.map(e => {
+        let eo = f.get(field_name, e);
+      })
     }
     
     if (unique) return Arr.getUnique(entrs.map(e => f.get(field_name, e)).filter(Boolean));
