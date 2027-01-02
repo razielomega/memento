@@ -1229,7 +1229,7 @@ let Str = {
   // *−−−⊣ Str.countChar ⊢−−− // <#69D204>
   /** counts number of times an input character appears in a string
    * @param {string} string the string to search
-   * @param {char} test 
+   * @param {string} test single character to search for
    */
   countChar(string, test) {
     let count = 0;
