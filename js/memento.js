@@ -183,6 +183,9 @@ let Lib = {
         }
       });
     }
+    else if {
+      
+    }
     else {
       output = entrs.map(e => f.get(field_name, e));
     }
