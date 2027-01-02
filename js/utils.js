@@ -639,7 +639,10 @@ let Str = {
   
     return input.substring(start_pos, end_index);
   },
-  sub
+  // *−−−⊣ countChar ⊢−−− // <#69D204>
+  countChar() {
+    
+  }
 }
 let upper = Str.case.upper;
 let lower = Str.case.lower;
