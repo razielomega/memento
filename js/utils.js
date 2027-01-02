@@ -342,7 +342,7 @@ let Type = {
         let st = Type.get(subval);
       
         if (st === "string") {
-          gen = "string array";
+          gen = "string_array";
           if (subval.includes("file:///") || subval.includes("http://memento")) sub_type = "file";
           else if (fn.includes("tag")) sub_type = "tag";
           else if (fn.includes("tree") || fn.includes("path")) sub_type = "hierarchy";
@@ -350,15 +350,15 @@ let Type = {
         }
         else if (st === "object") {
           sub_type = "embedded_object";
-          gen = "object array";
+          gen = "object_array";
         }
         else if (st === "jslistitem") {
           sub_type = "list_item";
-          gen = "list array";
+          gen = "list_array";
         }
         else if (st === "entry") {
           sub_type = st;
-          gen = "entry array";
+          gen = "entry_array";
         }
         else if (Type.isUDN(st)) {
           sub_type = st;
