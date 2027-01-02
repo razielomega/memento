@@ -188,7 +188,7 @@ let Lib = {
         let fld = f.get(field_name, e);
         
         fld.forEach(f => {
-          if (Type.isArray(Type.get(f)) f.foreach()
+          if (Type.isArray(Type.get(f)) f.foreach(a => output.push(a))
           else output.push(f)
         });
       });
