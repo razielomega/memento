@@ -1226,7 +1226,7 @@ let Str = {
   
     return input.substring(start_pos, end_index);
   },
-  // *−−−⊣ countChar ⊢−−− // <#69D204>
+  // *−−−⊣ Str.countChar ⊢−−− // <#69D204>
   countChar() {
     
   }
