@@ -643,6 +643,7 @@ let Str = {
   /** counts number of times an input character appears in a string
    * @param {string} string the string to search
    * @param {string} test single character to search for
+   * @return {number} the char count
    */
   countChar(string, test) {
     let count = 0;
