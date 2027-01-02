@@ -2075,7 +2075,7 @@ let Lib = {
         }
       });
     }
-    else if {
+    else if (Type.isArray(type)) {
       
     }
     else {
