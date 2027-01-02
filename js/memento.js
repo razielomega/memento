@@ -63,7 +63,7 @@ let  UI = {
     head1(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:24, style:"bold", to_case:"upper" })); },
     head2(text, ...options) { return UI.text(text, pna(options, { color:c.mdbluegreen, size:20, style:"bold", to_case:"upper" })); },
     desc(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:16, style:"bold" })); },
-    line_mid(...options) { return UI.text(" ─────────────────────────", pna(options, { color:c.mdmain, size:16, style:"bold" })); },
+    line_mid(...options) { return UI.text(" ─────────────────────────", pna(options, { color:c.mdmain })); },
     edit(text, ...options) { return UI.edit(text, pna(options, { color:c.white, size:16, style:"", tag:text })); }
   },
   fixed: {
