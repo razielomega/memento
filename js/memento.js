@@ -189,7 +189,7 @@ let Lib = {
         
         fld.forEach(f => {
           if (Type.isArray(Type.get(f))) f.foreach(a => output.push(a));
-          else output.push(f)
+          else output.push(f);
         });
       });
     }

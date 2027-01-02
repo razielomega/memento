@@ -2081,7 +2081,7 @@ let Lib = {
         
         fld.forEach(f => {
           if (Type.isArray(Type.get(f))) f.foreach(a => output.push(a));
-          else output.push(f)
+          else output.push(f);
         });
       });
     }
@@ -2833,7 +2833,7 @@ let fl = {
 
 
 // @ts-ignore
-print("v2.8")
+print("v2.81")
 
 // note ────￫ run <#C678FF>
 let run = {
