@@ -1227,6 +1227,10 @@ let Str = {
     return input.substring(start_pos, end_index);
   },
   // *−−−⊣ Str.countChar ⊢−−− // <#69D204>
+  /** counts number of times an input character appears in a string
+   * @param {string} string the string to search
+   * @param {*} test 
+   */
   countChar(string, test) {
     let count = 0;
     for (let char in string) {
