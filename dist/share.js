@@ -1232,6 +1232,7 @@ let Str = {
     for (let char in string) {
       if (char === test) count++;
     }
+    return count;
   }
 }
 let upper = Str.case.upper;
