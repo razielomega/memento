@@ -1228,7 +1228,10 @@ let Str = {
   },
   // *−−−⊣ Str.countChar ⊢−−− // <#69D204>
   countChar(string, test) {
-    
+    let count = 0;
+    for (char in string) {
+      if (char === test) count++
+    }
   }
 }
 let upper = Str.case.upper;
