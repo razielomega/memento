@@ -1957,7 +1957,7 @@ let  UI = {
     desc(text, ...options) { return UI.text(text, pna(options, { color:c.mdmain, size:16, style:"bold" })); },
     line_up(...options) { return UI.text("￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣", pna(options, { color:c.mdgray })); },
     line_mid(...options) { return UI.text(" ─────────────────────────", pna(options, { color:c.mdgray })); },
-    line_low(...options) { return UI.text("⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯", pna(options, { color:c.mdgray })); },
+    line_low(...options) { return UI.text("⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯", pna(options, { color:c.mdgray })); },
     edit(text, ...options) { return UI.edit(text, pna(options, { color:c.white, size:16, style:"", tag:text })); }
   },
   fixed: {
