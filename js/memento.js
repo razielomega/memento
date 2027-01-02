@@ -660,7 +660,7 @@ let Ent = {
       catch (error) { nb.err(`Error extracting attrs from entry ${linked_ent.name}`, line(), { error:error }); }
     }
   },
-  // *−−−⊣ Ebt.getTreeItem ⊢−−− // <#69D204>
+  // *−−−⊣ Ent.getTreeItem ⊢−−− // <#69D204>
   getTreeItem(field_name, entry=ent) {
     let trees = f.get(field_name, entry) ?? [];
     let tree = trees[0].split("/");
