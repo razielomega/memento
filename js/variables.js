@@ -77,7 +77,7 @@ var TYPES = {
   /** included types: boolean, number, string, symbol */
   PRIMITIVE: new Set(["boolean", "number", "string", "symbol"]),
   /** included types: array, scriptablelist */
-  ARRAY: new Set(["array", "scriptablelist"]),
+  ARRAY: new Set(["array", "scriptablelist", "string_array"]),
   /** included types: string, array, scriptablelist */
   LEN: new Set(["string", "array", "scriptablelist"]),
   /** included types:  */
