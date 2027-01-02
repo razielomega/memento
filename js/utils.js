@@ -643,7 +643,7 @@ let Str = {
   countChar(string, test) {
     let count = 0;
     for (let char in string) {
-      if (char === test) count++
+      if (char === test) count++;
     }
   }
 }
