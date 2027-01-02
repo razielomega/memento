@@ -638,7 +638,8 @@ let Str = {
     if (end_index === -1) return ""; // end string not found
   
     return input.substring(start_pos, end_index);
-  }
+  },
+  sub
 }
 let upper = Str.case.upper;
 let lower = Str.case.lower;
