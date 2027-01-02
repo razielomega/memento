@@ -2079,7 +2079,10 @@ let Lib = {
       entrs.forEach(e => {
         let fld = f.get(field_name, e);
         
-        fld.forEach(f => output.push(f));
+        fld.forEach(f => {
+          if (Type.isArray(Type.get(f)) f.foreach()
+          else output.push(f)
+        });
       });
     }
     else {
