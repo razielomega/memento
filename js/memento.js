@@ -184,7 +184,7 @@ let Lib = {
       });
     }
     else if (Type.isArray(type)) {
-      
+      entrs.forEach(e => )
     }
     else {
       output = entrs.map(e => f.get(field_name, e));
