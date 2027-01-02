@@ -185,7 +185,7 @@ let Lib = {
     }
     else if (Type.isArray(type)) {
       entrs.forEach(e => {
-        let fld = f.get()
+        let fld = f.get(field_name, e);
       })
     }
     else {
